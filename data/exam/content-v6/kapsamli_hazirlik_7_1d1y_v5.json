@@ -175,7 +175,7 @@
             {
               "title": "Gözlemevi (Rasathane) Seçimi",
               "badge": "Tüm Koşullar Birlikte",
-              "text": "Şehir ışıklarından uzak, yüksek rakımlı, yıl boyu açık gökyüzüne sahip, deprem riski düşük ve TV/radyo yayınlarından etkilenmeyen yerler seçilir. Örnekler: Antalya Bakırlıtepe (TUG) ve Erzurum (DAG)."
+              "text": "Şehir ışıklarından uzak, yüksek rakımlı, yıl boyu açık gökyüzüne sahip, deprem riski düşük ve TV/radyo yayınlarından etkilenmeyen yerler seçilir. Örnekler: Antalya Bakırlıtepe (TUG) ve Erzurum (DAG). Işığı gökyüzüne değil gereken yere yöneltmek ve gereksiz ışıkları kapatmak sönük gök cisimlerini görmeyi kolaylaştırır."
             }
           ],
           "visual": {
@@ -209,7 +209,7 @@
             {
               "title": "Yer Gözlem: GÖKTÜRK & İMECE",
               "badge": "Afet · Tarım · Harita",
-              "text": "BİLSAT ilk yer gözlem uydumuz, RASAT ise Türkiye’de tasarlanıp üretilen ilk yerli gözlem uydumuzdur (ikisi de görevini tamamladı). GÖKTÜRK-1, GÖKTÜRK-2 ve yerli yüksek çözünürlüklü İMECE yer gözlem uydularımızdandır."
+              "text": "BİLSAT, deneysel amaçla geliştirilen ilk uzaktan algılama uydumuzdur. BİLSAT ve Türkiye’de tasarlanıp üretilen ilk yerli gözlem uydumuz RASAT görevlerini tamamladı. GÖKTÜRK-1, GÖKTÜRK-2 ve İMECE yer gözlem uydularımızdandır. GÖKTÜRK-2 ülkemizde geliştirilen ilk yüksek çözünürlüklü keşif ve gözlem uydusudur. TÜBİTAK UZAY’ın geliştirdiği İMECE de yüksek çözünürlüklü görüntü sağlar."
             },
             {
               "title": "Kurumlar & TEKNOFEST",
@@ -436,7 +436,7 @@
         {
           "id": "fb713-cozum",
           "heading": "3. Çözüm Önerileri: Önleme + Temizleme",
-          "lead": "İyi bir çözüm hem yeni enkaz bırakmamalı hem de mevcut riski güvenli biçimde azaltmalıdır:",
+          "lead": "Bir parçanın hızını ve yörüngesini izlediğini düşün. Veriler çalışan bir uyduya yakın geçiş gösteriyorsa hangi önlem çarpışma riskini azaltır? Önerini güvenlik, maliyet ve uygulanabilirlik açısından değerlendir. Tahminini hangi verilere dayandırdığını raporunda açıkla.",
           "info_cards": [
             {
               "title": "1. Önleme (Görev Sonu Planı)",
@@ -591,7 +591,7 @@
             {
               "title": "Işık Yılı = UZAKLIK Birimi",
               "badge": "~9,46 Trilyon km",
-              "text": "Işık boşlukta saniyede yaklaşık 300.000 km yol alır; 1 yılda aldığı mesafe yaklaşık 9,46 trilyon km yani 1 ışık yılıdır. Adında 'yıl' geçse de zaman değil, uzaklık birimidir. Güneş’ten sonra en yakın yıldız Proxima Centauri ~4,24 ışık yılı uzaktadır."
+              "text": "Işık boşlukta saniyede yaklaşık 300.000 km yol alır; 1 yılda aldığı mesafe yaklaşık 9,46 trilyon km yani 1 ışık yılıdır. Adında 'yıl' geçse de zaman değil, uzaklık birimidir. Güneş’ten sonra bize en yakın yıldız Proxima Centauri’dir. Bize uzaklığı yaklaşık 4,24 ışık yılıdır. Proxima Centauri’ye baktığında gördüğün ışık yaklaşık 4,24 yıl önce yola çıktı. Bu yüzden uzaktaki yıldızları geçmişteki hâlleriyle görürüz."
             },
             {
               "title": "Yıldız Kayması Bir Yıldız Değildir",
@@ -653,12 +653,12 @@
             {
               "title": "Küçük Kütleli Yıldız (Güneş Benzeri)",
               "badge": "Daha Uzun Yaşam",
-              "text": "Yaklaşık 8 Güneş kütlesinden küçük yıldızlar yakıtlarını yavaş harcar ve daha uzun yaşar: Bulutsu → Önyıldız → Küçük Kütleli Yıldız → Kırmızı Dev → Gezegenimsi Bulutsu → Beyaz Cüce. Güneş de sonunda kara delik olmaz, beyaz cüce olur."
+              "text": "Başlangıç kütlesi küçük olan yıldızlar yakıtlarını daha yavaş tüketir ve genellikle daha uzun yaşar. Bulutsu → Önyıldız → Küçük Kütleli Yıldız → Kırmızı Dev → Gezegenimsi Bulutsu → Beyaz Cüce. Güneş de sonunda kara delik olmaz, beyaz cüce olur."
             },
             {
               "title": "Büyük Kütleli Yıldız",
               "badge": "Daha Kısa Yaşam",
-              "text": "Yaklaşık 8 Güneş kütlesinden büyük yıldızlar yakıtlarını çok hızlı tükettiği için daha kısa yaşar: Bulutsu → Önyıldız → Büyük Kütleli Yıldız → Kırmızı Süperdev → Süpernova Patlaması → Nötron Yıldızı VEYA Kara Delik (iki alternatif son; peş peşe değil)."
+              "text": "Başlangıç kütlesi büyük olan yıldızlar yakıtlarını daha hızlı tüketir ve genellikle daha kısa yaşar. Bulutsu → Önyıldız → Büyük Kütleli Yıldız → Kırmızı Süperdev → Süpernova Patlaması → Nötron Yıldızı VEYA Kara Delik. Süpernovadan sonra kalan çekirdeğin kütlesi sonucu etkiler. Nötron yıldızı ile kara delik aynı yolun art arda gelen iki basamağı değildir."
             }
           ],
           "visual": {
@@ -886,7 +886,7 @@
             {
               "title": "Küçükten Büyüğe Adresimiz",
               "badge": "İçinde Yer Alır →",
-              "text": "Dünya → Güneş Sistemi → Samanyolu Galaksisi (Avcı Kolu) → Evren."
+              "text": "Dünya → Güneş Sistemi → Avcı (Orion) kolu bölgesi → Samanyolu → Evren. Her oku “içinde yer alır” diye oku. Avcı kolu Samanyolu’nun bir bölgesidir. Bu sıralama bir yolculuğu anlatmaz."
             },
             {
               "title": "En Genişten En Dara",
@@ -898,7 +898,7 @@
             "visual_type": "illustration_plus_svg",
             "asset": "assets/illu-kozmik-adres.jpg",
             "svg_diagram_id": "svg-cosmic-address",
-            "short_title": "Soldan Sağa Kozmik Ölçek Yolculuğu",
+            "short_title": "Kozmik Kapsama Sırası",
             "panel_layout": "tags",
             "caption_tags": [
               "1. Dünya (Gezegen)",

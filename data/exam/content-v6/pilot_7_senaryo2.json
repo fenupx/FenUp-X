@@ -763,7 +763,7 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "lead": "",
       "body": [
-        "TÜRKSAT 6A, ilk yerli ve millî haberleşme uydumuzdur. İMECE, afet ve tarım gibi alanlarda görüntü sağlar."
+        "TÜRKSAT 6A ilk yerli ve millî haberleşme uydumuzdur. GÖKTÜRK-2 ve İMECE ise yüksek çözünürlüklü yer görüntüleri sağlar. Bu görüntüler tarım ve afet takibinde kullanılır."
       ],
       "takeaway": "",
       "misconception": "",
@@ -962,9 +962,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "lead": "Araç geliştirme ile araştırma hedefleri birlikte yürütülür.",
       "body": [
-        "TÜBİTAK UZAY; uydu ve uzay teknolojileri için araştırma ve geliştirme çalışmaları yürütür.",
-        "Türkiye Uzay Ajansı (TUA), Türkiye’nin uzay çalışmalarıyla ilgili amaç ve projeler için faaliyet gösterir.",
-        "TEKNOFEST, teknolojiye ilgiyi ve yerli teknoloji geliştirme çalışmalarını destekleyen bir havacılık, uzay ve teknoloji festivalidir."
+        "TÜBİTAK UZAY uydu ve uzay teknolojileri geliştirir. Türkiye Uzay Ajansı (TUA), Millî Uzay Programı kapsamında çalışmalar yürütür.",
+        "TEKNOFEST, gençlerin roket ve uydu projelerini destekler."
       ],
       "takeaway": "",
       "misconception": "",
@@ -973,7 +972,14 @@
         "answer": ""
       },
       "show_check": false,
-      "visual": null,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/uzay-r8-tubitak.webp",
+        "alt": "TÜBİTAK UZAY’da güneş panelli uydu üzerinde çalışan ekip.",
+        "caption": "TÜBİTAK UZAY uydu teknolojileri geliştirir.",
+        "fit": "contain",
+        "credit_ref": "uzay-r8-tubitak"
+      },
       "table": null,
       "source_refs": [
         "B711"
@@ -1039,7 +1045,7 @@
       "body": [
         "Alper Gezeravcı, 19 Ocak 2024’te başlayan göreviyle Türkiye’nin ilk uzay yolcusu oldu.",
         "Uluslararası Uzay İstasyonu’nda biyoloji, tıp ve malzeme bilimi gibi alanlarda 13 deney gerçekleştirdi.",
-        "Görev armasında Türk bayrağı, Türkiye haritası ve Cumhuriyet’in 100. yılı gibi unsurlar yer aldı."
+        "Görev armasındaki 16 yıldız, 16 Türk devletini simgeler. Armada sekiz köşeli Selçuklu yıldızını, bayrağımızı, turkuaz Türkiye haritasını ve Cumhuriyet’in 100. yılına yapılan vurguyu da görebilirsin."
       ],
       "takeaway": "",
       "misconception": "",
@@ -1157,7 +1163,7 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "lead": "Uzayda kalan işlevsiz insan yapımı cisim ve parçalardır.",
       "body": [
-        "Görevini bitiren uydular, roket parçaları ve çarpışma artıkları uzay kirliliği oluşturabilir.",
+        "Görevini bitiren uydular, roket parçaları, yakıt tankları ve çarpışma artıkları yörüngede kalabilir.",
         "Bu parçalar Dünya çevresinde dolanmaya devam edebilir. Doğal gök taşları insan yapımı uzay enkazı değildir."
       ],
       "takeaway": "",
@@ -1167,7 +1173,14 @@
         "prompt": "",
         "answer": ""
       },
-      "visual": null,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/uzay-r8-enkaz.webp",
+        "alt": "İşlevsiz uydu, roket parçası ve yakıt tankı ile yörünge izleme ekranı.",
+        "caption": "Üç farklı insan yapımı enkaz örneği.",
+        "fit": "contain",
+        "credit_ref": "uzay-r8-enkaz"
+      },
       "source_refs": [
         "B713"
       ],
@@ -1240,6 +1253,7 @@
       "lead": "Yeni enkaz oluşumunu önle, mevcut riski azalt.",
       "body": [
         "Önleme: Yeni parça bırakmamak; görevini bitiren araçlar için güvenli uzaklaştırma planlamak.",
+        "Kaçınma: İzlenen bir parça uyduya yaklaşırsa uydunun rotası değiştirilebilir. Böylece çarpışma riski azalır ama enkaz yörüngede kalır.",
         "Temizleme: Uygun enkazı ağ veya robot koluyla yakalayıp uzaklaştıracak yöntemler geliştirmek.",
         "Kontrol: Yeni parça ve kontrolsüz düşüş oluşmamalı; riskin azaldığı verilerle gösterilmeli."
       ],
@@ -1459,7 +1473,7 @@
       "lead": "",
       "body": [
         "Dünya bir gezegen, Güneş bir yıldızdır. İkisi Güneş Sistemi’nin ayrı üyeleridir; Dünya, Güneş’in içinde değil çevresinde dolanır.",
-        "Güneş Sistemi, Samanyolu Galaksisi’nde yer alır. Samanyolu da evrenin bir parçasıdır."
+        "Güneş Sistemi, Samanyolu’nun Avcı (Orion) kolu bölgesindedir. Samanyolu da evrenin bir parçasıdır. Oklar her basamağın hangi büyük yapının içinde olduğunu gösterir."
       ],
       "takeaway": "",
       "misconception": "",
@@ -1468,7 +1482,14 @@
         "answer": ""
       },
       "show_check": false,
-      "visual": null,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/uzay-r8-adres.webp",
+        "alt": "Dünya, Güneş Sistemi, Avcı kolu, Samanyolu ve evrenin küçükten büyüğe kapsama ilişkisi.",
+        "caption": "Her oku “içinde yer alır” diye oku.",
+        "fit": "contain",
+        "credit_ref": "uzay-r8-adres"
+      },
       "table": null,
       "source_refs": [
         "B715"
@@ -1489,7 +1510,8 @@
       "concept_chain": [
         "Dünya",
         "Güneş Sistemi",
-        "Samanyolu Galaksisi",
+        "Avcı kolu",
+        "Samanyolu",
         "Evren"
       ],
       "chain_relation": "İçinde yer alır →"

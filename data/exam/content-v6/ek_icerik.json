@@ -462,8 +462,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Başlangıç kütlesi Güneş kadar veya daha az olan yıldızlar ömrünün sonuna doğru kırmızı deve dönüşür.",
-        "Dış gaz katmanlarını gezegenimsi bulutsu olarak uzaya savurur; merkezde kalan kor çekirdek ise beyaz cüceye dönüşür."
+        "Başlangıç kütlesi küçük olan yıldızlar yaşamlarının sonuna doğru kırmızı deve dönüşür. Güneş de bu yolu izler.",
+        "Uzaya yayılan dış katmanlar gezegenimsi bulutsuyu oluşturur. Merkezde kalan sıcak ve yoğun çekirdek beyaz cücedir."
       ],
       "visual": {
         "kind": "image",
@@ -481,8 +481,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Başlangıç kütlesi Güneş'ten çok daha büyük olan yıldızlar kırmızı süperdeve dönüşür. Büyük kütleli yıldızlar yakıtlarını çok daha hızlı tükettikleri için yaşam süreleri küçük kütleli yıldızlara göre daha kısadır.",
-        "Ömrünün sonunda süpernova patlaması geçirir; patlamadan sonra geriye nötron yıldızı veya kara delik kalır."
+        "Başlangıç kütlesi büyük olan yıldızlar yakıtlarını daha hızlı tüketir ve genellikle daha kısa yaşar. Kırmızı süperdev evresinden sonra süpernova patlamasıyla dış katmanlarını uzaya saçarlar.",
+        "Kalan çekirdeğin kütlesine göre nötron yıldızı ya da kara delik oluşabilir. Bunlar iki farklı sonuçtur."
       ],
       "visual": {
         "kind": "image",
@@ -519,8 +519,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Yıldızların yaydığı ışığın rengi, yüzey sıcaklıklarının bir göstergesidir. Mavi ve beyaz yıldızlar en sıcak, sarı yıldızlar orta sıcaklıkta, kırmızı yıldızlar ise en soğuk yıldızlardır.",
-        "Yıldızın rengi yalnızca yüzey sıcaklığını gösterir; tek başına yıldızın yaşını veya ömrünün hangi evresinde olduğunu göstermez."
+        "Mavi yıldızların yüzeyi kırmızı yıldızlarınkinden genellikle daha sıcaktır. Kırmızı yıldızlar da çok sıcaktır.",
+        "Renk tek başına yıldızın yaşını, büyüklüğünü, uzaklığını veya yaşamının nasıl sona ereceğini göstermez."
       ],
       "visual": {
         "kind": "image",
@@ -538,15 +538,16 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Işık yılı bir zaman birimi değil, devasa gök cisimleri arasındaki uzaklığı ölçen bir mesafe birimidir.",
-        "Işığın boşlukta bir yılda aldığı yoldur (yaklaşık 9,5 trilyon km). Güneş'e en yakın yıldız Proxima Centauri 4,2 ışık yılı uzaktadır."
+        "Bir ışık yılı, ışığın boşlukta bir yılda aldığı yoldur. Bu uzaklık yaklaşık 9,46 trilyon kilometredir.",
+        "Güneş’ten sonra bize en yakın yıldız Proxima Centauri’dir. Bize uzaklığı yaklaşık 4,24 ışık yılıdır. Bugün bize ulaşan ışık yaklaşık 4,24 yıl önce yola çıktı."
       ],
       "visual": {
         "kind": "image",
-        "asset": "assets/diagram-star-depth-3d.svg",
-        "alt": "Kozmik uzaklıklar ve ışık yılı modeli",
-        "caption": "Uzayda Işık Yılı Mesafeleri",
-        "fit": "contain"
+        "asset": "assets/uzay-r8-proxima.webp",
+        "alt": "Proxima Centauri’den Dünya’ya gelen ışığın katettiği yaklaşık 4,24 ışık yıllık uzaklık.",
+        "caption": "Işığın bize ulaşması zaman alır.",
+        "fit": "contain",
+        "credit_ref": "uzay-r8-proxima"
       }
     },
     "FB714-V7-K08": {
@@ -2682,8 +2683,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Başlangıç kütlesi Güneş kadar veya daha az olan yıldızlar ömrünün sonuna doğru kırmızı deve dönüşür.",
-        "Dış gaz katmanlarını gezegenimsi bulutsu olarak uzaya savurur; merkezde kalan kor çekirdek ise beyaz cüceye dönüşür."
+        "Başlangıç kütlesi küçük olan yıldızlar yaşamlarının sonuna doğru kırmızı deve dönüşür. Güneş de bu yolu izler.",
+        "Uzaya yayılan dış katmanlar gezegenimsi bulutsuyu oluşturur. Merkezde kalan sıcak ve yoğun çekirdek beyaz cücedir."
       ],
       "visual": {
         "kind": "image",
@@ -2701,8 +2702,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Başlangıç kütlesi Güneş'ten çok daha büyük olan yıldızlar kırmızı süperdeve dönüşür. Büyük kütleli yıldızlar yakıtlarını çok daha hızlı tükettikleri için yaşam süreleri küçük kütleli yıldızlara göre daha kısadır.",
-        "Ömrünün sonunda süpernova patlaması geçirir; patlamadan sonra geriye nötron yıldızı veya kara delik kalır."
+        "Başlangıç kütlesi büyük olan yıldızlar yakıtlarını daha hızlı tüketir ve genellikle daha kısa yaşar. Kırmızı süperdev evresinden sonra süpernova patlamasıyla dış katmanlarını uzaya saçarlar.",
+        "Kalan çekirdeğin kütlesine göre nötron yıldızı ya da kara delik oluşabilir. Bunlar iki farklı sonuçtur."
       ],
       "visual": {
         "kind": "image",
@@ -2739,8 +2740,8 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Yıldızların yaydığı ışığın rengi, yüzey sıcaklıklarının bir göstergesidir. Mavi ve beyaz yıldızlar en sıcak, sarı yıldızlar orta sıcaklıkta, kırmızı yıldızlar ise en soğuk yıldızlardır.",
-        "Yıldızın rengi yalnızca yüzey sıcaklığını gösterir; tek başına yıldızın yaşını veya ömrünün hangi evresinde olduğunu göstermez."
+        "Mavi yıldızların yüzeyi kırmızı yıldızlarınkinden genellikle daha sıcaktır. Kırmızı yıldızlar da çok sıcaktır.",
+        "Renk tek başına yıldızın yaşını, büyüklüğünü, uzaklığını veya yaşamının nasıl sona ereceğini göstermez."
       ],
       "visual": {
         "kind": "image",
@@ -2758,15 +2759,16 @@
       "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
       "topics": [],
       "body": [
-        "Işık yılı bir zaman birimi değil, devasa gök cisimleri arasındaki uzaklığı ölçen bir mesafe birimidir.",
-        "Işığın boşlukta bir yılda aldığı yoldur (yaklaşık 9,5 trilyon km). Güneş'e en yakın yıldız Proxima Centauri 4,2 ışık yılı uzaktadır."
+        "Bir ışık yılı, ışığın boşlukta bir yılda aldığı yoldur. Bu uzaklık yaklaşık 9,46 trilyon kilometredir.",
+        "Güneş’ten sonra bize en yakın yıldız Proxima Centauri’dir. Bize uzaklığı yaklaşık 4,24 ışık yılıdır. Bugün bize ulaşan ışık yaklaşık 4,24 yıl önce yola çıktı."
       ],
       "visual": {
         "kind": "image",
-        "asset": "assets/diagram-star-depth-3d.svg",
-        "alt": "Kozmik uzaklıklar ve ışık yılı modeli",
-        "caption": "Uzayda Işık Yılı Mesafeleri",
-        "fit": "contain"
+        "asset": "assets/uzay-r8-proxima.webp",
+        "alt": "Proxima Centauri’den Dünya’ya gelen ışığın katettiği yaklaşık 4,24 ışık yıllık uzaklık.",
+        "caption": "Işığın bize ulaşması zaman alır.",
+        "fit": "contain",
+        "credit_ref": "uzay-r8-proxima"
       }
     },
     {
