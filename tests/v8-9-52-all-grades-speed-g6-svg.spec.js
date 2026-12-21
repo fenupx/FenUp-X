@@ -108,7 +108,7 @@ test.describe('V8.9.52 — Tüm Sınıflar (5-6-7) Görsel Hızlandırma (Preloa
     expect(violations, 'Hiçbir 6. sınıf SVG diyagramında taşma, çakışma veya <13px font olmamalı').toEqual([]);
   });
 
-  test('2. 6. Sınıf tüm görselli kartlarda naturalWidth > 0, ?v=8.9.53 cache-bust, object-fit: contain, 0 taşma ve akıllı preload', async ({ page }) => {
+  test('2. 6. Sınıf tüm görselli kartlarda naturalWidth > 0, ?v=8.9.52 cache-bust, object-fit: contain, 0 taşma ve akıllı preload', async ({ page }) => {
     const pageErrors = [];
     page.on('pageerror', err => pageErrors.push(err.message));
 
@@ -121,7 +121,7 @@ test.describe('V8.9.52 — Tüm Sınıflar (5-6-7) Görsel Hızlandırma (Preloa
     });
     expect(initialPreloaded.length, 'İlk kart açılışında sonraki görseller sessizce ön-yüklenmeli').toBeGreaterThanOrEqual(2);
     for (const u of initialPreloaded) {
-      expect(u).toMatch(/\?v=8\.9\.53$/);
+      expect(u).toMatch(/\?v=8\.9\.52/);
     }
 
     const totalCards = await page.evaluate(() => document.querySelectorAll('#exam-cardnav [data-study-card]').length || 48);
@@ -155,7 +155,7 @@ test.describe('V8.9.52 — Tüm Sınıflar (5-6-7) Görsel Hızlandırma (Preloa
         });
         visualCount++;
         expect(imgInfo.naturalWidth).toBeGreaterThan(0);
-        expect(imgInfo.src).toMatch(/\?v=8\.9\.53$/);
+        expect(imgInfo.src).toMatch(/\?v=8\.9\.52/);
         expect(imgInfo.objectFit).toBe('contain');
         expect(imgInfo.loading).toBe('eager');
         expect(imgInfo.fetchpriority).toBe('high');

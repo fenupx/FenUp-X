@@ -14,7 +14,7 @@ const GRADE6_CONTENT_REVISION = 'grade6-1d1y';
 const ADMIN_POOL_REVISIONS = [GRADE5_CONTENT_REVISION, GRADE6_CONTENT_REVISION, CONTENT_REVISION];
 export const CONTENT_V6_VERSION = (typeof window !== 'undefined' && window.__FENUPX_CONTENT_V6_VERSION__)
     ? String(window.__FENUPX_CONTENT_V6_VERSION__)
-    : '8.9.53';
+    : '8.9.52';
 if (typeof window !== 'undefined' && !window.__FENUPX_CONTENT_V6_VERSION__) {
     window.__FENUPX_CONTENT_V6_VERSION__ = CONTENT_V6_VERSION;
 }
@@ -279,8 +279,6 @@ function loadStateFromStorage() {
             state.profileRuns = (parsed.profileRuns && typeof parsed.profileRuns === 'object') ? parsed.profileRuns : {};
             state.currentStep = parsed.currentStep || 'scope';
             state.studyCardIdx = typeof parsed.studyCardIdx === 'number' ? parsed.studyCardIdx : 0;
-            state.quickOutcome = parsed.quickOutcome || '';
-            state.evalReturn = !!parsed.evalReturn;
             state.studyMode = parsed.studyMode || 'free';
             state.reviewCardIds = Array.isArray(parsed.reviewCardIds) ? parsed.reviewCardIds : [];
             state.returnToSummary = !!parsed.returnToSummary;
@@ -296,14 +294,13 @@ function loadStateFromStorage() {
                     cardIdx: Math.max(0, parsed.savedStudy.cardIdx),
                     totalCards: parsed.savedStudy.totalCards || (rev === '3.0.0' ? 24 : 26),
                     cardId: parsed.savedStudy.cardId || '',
-                    scenarioNumber: parsed.savedStudy.scenarioNumber,
                     cardTitle: parsed.savedStudy.cardTitle || '',
                     outcomeId: parsed.savedStudy.outcomeId || '',
                     contentRevision: rev,
                     visitedCards: Array.isArray(parsed.savedStudy.visitedCards) ? parsed.savedStudy.visitedCards : [],
                     updatedAt: parsed.savedStudy.updatedAt || parsed.savedStudy.timestamp || 0
                 };
-            } else if (parsed.studyMode !== 'review' && !parsed.evalReturn && ((typeof parsed.studyCardIdx === 'number' && parsed.studyCardIdx > 0) || parsed.currentStep === 'study')) {
+            } else if ((typeof parsed.studyCardIdx === 'number' && parsed.studyCardIdx > 0) || (parsed.currentStep === 'study' && parsed.studyMode !== 'review')) {
                 const rev = parsed.studyRevision || parsed.attempt?.contentRevision || CONTENT_REVISION;
                 state.savedStudy = {
                     cardIdx: Math.max(0, typeof parsed.studyCardIdx === 'number' ? parsed.studyCardIdx : 0),
@@ -319,10 +316,6 @@ function loadStateFromStorage() {
 
             if (parsed.attempt && Array.isArray(parsed.attempt.ids)) {
                 state.attempt = {
-                    grade: parsed.attempt.grade,
-                    scenarioId: parsed.attempt.scenarioId,
-                    scenarioNumber: parsed.attempt.scenarioNumber,
-                    questionStatuses: parsed.attempt.questionStatuses || {},
                     contentRevision: parsed.attempt.contentRevision || '1',
                     rubricRevision: parsed.attempt.rubricRevision || '1',
                     routeKey: parsed.attempt.routeKey || crypto.randomUUID(),
@@ -994,7 +987,7 @@ async function loadData(revision = getActiveContentRevision(), showError = true,
                         selection_policy: {}
                     };
                 } else {
-                    const res = await fetch(appendAssetVersion(base + 'pilot_7_senaryo2.json'));
+                    const res = await fetch(base + 'pilot_7_senaryo2.json');
                     if (!res.ok) throw new Error(`HTTP ${res.status}`);
                     data = await res.json();
 
@@ -1003,7 +996,7 @@ async function loadData(revision = getActiveContentRevision(), showError = true,
                     data.v6Questions = [...(data.questions || [])].map(q => ({ ...q, assetBase: base, grade: 7 }));
 
                     try {
-                        const credits = await fetch(appendAssetVersion(base + 'GORSEL_KAYNAKLARI.json'));
+                        const credits = await fetch(base + 'GORSEL_KAYNAKLARI.json');
                         if (credits.ok) {
                             data.visualCredits = await credits.json();
                         }
@@ -1197,15 +1190,6 @@ async function loadData(revision = getActiveContentRevision(), showError = true,
 // --- AKIŞ MOTORU (State Machine): Senaryo Seçimi → Tercih → Konu/Prova → Değerlendirme → Özet ---
 export function goToStep(step, options = {}) {
     const previousStep = state.currentStep;
-    if (step !== 'study') {
-        quickObserver?.disconnect();
-        quickFallback = false;
-        if (state.evalReturn) {
-            state.evalReturn = false;
-            state.returnToSummary = false;
-            state.studyMode = 'free';
-        }
-    }
     stopAnimation();
     closePrintPreview();
     if (step !== 'practice') {
@@ -1308,8 +1292,7 @@ function saveProgress() {
 function getRoute() {
     return {
         step: state.currentStep === 'practice' && (!state.attempt || setupPracticeNewMode) ? 'setup' : state.currentStep,
-        mode: state.currentStep === 'study' && state.returnToSummary ? (state.evalReturn ? 'solution' : 'review') : 'free',
-        ...(state.evalReturn ? { question: state.attempt?.ids[state.attempt.evalQuestionIndex] } : {}),
+        mode: state.currentStep === 'study' && state.returnToSummary ? 'review' : 'free',
         ...(state.attempt ? { attempt: state.attempt.routeKey } : {})
     };
 }
@@ -1325,7 +1308,7 @@ function updateBackControls() {
         let label = 'Geri';
         if (step === 'scope') label = 'Ana Sayfa';
         else if (step === 'choice') label = 'Senaryo Seçimi';
-        else if (review) label = state.evalReturn ? 'Prova' : 'Çalışma Özeti';
+        else if (review) label = 'Çalışma Özeti';
         else if (['study', 'practice', 'eval'].includes(step)) label = 'Çalışma Seçimi';
         button.textContent = `← ${label}`;
         button.setAttribute('aria-label', `${label} sayfasına dön`);
@@ -1336,7 +1319,7 @@ function updateBackControls() {
         }
         button.onclick = () => {
             if (step === 'scope') window.returnToHome?.();
-            else backStep(review ? (state.evalReturn ? 'eval' : 'summary') : step === 'choice' ? 'scope' : 'choice');
+            else backStep(review ? 'summary' : step === 'choice' ? 'scope' : 'choice');
         };
     }
 }
@@ -1357,22 +1340,7 @@ function restoreExamRoute(route) {
     if (step === 'summary' && !a?.finished) step = 'choice';
     setupPracticeNewMode = step === 'setup';
     if (step === 'study') {
-        state.evalReturn = route?.mode === 'solution' && usableAttempt &&
-            route.question === a.ids[a.evalQuestionIndex] && a.contentRevision === loadedRevision &&
-            Number(a.scenarioNumber) === getActiveScenarioNumber();
-        if (route?.mode === 'solution') {
-            const outcome = QUESTIONS.find(q => q.id === route.question)?.outcome_id;
-            const idx = resolveQuickTarget(null, outcome, a?.scenarioNumber);
-            if (!state.evalReturn || idx < 0 || !quickPilot()) {
-                alert('Bu çözüm geçerli provayla eşleşmedi. Çalışma seçiminden devam edebilirsin.');
-                step = 'choice';
-            } else {
-                state.quickOutcome = outcome;
-                state.studyCardIdx = idx;
-                state.reviewCardIds = [CARDS[idx].id];
-            }
-        }
-        state.returnToSummary = state.evalReturn || (route?.mode === 'review' && !!a?.finished);
+        state.returnToSummary = route?.mode === 'review' && !!a?.finished;
         state.studyMode = state.returnToSummary ? 'review' : 'free';
         const studyRev = state.returnToSummary ? attemptRev : (state.activeStudyRevision || state.savedStudy?.contentRevision || getActiveContentRevision());
         if (loadedRevision !== studyRev && resolvedDataCache.has(studyRev)) {
@@ -1604,7 +1572,6 @@ function renderChoice() {
             state.activeStudyRevision = targetRev;
             state.studySessionIsFresh = true;
             state.studyModeChosen = false;
-            state.quickOutcome = '';
             state.studyCardIdx = 0;
             goToStep('study');
         };
@@ -1637,8 +1604,7 @@ function renderChoice() {
         const topicCount = (activeGrade === '5' || activeGrade === '6')
             ? ((DATA?.allOutcomes || DATA?.outcomes || []).length || (activeGrade === '5' ? 5 : 8))
             : scenario.allocation.length;
-        if (quickPilot()) studyCountEl.textContent = `${topicCount} öğrenme çıktısı · ${CARDS.length} bölüm`;
-        else studyCountEl.innerHTML = `<i class="fas fa-clone"></i> ${topicCount} konu · ${CARDS.length} bilgi kartı`;
+        studyCountEl.innerHTML = `<i class="fas fa-clone"></i> ${topicCount} konu · ${CARDS.length} bilgi kartı`;
     }
 
     const practiceCountEl = $('choice-practice-count');
@@ -1712,9 +1678,7 @@ function renderChoice() {
                 const sData = resolvedDataCache.get(sRev) || (loadedRevision === sRev ? DATA : null);
                 const totalCards = s.totalCards || sData?.cards?.length || (sRev === '3.0.0' ? 24 : 34);
                 const clampedIdx = Math.min(Math.max(0, s.cardIdx), totalCards - 1);
-                const cardObj = sRev === CONTENT_REVISION
-                    ? sData?.allCards?.find(c => c.id === s.cardId)
-                    : sData?.cards?.[clampedIdx];
+                const cardObj = sData?.cards?.[clampedIdx] || null;
                 const cardTitle = s.cardTitle || cardObj?.title || '';
                 const outcomeId = s.outcomeId || cardObj?.outcome_id || `Senaryo ${scNum}`;
 
@@ -1723,8 +1687,7 @@ function renderChoice() {
                 if (eyebrowEl) eyebrowEl.textContent = `${sGrade}. Sınıf · 1. Dönem 1. Yazılı · Senaryo ${s.scenarioNumber || scNum} · Konu Çalışması`;
                 if (titleEl) titleEl.textContent = 'Devam Eden Konu Çalışması';
                 if (descEl) {
-                    if (sRev === CONTENT_REVISION) descEl.textContent = cardTitle || 'Konu çalışmana devam et';
-                    else descEl.textContent = cardTitle
+                    descEl.textContent = cardTitle
                         ? `Kaldığın konu kartı: "${cardTitle}"`
                         : 'Önceki konu çalışmana kaldığın karttan devam edebilirsin.';
                 }
@@ -1739,8 +1702,7 @@ function renderChoice() {
                         versionNoteEl.textContent = '';
                     }
                 }
-                if (badgeEl && sRev === CONTENT_REVISION) badgeEl.textContent = outcomeId;
-                else if (badgeEl) badgeEl.innerHTML = `<i class="fas fa-clone"></i> Kart ${clampedIdx + 1} / ${totalCards}`;
+                if (badgeEl) badgeEl.innerHTML = `<i class="fas fa-clone"></i> Kart ${clampedIdx + 1} / ${totalCards}`;
                 if (metaTagEl) metaTagEl.innerHTML = `<i class="fas fa-tag"></i> ${esc(outcomeId)}`;
                 if (btnResumeLabel) btnResumeLabel.textContent = 'Devam Et';
 
@@ -1755,7 +1717,7 @@ function renderChoice() {
                         state.returnToSummary = false;
                         state.activeStudyRevision = targetRev;
                         state.studySessionIsFresh = false;
-                        state.studyCardIdx = resumeStudyPosition();
+                        state.studyCardIdx = typeof state.savedStudy?.cardIdx === 'number' ? state.savedStudy.cardIdx : 0;
                         goToStep('study');
                     };
                 }
@@ -1845,7 +1807,7 @@ function renderChoice() {
                     state.returnToSummary = false;
                     state.activeStudyRevision = targetRev;
                     state.studySessionIsFresh = false;
-                    state.studyCardIdx = resumeStudyPosition();
+                    state.studyCardIdx = typeof state.savedStudy?.cardIdx === 'number' ? state.savedStudy.cardIdx : 0;
                     goToStep('study');
                 };
             }
@@ -2751,15 +2713,6 @@ function renderComprehensiveStudy() {
                 if (!targetId) return;
                 const targetEl = document.getElementById(targetId);
                 if (targetEl && typeof targetEl.scrollIntoView === 'function') {
-                    if (activeOutcome.outcome_id.startsWith('FB.7.1.')) {
-                        const nav = document.getElementById('exam-cardnav');
-                        const style = nav && getComputedStyle(nav);
-                        const box = nav?.getBoundingClientRect();
-                        const target = targetEl.getBoundingClientRect();
-                        const overlaps = style?.position === 'sticky' && box.left < target.right && box.right > target.left;
-                        targetEl.style.scrollMarginTop = overlaps
-                            ? (box.height + (parseFloat(style.top) || 0) + 12) + 'px' : '';
-                    }
                     targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }
             });
@@ -2986,7 +2939,7 @@ function renderStudyModeChooser() {
                 <h3>Hızlı Tekrar</h3>
                 <p>Sınav öncesi hızlı gözden geçirme</p>
                 <ul class="study-chooser-list">
-                    <li><i class="fas fa-check"></i> Kaydırmalı konu özetleri</li>
+                    <li><i class="fas fa-check"></i> Kısa özet kartları</li>
                     <li><i class="fas fa-check"></i> Temel kavramlar ve anahtar bilgiler</li>
                     <li><i class="fas fa-check"></i> Hızlı tekrar akışı</li>
                 </ul>
@@ -3038,249 +2991,7 @@ function renderStudyModeChooser() {
 }
 
 // 3a. AŞAMA: KONU ÇALIŞMA EKRANI (Veri Kartları, Çalışma Planı & İnteraktif Deneyler)
-
-function quickPilot() {
-    return loadedRevision === CONTENT_REVISION && getActiveGrade() === '7';
-}
-
-function studyBody(c, visualAssetPath, stream = false, lazy = false, heading = '') {
-    const duplicate = heading && heading.toLocaleLowerCase('tr') === c.title?.toLocaleLowerCase('tr');
-    const fold = stream && c.topics?.length > 2;
-    return `
-                ${c.eyebrow && (!stream || c.eyebrow !== 'ÖĞRENME ÇIKTISI · KONU ÖZETİ') ? `<div class="exam-card-eyebrow" style="font-size:0.8rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.06em; margin: 4px 0 2px;">${esc(c.eyebrow)}</div>` : ''}
-                ${duplicate ? '' : `<h2 class="exam-card-title">${esc(c.title)}</h2>`}
-
-                <div class="exam-contentgrid ${!c.visual && !c.table ? 'exam-text-only' : ''}">
-                    <div class="study-text-column">
-                        ${c.concept_chain?.length ? `
-                            <div class="chain-note">${esc(c.chain_relation || '')}</div>
-                            <div class="chain">
-                                ${c.concept_chain.map((item, j) => `<b>${esc(item)}</b>${j < c.concept_chain.length - 1 ? '<span aria-hidden="true">→</span>' : ''}`).join('')}
-                            </div>
-                        ` : ''}
-                        ${c.lead ? `<p class="exam-lead">${esc(c.lead)}</p>` : ''}
-                        ${(c.body || []).map(p => `<p class="exam-body-p">${esc(p)}</p>`).join('')}
-                        ${c.facts?.length ? `
-                            <dl class="facts">
-                                ${c.facts.map(f => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')}
-                            </dl>
-                        ` : ''}
-                        ${c.topics?.length ? `
-                            ${fold ? `<details class="quick-topics"><summary>Alt başlıklar (${c.topics.length})</summary>` : ''}
-                            <ul class="topics">
-                                ${c.topics.map(t => `<li>${esc(t)}</li>`).join('')}
-                            </ul>
-                            ${fold ? '</details>' : ''}
-                        ` : ''}
-                        ${loadedRevision === '1' ? `<div class="exam-takeaway"><strong>📌 Aklında Kalsın:</strong> ${esc(c.takeaway)}</div>
-                        ${c.misconception ? `<p class="exam-warning"><strong>⚠️ Karıştırma:</strong> ${esc(c.misconception)}</p>` : ''}` : ''}
-                    </div>
-                    <div class="exam-visualbox ${!c.visual && !c.table ? 'is-hidden' : ''} ${c.visual?.theme === 'dark' ? 'theme-dark diagram' : ''} ${visualAssetPath ? 'is-loading' : ''}" ${stream ? '' : 'id="exam-visual"'} ${visualAssetPath ? `data-lightbox-src="${esc(visualAssetPath)}" data-lightbox-caption="${esc(c.visual?.caption || '')}" title="Büyütmek için tıklayın"` : ''}>
-                        ${visualAssetPath ? `<img class="exam-visual-img" src="${esc(visualAssetPath)}" alt="${esc(c.visual?.alt || '')}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high" loading="eager"'} decoding="async"><span class="exam-zoom-hint"><i class="fas fa-search-plus"></i> Büyüt</span>` : ''}
-                        ${c.table ? cardTableHtml(c.table) : ''}
-                        ${c.visual?.caption ? `<p class="exam-caption">${esc(c.visual.caption)}</p>` : (loadedRevision !== '3.0.0' && loadedRevision !== '6.0.0' ? '<p class="exam-caption">Şematik öğretim modeli; ölçekli değildir.</p>' : '')}
-                    </div>
-                </div>`;
-}
-
-function recordStudyVisit(cardIndex, isReviewMode) {
-    const c = CARDS[cardIndex];
-    state.studyCardIdx = cardIndex;
-    // GA4: kart_goruntulendi etkinliği
-    if (c && c.id) {
-        trackFenUpEvent('kart_goruntulendi', {
-            card_id: c.id
-        });
-    }
-
-    // V8.9.0: Günlük seri takibi ve Uzay Çağı kartları (Galileo Rozeti)
-    if (typeof window.checkAndUpdateStreak === 'function') {
-        window.checkAndUpdateStreak();
-    }
-    if (c && c.outcome_id) {
-        try {
-            let allViewedCards = JSON.parse(localStorage.getItem('fenupx_viewed_cards') || '[]');
-            if (!allViewedCards.includes(c.id)) {
-                allViewedCards.push(c.id);
-                localStorage.setItem('fenupx_viewed_cards', JSON.stringify(allViewedCards));
-            }
-            if (allViewedCards.length >= 10 && typeof window.unlockBadge === 'function') {
-                window.unlockBadge('badge_kart_kasifi');
-            }
-        } catch (_) {}
-    }
-    if (c && c.outcome_id && c.outcome_id.startsWith('FB.7.1')) {
-        try {
-            let viewedCards = JSON.parse(localStorage.getItem('fenupx_viewed_space_cards') || '[]');
-            if (!viewedCards.includes(c.id)) {
-                viewedCards.push(c.id);
-                localStorage.setItem('fenupx_viewed_space_cards', JSON.stringify(viewedCards));
-            }
-            if (viewedCards.length >= 6 && typeof window.unlockBadge === 'function') {
-                window.unlockBadge('badge_galileo');
-                window.unlockBadge('badge_kart_kasifi');
-            }
-        } catch (_) {}
-    }
-
-    if (isReviewMode) {
-        if (state.attempt) {
-            state.attempt.visitedCards = state.attempt.visitedCards || [];
-            if (!state.attempt.visitedCards.includes(c.id)) {
-                state.attempt.visitedCards.push(c.id);
-            }
-        }
-    } else {
-        const currentRev = loadedRevision || CONTENT_REVISION;
-        state.activeStudyRevision = currentRev;
-        const shouldPreserveExistingSaved = state.studySessionIsFresh && cardIndex === 0 && state.savedStudy &&
-            (state.savedStudy.cardIdx > 0 || (quickPilot() && Number(state.savedStudy.scenarioNumber) !== getActiveScenarioNumber()) ||
-             (state.savedStudy.contentRevision && state.savedStudy.contentRevision !== currentRev));
-
-        if (!shouldPreserveExistingSaved) {
-            let nextVisited = [];
-            if (state.studySessionIsFresh) {
-                nextVisited = quickPilot() ? [c.id] : Array.from(new Set([CARDS[0]?.id, c.id].filter(Boolean)));
-                if (cardIndex > 0) state.studySessionIsFresh = false;
-            } else {
-                const prevVisited = (state.savedStudy && state.savedStudy.contentRevision === currentRev &&
-                    (!quickPilot() || Number(state.savedStudy.scenarioNumber) === getActiveScenarioNumber()) && Array.isArray(state.savedStudy.visitedCards))
-                    ? state.savedStudy.visitedCards
-                    : [];
-                nextVisited = prevVisited.includes(c.id) ? prevVisited : [...prevVisited, c.id];
-            }
-            state.savedStudy = {
-                cardIdx: cardIndex,
-                totalCards: CARDS.length,
-                cardId: c.id,
-                cardTitle: c.title,
-                outcomeId: c.outcome_id,
-                scenarioNumber: getActiveScenarioNumber(),
-                contentRevision: currentRev,
-                visitedCards: nextVisited,
-                updatedAt: Date.now()
-            };
-        }
-        if (state.attempt && (!quickPilot() || Number(state.attempt.scenarioNumber) === getActiveScenarioNumber()) && (state.attempt.contentRevision || '1') === currentRev) {
-            state.attempt.visitedCards = state.attempt.visitedCards || [];
-            if (!state.attempt.visitedCards.includes(c.id)) {
-                state.attempt.visitedCards.push(c.id);
-            }
-        }
-    }
-    saveState();
-}
-
-let quickObserver;
-// Eşleşmeyen eski bağlantıdan açılan liste, kayıtlı konumu kendiliğinden değiştirmesin.
-let quickFallback = false;
-function renderQuickStream(panel, index, review) {
-    for (const [id, label] of [
-        ['btn-study-back-choice', state.evalReturn ? 'Provaya dön' : review ? 'Özet' : 'Geri'],
-        ['btn-study-mode-deep', 'Kapsamlı'],
-        ['btn-study-pdf-download', 'PDF'],
-        ['btn-study-jump-practice', 'Prova']
-    ]) {
-        const compact = document.createElement('span');
-        compact.className = 'quick-short';
-        compact.textContent = label;
-        $(id).append(compact);
-    }
-    const ids = [...new Set(CARDS.map(c => c.outcome_id))];
-    const selected = ids.includes(state.quickOutcome) ? state.quickOutcome : '';
-    const visible = CARDS.filter(c => !selected || c.outcome_id === selected);
-    const titles = new Map((DATA.allOutcomes || DATA.outcomes).map(o => [o.id, o]));
-    const start = visible.includes(CARDS[index]) ? CARDS[index] : visible[0];
-    panel.classList.remove('wide-table');
-    panel.innerHTML = `
-        <label class="quick-filter">Senaryo ${getActiveScenarioNumber()} · Öğrenme çıktısı
-            <select id="quick-outcome">
-                <option value="">Tüm çıktılar</option>
-                ${ids.map(id => `<option value="${esc(id)}" ${selected === id ? 'selected' : ''}>${esc(id)} · ${esc(titles.get(id)?.short_title || titles.get(id)?.title || '')}</option>`).join('')}
-            </select>
-        </label>
-        ${visible.map((c, i) => {
-            const o = titles.get(c.outcome_id);
-            const heading = visible[i-1]?.outcome_id !== c.outcome_id ? (o?.short_title || o?.title || '') : '';
-            const path = c.visual?.asset ? appendAssetVersion(ASSET_BASE + c.visual.asset) : '';
-            return `<section class="study-card-content-area quick-section" data-card="${esc(c.id)}" data-outcome="${esc(c.outcome_id)}">
-                ${visible[i-1]?.outcome_id !== c.outcome_id ? `<h3 tabindex="-1">${esc(c.outcome_id)} · ${esc(o?.short_title || o?.title || '')}</h3>
-                    <p>${esc(o?.title || '')}</p>` : ''}
-                ${visualCreditHtml(c.visual)}
-                ${studyBody(c, path, true, c !== start, heading)}
-            </section>`;
-        }).join('')}`;
-    const select = $('quick-outcome');
-    select.onchange = () => {
-        quickFallback = false;
-        state.quickOutcome = select.value;
-        renderStudy(Math.max(0, CARDS.findIndex(c => c.outcome_id === select.value)));
-        $('quick-outcome').focus({ preventScroll: true });
-    };
-    panel.scrollTop = 0;
-    panel.querySelectorAll('.exam-visual-img').forEach(img => {
-        const done = () => {
-            img.parentElement.classList.remove('is-loading');
-            img.parentElement.classList.add('is-loaded');
-        };
-        if (img.complete) done();
-        else img.onload = img.onerror = done;
-    });
-    const sections = [...panel.querySelectorAll('.quick-section')];
-    const target = sections[visible.indexOf(start)];
-    if (target !== sections[0]) panel.scrollTop = target.offsetTop - sections[0].offsetTop;
-    preloadStudyCardImages(CARDS.indexOf(start));
-    panel.querySelectorAll('[data-lightbox-src]').forEach(box => {
-        box.tabIndex = 0;
-        box.setAttribute('role', 'button');
-        box.setAttribute('aria-label', 'Büyüt · ' + box.querySelector('img').alt);
-        box.onkeydown = event => {
-            if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                box.click();
-            }
-        };
-    });
-    quickObserver = new IntersectionObserver(entries => {
-        if (quickFallback && !review) {
-            if (panel.scrollTop < 24) return;
-            quickFallback = false;
-        }
-        if (state.currentStep !== 'study' || !panel.contains(target) || !panel.closest('.quick-stream')) return;
-        for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            recordStudyVisit(CARDS.indexOf(visible[sections.indexOf(entry.target)]), review);
-        }
-    }, {root: panel, rootMargin: '-80px 0px -' + Math.floor(panel.clientHeight * 0.45) + 'px 0px'});
-    sections.forEach(section => quickObserver.observe(section));
-}
-
-function resolveQuickTarget(cardId, outcomeId, scenario) {
-    if (scenario != null && Number(scenario) !== getActiveScenarioNumber()) return -1;
-    if (!cardId && !outcomeId) return -1;
-    return CARDS.findIndex(c => (!cardId || c.id === cardId) && (!outcomeId || c.outcome_id === outcomeId));
-}
-
-function resumeStudyPosition() {
-    const saved = state.savedStudy;
-    if (!quickPilot()) return saved?.cardIdx || 0;
-    state.studyModeChosen = true;
-    state.studyDepth = 'quick';
-    const idx = resolveQuickTarget(saved?.cardId, saved?.outcomeId, saved?.scenarioNumber);
-    state.quickOutcome = CARDS[idx]?.outcome_id || '';
-    if (idx < 0) {
-        quickFallback = true;
-        state.studySessionIsFresh = true;
-        alert('Kayıt bu senaryoyla eşleşmedi. Tüm çıktılardan konu seçebilirsin.');
-    }
-    return Math.max(0, idx);
-}
-
 function renderStudy(cardIndex) {
-    quickObserver?.disconnect();
-    $('exam-view-study')?.querySelectorAll('.quick-short').forEach(el => el.remove());
-    $('exam-view-study')?.classList.remove('quick-stream');
-    $('btn-study-jump-practice')?.style.removeProperty('display');
     stopAnimation();
 
     const studyView = $('exam-view-study');
@@ -3323,8 +3034,89 @@ function renderStudy(cardIndex) {
     state.studyCardIdx = cardIndex;
     const c = CARDS[cardIndex];
 
-    const isReviewMode = state.studyMode === 'review' && state.reviewCardIds?.length > 0;
-    if (!quickPilot()) recordStudyVisit(cardIndex, isReviewMode);
+    // GA4: kart_goruntulendi etkinliği
+    if (c && c.id) {
+        trackFenUpEvent('kart_goruntulendi', {
+            card_id: c.id
+        });
+    }
+
+    // V8.9.0: Günlük seri takibi ve Uzay Çağı kartları (Galileo Rozeti)
+    if (typeof window.checkAndUpdateStreak === 'function') {
+        window.checkAndUpdateStreak();
+    }
+    if (c && c.outcome_id) {
+        try {
+            let allViewedCards = JSON.parse(localStorage.getItem('fenupx_viewed_cards') || '[]');
+            if (!allViewedCards.includes(c.id)) {
+                allViewedCards.push(c.id);
+                localStorage.setItem('fenupx_viewed_cards', JSON.stringify(allViewedCards));
+            }
+            if (allViewedCards.length >= 10 && typeof window.unlockBadge === 'function') {
+                window.unlockBadge('badge_kart_kasifi');
+            }
+        } catch (_) {}
+    }
+    if (c && c.outcome_id && c.outcome_id.startsWith('FB.7.1')) {
+        try {
+            let viewedCards = JSON.parse(localStorage.getItem('fenupx_viewed_space_cards') || '[]');
+            if (!viewedCards.includes(c.id)) {
+                viewedCards.push(c.id);
+                localStorage.setItem('fenupx_viewed_space_cards', JSON.stringify(viewedCards));
+            }
+            if (viewedCards.length >= 6 && typeof window.unlockBadge === 'function') {
+                window.unlockBadge('badge_galileo');
+                window.unlockBadge('badge_kart_kasifi');
+            }
+        } catch (_) {}
+    }
+
+    const isReviewMode = (state.studyMode === 'review' && Array.isArray(state.reviewCardIds) && state.reviewCardIds.length > 0);
+
+    if (isReviewMode) {
+        if (state.attempt) {
+            state.attempt.visitedCards = state.attempt.visitedCards || [];
+            if (!state.attempt.visitedCards.includes(c.id)) {
+                state.attempt.visitedCards.push(c.id);
+            }
+        }
+    } else {
+        const currentRev = loadedRevision || CONTENT_REVISION;
+        state.activeStudyRevision = currentRev;
+        const shouldPreserveExistingSaved = state.studySessionIsFresh && cardIndex === 0 && state.savedStudy &&
+            (state.savedStudy.cardIdx > 0 || (state.savedStudy.contentRevision && state.savedStudy.contentRevision !== currentRev));
+
+        if (!shouldPreserveExistingSaved) {
+            let nextVisited = [];
+            if (state.studySessionIsFresh) {
+                nextVisited = Array.from(new Set([CARDS[0]?.id, c.id].filter(Boolean)));
+                if (cardIndex > 0) state.studySessionIsFresh = false;
+            } else {
+                const prevVisited = (state.savedStudy && state.savedStudy.contentRevision === currentRev && Array.isArray(state.savedStudy.visitedCards))
+                    ? state.savedStudy.visitedCards
+                    : [];
+                nextVisited = prevVisited.includes(c.id) ? prevVisited : [...prevVisited, c.id];
+            }
+            state.savedStudy = {
+                cardIdx: cardIndex,
+                totalCards: CARDS.length,
+                cardId: c.id,
+                cardTitle: c.title,
+                outcomeId: c.outcome_id,
+                scenarioNumber: getActiveScenarioNumber(),
+                contentRevision: currentRev,
+                visitedCards: nextVisited,
+                updatedAt: Date.now()
+            };
+        }
+        if (state.attempt && (state.attempt.contentRevision || '1') === currentRev) {
+            state.attempt.visitedCards = state.attempt.visitedCards || [];
+            if (!state.attempt.visitedCards.includes(c.id)) {
+                state.attempt.visitedCards.push(c.id);
+            }
+        }
+    }
+    saveState();
 
     // Üst Araç Çubuğu: Tek Dönüş Kontrolü (Çalışma Seçimi veya Çalışma Özeti)
     const btnBackChoice = $('btn-study-back-choice');
@@ -3387,24 +3179,6 @@ function renderStudy(cardIndex) {
     const returnSummaryBox = $('study-return-to-summary-box');
     if (returnSummaryBox) {
         returnSummaryBox.style.display = 'none';
-    }
-
-    if (quickPilot()) {
-        if (!studyView.classList.contains('fullscreen-study-active')) {
-            btnFullscreen.setAttribute('aria-label', 'Tam ekran');
-            sceneEl.scrollTop = 0;
-            window.scrollTo(0, 0);
-        }
-        studyView.classList.add('quick-stream');
-        $('exam-cardnav').replaceChildren();
-        if (isReviewMode) btnJumpPractice.style.setProperty('display', 'none', 'important');
-        if (state.evalReturn && isReviewMode) {
-            btnBackChoice.innerHTML = '<span>Provaya dön</span>';
-            btnBackChoice.title = 'Soru çözümüne dön';
-            btnBackChoice.onclick = () => backStep('eval');
-        }
-        renderQuickStream(cardPanelEl, cardIndex, isReviewMode);
-        return;
     }
 
     // Sol Panel / Konu Çalışma Planı (Desktop Plan & Mobil Kompakt Seçici)
@@ -3594,7 +3368,38 @@ function renderStudy(cardIndex) {
                         ${c.misconception ? `<p class="exam-warning"><strong>⚠️ Karıştırma:</strong> ${esc(c.misconception)}</p>` : ''}</details>` : ''}
                 </div>
 
-                ${studyBody(c, visualAssetPath)}
+                ${c.eyebrow ? `<div class="exam-card-eyebrow" style="font-size:0.8rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.06em; margin: 4px 0 2px;">${esc(c.eyebrow)}</div>` : ''}
+                <h2 class="exam-card-title">${esc(c.title)}</h2>
+
+                <div class="exam-contentgrid ${!c.visual && !c.table ? 'exam-text-only' : ''}">
+                    <div class="study-text-column">
+                        ${c.concept_chain?.length ? `
+                            <div class="chain-note">${esc(c.chain_relation || '')}</div>
+                            <div class="chain">
+                                ${c.concept_chain.map((item, j) => `<b>${esc(item)}</b>${j < c.concept_chain.length - 1 ? '<span aria-hidden="true">→</span>' : ''}`).join('')}
+                            </div>
+                        ` : ''}
+                        ${c.lead ? `<p class="exam-lead">${esc(c.lead)}</p>` : ''}
+                        ${(c.body || []).map(p => `<p class="exam-body-p">${esc(p)}</p>`).join('')}
+                        ${c.facts?.length ? `
+                            <dl class="facts">
+                                ${c.facts.map(f => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')}
+                            </dl>
+                        ` : ''}
+                        ${c.topics?.length ? `
+                            <ul class="topics">
+                                ${c.topics.map(t => `<li>${esc(t)}</li>`).join('')}
+                            </ul>
+                        ` : ''}
+                        ${loadedRevision === '1' ? `<div class="exam-takeaway"><strong>📌 Aklında Kalsın:</strong> ${esc(c.takeaway)}</div>
+                        ${c.misconception ? `<p class="exam-warning"><strong>⚠️ Karıştırma:</strong> ${esc(c.misconception)}</p>` : ''}` : ''}
+                    </div>
+                    <div class="exam-visualbox ${!c.visual && !c.table ? 'is-hidden' : ''} ${c.visual?.theme === 'dark' ? 'theme-dark diagram' : ''} ${visualAssetPath ? 'is-loading' : ''}" id="exam-visual" ${visualAssetPath ? `data-lightbox-src="${esc(visualAssetPath)}" data-lightbox-caption="${esc(c.visual?.caption || '')}" title="Büyütmek için tıklayın"` : ''}>
+                        ${visualAssetPath ? `<img class="exam-visual-img" src="${esc(visualAssetPath)}" alt="${esc(c.visual?.alt || '')}" fetchpriority="high" loading="eager" decoding="async"><span class="exam-zoom-hint"><i class="fas fa-search-plus"></i> Büyüt</span>` : ''}
+                        ${c.table ? cardTableHtml(c.table) : ''}
+                        ${c.visual?.caption ? `<p class="exam-caption">${esc(c.visual.caption)}</p>` : (loadedRevision !== '3.0.0' && loadedRevision !== '6.0.0' ? '<p class="exam-caption">Şematik öğretim modeli; ölçekli değildir.</p>' : '')}
+                    </div>
+                </div>
 
 
             </div>
@@ -3758,7 +3563,7 @@ export function exitStudyFullscreen() {
         btn.classList.remove('active');
         btn.setAttribute('aria-pressed', 'false');
         btn.setAttribute('title', 'Tam Ekran Çalış');
-        btn.setAttribute('aria-label', studyView?.classList.contains('quick-stream') ? 'Tam ekran' : 'Tam Ekran Çalış');
+        btn.setAttribute('aria-label', 'Tam Ekran Çalış');
     }
     applyStudyPlanState();
 }
@@ -4859,30 +4664,6 @@ function renderEval() {
             </article>
         `;
 
-        if (quickPilot()) {
-            const link = document.createElement('button');
-            link.type = 'button';
-            link.id = 'eval-topic';
-            link.className = 'exam-btn-secondary';
-            link.textContent = 'İlgili konuya dön';
-            link.onclick = () => {
-                const idx = resolveQuickTarget(null, q.outcome_id, a.scenarioNumber);
-                if (idx < 0 || !a.scenarioNumber || a.contentRevision !== loadedRevision ||
-                    !QUESTIONS.some(item => item.id === q.id && item.outcome_id === q.outcome_id)) {
-                    alert('Bu soru seçili senaryodaki bir konuyla eşleşmedi. Provada kalabilir veya çalışma seçiminden senaryonu kontrol edebilirsin.');
-                    return;
-                }
-                state.evalReturn = true;
-                state.returnToSummary = true;
-                state.studyMode = 'review';
-                state.reviewCardIds = [CARDS[idx].id];
-                state.quickOutcome = q.outcome_id;
-                state.studyCardIdx = idx;
-                goToStep('study');
-            };
-            qContainer.querySelector('.exam-qmeta').after(link);
-        }
-
         // Buton ve Checkbox olayları (İnceleme modunda salt okunur)
         if (!state.reviewingEval) {
             const btnFull = qContainer.querySelector('#btn-eval-full');
@@ -5598,10 +5379,6 @@ function renderSummary() {
     const btnNewPractice = $('btn-summary-new-practice');
 
     if (returnCardsContainer && needsStudyBox) {
-        const heading = needsStudyBox.querySelector('.needs-study-header h4');
-        const hint = needsStudyBox.querySelector('.needs-study-header p');
-        if (heading) heading.textContent = quickPilot() ? 'Eksiklerini Tamamla' : 'Eksiklerini Tamamla (Öncelikli Konu Kartları)';
-        if (hint) hint.textContent = quickPilot() ? 'Tekrar etmek istediğin konuyu seç.' : 'İşaretlemediğin bilimsel ölçütlerle ilgili tekrar kartların.';
         if (sortedMissedCards.length === 0) {
             needsStudyBox.style.display = 'block';
             returnCardsContainer.innerHTML = `
@@ -5609,7 +5386,7 @@ function renderSummary() {
                     <i class="fas fa-trophy"></i>
                     <div>
                         <strong>Tebrikler! Eksiksiz Başarı!</strong>
-                        <p>Öz değerlendirmende bu provadaki tüm ölçütleri karşıladığını belirttin. Tekrar etmen önerilen ${quickPilot() ? 'konu' : 'konu kartı'} bulunmuyor.</p>
+                        <p>Öz değerlendirmende bu provadaki tüm ölçütleri karşıladığını belirttin. Tekrar etmen önerilen konu kartı bulunmuyor.</p>
                     </div>
                 </div>
             `;
@@ -5622,7 +5399,7 @@ function renderSummary() {
             if (btnStudyMissed) {
                 btnStudyMissed.style.display = 'inline-flex';
                 btnStudyMissed.className = 'exam-btn exam-btn-primary summary-primary-btn';
-                btnStudyMissed.innerHTML = `<i class="fas fa-book-reader"></i> <span>Eksiklerimi Çalış (${sortedMissedCards.length} ${quickPilot() ? 'Bölüm' : 'Kart'})</span>`;
+                btnStudyMissed.innerHTML = `<i class="fas fa-book-reader"></i> <span>Eksiklerimi Çalış (${sortedMissedCards.length} Kart)</span>`;
             }
             if (btnNewPractice) {
                 btnNewPractice.className = 'exam-btn exam-btn-secondary';
@@ -5637,7 +5414,7 @@ function renderSummary() {
                             <strong>${esc(card.title)}</strong>
                             <small>${esc(card.takeaway)}</small>
                         </div>
-                        <span class="return-card-action">${quickPilot() ? 'İlgili konuya dön' : 'Karta Git'} <i class="fas fa-arrow-right"></i></span>
+                        <span class="return-card-action">Karta Git <i class="fas fa-arrow-right"></i></span>
                     </button>
                 `;
             }).join('');
@@ -5645,16 +5422,11 @@ function renderSummary() {
             returnCardsContainer.querySelectorAll('[data-return-card]').forEach(btn => {
                 btn.onclick = () => {
                     const cid = btn.dataset.returnCard;
-                    if (quickPilot() && Number(a.scenarioNumber) !== getActiveScenarioNumber()) {
-                        alert('Prova senaryosu değişti. Çalışma seçiminden provanın senaryosunu açabilirsin.');
-                        return;
-                    }
                     const targetIdx = CARDS.findIndex(c => c.id === cid);
                     if (targetIdx !== -1) {
                         state.studyMode = 'review';
                         state.reviewCardIds = returnCardIds;
                         state.studyCardIdx = targetIdx;
-                        if (quickPilot()) state.quickOutcome = CARDS[targetIdx].outcome_id;
                         state.returnToSummary = true;
                         saveState();
                         goToStep('study');
@@ -5686,14 +5458,9 @@ function renderSummary() {
                 alert('Tebrikler! Bu provada tekrar etmen önerilen bir eksik konu bulunmuyor. Senaryodaki tüm konuları Hazırlık Ekranından serbestçe çalışabilirsin.');
                 return;
             }
-            if (quickPilot() && Number(a.scenarioNumber) !== getActiveScenarioNumber()) {
-                alert('Prova senaryosu değişti. Çalışma seçiminden provanın senaryosunu açabilirsin.');
-                return;
-            }
             state.studyMode = 'review';
             state.reviewCardIds = returnCardIds;
             const firstIdx = CARDS.findIndex(c => c.id === returnCardIds[0]);
-            if (quickPilot()) state.quickOutcome = CARDS[firstIdx]?.outcome_id || '';
             state.studyCardIdx = firstIdx !== -1 ? firstIdx : 0;
             state.returnToSummary = true;
             saveState();
@@ -7394,20 +7161,6 @@ export async function openStudyCardFromProfile(cardId, outcomeId) {
         loadStateFromStorage();
     }
 
-    if (outcomeId?.startsWith('FB.7.') || cardId?.startsWith('FB7')) {
-        const latest = getExamAttemptsHistory()[0];
-        const source = latest?.missedCards?.some(c => c.id === cardId && (!outcomeId || c.outcome_id === outcomeId)) ? latest : null;
-        const scenario = String(source?.scenario || '').match(/Senaryo\s+(\d+)/i)?.[1];
-        if (source && (String(source.grade) !== '7' || String(source.term) !== '1' ||
-            String(source.examNum) !== '1' || !/^[1-5]$/.test(scenario))) {
-            alert('Kayıtlı provanın kapsamı doğrulanamadı. Senaryonu yeniden seçebilirsin.');
-            if (homeScene && sceneYazili) window.switchScene?.(homeScene, sceneYazili);
-            goToStep('scope');
-            return;
-        }
-        state.selectedGrade = '7';
-        if (scenario) state.selectedScenario = scenario;
-    }
     const targetRev = ((cardId && cardId.startsWith('FB5')) || (outcomeId && outcomeId.startsWith('FB.5.')))
         ? GRADE5_CONTENT_REVISION
         : (((cardId && cardId.startsWith('FB6')) || (outcomeId && outcomeId.startsWith('FB.6.')))
@@ -7422,17 +7175,6 @@ export async function openStudyCardFromProfile(cardId, outcomeId) {
     }
     if (targetIdx === -1 && outcomeId && CARDS && CARDS.length > 0) {
         targetIdx = CARDS.findIndex(c => c.outcome_id === outcomeId);
-    }
-    if (quickPilot()) {
-        syncScenarioData();
-        targetIdx = resolveQuickTarget(cardId, outcomeId);
-        state.quickOutcome = CARDS[targetIdx]?.outcome_id || '';
-        state.studyModeChosen = true;
-        state.studyDepth = 'quick';
-        quickFallback = targetIdx < 0;
-        state.studySessionIsFresh = targetIdx < 0;
-        if (targetIdx < 0) alert('Bağlantı bu senaryoda bulunamadı. Tüm çıktılardan konu seçebilirsin.');
-        state.studyCardIdx = Math.max(0, targetIdx);
     }
     if (targetIdx === -1) targetIdx = 0;
 

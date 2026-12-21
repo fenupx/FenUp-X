@@ -298,57 +298,5 @@
     "nature": "photograph",
     "type": "",
     "use": ""
-  },
-  "uzay-r8-tubitak": {
-    "asset": "uzay-r8-tubitak.webp",
-    "source": "FenUp X • 7. Sınıf Uzay Çağı R8, s. 7",
-    "bytes": 49994,
-    "dimensions": [
-      390,
-      384
-    ],
-    "credit": "FenUp X",
-    "nature": "ai_generated_illustration",
-    "description": "TÜBİTAK UZAY uydu teknolojileri geliştirir.",
-    "use": "Onaylı R8 öğrenci özetinden etiketli kesit. FenUp X içi kullanım."
-  },
-  "uzay-r8-enkaz": {
-    "asset": "uzay-r8-enkaz.webp",
-    "source": "FenUp X • 7. Sınıf Uzay Çağı R8, s. 10",
-    "bytes": 103234,
-    "dimensions": [
-      1230,
-      312
-    ],
-    "credit": "FenUp X",
-    "nature": "ai_generated_illustration",
-    "description": "Üç farklı insan yapımı enkaz örneği.",
-    "use": "Onaylı R8 öğrenci özetinden etiketli kesit. FenUp X içi kullanım."
-  },
-  "uzay-r8-proxima": {
-    "asset": "uzay-r8-proxima.webp",
-    "source": "FenUp X • 7. Sınıf Uzay Çağı R8, s. 12",
-    "bytes": 125458,
-    "dimensions": [
-      1218,
-      415
-    ],
-    "credit": "FenUp X",
-    "nature": "ai_generated_illustration",
-    "description": "Işığın bize ulaşması zaman alır.",
-    "use": "Onaylı R8 öğrenci özetinden etiketli kesit. FenUp X içi kullanım."
-  },
-  "uzay-r8-adres": {
-    "asset": "uzay-r8-adres.webp",
-    "source": "FenUp X • 7. Sınıf Uzay Çağı R8, s. 17",
-    "bytes": 89870,
-    "dimensions": [
-      1230,
-      393
-    ],
-    "credit": "FenUp X",
-    "nature": "ai_generated_illustration",
-    "description": "Her oku “içinde yer alır” diye oku.",
-    "use": "Onaylı R8 öğrenci özetinden etiketli kesit. FenUp X içi kullanım."
   }
 }
