@@ -41,7 +41,11 @@ export async function actOnAttempt(db,uid,input,now=new Date()) {
   const a=as.data();requireCompetition(cs.data(),us.data(),a.grade,schoolYear(now));
   if(a.schoolYear!==schoolYear(now))throw Error('year-changed');
   const previous=input.actionId && a.responses?.[input.actionId];
-  if(previous){if(previous.request!==JSON.stringify(input))throw Error('action-replay-mismatch');return previous.result;}
+  if(previous){
+   if(previous.request!==JSON.stringify(input))throw Error('action-replay-mismatch');
+   // Opening preserves the original question clock. Replays need a fresh time snapshot.
+   if(action!=='open')return previous.result;
+  }
   if(!a.done&&now.getTime()-millis(a.startedAt)>2*60*60*1000){a.done=true;a.reason='expired';if(a.index>=8&&a.openedAt)a.score=Math.floor(a.score/2);tx.set(ar,a);return publicAttempt(a,now);}
   if(action==='state')return publicAttempt(a,now);
   // An acknowledged answer can be replayed after a lost response, without awarding again.
@@ -51,6 +55,7 @@ export async function actOnAttempt(db,uid,input,now=new Date()) {
   let extra={};
   const q=a.questions[a.index];
   if(action==='open') {
+   if(a.openedAt && previous)return publicAttempt(a,now);
    if(!a.openedAt){a.openedAt=now;a.questionToken=randomUUID();a.pausedMs=0;a.pausedAt=null;}
   } else if(action==='finish') {
    a.done=true;a.reason=a.index>=8&&!a.openedAt?'withdraw':'ended';
