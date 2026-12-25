@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <rect width="920" height="340" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Yıldızların Yaşam Yolları (Başlangıç Kütlesine Göre Ayrım)</text>
+  <!-- Common Start -->
+  <rect x="28" y="132" width="110" height="56" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="83" y="165" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="15" font-weight="700" fill="#4c1d95">Bulutsu</text>
+  <line x1="138" y1="160" x2="168" y2="160" stroke="#475569" stroke-width="2.5"/>
+  <polygon points="168,155 178,160 168,165" fill="#475569"/>
+  <rect x="178" y="132" width="110" height="56" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="233" y="165" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="15" font-weight="700" fill="#92400e">Önyıldız</text>
+  <line x1="288" y1="160" x2="318" y2="160" stroke="#475569" stroke-width="2.5"/>
+  <polygon points="318,155 328,160 318,165" fill="#475569"/>
+  <rect x="328" y="132" width="96" height="56" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="376" y="165" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Yıldız</text>
+
+  <!-- Branching by Initial Mass -->
+  <path d="M424,148 L468,94 L490,94" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <polygon points="490,89 500,94 490,99" fill="#d97706"/>
+  <text x="454" y="82" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">Küçük kütleli</text>
+
+  <path d="M424,172 L468,236 L490,236" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="490,231 500,236 490,241" fill="#dc2626"/>
+  <text x="454" y="256" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Büyük kütleli</text>
+
+  <!-- Small mass path -->
+  <rect x="500" y="68" width="114" height="52" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="557" y="99" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="700" fill="#9a3412">Kırmızı dev</text>
+  <line x1="614" y1="94" x2="634" y2="94" stroke="#475569" stroke-width="2"/>
+  <polygon points="634,89 644,94 634,99" fill="#475569"/>
+  <rect x="644" y="64" width="124" height="60" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="706" y="90" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#075985">Gezegenimsi</text>
+  <text x="706" y="108" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#075985">bulutsu</text>
+  <line x1="768" y1="94" x2="788" y2="94" stroke="#475569" stroke-width="2"/>
+  <polygon points="788,89 798,94 788,99" fill="#475569"/>
+  <rect x="798" y="68" width="100" height="52" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="848" y="99" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Beyaz cüce</text>
+
+  <!-- Large mass path -->
+  <rect x="500" y="210" width="120" height="52" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="560" y="233" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#991b1b">Kırmızı</text>
+  <text x="560" y="250" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#991b1b">süperdev</text>
+  <line x1="620" y1="236" x2="640" y2="236" stroke="#475569" stroke-width="2"/>
+  <polygon points="640,231 650,236 640,241" fill="#475569"/>
+  <rect x="650" y="210" width="102" height="52" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  <text x="701" y="241" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="700" fill="#854d0e">Süpernova</text>
+
+  <!-- Two alternative ends (NOT sequential) -->
+  <path d="M752,224 L778,196 L790,196" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="790,191 798,196 790,201" fill="#475569"/>
+  <rect x="798" y="170" width="104" height="48" rx="10" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="850" y="191" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81">Nötron</text>
+  <text x="850" y="208" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#312e81">yıldızı</text>
+
+  <text x="850" y="241" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">VEYA</text>
+
+  <path d="M752,248 L778,278 L790,278" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="790,273 798,278 790,283" fill="#475569"/>
+  <rect x="798" y="254" width="104" height="48" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="850" y="283" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Kara delik</text>
+
+  <text x="460" y="324" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="12" fill="#475569">Ortak başlangıç tek kez gösterilir; yaşam yolunu yıldızın başlangıç kütlesi belirler.</text>
+</svg>

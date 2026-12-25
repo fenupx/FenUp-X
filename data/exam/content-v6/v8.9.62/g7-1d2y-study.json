@@ -1,0 +1,2132 @@
+{
+  "exam": 2,
+  "cards": [
+    {
+      "id": "FB723-V1-K00",
+      "outcome_id": "FB.7.2.3",
+      "title": "Enerji değişebilir",
+      "sequence": 0,
+      "body": [
+        "Enerji yok olmaz. Bir türden başka bir türe dönüşebilir veya başka bir cisme aktarılabilir. Enerji alışverişi olmayan bir sistemin toplam enerjisi sabit kalır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/723-01.webp",
+        "caption": "Düşen topun farklı yüksekliklerdeki konumları",
+        "alt": "Düşen topun farklı yüksekliklerdeki konumları",
+        "credit_ref": "g7-study-723-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB723-V1-K01",
+      "outcome_id": "FB.7.2.3",
+      "title": "Düşen top",
+      "sequence": 1,
+      "body": [
+        "Hava direnci ihmal edildiğinde top alçalırken çekim potansiyel enerjisi azalır, sürati ve kinetik enerjisi artar. Bu iki enerjinin toplamı düşüş boyunca değişmez."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/723-01.webp",
+        "caption": "Düşen topun farklı yüksekliklerdeki konumları",
+        "alt": "Düşen topun farklı yüksekliklerdeki konumları",
+        "credit_ref": "g7-study-723-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB723-V1-K02",
+      "outcome_id": "FB.7.2.3",
+      "title": "Sarkaç",
+      "sequence": 2,
+      "body": [
+        "Sarkaç aşağı inerken hızlanır. En altta kinetik enerjisi en büyüktür. Yukarı çıkarken yavaşlar ve çekim potansiyel enerjisi artar. Sürtünme ve hava direnci ihmal edilirse iki uçta aynı yüksekliğe ulaşır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/723-02.webp",
+        "caption": "İdeal sarkaç modeli",
+        "alt": "İdeal sarkaç modeli",
+        "credit_ref": "g7-study-723-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB723-V1-K03",
+      "outcome_id": "FB.7.2.3",
+      "title": "Eğik düzlem ve yay",
+      "sequence": 3,
+      "body": [
+        "Rampadan inen araba hızlanır. Çekim potansiyel enerjisi kinetik enerjiye dönüşür. Sıkıştırılmış yay bir arabayı ittiğinde depolanan esneklik potansiyel enerjisinin bir bölümü arabaya hareket enerjisi olarak aktarılır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/723-04.webp",
+        "caption": "Sıkışan yayın etkisi",
+        "alt": "Sıkışan yayın etkisi",
+        "credit_ref": "g7-study-723-04",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB723-V1-K04",
+      "outcome_id": "FB.7.2.3",
+      "title": "Sürtünme",
+      "sequence": 4,
+      "body": [
+        "Fren yapan bisiklet yavaşlar, fren parçaları ısınabilir. Hareketle ilişkili enerjinin bir bölümü ısınmaya gider. Bazen ses de oluşur. Bisiklet ve çevresi birlikte düşünüldüğünde toplam enerji korunur."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/723-07.webp",
+        "caption": "Bisiklet freni örneği",
+        "alt": "Bisiklet freni örneği",
+        "credit_ref": "g7-study-723-07",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K00",
+      "outcome_id": "FB.7.3.1",
+      "title": "Besinin yolu",
+      "sequence": 0,
+      "body": [
+        "Besin ağız → yutak → yemek borusu → mide → ince bağırsak → kalın bağırsak yolunu izler. Sindirilemeyen artıklar anüsten vücut dışına çıkarılır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-01.webp",
+        "caption": "Sindirim kanalında izlenen sıra",
+        "alt": "Sindirim kanalında izlenen sıra",
+        "credit_ref": "g7-study-731-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K01",
+      "outcome_id": "FB.7.3.1",
+      "title": "Fiziksel ve kimyasal sindirim",
+      "sequence": 1,
+      "body": [
+        "Fiziksel sindirimde besin daha küçük parçalara ayrılır. Çiğneme ve midenin çalkalama hareketi buna örnektir. Parçalar küçüldükçe temas yüzeyi artar. Kimyasal sindirimde besinler enzimler ve su yardımıyla emilebilecek kadar küçük parçalara ayrılır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-05.webp",
+        "caption": "İki sindirim türü",
+        "alt": "İki sindirim türü",
+        "credit_ref": "g7-study-731-05",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K02",
+      "outcome_id": "FB.7.3.1",
+      "title": "Ağız, yutak ve yemek borusu",
+      "sequence": 2,
+      "body": [
+        "Ağızda çiğneme fiziksel sindirimi, tükürükteki enzimler karbonhidratların kimyasal sindirimini başlatır. Yutak besini yemek borusuna iletir. Yutkunurken gırtlak kapağı besinin soluk borusuna kaçmasını önlemeye yardımcı olur. Yemek borusu besini kas hareketleriyle mideye taşır. Yutak ve yemek borusunda sindirim gerçekleşmez."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-02.webp",
+        "caption": "Sindirim sistemi organ modeli ve baş kesiti",
+        "alt": "Sindirim sistemi organ modeli ve baş kesiti",
+        "credit_ref": "g7-study-731-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K03",
+      "outcome_id": "FB.7.3.1",
+      "title": "Mide ve ince bağırsak",
+      "sequence": 3,
+      "body": [
+        "Midenin kas hareketleri besinleri karıştırır. Mide öz suyundaki enzimler proteinlerin kimyasal sindirimini başlatır. Sindirim ince bağırsakta tamamlanır. İnce bağırsağın iç yüzeyindeki villuslar temas yüzeyini genişletir ve sindirilmiş besinlerin emilerek kana geçmesini kolaylaştırır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-02.webp",
+        "caption": "Sindirim sistemi organ modeli ve baş kesiti",
+        "alt": "Sindirim sistemi organ modeli ve baş kesiti",
+        "credit_ref": "g7-study-731-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K04",
+      "outcome_id": "FB.7.3.1",
+      "title": "Kalın bağırsak ve anüs",
+      "sequence": 4,
+      "body": [
+        "Kalın bağırsakta sindirim yapılmaz. Kalan suyun, bazı minerallerin ve vitaminlerin emilimi burada gerçekleşir. Sindirilemeyen artıklar atılmak üzere anüse doğru iletilir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-03.webp",
+        "caption": "Bağırsaklar ve villuslar",
+        "alt": "Bağırsaklar ve villuslar",
+        "credit_ref": "g7-study-731-03",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K05",
+      "outcome_id": "FB.7.3.1",
+      "title": "Karaciğer ve pankreas",
+      "sequence": 5,
+      "body": [
+        "Karaciğer safrayı üretir. Safra kesesinde toplanabilen safra ince bağırsağa ulaşır ve yağların küçük damlacıklara ayrılmasına yardımcı olur. Bu fiziksel sindirimdir. Pankreas öz suyu ince bağırsağa ulaşır ve kimyasal sindirime yardımcı olur. Besin bu iki organın içinden geçmez."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-04.webp",
+        "caption": "Yardımcı sindirim organları",
+        "alt": "Yardımcı sindirim organları",
+        "credit_ref": "g7-study-731-04",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB731-V1-K06",
+      "outcome_id": "FB.7.3.1",
+      "title": "Besin gruplarını karşılaştır",
+      "sequence": 6,
+      "body": [
+        "Karbonhidratların kimyasal sindirimi ağızda, proteinlerin midede, yağların ince bağırsakta başlar. Üçünün kimyasal sindirimi de ince bağırsakta tamamlanır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/731-06.webp",
+        "caption": "Besin grupları tablosu",
+        "alt": "Besin grupları tablosu",
+        "credit_ref": "g7-study-731-06",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB733-V1-K00",
+      "outcome_id": "FB.7.3.3",
+      "title": "Kalp, damar ve kan",
+      "sequence": 0,
+      "body": [
+        "Kalp kanı pompalar. Damarlar kanın izlediği yollardır. Kan vücuda oksijen ve besin taşır, bazı atıkların uzaklaştırılmasına yardım eder."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/733-01.webp",
+        "caption": "Kalp ve damarların görünümleri",
+        "alt": "Kalp ve damarların görünümleri",
+        "credit_ref": "g7-study-733-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB733-V1-K01",
+      "outcome_id": "FB.7.3.3",
+      "title": "Nabız",
+      "sequence": 1,
+      "body": [
+        "Kalp atışlarının atardamarlarda oluşturduğu vuruşu bileğimizde hissedebiliriz. Bir dakikadaki nabız sayısı kalbin atış sıklığı hakkında bilgi verir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/733-02.webp",
+        "caption": "Bilekte nabız",
+        "alt": "Bilekte nabız",
+        "credit_ref": "g7-study-733-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB733-V1-K02",
+      "outcome_id": "FB.7.3.3",
+      "title": "Üç damar",
+      "sequence": 2,
+      "body": [
+        "Atardamar kanı kalpten uzaklaştırır. Toplardamar kanı kalbe getirir. İnce bir ağ oluşturan kılcal damarlar, kan ile dokular arasında madde alışverişi sağlar."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/733-03.webp",
+        "caption": "Üç damar türü",
+        "alt": "Üç damar türü",
+        "credit_ref": "g7-study-733-03",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB733-V1-K03",
+      "outcome_id": "FB.7.3.3",
+      "title": "İki dolaşım yolu",
+      "sequence": 3,
+      "body": [
+        "Küçük dolaşımda kan kalbin sağ tarafından akciğerlere gider ve kalbin sol tarafına döner. Akciğerlerde kana oksijen geçer. Büyük dolaşımda kan kalbin sol tarafından vücut dokularına gider ve sağ tarafına döner. Dokularda kan oksijen verir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/733-04.webp",
+        "caption": "İki kan dolaşımı yolu",
+        "alt": "İki kan dolaşımı yolu",
+        "credit_ref": "g7-study-733-04",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB733-V1-K04",
+      "outcome_id": "FB.7.3.3",
+      "title": "Kanın bileşenleri",
+      "sequence": 4,
+      "body": [
+        "Plazma sıvı bölümdür ve besin, hormon ve bazı atık maddeleri taşır. Alyuvarlar solunum gazlarının taşınmasına katkı sağlar. Akyuvarlar savunmada, kan pulcukları pıhtılaşmada görev alır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/733-05.webp",
+        "caption": "Kan bileşenlerinin görevleri",
+        "alt": "Kan bileşenlerinin görevleri",
+        "credit_ref": "g7-study-733-05",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB734-V1-K00",
+      "outcome_id": "FB.7.3.4",
+      "title": "Gönüllü katkı",
+      "sequence": 0,
+      "body": [
+        "Gönüllü kan bağışı kana ihtiyaç duyan kişilere yardım eder. Bağışçı ile ihtiyaç sahibi birbirini tanımayabilir. Ortak bir ihtiyaca katkı vermek toplumsal dayanışmadır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/734-01.webp",
+        "caption": "Kan bağışı ve Türk Kızılay",
+        "alt": "Kan bağışı ve Türk Kızılay",
+        "credit_ref": "g7-study-734-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB734-V1-K01",
+      "outcome_id": "FB.7.3.4",
+      "title": "Süreklilik",
+      "sequence": 1,
+      "body": [
+        "Kana yalnız afet sırasında ihtiyaç duyulmaz. Olağan tedavilerde de kan gerekebilir. Düzenli gönüllü bağış, ihtiyaç ortaya çıkmadan önce stokların sürdürülmesine yardım eder."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/734-01.webp",
+        "caption": "Kan bağışı ve Türk Kızılay",
+        "alt": "Kan bağışı ve Türk Kızılay",
+        "credit_ref": "g7-study-734-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB734-V1-K02",
+      "outcome_id": "FB.7.3.4",
+      "title": "Kurum ve güvenilir bilgi",
+      "sequence": 2,
+      "body": [
+        "Türk Kızılay gönüllü kan bağışının toplanmasına ve ihtiyaç duyulan yerlere ulaştırılmasına katkı sağlar. Bağışla ilgili güncel ve doğru bilgi için Türk Kızılay’a veya yetkili sağlık birimine başvurulur."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/734-01.webp",
+        "caption": "Kan bağışı ve Türk Kızılay",
+        "alt": "Kan bağışı ve Türk Kızılay",
+        "credit_ref": "g7-study-734-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB734-V1-K03",
+      "outcome_id": "FB.7.3.4",
+      "title": "İlişkili dayanışma örneği",
+      "sequence": 3,
+      "body": [
+        "Organ bağışı da ihtiyacı olan kişilere yardım eden bir gönüllülük örneğidir. Kan bağışı ve organ bağışı farklı işlemlerdir. Bu konu kan bağışı sorularında ek bir başarı koşulu değildir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/734-02.webp",
+        "caption": "Organ bağışı ve gönüllü dayanışma",
+        "alt": "Organ bağışı ve gönüllü dayanışma",
+        "credit_ref": "g7-study-734-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB736-V1-K00",
+      "outcome_id": "FB.7.3.6",
+      "title": "Havanın yolu",
+      "sequence": 0,
+      "body": [
+        "Hava burun → yutak → gırtlak → soluk borusu → akciğerler yolunu izler. Akciğerlerde hava, bronşlar ve daha ince kollar aracılığıyla küçük hava keseciklerine ulaşır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/736-01.webp",
+        "caption": "Hava yolu ve ortak geçiş bölgesi",
+        "alt": "Hava yolu ve ortak geçiş bölgesi",
+        "credit_ref": "g7-study-736-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB736-V1-K01",
+      "outcome_id": "FB.7.3.6",
+      "title": "Burun ve üst hava yolu",
+      "sequence": 1,
+      "body": [
+        "Burun kılları havadaki bazı parçacıkları tutar. Burun içi salgısı havayı nemlendirmeye, kılcal damarlar havayı ısıtmaya yardımcı olur. Yutak besin ve hava için ortak geçiş bölgesidir. Gırtlakta ses telleri bulunur. Soluk borusu havayı akciğerlere doğru iletir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/736-02.webp",
+        "caption": "Üst hava yolu ve organ modeli",
+        "alt": "Üst hava yolu ve organ modeli",
+        "credit_ref": "g7-study-736-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB736-V1-K02",
+      "outcome_id": "FB.7.3.6",
+      "title": "Hava kesecikleri",
+      "sequence": 2,
+      "body": [
+        "Alveol, akciğerlerdeki küçük hava keseciklerinden biridir. Oksijen alveolden kana, karbondioksit kandan alveole geçer."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/736-03.webp",
+        "caption": "Hava kesecikleri ve kılcal damar",
+        "alt": "Hava kesecikleri ve kılcal damar",
+        "credit_ref": "g7-study-736-03",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB736-V1-K03",
+      "outcome_id": "FB.7.3.6",
+      "title": "Soluk alma ve verme",
+      "sequence": 3,
+      "body": [
+        "Soluk alırken diyafram kasılıp aşağı iner. Kaburgalar arası kasların yardımıyla göğüs boşluğu genişler ve hava akciğerlere girer. Dinlenme hâlindeki soluk vermede kaslar gevşer, diyafram yükselir, boşluk küçülür ve hava çıkar."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/736-04.webp",
+        "caption": "İki soluk evresi",
+        "alt": "İki soluk evresi",
+        "credit_ref": "g7-study-736-04",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB736-V1-K04",
+      "outcome_id": "FB.7.3.6",
+      "title": "Burundan soluk alma",
+      "sequence": 4,
+      "body": [
+        "Burun havayı temizlemeye, nemlendirmeye ve ısıtmaya yardım eder. Soluk alırken karın bölgesi öne hareket edebilir. Hava akciğerlere gider, karın boşluğuna dolmaz."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/736-05.webp",
+        "caption": "Burundan soluk alma",
+        "alt": "Burundan soluk alma",
+        "credit_ref": "g7-study-736-05",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB732-V1-K00",
+      "outcome_id": "FB.7.3.2",
+      "title": "Sindirim sağlığı",
+      "sequence": 0,
+      "body": [
+        "Yeterli ve dengeli beslenme, yeterli su, düzenli hareket ve dengeli ekran kullanımı sindirim sağlığını destekler."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/732-01.webp",
+        "caption": "Beslenme ve günlük alışkanlıklar",
+        "alt": "Beslenme ve günlük alışkanlıklar",
+        "credit_ref": "g7-study-732-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB732-V1-K01",
+      "outcome_id": "FB.7.3.2",
+      "title": "Bilgi toplayıp doğrulama etkinliği",
+      "sequence": 1,
+      "body": [
+        "Sindirim sağlığıyla ilgili bir öneriyi güvenilir bir kaynaktan kontrol et ve öğrendiğin bilgiyi kaynağın adıyla kaydet."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/732-02.webp",
+        "caption": "Bilgi toplayıp doğrulama etkinliği",
+        "alt": "Bilgi toplayıp doğrulama etkinliği",
+        "credit_ref": "g7-study-732-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB735-V1-K00",
+      "outcome_id": "FB.7.3.5",
+      "title": "Dolaşım sağlığı",
+      "sequence": 0,
+      "body": [
+        "Düzenli uyku, yeterli ve dengeli beslenme, sosyal ve sportif etkinlikler dolaşım sağlığını destekler. Uzun süre hareketsiz kalmamak için ekran süreni dengele."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/735-01.webp",
+        "caption": "Dolaşım sağlığını destekleyen alışkanlıklar",
+        "alt": "Dolaşım sağlığını destekleyen alışkanlıklar",
+        "credit_ref": "g7-study-735-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB737-V1-K00",
+      "outcome_id": "FB.7.3.7",
+      "title": "Solunum sağlığı",
+      "sequence": 0,
+      "body": [
+        "Temiz hava, hareket ve zararlı maddelerden uzak durma solunum sağlığını destekler. Yeşilay bağımlılığı önleme ve bilinçlendirme çalışmaları yürütür. Sağlık Bakanlığının da ilgili destek hizmetleri vardır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/737-01.webp",
+        "caption": "Solunum sağlığı ve bağımlılıktan korunma",
+        "alt": "Solunum sağlığı ve bağımlılıktan korunma",
+        "credit_ref": "g7-study-737-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB737-V1-K01",
+      "outcome_id": "FB.7.3.7",
+      "title": "Yeşilay ve Sağlık Bakanlığı",
+      "sequence": 1,
+      "body": [
+        "Solunum sağlığı ve bağımlılıktan korunma konusunda Yeşilay ve Sağlık Bakanlığının yayımladığı bilgiler incelenebilir."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/737-02.webp",
+        "caption": "Yeşilay ve Sağlık Bakanlığı",
+        "alt": "Yeşilay ve Sağlık Bakanlığı",
+        "credit_ref": "g7-study-737-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB738-V1-K00",
+      "outcome_id": "FB.7.3.8",
+      "title": "Boşaltım sistemi",
+      "sequence": 0,
+      "body": [
+        "Böbrekler kanı süzer ve idrarı oluşturur. İdrar, idrar borusuyla mesaneye taşınır. Mesanede geçici olarak birikir ve idrar kanalıyla dışarı çıkar."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/738-01.webp",
+        "caption": "Boşaltım sistemi modeli",
+        "alt": "Boşaltım sistemi modeli",
+        "credit_ref": "g7-study-738-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB738-V1-K01",
+      "outcome_id": "FB.7.3.8",
+      "title": "Böbrekte süzme modeli",
+      "sequence": 1,
+      "body": [
+        "Böbrekler kanı süzer. Vücudun uzaklaştıracağı bazı maddeler ve fazla su idrarı oluşturur."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/738-02.webp",
+        "caption": "Böbrekte süzme modeli",
+        "alt": "Böbrekte süzme modeli",
+        "credit_ref": "g7-study-738-02",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB738-V1-K02",
+      "outcome_id": "FB.7.3.8",
+      "title": "Atık uzaklaştıran diğer organlar",
+      "sequence": 2,
+      "body": [
+        "Deri ve akciğerler de bazı atıkların vücuttan uzaklaştırılmasına katkı sağlar."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/738-03.webp",
+        "caption": "Atık uzaklaştıran diğer organlar",
+        "alt": "Atık uzaklaştıran diğer organlar",
+        "credit_ref": "g7-study-738-03",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB739-V1-K00",
+      "outcome_id": "FB.7.3.9",
+      "title": "Boşaltım sağlığı",
+      "sequence": 0,
+      "body": [
+        "Yeterli su içmek, dengeli beslenmek, düzenli hareket etmek ve kişisel temizliğe özen göstermek boşaltım sistemi sağlığını destekler."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/739-01.webp",
+        "caption": "Hareket ve kişisel hijyen",
+        "alt": "Hareket ve kişisel hijyen",
+        "credit_ref": "g7-study-739-01",
+        "kind": "image"
+      }
+    },
+    {
+      "id": "FB739-V1-K01",
+      "outcome_id": "FB.7.3.9",
+      "title": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+      "sequence": 1,
+      "body": [
+        "Bir sağlık önerisini uygulamadan önce kaynağının güvenilirliğini ve yayımlanma tarihini araştır."
+      ],
+      "topics": [],
+      "visual": {
+        "asset": "assets/g7-1d2y-study/739-02.webp",
+        "caption": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+        "alt": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+        "credit_ref": "g7-study-739-02",
+        "kind": "image"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "FB.7.2.3",
+      "title": "Enerji dönüşümünden hareketle enerjinin korunduğuna tümevarımsal akıl yürütebilme",
+      "short_title": "Enerji dönüşümü ve korunumu",
+      "grade": 7,
+      "unit_id": "7-U02",
+      "unit_title": "Kuvvet ve Enerjiyi Keşfedelim"
+    },
+    {
+      "id": "FB.7.3.1",
+      "title": "Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde gözlemleyebilme",
+      "short_title": "Sindirim sistemi",
+      "grade": 7,
+      "unit_id": "7-U03",
+      "unit_title": "Vücudumuzdaki Sistemler"
+    },
+    {
+      "id": "FB.7.3.3",
+      "title": "Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Dolaşım sistemi",
+      "grade": 7,
+      "unit_id": "7-U03",
+      "unit_title": "Vücudumuzdaki Sistemler"
+    },
+    {
+      "id": "FB.7.3.4",
+      "title": "Kan bağışının toplumsal dayanışma açısından önemini tartışabilme",
+      "short_title": "Kan bağışı",
+      "grade": 7,
+      "unit_id": "7-U03",
+      "unit_title": "Vücudumuzdaki Sistemler"
+    },
+    {
+      "id": "FB.7.3.6",
+      "title": "Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Solunum sistemi",
+      "grade": 7,
+      "unit_id": "7-U03",
+      "unit_title": "Vücudumuzdaki Sistemler"
+    }
+  ],
+  "comprehensive": [
+    {
+      "outcome_id": "FB.7.2.3",
+      "title": "Enerji dönüşümünden hareketle enerjinin korunduğuna tümevarımsal akıl yürütebilme",
+      "short_title": "Enerji dönüşümü ve korunumu",
+      "hero_summary": "Enerji yok olmaz. Bir türden başka bir türe dönüşebilir veya başka bir cisme aktarılabilir. Enerji alışverişi olmayan bir sistemin toplam enerjisi sabit kalır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb723-bolum-1",
+          "step": 1,
+          "label": "Gözlemleri karşılaştır."
+        },
+        {
+          "id": "fb723-bolum-2",
+          "step": 2,
+          "label": "Bir örüntüden genelle."
+        },
+        {
+          "id": "fb723-bolum-3",
+          "step": 3,
+          "label": "Sürtünme varsa bütünü düşün."
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb723-bolum-1",
+          "heading": "Gözlemleri karşılaştır.",
+          "paragraphs": [
+            "Düşen top ve rampadan inen araba alçaldıkça hızlanır. Sarkaç çıkarken yükselir ve yavaşlar. Yayla hareket eden araba, başlangıçta yayda depolanmış enerjinin etkisiyle hızlanır. Her modelde konumu veya yay durumunu, süratin değişimini ve dönüşümün yönünü ayrı ayrı kaydet."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/723-01.webp",
+                "caption": "Düşen topun farklı yüksekliklerdeki konumları",
+                "alt": "Düşen topun farklı yüksekliklerdeki konumları",
+                "credit_ref": "g7-study-723-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/723-04.webp",
+                "caption": "Sıkışan yayın etkisi",
+                "alt": "Sıkışan yayın etkisi",
+                "credit_ref": "g7-study-723-04"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/723-07.webp",
+                "caption": "Bisiklet freni örneği",
+                "alt": "Bisiklet freni örneği",
+                "credit_ref": "g7-study-723-07"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb723-bolum-2",
+          "heading": "Bir örüntüden genelle.",
+          "paragraphs": [
+            "Alçalan cisimlerde çekim potansiyel enerjisinin bir bölümü kinetik enerjiye dönüşebilir. Yükselen cisimlerde bunun tersi görülebilir. Sürtünme ve hava direnci ihmal edildiğinde bu iki enerji arasındaki dönüşüm toplamı değiştirmez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/723-02.webp",
+                "caption": "İdeal sarkaç modeli",
+                "alt": "İdeal sarkaç modeli",
+                "credit_ref": "g7-study-723-02"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/723-05.webp",
+                "caption": "Pistte enerji göstergeleri",
+                "alt": "Pistte enerji göstergeleri",
+                "credit_ref": "g7-study-723-05"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb723-bolum-3",
+          "heading": "Sürtünme varsa bütünü düşün.",
+          "paragraphs": [
+            "İki özdeş topu aynı yükseklikten başlattığımızda sürtünmenin daha belirgin olduğu pistte top karşı tarafta daha alçak bir noktaya ulaşır. Topun hareket ve konumuyla ilişkili enerjinin bir bölümü ısınmaya gider. Top, pist ve çevre birlikte ele alındığında enerji korunur."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/723-03.webp",
+                "caption": "Eğik düzlemde araba",
+                "alt": "Eğik düzlemde araba",
+                "credit_ref": "g7-study-723-03"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/723-06.webp",
+                "caption": "İki farklı pist denemesi",
+                "alt": "İki farklı pist denemesi",
+                "credit_ref": "g7-study-723-06"
+              }
+            ]
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Sürtünme ihmal edilen sarkaç aşağı inerken hangi iki enerji nasıl değişir?",
+          "a": "Çekim potansiyel enerjisi azalır, kinetik enerji artar."
+        },
+        {
+          "q": "Aynı yükseklikten başlayan bir top sürtünmeli pistte neden daha az yükselir?",
+          "a": "Hareketle ilişkili enerjinin bir bölümü ısınmaya gider."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.1",
+      "title": "Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde gözlemleyebilme",
+      "short_title": "Sindirim sistemi",
+      "hero_summary": "Besin ağız → yutak → yemek borusu → mide → ince bağırsak → kalın bağırsak yolunu izler. Sindirilemeyen artıklar anüsten vücut dışına çıkarılır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb731-bolum-1",
+          "step": 1,
+          "label": "Modelde besinin yolunu izle."
+        },
+        {
+          "id": "fb731-bolum-2",
+          "step": 2,
+          "label": "Besin, salgı ve sindirim türünü ayır."
+        },
+        {
+          "id": "fb731-bolum-3",
+          "step": 3,
+          "label": "Emilimi modelde açıkla."
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb731-bolum-1",
+          "heading": "Modelde besinin yolunu izle.",
+          "paragraphs": [
+            "Önce sindirim kanalını ağızdan anüse kadar takip et. Gördüğün yapıların görevini bir çizelgeye yaz. Ağız ve mide hem mekanik hem kimyasal sindirime katılır. Yutak ve yemek borusu besini iletir. Kalın bağırsakta kalan suyun bir bölümü emilir ve sindirilemeyen artıklar atılmaya doğru ilerler."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/731-01.webp",
+                "caption": "Sindirim kanalında izlenen sıra",
+                "alt": "Sindirim kanalında izlenen sıra",
+                "credit_ref": "g7-study-731-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/731-04.webp",
+                "caption": "Yardımcı sindirim organları",
+                "alt": "Yardımcı sindirim organları",
+                "credit_ref": "g7-study-731-04"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb731-bolum-2",
+          "heading": "Besin, salgı ve sindirim türünü ayır.",
+          "paragraphs": [
+            "Çiğneme ve çalkalama besini küçük parçalara ayırır. Safra yağları küçük damlacıklara ayırır ve fiziksel sindirime yardım eder. Tükürük, mide öz suyu ve pankreas öz suyundaki enzimler kimyasal sindirime katkı verir. Karbonhidrat, protein ve yağ için kimyasal sindirimin başladığı yer farklıdır. Üçünün sindirimi ince bağırsakta tamamlanır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/731-02.webp",
+                "caption": "Sindirim sistemi organ modeli ve baş kesiti",
+                "alt": "Sindirim sistemi organ modeli ve baş kesiti",
+                "credit_ref": "g7-study-731-02"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/731-05.webp",
+                "caption": "İki sindirim türü",
+                "alt": "İki sindirim türü",
+                "credit_ref": "g7-study-731-05"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb731-bolum-3",
+          "heading": "Emilimi modelde açıkla.",
+          "paragraphs": [
+            "Sindirim besinin daha küçük parçalara ayrılmasıdır. Emilim, sindirilmiş besinlerin ince bağırsaktan kana geçmesidir. Villusların oluşturduğu geniş yüzey emilimi kolaylaştırır. Besinin kanal boyunca izlediği yolu, yardımcı organ salgılarının ince bağırsağa ulaştığı yoldan ayrı göster."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/731-03.webp",
+                "caption": "Bağırsaklar ve villuslar",
+                "alt": "Bağırsaklar ve villuslar",
+                "credit_ref": "g7-study-731-03"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/731-06.webp",
+                "caption": "Besin grupları tablosu",
+                "alt": "Besin grupları tablosu",
+                "credit_ref": "g7-study-731-06"
+              }
+            ]
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Safra ve pankreas öz suyunun görevleri neden aynı değildir?",
+          "a": "Safra yağların fiziksel olarak küçük damlacıklara ayrılmasına, pankreas öz suyu kimyasal sindirime yardımcı olur."
+        },
+        {
+          "q": "Villuslar neden çıkıntılıdır?",
+          "a": "Yüzeyi artırarak emilimi kolaylaştırırlar."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.3",
+      "title": "Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Dolaşım sistemi",
+      "hero_summary": "Kalp kanı pompalar. Damarlar kanın izlediği yollardır. Kan vücuda oksijen ve besin taşır, bazı atıkların uzaklaştırılmasına yardım eder.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb733-bolum-1",
+          "step": 1,
+          "label": "Modeli oku ve gözlemi kaydet."
+        },
+        {
+          "id": "fb733-bolum-2",
+          "step": 2,
+          "label": "İki yolun birbirini nasıl tamamladığını açıkla."
+        },
+        {
+          "id": "fb733-bolum-3",
+          "step": 3,
+          "label": "Kanın görevlerini karşılaştır."
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb733-bolum-1",
+          "heading": "Modeli oku ve gözlemi kaydet.",
+          "paragraphs": [
+            "Şemada kalpten çıkan, dokuda ince bir ağ oluşturan ve kalbe dönen yolları izle. Her damar için akış yönünü ve görevini bir tabloya yaz. Damarın türünü belirlerken oksijenden önce kanın kalbe göre yönüne bak."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/733-01.webp",
+                "caption": "Kalp ve damarların görünümleri",
+                "alt": "Kalp ve damarların görünümleri",
+                "credit_ref": "g7-study-733-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/733-04.webp",
+                "caption": "İki kan dolaşımı yolu",
+                "alt": "İki kan dolaşımı yolu",
+                "credit_ref": "g7-study-733-04"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb733-bolum-2",
+          "heading": "İki yolun birbirini nasıl tamamladığını açıkla.",
+          "paragraphs": [
+            "Akciğerlere giden atardamarda oksijen, akciğerden dönen toplardamara göre daha azdır. Vücut dokularına giden kanda ise oksijen, dokulardan dönen kana göre daha fazladır. Küçük dolaşım kanın akciğerle, büyük dolaşım vücut dokularıyla bağını kurar. İbnü’n Nefîs küçük kan dolaşımını açıklayan bilim insanıdır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/733-02.webp",
+                "caption": "Bilekte nabız",
+                "alt": "Bilekte nabız",
+                "credit_ref": "g7-study-733-02"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/733-05.webp",
+                "caption": "Kan bileşenlerinin görevleri",
+                "alt": "Kan bileşenlerinin görevleri",
+                "credit_ref": "g7-study-733-05"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb733-bolum-3",
+          "heading": "Kanın görevlerini karşılaştır.",
+          "paragraphs": [
+            "Bir kan modeli üzerinde sıvı bölüm ile diğer bileşenlerin rollerini karşılaştır. Plazmayı taşıma, alyuvarı solunum gazları, akyuvarı savunma ve kan pulcuklarını pıhtılaşma örneğiyle ilişkilendir. Kan pulcukları için ‘kan bileşeni’ ifadesini kullan."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/733-03.webp",
+                "caption": "Üç damar türü",
+                "alt": "Üç damar türü",
+                "credit_ref": "g7-study-733-03"
+              }
+            ]
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Bilekte hissedilen vuruşların dakikadaki sayısı neyi gösterir?",
+          "a": "Kalbin dakikadaki atış sıklığı hakkında bilgi verir."
+        },
+        {
+          "q": "Damarı atardamar olarak adlandırmak için hangi özelliğe bakılır?",
+          "a": "Kanın kalpten uzaklaşma yönünde taşınmasına."
+        },
+        {
+          "q": "Küçük dolaşımda kandaki oksijen nerede artar?",
+          "a": "Akciğerlerde."
+        },
+        {
+          "q": "Yarada kan kaybının azalmasına hangi bileşen yardım eder?",
+          "a": "Kan pulcukları."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.4",
+      "title": "Kan bağışının toplumsal dayanışma açısından önemini tartışabilme",
+      "short_title": "Kan bağışı",
+      "hero_summary": "Gönüllü kan bağışı kana ihtiyaç duyan kişilere yardım eder. Bağışçı ile ihtiyaç sahibi birbirini tanımayabilir. Ortak bir ihtiyaca katkı vermek toplumsal dayanışmadır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb734-bolum-1",
+          "step": 1,
+          "label": "İhtiyaç ve süreklilik."
+        },
+        {
+          "id": "fb734-bolum-2",
+          "step": 2,
+          "label": "Kurum ve toplumsal sorumluluk."
+        },
+        {
+          "id": "fb734-bolum-3",
+          "step": 3,
+          "label": "Kanıta dayalı tartışma."
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb734-bolum-1",
+          "heading": "İhtiyaç ve süreklilik.",
+          "paragraphs": [
+            "Acil durum duyurusu duyulduğunda bağış konuşulabilir. Hastaların kan gereksinimi ise olağan günlerde de sürer. Örnek bir stok tablosunda bağış ve ihtiyaç bilgilerini birlikte değerlendir. Tek bir hafta veya tek bir durumdan her dönem için kesin sonuç çıkarma."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/734-01.webp",
+                "caption": "Kan bağışı ve Türk Kızılay",
+                "alt": "Kan bağışı ve Türk Kızılay",
+                "credit_ref": "g7-study-734-01"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb734-bolum-2",
+          "heading": "Kurum ve toplumsal sorumluluk.",
+          "paragraphs": [
+            "Kan bağışı gönüllüdür. Sağlık hizmetlerinde kullanılabilmesi yetkili kurumların yürüttüğü bir süreçtir. Uygun yetişkinlere bilgi vermek için doğrulanmış kurum bilgilerini kullan. Kan ihtiyacı olan kişinin bağışçıyla akraba olması gerekmez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/734-02.webp",
+                "caption": "Organ bağışı ve gönüllü dayanışma",
+                "alt": "Organ bağışı ve gönüllü dayanışma",
+                "credit_ref": "g7-study-734-02"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb734-bolum-3",
+          "heading": "Kanıta dayalı tartışma.",
+          "paragraphs": [
+            "Bir görüş seç. Görüşünü verilen örnek veya veriyle dayandır. Başka bir görüşün güçlü ve zayıf yönlerini incele. Gerekirse ilk düşünceni değiştir. Öğretmeninle güvenilir bilgiyi anlatan bir farkındalık çalışması hazırlayabilirliğini tartış."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": []
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Afet olmayan günlerde de bağış neden önemlidir?",
+          "a": "Olağan sağlık hizmetlerinde de kan gerekebilir. Düzenli bağış stokların sürmesine yardım eder."
+        },
+        {
+          "q": "Türkiye’de gönüllü kan bağışıyla ilgili hangi kurum ders kitabında tanıtılır?",
+          "a": "Türk Kızılay."
+        },
+        {
+          "q": "Tanımadığımız birine yarar sağlayan gönüllü katkı hangi toplumsal değere örnektir?",
+          "a": "Dayanışma ve yardımlaşma."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.6",
+      "title": "Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Solunum sistemi",
+      "hero_summary": "Hava burun → yutak → gırtlak → soluk borusu → akciğerler yolunu izler. Akciğerlerde hava, bronşlar ve daha ince kollar aracılığıyla küçük hava keseciklerine ulaşır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb736-bolum-1",
+          "step": 1,
+          "label": "Havanın yolunu model üzerinde izle."
+        },
+        {
+          "id": "fb736-bolum-2",
+          "step": 2,
+          "label": "Alveol ile kan arasındaki yönü kaydet."
+        },
+        {
+          "id": "fb736-bolum-3",
+          "step": 3,
+          "label": "İki soluk evresini karşılaştır."
+        },
+        {
+          "id": "fb736-bolum-4",
+          "step": 4,
+          "label": "Şişe maketi"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb736-bolum-1",
+          "heading": "Havanın yolunu model üzerinde izle.",
+          "paragraphs": [
+            "Burundan başlayarak havanın geçtiği yapıları sırayla göster. Akciğer içindeki hava yolunun daha ince kollara ayrıldığını gözlemle. Ters ağaç benzetmesi dallanmayı gösterir. Gazların kana geçişini göstermek için kesecik ve kılcal damar modeli gerekir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/736-01.webp",
+                "caption": "Hava yolu ve ortak geçiş bölgesi",
+                "alt": "Hava yolu ve ortak geçiş bölgesi",
+                "credit_ref": "g7-study-736-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/736-05.webp",
+                "caption": "Burundan soluk alma",
+                "alt": "Burundan soluk alma",
+                "credit_ref": "g7-study-736-05"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb736-bolum-2",
+          "heading": "Alveol ile kan arasındaki yönü kaydet.",
+          "paragraphs": [
+            "Modelde alveol havası ve kılcal kandaki gaz geçişlerini iki okla göster. Oksijen alveol havasından kana, karbondioksit kandan alveole geçer. Soluk verme, alveol havasındaki karbondioksitin dışarı atılmasına yardım eder."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/736-02.webp",
+                "caption": "Üst hava yolu ve organ modeli",
+                "alt": "Üst hava yolu ve organ modeli",
+                "credit_ref": "g7-study-736-02"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb736-bolum-3",
+          "heading": "İki soluk evresini karşılaştır.",
+          "paragraphs": [
+            "İki soluk evresini aşağıdaki çizelgeye göre karşılaştır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/736-03.webp",
+                "caption": "Hava kesecikleri ve kılcal damar",
+                "alt": "Hava kesecikleri ve kılcal damar",
+                "credit_ref": "g7-study-736-03"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb736-bolum-4",
+          "heading": "Şişe maketi",
+          "paragraphs": [
+            "Şişe maketinde zar, diyaframın hareketini canlandırır. Maket havanın girip çıkmasını gösterir. Akciğer ile kan arasındaki gaz alışverişini veya gözlenmeyen diğer organ görevlerini göstermek için ek bir model gerekir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/736-04.webp",
+                "caption": "İki soluk evresi",
+                "alt": "İki soluk evresi",
+                "credit_ref": "g7-study-736-04"
+              }
+            ]
+          }
+        }
+      ],
+      "comparison_tables": [
+        {
+          "headers": [
+            "Özellik",
+            "Soluk alma",
+            "Dinlenmede soluk verme"
+          ],
+          "rows": [
+            [
+              "Diyafram",
+              "Kasılır, düzleşir ve aşağı iner.",
+              "Gevşer, kubbeleşir ve yukarı çıkar."
+            ],
+            [
+              "Kaburgalar arası kaslar",
+              "Kasılır.",
+              "Gevşer."
+            ],
+            [
+              "Göğüs boşluğu",
+              "Genişler.",
+              "Küçülür."
+            ],
+            [
+              "Hava",
+              "Akciğerlere girer.",
+              "Akciğerlerden çıkar."
+            ]
+          ]
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Havayı temizleme, nemlendirme ve ısıtmaya yardım eden ilk yapı hangisidir?",
+          "a": "Burun."
+        },
+        {
+          "q": "Alveolden kana hangi gaz geçer?",
+          "a": "Oksijen."
+        },
+        {
+          "q": "Soluk alırken diyafram hangi yöne hareket eder?",
+          "a": "Aşağı."
+        },
+        {
+          "q": "Şişe maketindeki balonların şişmesi hangi olayı temsil eder ve neyi göstermez?",
+          "a": "Soluk almayı temsil eder. Alveol ile kan arasındaki gaz alışverişini göstermez."
+        }
+      ]
+    }
+  ],
+  "studyOnly": [
+    {
+      "outcome_id": "FB.7.3.2",
+      "title": "Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+      "short_title": "Sindirim sağlığı",
+      "exam": 2,
+      "study_only": true,
+      "hero_summary": "Yeterli ve dengeli beslenme, yeterli su, düzenli hareket ve dengeli ekran kullanımı sindirim sağlığını destekler.",
+      "sections": [
+        {
+          "id": "fb732-calisma",
+          "heading": "Model ve araştırma",
+          "paragraphs": [
+            "Bir alışkanlığı seç. Bilgiye nereden ulaşacağını belirle. Güvenilir bir kaynaktan bir öneri bul. İkinci bir kaynak veya uzmanla doğrula. Öneriyi ve kaynaklarını kaydet."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/732-01.webp",
+                "caption": "Beslenme ve günlük alışkanlıklar",
+                "alt": "Beslenme ve günlük alışkanlıklar",
+                "credit_ref": "g7-study-732-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/732-02.webp",
+                "caption": "Bilgi toplayıp doğrulama etkinliği",
+                "alt": "Bilgi toplayıp doğrulama etkinliği",
+                "credit_ref": "g7-study-732-02"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "İnternette gördüğün bir sindirim sağlığı önerisini nasıl doğrular ve kaydedersin?",
+          "a": "Sağlık Bakanlığının açıklamasını kontrol eder, öneriyi ders kitabıyla karşılaştırır ve kaynak adıyla tarihi not ederim."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.5",
+      "title": "Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+      "short_title": "Dolaşım sağlığı",
+      "exam": 2,
+      "study_only": true,
+      "hero_summary": "Düzenli uyku, yeterli ve dengeli beslenme, sosyal ve sportif etkinlikler dolaşım sağlığını destekler. Uzun süre hareketsiz kalmamak için ekran süreni dengele.",
+      "sections": [
+        {
+          "id": "fb735-calisma",
+          "heading": "Model ve araştırma",
+          "paragraphs": [
+            "Bir günlük alışkanlığı seç ve etkisi hakkında bilgi topla. Bilgiyi doğrula. Uygulanabilir bir değişikliğini ve kullandığın kaynağı kaydet."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/735-01.webp",
+                "caption": "Dolaşım sağlığını destekleyen alışkanlıklar",
+                "alt": "Dolaşım sağlığını destekleyen alışkanlıklar",
+                "credit_ref": "g7-study-735-01"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Düzenli hareketin dolaşım sağlığına katkısını araştırırken hangi kaynağı seçersin?",
+          "a": "Ders kitabını ve Sağlık Bakanlığının açıklamasını karşılaştırır, ortak öneriyi kaynaklarıyla birlikte yazarım."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.7",
+      "title": "Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+      "short_title": "Solunum sağlığı",
+      "exam": 2,
+      "study_only": true,
+      "hero_summary": "Temiz hava, hareket ve zararlı maddelerden uzak durma solunum sağlığını destekler. Yeşilay bağımlılığı önleme ve bilinçlendirme çalışmaları yürütür. Sağlık Bakanlığının da ilgili destek hizmetleri vardır.",
+      "sections": [
+        {
+          "id": "fb737-calisma",
+          "heading": "Model ve araştırma",
+          "paragraphs": [
+            "Solunum sağlığı veya bağımlılıktan korunma konusunda güvenilir bilgi bul. Yeşilay’ın logosunu ve görevini tanı. Resmî sağlık birimlerinden nasıl bilgi ve destek alınabileceğini doğrula. Bir afiş cümlesiyle paylaş."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/737-01.webp",
+                "caption": "Solunum sağlığı ve bağımlılıktan korunma",
+                "alt": "Solunum sağlığı ve bağımlılıktan korunma",
+                "credit_ref": "g7-study-737-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/737-02.webp",
+                "caption": "Yeşilay ve Sağlık Bakanlığı",
+                "alt": "Yeşilay ve Sağlık Bakanlığı",
+                "credit_ref": "g7-study-737-02"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Dumandan korunmaya ilişkin bir önerinin güvenilirliğini nasıl denetlersin?",
+          "a": "Öneriyi Sağlık Bakanlığı veya Yeşilayın kaynağında arar, yayımlayan kurumu ve tarihi not ederim."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.8",
+      "title": "Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Boşaltım sistemi",
+      "exam": 2,
+      "study_only": true,
+      "hero_summary": "Böbrekler kanı süzer ve idrarı oluşturur. İdrar, idrar borusuyla mesaneye taşınır. Mesanede geçici olarak birikir ve idrar kanalıyla dışarı çıkar.",
+      "sections": [
+        {
+          "id": "fb738-calisma",
+          "heading": "Model ve araştırma",
+          "paragraphs": [
+            "Modelde böbrek → üreter → mesane → üretra yolunu göster. Derinin terle su ve tuz, akciğerlerin karbondioksit ve su buharı uzaklaştırmasına örnek ver. Karaciğer bazı zararlı maddeleri daha az zararlı hâle getirir. Kalın bağırsak sindirilemeyen artıkları atılmaya iletir. Bu artıklar böbreklerin uzaklaştırdığı metabolik atıklarla aynı tür değildir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/738-01.webp",
+                "caption": "Boşaltım sistemi modeli",
+                "alt": "Boşaltım sistemi modeli",
+                "credit_ref": "g7-study-738-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/738-02.webp",
+                "caption": "Böbrekte süzme modeli",
+                "alt": "Böbrekte süzme modeli",
+                "credit_ref": "g7-study-738-02"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/738-03.webp",
+                "caption": "Atık uzaklaştıran diğer organlar",
+                "alt": "Atık uzaklaştıran diğer organlar",
+                "credit_ref": "g7-study-738-03"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "İdrar hangi sırayla ilerler ve mesanenin görevi nedir?",
+          "a": "Böbrek → üreter → mesane → üretra. Mesane idrarı geçici olarak depolar."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.7.3.9",
+      "title": "Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+      "short_title": "Boşaltım sağlığı",
+      "exam": 2,
+      "study_only": true,
+      "hero_summary": "Yeterli su içmek, dengeli beslenmek, düzenli hareket etmek ve kişisel temizliğe özen göstermek boşaltım sistemi sağlığını destekler.",
+      "sections": [
+        {
+          "id": "fb739-calisma",
+          "heading": "Model ve araştırma",
+          "paragraphs": [
+            "Bir sağlık önerisi için güvenilir kaynak seç. Bilgiyi ikinci bir kaynakla doğrula. Öneriyi ve kaynaklarını kaydet, günlük hayattan uygulanabilir bir örnekle paylaş."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "asset": "assets/g7-1d2y-study/739-01.webp",
+                "caption": "Hareket ve kişisel hijyen",
+                "alt": "Hareket ve kişisel hijyen",
+                "credit_ref": "g7-study-739-01"
+              },
+              {
+                "asset": "assets/g7-1d2y-study/739-02.webp",
+                "caption": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+                "alt": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+                "credit_ref": "g7-study-739-02"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Bir sağlık paylaşımındaki su tüketimi önerisini araştırırken kaydına hangi bilgileri eklersin?",
+          "a": "Öneriyi Sağlık Bakanlığı gibi güvenilir bir kurumun açıklamasıyla karşılaştırır, kaynak adı ve tarihiyle birlikte kaydederim."
+        }
+      ]
+    }
+  ],
+  "visualCredits": {
+    "g7-study-723-01": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "Düşen topun farklı yüksekliklerdeki konumları",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 13",
+      "page": 13,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-01.webp",
+      "size_px": [
+        1001,
+        640
+      ],
+      "crop_px": [
+        101,
+        589,
+        1102,
+        1229
+      ],
+      "sha256": "669d0fd82abe3a1dbc547bd6911c79a4e6b938447855d84cf77602a385ec5498"
+    },
+    "g7-study-723-02": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "İdeal sarkaç modeli",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 14",
+      "page": 14,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-02.webp",
+      "size_px": [
+        1001,
+        640
+      ],
+      "crop_px": [
+        101,
+        253,
+        1102,
+        893
+      ],
+      "sha256": "c3b35ddac9b9b686a9bf3f020bbf24d4bf51e4d5f0c97cc9f5234524448e582c"
+    },
+    "g7-study-723-03": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "Eğik düzlemde araba",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 15",
+      "page": 15,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-03.webp",
+      "size_px": [
+        1001,
+        556
+      ],
+      "crop_px": [
+        101,
+        320,
+        1102,
+        876
+      ],
+      "sha256": "c5e56cfcac6332343fb1f1eed0d60b0861212c2ade8460ae960b2e08ed84fd09"
+    },
+    "g7-study-723-04": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "Sıkışan yayın etkisi",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 15",
+      "page": 15,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-04.webp",
+      "size_px": [
+        1001,
+        656
+      ],
+      "crop_px": [
+        101,
+        876,
+        1102,
+        1532
+      ],
+      "sha256": "9f91b9aad87d176c58dc271d68a5281affcb5dba9b0efceb1f007e0a811a4a5a"
+    },
+    "g7-study-723-05": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "Pistte enerji göstergeleri",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 16",
+      "page": 16,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-05.webp",
+      "size_px": [
+        1001,
+        681
+      ],
+      "crop_px": [
+        101,
+        633,
+        1102,
+        1314
+      ],
+      "sha256": "60c3e34909d91dc9bd3bbb25a8742f265f5b09c55c1a81f833fabd0da7c31e85"
+    },
+    "g7-study-723-06": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "İki farklı pist denemesi",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 17",
+      "page": 17,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-06.webp",
+      "size_px": [
+        1001,
+        505
+      ],
+      "crop_px": [
+        101,
+        643,
+        1102,
+        1148
+      ],
+      "sha256": "17eca46e224e6fd4eb62fab4c4460de50c8ed90d9e56223370d8241aa24d5a93"
+    },
+    "g7-study-723-07": {
+      "source": "https://drive.google.com/file/d/1mt_4rC2roARMx4niItfw3l0LbNJPmF4H/view",
+      "title": "Bisiklet freni örneği",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 17",
+      "page": 17,
+      "source_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "asset": "assets/g7-1d2y-study/723-07.webp",
+      "size_px": [
+        1001,
+        371
+      ],
+      "crop_px": [
+        101,
+        1145,
+        1102,
+        1516
+      ],
+      "sha256": "1779bedaa31f1f5e75cb4ead6f2bdabc9db59226cdf2d12949362cb012f71d64"
+    },
+    "g7-study-731-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Sindirim kanalında izlenen sıra",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 2",
+      "page": 2,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-01.webp",
+      "size_px": [
+        1001,
+        286
+      ],
+      "crop_px": [
+        101,
+        1263,
+        1102,
+        1549
+      ],
+      "sha256": "ed24b06b755b628ecf508155bd7b02de6e9cd2efaee16a467b68b2e57e3775ba"
+    },
+    "g7-study-731-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Sindirim sistemi organ modeli ve baş kesiti",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 3",
+      "page": 3,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-02.webp",
+      "size_px": [
+        1001,
+        1245
+      ],
+      "crop_px": [
+        101,
+        291,
+        1102,
+        1536
+      ],
+      "sha256": "c38262aae1f7d8520ccfd71eef8845f2381e84652b3874893dcbf65eecbef155"
+    },
+    "g7-study-731-03": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Bağırsaklar ve villuslar",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 4",
+      "page": 4,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-03.webp",
+      "size_px": [
+        1001,
+        354
+      ],
+      "crop_px": [
+        101,
+        741,
+        1102,
+        1095
+      ],
+      "sha256": "5ecb5d8aa2547e5ee154efd4cdcf37e0de4e0e951430e3bbe8f5e75c05baa612"
+    },
+    "g7-study-731-04": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Yardımcı sindirim organları",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 4",
+      "page": 4,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-04.webp",
+      "size_px": [
+        1001,
+        421
+      ],
+      "crop_px": [
+        101,
+        1111,
+        1102,
+        1532
+      ],
+      "sha256": "2477b4f1a0f16567d1882c343b7b10d69661b1ae8248a05e19082a2ebb05ef1f"
+    },
+    "g7-study-731-05": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "İki sindirim türü",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 5",
+      "page": 5,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-05.webp",
+      "size_px": [
+        1001,
+        589
+      ],
+      "crop_px": [
+        101,
+        354,
+        1102,
+        943
+      ],
+      "sha256": "788643a0020bdfd1e6b185cfef42c8bd4d37b24b5866fc389a288c3674fc5f89"
+    },
+    "g7-study-731-06": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Besin grupları tablosu",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 5",
+      "page": 5,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/731-06.webp",
+      "size_px": [
+        1001,
+        371
+      ],
+      "crop_px": [
+        101,
+        943,
+        1102,
+        1314
+      ],
+      "sha256": "8c8f99e3e7ad27fc506aec5d8874b9443b2215892e6e5be12ed2b920d6ec54e5"
+    },
+    "g7-study-733-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Kalp ve damarların görünümleri",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 8",
+      "page": 8,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/733-01.webp",
+      "size_px": [
+        1001,
+        279
+      ],
+      "crop_px": [
+        101,
+        305,
+        1102,
+        584
+      ],
+      "sha256": "84e099c47f7a7e71d52e38c0a6252fcc67343dc3f8ab30300309a8b475a2641c"
+    },
+    "g7-study-733-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Bilekte nabız",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 7",
+      "page": 7,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/733-02.webp",
+      "size_px": [
+        1001,
+        269
+      ],
+      "crop_px": [
+        101,
+        1280,
+        1102,
+        1549
+      ],
+      "sha256": "46eebd37fcbceb0a044540c195403cea3594978d363abd6f628899149838b339"
+    },
+    "g7-study-733-03": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Üç damar türü",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 8",
+      "page": 8,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/733-03.webp",
+      "size_px": [
+        1001,
+        670
+      ],
+      "crop_px": [
+        101,
+        867,
+        1102,
+        1537
+      ],
+      "sha256": "e9f66fab234989189e60dbffb604f7ed3b9ad6598ddb28ca1f1574b3fcfffe39"
+    },
+    "g7-study-733-04": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "İki kan dolaşımı yolu",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 9",
+      "page": 9,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/733-04.webp",
+      "size_px": [
+        1001,
+        876
+      ],
+      "crop_px": [
+        101,
+        421,
+        1102,
+        1297
+      ],
+      "sha256": "fb3b22a1aa932a84bda725af601c8d5cf9a6401bea006af54e82529739e8656f"
+    },
+    "g7-study-733-05": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Kan bileşenlerinin görevleri",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 10",
+      "page": 10,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/733-05.webp",
+      "size_px": [
+        1001,
+        741
+      ],
+      "crop_px": [
+        101,
+        791,
+        1102,
+        1532
+      ],
+      "sha256": "f1064c0e18c990b9a1302aa71d6c20e53d22b4a99d9f59e6978d1be5c28802ab"
+    },
+    "g7-study-734-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Kan bağışı ve Türk Kızılay",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 11",
+      "page": 11,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/734-01.webp",
+      "size_px": [
+        1001,
+        347
+      ],
+      "crop_px": [
+        101,
+        291,
+        1102,
+        638
+      ],
+      "sha256": "eac678bdf3a0afb17be2bde5ce5af32b4c46d6223b9c02908c103db4638030e7"
+    },
+    "g7-study-734-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Organ bağışı ve gönüllü dayanışma",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 11",
+      "page": 11,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/734-02.webp",
+      "size_px": [
+        1001,
+        360
+      ],
+      "crop_px": [
+        101,
+        640,
+        1102,
+        1000
+      ],
+      "sha256": "04e6297c84c799434df51c54e9872411f289648ed56b66c06c7790c7c50a44f8"
+    },
+    "g7-study-736-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Hava yolu ve ortak geçiş bölgesi",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 12",
+      "page": 12,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/736-01.webp",
+      "size_px": [
+        1001,
+        522
+      ],
+      "crop_px": [
+        101,
+        522,
+        1102,
+        1044
+      ],
+      "sha256": "6b61254b09016bfcebbe8e77672053ebbe21251aa40faa10bfa0de5bfc82b246"
+    },
+    "g7-study-736-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Üst hava yolu ve organ modeli",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 13",
+      "page": 13,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/736-02.webp",
+      "size_px": [
+        1001,
+        677
+      ],
+      "crop_px": [
+        101,
+        290,
+        1102,
+        967
+      ],
+      "sha256": "9f146309618bd6809af32f7b99d2d9f529e068a9a3dfda26739a13495dfb8b64"
+    },
+    "g7-study-736-03": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Hava kesecikleri ve kılcal damar",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 13",
+      "page": 13,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/736-03.webp",
+      "size_px": [
+        1001,
+        558
+      ],
+      "crop_px": [
+        101,
+        968,
+        1102,
+        1526
+      ],
+      "sha256": "eec5431bf23a52485b8b253534ca8811ba1bab4fa06850f123ba9dc3852422e5"
+    },
+    "g7-study-736-04": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "İki soluk evresi",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 14",
+      "page": 14,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/736-04.webp",
+      "size_px": [
+        1001,
+        798
+      ],
+      "crop_px": [
+        101,
+        413,
+        1102,
+        1211
+      ],
+      "sha256": "26abc337dd1d2ed8ac64cea49957b7e9c58a77f8fdd9c25a4a5d08fb78fea94d"
+    },
+    "g7-study-736-05": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Burundan soluk alma",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 14",
+      "page": 14,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/736-05.webp",
+      "size_px": [
+        1001,
+        235
+      ],
+      "crop_px": [
+        101,
+        1212,
+        1102,
+        1447
+      ],
+      "sha256": "5505c552a864ebbb7ad2ada898e80c5a1f5992908580a4314bf14e70ff41197b"
+    },
+    "g7-study-732-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Beslenme ve günlük alışkanlıklar",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 6",
+      "page": 6,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/732-01.webp",
+      "size_px": [
+        1001,
+        806
+      ],
+      "crop_px": [
+        101,
+        342,
+        1102,
+        1148
+      ],
+      "sha256": "5b2af50caf460bba179738315979c84e596ee0ee5cb7e88dde9d8f958ad73778"
+    },
+    "g7-study-732-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Bilgi toplayıp doğrulama etkinliği",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 6",
+      "page": 6,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/732-02.webp",
+      "size_px": [
+        1001,
+        358
+      ],
+      "crop_px": [
+        101,
+        1179,
+        1102,
+        1537
+      ],
+      "sha256": "277f03adf33802cf37440d25031179794009e79b84d4aa565a0845dc7476111c"
+    },
+    "g7-study-735-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Dolaşım sağlığını destekleyen alışkanlıklar",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 11",
+      "page": 11,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/735-01.webp",
+      "size_px": [
+        1001,
+        352
+      ],
+      "crop_px": [
+        101,
+        1014,
+        1102,
+        1366
+      ],
+      "sha256": "164ec0808e499a4b28d311b08a4ac8301cc4b0ebb0e6a37813a6e8362f8c7a3b"
+    },
+    "g7-study-737-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Solunum sağlığı ve bağımlılıktan korunma",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 15",
+      "page": 15,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/737-01.webp",
+      "size_px": [
+        1001,
+        630
+      ],
+      "crop_px": [
+        101,
+        384,
+        1102,
+        1014
+      ],
+      "sha256": "62ee8fc406ad6e208c4e329f60e39df4936823c7b818c4ccab7ac70dc92d24e5"
+    },
+    "g7-study-737-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Yeşilay ve Sağlık Bakanlığı",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 15",
+      "page": 15,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/737-02.webp",
+      "size_px": [
+        1001,
+        524
+      ],
+      "crop_px": [
+        101,
+        1017,
+        1102,
+        1541
+      ],
+      "sha256": "0007b871ade4e0f0b078e152e21544dabd2217ad1a7f036ca1a536f1094f7cc4"
+    },
+    "g7-study-738-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Boşaltım sistemi modeli",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 17",
+      "page": 17,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/738-01.webp",
+      "size_px": [
+        1001,
+        822
+      ],
+      "crop_px": [
+        101,
+        365,
+        1102,
+        1187
+      ],
+      "sha256": "8bda7ed5dbef903d8f5b05ed7dee580318c8eb79d0bdcaf7065927a9e407af0d"
+    },
+    "g7-study-738-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Böbrekte süzme modeli",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 17",
+      "page": 17,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/738-02.webp",
+      "size_px": [
+        1001,
+        336
+      ],
+      "crop_px": [
+        101,
+        1196,
+        1102,
+        1532
+      ],
+      "sha256": "4a1b23fdf76579a1f6d70b42d8801947b270d354b30edda8999282e0a4ff2fc7"
+    },
+    "g7-study-738-03": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Atık uzaklaştıran diğer organlar",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 18",
+      "page": 18,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/738-03.webp",
+      "size_px": [
+        1001,
+        1145
+      ],
+      "crop_px": [
+        101,
+        387,
+        1102,
+        1532
+      ],
+      "sha256": "8f68cb4a771d40f765b8fff842cb6cdf00baa4240a42096bbdcf7c1cea7d0116"
+    },
+    "g7-study-739-01": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Hareket ve kişisel hijyen",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 19",
+      "page": 19,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/739-01.webp",
+      "size_px": [
+        1001,
+        281
+      ],
+      "crop_px": [
+        101,
+        780,
+        1102,
+        1061
+      ],
+      "sha256": "6c827ee6ccaa20add0a63ef7681f337058813ecb012028054e7be8084e0c7e36"
+    },
+    "g7-study-739-02": {
+      "source": "https://drive.google.com/file/d/1-rUC2E2sN3OPpzGKcmRq3vBp3U931zWg/view",
+      "title": "Dengeli teknoloji kullanımı ve doğrulanmış bilgi",
+      "credit": "FenUp X · onaylı öğrenci özeti, s. 19",
+      "page": 19,
+      "source_sha256": "202e5f776084567eb1ab32031058cd68213198c09650f0006473401bab08f780",
+      "asset": "assets/g7-1d2y-study/739-02.webp",
+      "size_px": [
+        1001,
+        475
+      ],
+      "crop_px": [
+        101,
+        1064,
+        1102,
+        1539
+      ],
+      "sha256": "a3e68c5a77189a03699d46c8f5d92d7a6a1edf729f47264b817b559bfd253ff1"
+    }
+  }
+}

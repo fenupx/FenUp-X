@@ -1,0 +1,78 @@
+{
+  "source_pdf": "fenup-g7-approved-r8.pdf",
+  "source_md5": "b9199b0e184d0cd11d1341a11a650152",
+  "items": [
+    {
+      "asset": "assets/g7-u1-r8/r8-aydinlatma.webp",
+      "page": 6,
+      "width": 1120,
+      "height": 357,
+      "bytes": 134162,
+      "sha256": "5d0cb4311a690cdb481f2baa5f2aea01c0257d633503bdb8365d9f49d2c8b419",
+      "std": 73.88,
+      "dark": 0.0697,
+      "light": 0.1711,
+      "description": "Yanlış ve doğru dış aydınlatma karşılaştırma paneli (R8 s.6)"
+    },
+    {
+      "asset": "assets/g7-u1-r8/r8-yildiz-renk.webp",
+      "page": 12,
+      "width": 1120,
+      "height": 339,
+      "bytes": 96830,
+      "sha256": "f6b596e94f5b789e0fe4817ed61b2a41f7d5e12593a08b07804affc48ea8f48e",
+      "std": 83.21,
+      "dark": 0.0496,
+      "light": 0.4526,
+      "description": "Yıldız rengi ve yüzey sıcaklığı sırası: Mavi, Beyaz, Sarı, Turuncu, Kırmızı (R8 s.12)"
+    },
+    {
+      "asset": "assets/g7-u1-r8/r8-yildiz-dogumu.webp",
+      "page": 13,
+      "width": 1120,
+      "height": 559,
+      "bytes": 151516,
+      "sha256": "586590bf619ea20ba3a5a7439d7a094b3a217f65e00dc77b9c985e545953ed01",
+      "std": 79,
+      "dark": 0.0575,
+      "light": 0.5019,
+      "description": "Yıldızın doğumu: Bulutsu → Önyıldız → Yıldız (R8 s.13)"
+    },
+    {
+      "asset": "assets/g7-u1-r8/r8-kucuk-kutleli-yol.webp",
+      "page": 14,
+      "width": 1120,
+      "height": 1118,
+      "bytes": 312194,
+      "sha256": "09a1643a64d18b6add39aa8236e4647f2c5145b89fc10fafa3019ab4117772da",
+      "std": 81.77,
+      "dark": 0.0573,
+      "light": 0.5565,
+      "description": "Küçük kütleli yıldızların yaşam yolu: Bulutsu → Önyıldız → Küçük kütleli yıldız → Kırmızı dev → Gezegenimsi bulutsu → Beyaz cüce (R8 s.14)"
+    },
+    {
+      "asset": "assets/g7-u1-r8/r8-buyuk-kutleli-yol.webp",
+      "page": 15,
+      "width": 1120,
+      "height": 1005,
+      "bytes": 196418,
+      "sha256": "d312687bec81c8a57122d3f265e2354c2b1fe77180550a818e15e956ff7040c8",
+      "std": 73.33,
+      "dark": 0.0177,
+      "light": 0.6187,
+      "description": "Büyük kütleli yıldızların yaşam yolu: Bulutsu → Önyıldız → Büyük kütleli yıldız → Kırmızı süperdev → Süpernova → Nötron yıldızı veya Kara delik (R8 s.15)"
+    },
+    {
+      "asset": "assets/g7-u1-r8/yildiz-iki-yol.svg",
+      "page": "13-15",
+      "sha256": "a1694026cd66aa708c8066a5e4e1d5946a10e751818064b35d7e8a424690505e",
+      "description": "İki yıldız yaşam yolunun ortak başlangıcı ve başlangıç kütlesine göre ayrılması"
+    },
+    {
+      "asset": "assets/g7-u1-r8/fb714-e05-renk.svg",
+      "page": "12",
+      "sha256": "b142a07a4261ce70c30d92e73a4e44e50f6982b86f2976029cfcf85c6df91f67",
+      "description": "FB714-V8-E05 soru görseli: eşit yarıçaplı X (Mavi), Y (Sarı), Z (Kırmızı) yıldızları"
+    }
+  ]
+}

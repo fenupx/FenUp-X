@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 170" width="680" height="170">
+  <rect width="680" height="170" rx="12" fill="#ffffff"/>
+  <g transform="translate(140, 72)">
+    <circle cx="0" cy="0" r="30" fill="#0284c7" stroke="#0369a1" stroke-width="2.5"/>
+    <text x="0" y="6" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">X</text>
+    <text x="0" y="56" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">X Yıldızı (Mavi)</text>
+  </g>
+  <g transform="translate(340, 72)">
+    <circle cx="0" cy="0" r="30" fill="#eab308" stroke="#ca8a04" stroke-width="2.5"/>
+    <text x="0" y="6" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">Y</text>
+    <text x="0" y="56" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">Y Yıldızı (Sarı)</text>
+  </g>
+  <g transform="translate(540, 72)">
+    <circle cx="0" cy="0" r="30" fill="#dc2626" stroke="#b91c1c" stroke-width="2.5"/>
+    <text x="0" y="6" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">Z</text>
+    <text x="0" y="56" fill="#0f172a" font-size="14" font-weight="bold" text-anchor="middle" font-family="system-ui, Arial, sans-serif">Z Yıldızı (Kırmızı)</text>
+  </g>
+</svg>
