@@ -1,0 +1,265 @@
+{
+  "review": "Sam bağımsız görsel incelemesi bekliyor",
+  "illustrations": {
+    "duvar": {
+      "asset": "assets/g7-u2-r5/duvar.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 3,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        86,
+        1147,
+        614,
+        1604
+      ],
+      "size_px": [
+        528,
+        457
+      ],
+      "bytes": 65098,
+      "sha256": "5999044afe60bad5750b994e9b7842268dea97219abd68662d0d937af12446a5",
+      "alt": "Bir öğrenci sabit duvarı itiyor. Duvar hareket etmiyor."
+    },
+    "itme": {
+      "asset": "assets/g7-u2-r5/itme.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 2,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        112,
+        751,
+        1137,
+        1056
+      ],
+      "size_px": [
+        1025,
+        305
+      ],
+      "bytes": 76360,
+      "sha256": "f886730053bdbd0a62fe4ffc63f6225c20e9d84f0a65d41a64caa1c5978c1ba6",
+      "alt": "Otomobile sağa doğru kuvvet uygulanıyor ve otomobil sağa yer değiştiriyor."
+    },
+    "kuvvet": {
+      "asset": "assets/g7-u2-r5/kuvvet.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 5,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        102,
+        665,
+        1158,
+        1356
+      ],
+      "size_px": [
+        1056,
+        691
+      ],
+      "bytes": 54880,
+      "sha256": "35b628399364be29bd6c734b83dcec108c0b974a315301830b4ae8f14eb306d2",
+      "alt": "Her iki otomobil 3 m ilerliyor. Uygulanan kuvvetler 10 N ve 20 N."
+    },
+    "uzaklik": {
+      "asset": "assets/g7-u2-r5/uzaklik.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 6,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        102,
+        619,
+        1153,
+        1290
+      ],
+      "size_px": [
+        1051,
+        671
+      ],
+      "bytes": 35998,
+      "sha256": "2ffd72232d1df95ca1f298744a2d45279af559802dbe46a01f68117ce1e12b5c",
+      "alt": "Aynı 10 N kuvvet uygulanan otomobiller 2 m ve 4 m ilerliyor."
+    },
+    "hareket": {
+      "asset": "assets/g7-u2-r5/hareket.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 8,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        96,
+        518,
+        1173,
+        782
+      ],
+      "size_px": [
+        1077,
+        264
+      ],
+      "bytes": 115566,
+      "sha256": "f49448c98ed8248bc05bd263f4cd2f38e056424602aa1bcbee7450308aedddde",
+      "alt": "Uçan kuş, yüzen balık, bisiklet ve tekne hareket hâlinde."
+    },
+    "surat": {
+      "asset": "assets/g7-u2-r5/surat.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 8,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        96,
+        782,
+        624,
+        1153
+      ],
+      "size_px": [
+        528,
+        371
+      ],
+      "bytes": 48956,
+      "sha256": "ae50821193ac236fa99108cb7440174f6d2c40e41b689137305b56d8660efb73",
+      "alt": "Kütleleri aynı iki otomobilden daha süratli olan, temas ettiği cismi daha uzağa iter."
+    },
+    "hareket-kutle": {
+      "asset": "assets/g7-u2-r5/hareket-kutle.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 8,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        96,
+        1163,
+        1178,
+        1620
+      ],
+      "size_px": [
+        1082,
+        457
+      ],
+      "bytes": 82208,
+      "sha256": "13048988eb2fff583a99a554664aaff7cf9eb69010ed20120a60a87e63350cf0",
+      "alt": "Aynı süratteki iki toptan daha büyük kütleli olan, çarpışmada daha fazla taşı devirir."
+    },
+    "konum": {
+      "asset": "assets/g7-u2-r5/konum.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 9,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        91,
+        477,
+        1153,
+        863
+      ],
+      "size_px": [
+        1062,
+        386
+      ],
+      "bytes": 146218,
+      "sha256": "e8aa8378d2b028d14ccfd8b517e0105848d66c1103e686b15f27a4b71aa152da",
+      "alt": "Raftaki kutu, barajda biriken su ve daldaki elma yükseltilmiş konumda."
+    },
+    "yukseklik": {
+      "asset": "assets/g7-u2-r5/yukseklik.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 10,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        102,
+        665,
+        1163,
+        1122
+      ],
+      "size_px": [
+        1061,
+        457
+      ],
+      "bytes": 113898,
+      "sha256": "604b91decaba4d2456bc9c67f1b8fd159e3b416fae98bdb1e7b858ef754e9b9c",
+      "alt": "Özdeş bilyeler farklı yüksekliklerden kuma bırakılıyor. Daha yüksekten bırakılan daha derin iz oluşturuyor."
+    },
+    "cekime-kutle": {
+      "asset": "assets/g7-u2-r5/cekime-kutle.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 10,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        102,
+        1147,
+        1168,
+        1625
+      ],
+      "size_px": [
+        1066,
+        478
+      ],
+      "bytes": 104544,
+      "sha256": "6a4a55355f6d12060be74a7af9ca25c7b54199dc2bd7921184b43c6c3461a369",
+      "alt": "Farklı kütleli bilyeler aynı yükseklikten kuma bırakılıyor. Büyük kütleli bilye daha derin iz bırakıyor."
+    },
+    "yay": {
+      "asset": "assets/g7-u2-r5/yay.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 11,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        102,
+        828,
+        1153,
+        1142
+      ],
+      "size_px": [
+        1051,
+        314
+      ],
+      "bytes": 62094,
+      "sha256": "076b00c473f30c8477a66e3d87c61f17fb1637f20e6f524b3a5510c5d2571f9c",
+      "alt": "Bir sarmal yay normal, sıkışmış ve gerilmiş hâllerde gösteriliyor."
+    },
+    "havada-top": {
+      "asset": "assets/g7-u2-r5/havada-top.webp",
+      "source_id": "1mt_4rC2roARMx4niItfw3l0LbNJPmF4H",
+      "page": 12,
+      "pdf_sha256": "63e751413c367ce3488a54a0b90c8da06e06a9ae74ef9bd822d282aeeb72812c",
+      "render_dpi": 151,
+      "crop_px": [
+        117,
+        1015,
+        1142,
+        1457
+      ],
+      "size_px": [
+        1025,
+        442
+      ],
+      "bytes": 112400,
+      "sha256": "1161d214743a66c1ef8253bc0662cc6a4ecc365e76e4c369ea132b87ebdd8857",
+      "alt": "Havada hareket eden top, hareketi nedeniyle kinetik ve yüksekliği nedeniyle çekim potansiyel enerjisine sahip."
+    },
+    "s5-esneklik": {
+      "asset": "assets/g7-u2-r5/s5-esneklik.webp",
+      "source_id": "1x3w0wHsM6aPvMeaK2BA-4qWRsTEIet-Y",
+      "page": 5,
+      "pdf_sha256": "5197ad159373346be21c4bfb203e7a75016edd6376d7d3cf0d55e18a6dc3510c",
+      "render_dpi": 151,
+      "crop_px": [
+        582,
+        729,
+        1142,
+        867
+      ],
+      "size_px": [
+        560,
+        138
+      ],
+      "bytes": 19668,
+      "sha256": "7d795199d4efdc896464b1c00f5747add3685f743e52ffec5557ba716f2db5de",
+      "alt": "Gerilmiş bir yay ve yüksekte duran kitaplar. Aynı yay esneklik sınırı içinde daha çok gerildiğinde veya sıkıştığında daha çok enerji depolar."
+    }
+  }
+}
