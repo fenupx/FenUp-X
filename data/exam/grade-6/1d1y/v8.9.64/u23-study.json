@@ -1,0 +1,1453 @@
+{
+  "status": "provisional",
+  "cards": [
+    {
+      "id": "FB621-V1-K00",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 0,
+      "title": "Bileşke Kuvvet",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Kuvvetin dört temel özelliği",
+        "Bileşke (net) kuvvet tanımı",
+        "Aynı yönlü kuvvetlerin bileşkesi",
+        "Zıt yönlü kuvvetlerin bileşkesi",
+        "Üç kuvvetin bileşkesi ve dengeleyici kuvvet"
+      ],
+      "body": [
+        "Kuvveti bir okla göster, aynı doğrultudaki kuvvetlerin bileşkesini bul ve dengeleyici kuvvetle sonucu denetle."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/kuvvet-tanim.webp",
+        "alt": "Kuvvetin dört özelliği ve ölçümü",
+        "caption": "Kuvvetin dört özelliği ve ölçümü",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K01",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 1,
+      "title": "Kuvveti nasıl tarif ederiz?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Kuvvet okunun uygulama noktası, doğrultusu, yönü ve büyüklüğü vardır. Kuvvet F ile gösterilir, dinamometreyle ölçülür ve birimi newtondur (N)."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/kuvvet-tanim.webp",
+        "alt": "Kuvvetin dört özelliği ve ölçümü",
+        "caption": "Kuvvetin dört özelliği ve ölçümü",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K02",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 2,
+      "title": "Bileşke kuvvet (net kuvvet)",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Bileşke kuvvet, birden çok kuvvetin ortak etkisini tek başına oluşturan kuvvettir.",
+        "Aynı doğrultuda ve aynı yöndeki kuvvetlerin büyüklükleri toplanır. Bileşke bu kuvvetlerle aynı yöndedir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/ayni-yon.webp",
+        "alt": "Aynı yönlü kuvvetlerin bileşkesi",
+        "caption": "Aynı yönlü kuvvetlerin bileşkesi",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K03",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 3,
+      "title": "Aynı ve zıt yönlü kuvvetler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Aynı doğrultuda ve zıt yönlerdeki iki kuvvet için büyükten küçüğü çıkar. Bileşke, büyük kuvvetin yönündedir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/zit-yon.webp",
+        "alt": "Zıt yönlü kuvvetlerin bileşkesi",
+        "caption": "Zıt yönlü kuvvetlerin bileşkesi",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K04",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 4,
+      "title": "Üç kuvvet varsa ne yapılır?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Üç veya daha çok kuvvette önce her yönün toplamını bul. İki zıt yöndeki toplam eşitse bileşke 0 N’dir ve bileşke oku çizilmez."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/uc-kuvvet.webp",
+        "alt": "Üç kuvvetin bileşkesi ve sıfır bileşke",
+        "caption": "Üç kuvvetin bileşkesi ve sıfır bileşke",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K05",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 5,
+      "title": "Dengeleyici kuvvet nedir?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Dengeleyici kuvvet bileşkeyle aynı doğrultuda ve aynı büyüklüktedir, fakat yönü zıttır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/dengeleyici.webp",
+        "alt": "Dengeleyici kuvvet ve bileşke",
+        "caption": "Dengeleyici kuvvet ve bileşke",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB621-V1-K06",
+      "outcome_id": "FB.6.2.1",
+      "sequence": 6,
+      "title": "Dengeleyiciden bileşkeyi bulma",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Dengeleyici kuvveti biliyorsan bileşkenin büyüklüğünün aynı, yönünün zıt olduğunu çıkarabilirsin."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/dengeleyici.webp",
+        "alt": "Dengeleyici kuvvet ve bileşke",
+        "caption": "Dengeleyici kuvvet ve bileşke",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K00",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 0,
+      "title": "Dengelenmiş ve Dengelenmemiş Kuvvetler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Dengelenmiş kuvvetler (R = 0 N)",
+        "Dengelenmemiş kuvvetler (R ≠ 0 N)",
+        "Oyuncak araba ve dinamometre deneyi",
+        "Deney değişkenleri ve kontrollü deney"
+      ],
+      "body": [
+        "Başlangıç hareketini belirle, tahminini yaz ve iki dinamometreyle gözlemini kaydet."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/deney.webp",
+        "alt": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "caption": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K01",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 1,
+      "title": "Dengelenmiş kuvvetler (R = 0 N)",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Bileşke sıfırsa başlangıçta durgun cisim durgun kalır; hareketli cisim aynı süratle ve aynı yönde ilerler."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/dengeli.webp",
+        "alt": "Durgun ve hareketli iki başlangıçta dengelenmiş kuvvetler",
+        "caption": "Durgun ve hareketli iki başlangıçta dengelenmiş kuvvetler",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K02",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 2,
+      "title": "Dengelenmemiş kuvvetler (R ≠ 0 N)",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Hareketle aynı yöndeki bileşke sürati artırabilir. Zıt yönde etki eden bileşke ilk anda sürati azaltır. Durgun cisim bileşkenin yönünde harekete başlar."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/dengesiz.webp",
+        "alt": "Dengelenmemiş kuvvetlerle ilk hareket, süratlenme ve yavaşlama",
+        "caption": "Dengelenmemiş kuvvetlerle ilk hareket, süratlenme ve yavaşlama",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K03",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 3,
+      "title": "Deney: Araba ne zaman hareket eder?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "İki dinamometrenin okumasıyla arabanın ilk hareketini ve yönünü ayrı sütunlara yaz. Sağ ve sol çekişi karıştırma."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/araba.webp",
+        "alt": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+        "caption": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K04",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 4,
+      "title": "Kendi deneyini tasarla: Değişkenler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Bir koşulu değiştirirken diğer koşulları sabit tut. Böylece gözlediğin farkı değiştirdiğin koşulla ilişkilendirebilirsin."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/deney.webp",
+        "alt": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "caption": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB622-V1-K05",
+      "outcome_id": "FB.6.2.2",
+      "sequence": 5,
+      "title": "Sabit tutulan (kontrol) değişkenler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Her denemeye aynı konumdan ve aynı hareket durumundan başla. Tahminin ile ölçümün uyuşmuyorsa iplerin doğrultusunu, yüzeyi ve başlangıcı kontrol et."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/deney.webp",
+        "alt": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "caption": "Kontrollü deneyin adımları ve kayıt tablosu",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K00",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 0,
+      "title": "Sürat ve Hız",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Alınan yol ve yer değiştirme farkı",
+        "Sürat ve hız kavramları",
+        "Ortak birimler (m/s ve km/h)",
+        "Sabit süratli ve sabit hızlı hareket",
+        "Virajlı yolda sürat ve hız"
+      ],
+      "body": [
+        "Yol, süre, yer değiştirme ve yön bilgilerini ayrı oku. Sonuçların için nitel bir karşılaştırma yap."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/parkur.webp",
+        "alt": "İki rota ve hazır hareket verileri",
+        "caption": "İki rota ve hazır hareket verileri",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K01",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 1,
+      "title": "Alınan yol ve yer değiştirme",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Alınan yol güzergâhın uzunluğudur. Yer değiştirme başlangıçtan bitişe yönlü uzaklıktır. Başladığın yere dönersen yer değiştirme sıfır olsa da yol almış olursun."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/yol.webp",
+        "alt": "Alınan yol ve yer değiştirme tanımları",
+        "caption": "Alınan yol ve yer değiştirme tanımları",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K02",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 2,
+      "title": "Sürat ve hız kavramları",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Sürat, birim zamanda alınan yol ile ilgilidir. Hareketin yönünü belirtmez. Aynı sürede daha çok yol alanın ortalama sürati daha büyüktür."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/surat-hiz.webp",
+        "alt": "Sürat, hız, yön ve ortak birimler",
+        "caption": "Sürat, hız, yön ve ortak birimler",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K03",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 3,
+      "title": "Ortak özellikler ve temel farklar",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Hız, birim zamandaki yer değiştirmeye bağlıdır ve yön içerir. Sürat ile hız için m/s ve km/h ortak birimlerdir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/surat-hiz.webp",
+        "alt": "Sürat, hız, yön ve ortak birimler",
+        "caption": "Sürat, hız, yön ve ortak birimler",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K04",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 4,
+      "title": "Parkurda ortalama sürat ve hız",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Aynı başlangıç ve bitişe aynı sürede ulaşıldığında ortalama hızlar eşittir. Aynı sürede farklı uzunlukta yol alınırsa ortalama süratler farklıdır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/hareket-veri.webp",
+        "alt": "Hareket verilerinin nitel karşılaştırılması",
+        "caption": "Hareket verilerinin nitel karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K05",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 5,
+      "title": "Sabit süratli ve sabit hızlı hareket",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Düz yolda sürati ve yönü değişmeyen cismin hızı sabittir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/duz-viraj.webp",
+        "alt": "Düz ve virajlı harekette sürat ve hız",
+        "caption": "Düz ve virajlı harekette sürat ve hız",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB623-V1-K06",
+      "outcome_id": "FB.6.2.3",
+      "sequence": 6,
+      "title": "Virajlı yolda sürat ve hız",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Virajı alan bir cismin sürati aynı kalabilir. Yönü değiştiğinde hızı da değişir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/hareket-karsilastirma.webp",
+        "alt": "Düz yürüyüş ve virajdaki otobüsün karşılaştırılması",
+        "caption": "Düz yürüyüş ve virajdaki otobüsün karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K00",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 0,
+      "title": "Eşeyli ve Eşeysiz Üreme",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Üreme kavramı ve amacı",
+        "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+        "Vejetatif ve bölünme ile üreme",
+        "Tomurcuklanma ve rejenerasyon",
+        "Üreme ve onarım (yenilenme) farkı"
+      ],
+      "body": [
+        "Üreme biçimlerini yeni birey oluşumu, üreme hücrelerinin birleşmesi ve kalıtsal benzerlik açısından karşılaştır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/ureme-karsilastirma.webp",
+        "alt": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+        "caption": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K01",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 1,
+      "title": "Üreme nedir? Eşeyli ve eşeysiz üreme",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Eşeyli üremede üreme hücreleri birleşir ve yavrular kalıtsal farklılık gösterebilir. Eşeysiz üremede üreme hücreleri birleşmeden yeni birey oluşur; yavrular genellikle ana canlının kalıtsal özelliklerini taşır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/ureme-karsilastirma.webp",
+        "alt": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+        "caption": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K02",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 2,
+      "title": "Bitkide eşeyli ve eşeysiz üreme ayrımı",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Patateste tohumun oluşumuyla yumrudaki gözden yeni bitki gelişmesi aynı üreme biçimi değildir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/patates.webp",
+        "alt": "Patateste tohum ve yumru örneği",
+        "caption": "Patateste tohum ve yumru örneği",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K03",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 3,
+      "title": "Vejetatif ve bölünme ile üreme",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Vejetatif üremede kök, gövde veya yaprak yeni bir bitki oluşturabilir. Amip bazı tek hücreli canlılarda görülen bölünmeye örnektir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/vejetatif-bolunme.webp",
+        "alt": "Vejetatif üreme ve bölünme",
+        "caption": "Vejetatif üreme ve bölünme",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K04",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 4,
+      "title": "Tomurcuklanma ve rejenerasyon",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Hidrada tomurcuklanma yeni bireye yol açabilir. Rejenerasyonla üremede canlı parçalarından yeni birey oluşması gerekir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/tomurcuk.webp",
+        "alt": "Tomurcuklanma örneği",
+        "caption": "Tomurcuklanma örneği",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB631-V1-K05",
+      "outcome_id": "FB.6.3.1",
+      "sequence": 5,
+      "title": "Üreme ile onarım farkını ayırt et",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Planaryanın parçalarından yeni bireyler gelişebilir. Kertenkelenin kopan kuyruğunu yenilemesi doku onarımıdır; yeni birey oluşmaz."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u23-v2/yenilenme.webp",
+        "alt": "Planaryada yeni birey ve kertenkelede doku onarımı",
+        "caption": "Planaryada yeni birey ve kertenkelede doku onarımı",
+        "fit": "contain"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "outcome_id": "FB.6.2.1",
+      "title": "Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme",
+      "short_title": "Bileşke kuvvet",
+      "exam": 1,
+      "hero_summary": "Kuvveti bir okla göster, aynı doğrultudaki kuvvetlerin bileşkesini bul ve dengeleyici kuvvetle sonucu denetle.",
+      "estimated_minutes": 6,
+      "sections": [
+        {
+          "id": "fb621-1",
+          "heading": "Oku ve tabloyu oku",
+          "paragraphs": [
+            "Bir kuvvet okunu çizimde izle. Okun başlangıcını uygulama noktası, üzerine oturduğu çizgiyi doğrultu, ucunun gösterdiği tarafı yön olarak kaydet. Ölçek verilmişse ok uzunluğunu büyüklükle eşleştir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/kuvvet-oku.webp",
+                "alt": "Kuvvet okları ve veri tablosu",
+                "caption": "Kuvvet okları ve veri tablosu",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb621-2",
+          "heading": "Aynı doğrultudaki kuvvetleri birleştir",
+          "paragraphs": [
+            "Önce sağa ve sola bakan okları ayır. Her tarafın büyüklüklerini kendi içinde topla. İki toplam arasındaki farkı ve büyük toplamın yönünü söyle. Toplamlar eşitse cisme tek bir sonuç oku çizme."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/ayni-yon.webp",
+                "alt": "Aynı yönlü kuvvetlerin bileşkesi",
+                "caption": "Aynı yönlü kuvvetlerin bileşkesi",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/zit-yon.webp",
+                "alt": "Zıt yönlü kuvvetlerin bileşkesi",
+                "caption": "Zıt yönlü kuvvetlerin bileşkesi",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/uc-kuvvet.webp",
+                "alt": "Üç kuvvetin bileşkesi ve sıfır bileşke",
+                "caption": "Üç kuvvetin bileşkesi ve sıfır bileşke",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb621-3",
+          "heading": "Dengeleyiciyle sonucu sına",
+          "paragraphs": [
+            "Bileşkeyi bulduktan sonra eşit uzunlukta bir oku ters yönde düşün. İki okun aynı doğrultuda olduğunu kontrol et. İkisini topladığında sıfır elde ediyorsan dengeleyiciyi doğru kurdun."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/dengeleyici.webp",
+                "alt": "Dengeleyici kuvvet ve bileşke",
+                "caption": "Dengeleyici kuvvet ve bileşke",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "roadmap": [
+        {
+          "id": "fb621-1",
+          "label": "Oku ve tabloyu oku",
+          "step": 1
+        },
+        {
+          "id": "fb621-2",
+          "label": "Aynı doğrultudaki kuvvetleri birleştir",
+          "step": 2
+        },
+        {
+          "id": "fb621-3",
+          "label": "Dengeleyiciyle sonucu sına",
+          "step": 3
+        }
+      ],
+      "comparison_tables": [
+        {
+          "headers": [
+            "Ok",
+            "Uygulama noktası",
+            "Doğrultu",
+            "Yön",
+            "Büyüklük"
+          ],
+          "rows": [
+            [
+              "Örneğim",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "İki zıt yöndeki toplamlar eşitse bileşke okunu hangi yöne çizersin?",
+          "a": "Bileşke sıfırdır, sıfır büyüklük için yön oku çizilmez."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.2.2",
+      "title": "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
+      "short_title": "Dengelenmiş ve dengelenmemiş kuvvetler",
+      "exam": 1,
+      "hero_summary": "Başlangıç hareketini belirle, tahminini yaz ve iki dinamometreyle gözlemini kaydet.",
+      "estimated_minutes": 6,
+      "sections": [
+        {
+          "id": "fb622-1",
+          "heading": "Başlangıç ve hipotez",
+          "paragraphs": [
+            "Aynı kuvvet koşulunda başlangıçta duran bir araba ile sabit süratle ilerleyen arabayı düşün. Bileşke sıfır olduğunda her birinin hareketi için ayrı tahmin yaz."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/dengeli.webp",
+                "alt": "Durgun ve hareketli iki başlangıçta dengelenmiş kuvvetler",
+                "caption": "Durgun ve hareketli iki başlangıçta dengelenmiş kuvvetler",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/dengesiz.webp",
+                "alt": "Dengelenmemiş kuvvetlerle ilk hareket, süratlenme ve yavaşlama",
+                "caption": "Dengelenmemiş kuvvetlerle ilk hareket, süratlenme ve yavaşlama",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb622-2",
+          "heading": "Düzenek ve ölçüm",
+          "paragraphs": [
+            "Arabanın iki ucundaki dinamometreleri aynı doğrultuda yerleştir. Sağ veya sol çekişten yalnız birini değiştir. Her denemede başlangıç çizgisini, arabanın ilk hareket durumunu ve zemini sabit tut."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/araba.webp",
+                "alt": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+                "caption": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/deney.webp",
+                "alt": "Kontrollü deneyin adımları ve kayıt tablosu",
+                "caption": "Kontrollü deneyin adımları ve kayıt tablosu",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb622-3",
+          "heading": "Kayıttan çıkarım",
+          "paragraphs": [
+            "Sol ve sağ dinamometre okumalarını kaydet. Önceden beklediğin sonuç ile öğrencinin gözlediği ilk hareketi ve yönü ayrı sütunlara yaz. Beklenmeyen bir sonuçta hangi koşulun denetimsiz kaldığını araştır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/araba.webp",
+                "alt": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+                "caption": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "roadmap": [
+        {
+          "id": "fb622-1",
+          "label": "Başlangıç ve hipotez",
+          "step": 1
+        },
+        {
+          "id": "fb622-2",
+          "label": "Düzenek ve ölçüm",
+          "step": 2
+        },
+        {
+          "id": "fb622-3",
+          "label": "Kayıttan çıkarım",
+          "step": 3
+        }
+      ],
+      "comparison_tables": [
+        {
+          "headers": [
+            "Deneme",
+            "Başlangıç durumu",
+            "Sol ölçüm",
+            "Sağ ölçüm",
+            "Beklenen ilk hareket ve yön",
+            "Gözlenen ilk hareket ve yön"
+          ],
+          "rows": [
+            [
+              "1",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "2",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Araba düz yolda ilerlerken bileşke sıfıra inerse ne gözlenir?",
+          "a": "Araba mevcut süratiyle aynı yönde ilerler."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.2.3",
+      "title": "Sürat ve hız kavramlarını karşılaştırabilme",
+      "short_title": "Sürat ve hız",
+      "exam": 1,
+      "hero_summary": "Yol, süre, yer değiştirme ve yön bilgilerini ayrı oku. Sonuçların için nitel bir karşılaştırma yap.",
+      "estimated_minutes": 6,
+      "sections": [
+        {
+          "id": "fb623-1",
+          "heading": "Parkur kaydı",
+          "paragraphs": [
+            "Önce izlenen güzergâhı, sonra başlangıçtan bitişe uzanan yönlü bağlantıyı incele. Rotalar farklı olsa da başlangıç ve bitiş noktaları aynı olabilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/yol.webp",
+                "alt": "Alınan yol ve yer değiştirme tanımları",
+                "caption": "Alınan yol ve yer değiştirme tanımları",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/parkur.webp",
+                "alt": "İki rota ve hazır hareket verileri",
+                "caption": "İki rota ve hazır hareket verileri",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb623-2",
+          "heading": "Süre ve yol karşılaştırması",
+          "paragraphs": [
+            "Aynı yolu daha kısa sürede alan ile aynı sürede daha çok yol alanı ayrı ayrı karşılaştır. Yer değiştirme, süre ve yön bilgisini hız kararında birlikte kullan. Kararını verilerden iki tanesini karşılaştırarak açıkla."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/surat-hiz.webp",
+                "alt": "Sürat, hız, yön ve ortak birimler",
+                "caption": "Sürat, hız, yön ve ortak birimler",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/hareket-veri.webp",
+                "alt": "Hareket verilerinin nitel karşılaştırılması",
+                "caption": "Hareket verilerinin nitel karşılaştırılması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb623-3",
+          "heading": "Düz ve virajlı hareket",
+          "paragraphs": [
+            "Düz yol ve virajdaki iki hareketi düşün. Önce göstergedeki süratin değişip değişmediğini söyle. Sonra hareketin yönünü karşılaştır. İki bilgi bir araya geldiğinde sabit hız olup olmadığını belirle."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/duz-viraj.webp",
+                "alt": "Düz ve virajlı harekette sürat ve hız",
+                "caption": "Düz ve virajlı harekette sürat ve hız",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/hareket-karsilastirma.webp",
+                "alt": "Düz yürüyüş ve virajdaki otobüsün karşılaştırılması",
+                "caption": "Düz yürüyüş ve virajdaki otobüsün karşılaştırılması",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "roadmap": [
+        {
+          "id": "fb623-1",
+          "label": "Parkur kaydı",
+          "step": 1
+        },
+        {
+          "id": "fb623-2",
+          "label": "Süre ve yol karşılaştırması",
+          "step": 2
+        },
+        {
+          "id": "fb623-3",
+          "label": "Düz ve virajlı hareket",
+          "step": 3
+        }
+      ],
+      "comparison_tables": [
+        {
+          "headers": [
+            "Hareket",
+            "Başlangıç ve bitiş",
+            "Alınan yol",
+            "Süre",
+            "Yer değiştirme"
+          ],
+          "rows": [
+            [
+              "Rota 1",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Rota 2",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Başlangıç, bitiş ve süre aynıysa iki hareketin ortalama hızı nasıl karşılaştırılır?",
+          "a": "Aynı yer değiştirmeyi aynı sürede yaptıkları için ortalama hızları eşittir."
+        },
+        {
+          "q": "Virajda sürat aynı kalırken hız neden değişebilir?",
+          "a": "Hareket yönü değişir."
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.3.1",
+      "title": "Eşeyli ve eşeysiz üremeyi karşılaştırabilme",
+      "short_title": "Eşeyli ve eşeysiz üreme",
+      "exam": 1,
+      "hero_summary": "Üreme biçimlerini yeni birey oluşumu, üreme hücrelerinin birleşmesi ve kalıtsal benzerlik açısından karşılaştır.",
+      "estimated_minutes": 6,
+      "sections": [
+        {
+          "id": "fb631-1",
+          "heading": "İki üreme biçimini karşılaştır",
+          "paragraphs": [
+            "Her iki biçimde de yeni bireyler oluşur. Ayrım için üreme hücrelerinin birleşmesine ve yeni bireyin kalıtsal özellikleriyle kaynak canlı arasındaki ilişkiye bak. Tohumu oluşturan süreç ile yumru gözünden büyüyen bitkiyi ayrı incele."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/ureme-karsilastirma.webp",
+                "alt": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+                "caption": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/patates.webp",
+                "alt": "Patateste tohum ve yumru örneği",
+                "caption": "Patateste tohum ve yumru örneği",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb631-2",
+          "heading": "Dört eşeysiz üreme örneği",
+          "paragraphs": [
+            "Çilekte vejetatif üreme, amipte bölünme, hidrada tomurcuklanma ve planaryada rejenerasyonla üreme örneklerini yan yana getir. Her örnekte yeni bireyin oluştuğunu nasıl bildiğini yaz."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/vejetatif-bolunme.webp",
+                "alt": "Vejetatif üreme ve bölünme",
+                "caption": "Vejetatif üreme ve bölünme",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/tomurcuk.webp",
+                "alt": "Tomurcuklanma örneği",
+                "caption": "Tomurcuklanma örneği",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/yenilenme.webp",
+                "alt": "Planaryada yeni birey ve kertenkelede doku onarımı",
+                "caption": "Planaryada yeni birey ve kertenkelede doku onarımı",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb631-3",
+          "heading": "Yeni birey mi, doku onarımı mı?",
+          "paragraphs": [
+            "Kertenkele kuyruğunu yenilediğinde birey sayısı değişmez. Planaryada bir parçadan yeni tam birey oluşabilir. Kalıtsal olarak benzer genç bitkilerin görünüşü çevre koşullarına göre değişebilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/yenilenme.webp",
+                "alt": "Planaryada yeni birey ve kertenkelede doku onarımı",
+                "caption": "Planaryada yeni birey ve kertenkelede doku onarımı",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u23-v2/ortam-etkisi.webp",
+                "alt": "Farklı büyüme koşullarındaki iki fide gözlemi",
+                "caption": "Farklı büyüme koşullarındaki iki fide gözlemi",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "roadmap": [
+        {
+          "id": "fb631-1",
+          "label": "İki üreme biçimini karşılaştır",
+          "step": 1
+        },
+        {
+          "id": "fb631-2",
+          "label": "Dört eşeysiz üreme örneği",
+          "step": 2
+        },
+        {
+          "id": "fb631-3",
+          "label": "Yeni birey mi, doku onarımı mı?",
+          "step": 3
+        }
+      ],
+      "comparison_tables": [
+        {
+          "headers": [
+            "Ölçüt",
+            "Eşeyli üreme",
+            "Eşeysiz üreme"
+          ],
+          "rows": [
+            [
+              "Yeni birey oluşumu",
+              "",
+              ""
+            ],
+            [
+              "Üreme hücreleri",
+              "",
+              ""
+            ],
+            [
+              "Kalıtsal özellikler",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Benzer kalıtsal özellik taşıyan iki fide farklı koşullarda her zaman aynı görünür mü?",
+          "a": "Hayır. Çevre koşulları gözlenen özellikleri etkileyebilir."
+        }
+      ]
+    }
+  ],
+  "visualCredits": {
+    "kuvvet-tanim": {
+      "asset": "assets/u23-v2/kuvvet-tanim.webp",
+      "title": "Kuvvetin dört özelliği ve ölçümü",
+      "page": 2,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "1cd5511b381770e216ff0445b09b97f2f89a0eaaaa8b08447fc93da2bd610747",
+      "size": [
+        830,
+        1090
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        1219
+      ]
+    },
+    "kuvvet-oku": {
+      "asset": "assets/u23-v2/kuvvet-oku.webp",
+      "title": "Kuvvet okları ve veri tablosu",
+      "page": 3,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "4937daefd989fb5dece49439423e1b25441a8d737786d223905c72ce38edfcf3",
+      "size": [
+        830,
+        471
+      ],
+      "crop": [
+        63,
+        417,
+        893,
+        888
+      ]
+    },
+    "ayni-yon": {
+      "asset": "assets/u23-v2/ayni-yon.webp",
+      "title": "Aynı yönlü kuvvetlerin bileşkesi",
+      "page": 4,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "ee19f62facdda7d7a766850ab7906526a8eff64e28cad71a037932e88472553a",
+      "size": [
+        830,
+        318
+      ],
+      "crop": [
+        63,
+        473,
+        893,
+        791
+      ]
+    },
+    "zit-yon": {
+      "asset": "assets/u23-v2/zit-yon.webp",
+      "title": "Zıt yönlü kuvvetlerin bileşkesi",
+      "page": 4,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "753ece80c6093faa8670670cc3617c529af7fd68339e529c3864867dc4de6734",
+      "size": [
+        830,
+        421
+      ],
+      "crop": [
+        63,
+        796,
+        893,
+        1217
+      ]
+    },
+    "uc-kuvvet": {
+      "asset": "assets/u23-v2/uc-kuvvet.webp",
+      "title": "Üç kuvvetin bileşkesi ve sıfır bileşke",
+      "page": 5,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "84f336262066a569c4a870c308650f0f6ddcb9447211d9931e255daa133081cc",
+      "size": [
+        830,
+        1091
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        1220
+      ]
+    },
+    "dengeleyici": {
+      "asset": "assets/u23-v2/dengeleyici.webp",
+      "title": "Dengeleyici kuvvet ve bileşke",
+      "page": 8,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "e585f35305c98d2b4d0815f69b76f3ff1390ece7b3ad1e78de5f4a8d82b3da41",
+      "size": [
+        830,
+        1094
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        1223
+      ]
+    },
+    "dengeli": {
+      "asset": "assets/u23-v2/dengeli.webp",
+      "title": "Durgun ve hareketli iki başlangıçta dengelenmiş kuvvetler",
+      "page": 6,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "b9313b0afd82567df026eec2e361d4223526722a27ac6a199d0206cc6770c717",
+      "size": [
+        830,
+        791
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        920
+      ]
+    },
+    "dengesiz": {
+      "asset": "assets/u23-v2/dengesiz.webp",
+      "title": "Dengelenmemiş kuvvetlerle ilk hareket, süratlenme ve yavaşlama",
+      "page": 7,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "397394cf1229227ed93dce4ed314f397589ed55eecf41ff1b458a3ec9727d6bc",
+      "size": [
+        830,
+        1103
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        1232
+      ]
+    },
+    "araba": {
+      "asset": "assets/u23-v2/araba.webp",
+      "title": "Oyuncak arabaya uygulanan kuvvetler ve ölçüm tablosu",
+      "page": 9,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "eb7e8d79f61601ed81cd5f0e89a1944873c5936bf020f6926d58f526d34c48cc",
+      "size": [
+        830,
+        806
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        935
+      ]
+    },
+    "deney": {
+      "asset": "assets/u23-v2/deney.webp",
+      "title": "Kontrollü deneyin adımları ve kayıt tablosu",
+      "page": 10,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "09fbbb81baf5dc92f594fbed5a6d1d8d94b2114b110675a055eaf3adc36ace6a",
+      "size": [
+        830,
+        1052
+      ],
+      "crop": [
+        63,
+        167,
+        893,
+        1219
+      ]
+    },
+    "yol": {
+      "asset": "assets/u23-v2/yol.webp",
+      "title": "Alınan yol ve yer değiştirme tanımları",
+      "page": 11,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "89c54dcf545495fc53d46b076594fb8063bf0d6dd415d20c2bab6dbd0b16c99d",
+      "size": [
+        830,
+        410
+      ],
+      "crop": [
+        63,
+        261,
+        893,
+        671
+      ]
+    },
+    "parkur": {
+      "asset": "assets/u23-v2/parkur.webp",
+      "title": "İki rota ve hazır hareket verileri",
+      "page": 13,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "739e21b939c6e051a956c59f3809bf15b2b4ed916d572a142ecf260cf2595cd3",
+      "size": [
+        830,
+        552
+      ],
+      "crop": [
+        63,
+        414,
+        893,
+        966
+      ]
+    },
+    "surat-hiz": {
+      "asset": "assets/u23-v2/surat-hiz.webp",
+      "title": "Sürat, hız, yön ve ortak birimler",
+      "page": 14,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "a5bc9959f514989f420ab0f6c8f20859c9f0f01f1e1f0c93c11867434d7f7c3f",
+      "size": [
+        830,
+        915
+      ],
+      "crop": [
+        63,
+        129,
+        893,
+        1044
+      ]
+    },
+    "duz-viraj": {
+      "asset": "assets/u23-v2/duz-viraj.webp",
+      "title": "Düz ve virajlı harekette sürat ve hız",
+      "page": 15,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "775f3bbe0e5cc0a2642810168ba08badb21d4e9f4c095219b3306608f5906e88",
+      "size": [
+        830,
+        1013
+      ],
+      "crop": [
+        63,
+        211,
+        893,
+        1224
+      ]
+    },
+    "hareket-karsilastirma": {
+      "asset": "assets/u23-v2/hareket-karsilastirma.webp",
+      "title": "Düz yürüyüş ve virajdaki otobüsün karşılaştırılması",
+      "page": 16,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "b666f5eae816e4dc5577b9aeb2f7306feba5ead435b95600e5e1aeb9e767de1f",
+      "size": [
+        830,
+        671
+      ],
+      "crop": [
+        63,
+        378,
+        893,
+        1049
+      ]
+    },
+    "hareket-veri": {
+      "asset": "assets/u23-v2/hareket-veri.webp",
+      "title": "Hareket verilerinin nitel karşılaştırılması",
+      "page": 17,
+      "unit": "u2",
+      "source_sha256": "c7e4d67ac0df909a27d03690a618e19e1673ed8d4b3b7edb430ca1913b3a0e45",
+      "sha256": "0d007d3de673e66a56c0006ab0374e55ed1d02d63ea65a0713e1bfd6d3ad57de",
+      "size": [
+        830,
+        858
+      ],
+      "crop": [
+        63,
+        217,
+        893,
+        1075
+      ]
+    },
+    "ureme-karsilastirma": {
+      "asset": "assets/u23-v2/ureme-karsilastirma.webp",
+      "title": "Eşeyli ve eşeysiz üremenin karşılaştırılması",
+      "page": 2,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "bb60c01cd563973040cd9036b9f32ba0ae15e20277f1566cb2e1fa2603544c44",
+      "size": [
+        830,
+        460
+      ],
+      "crop": [
+        63,
+        260,
+        893,
+        720
+      ]
+    },
+    "patates": {
+      "asset": "assets/u23-v2/patates.webp",
+      "title": "Patateste tohum ve yumru örneği",
+      "page": 2,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "d3f0b110a1a3ee00da392fcaef63b100409ac35b20bde722adc075218a7fe557",
+      "size": [
+        830,
+        487
+      ],
+      "crop": [
+        63,
+        732,
+        893,
+        1219
+      ]
+    },
+    "vejetatif-bolunme": {
+      "asset": "assets/u23-v2/vejetatif-bolunme.webp",
+      "title": "Vejetatif üreme ve bölünme",
+      "page": 3,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "3cfbd36494ab76f91007a8ca1def64616c9619134977aae03559af44877bd88e",
+      "size": [
+        830,
+        378
+      ],
+      "crop": [
+        63,
+        229,
+        893,
+        607
+      ]
+    },
+    "tomurcuk": {
+      "asset": "assets/u23-v2/tomurcuk.webp",
+      "title": "Tomurcuklanma örneği",
+      "page": 3,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "92c263f8aa17e95d022b541b42e294776e746f4cc8f6b13891d241e358a4c53a",
+      "size": [
+        830,
+        198
+      ],
+      "crop": [
+        63,
+        609,
+        893,
+        807
+      ]
+    },
+    "yenilenme": {
+      "asset": "assets/u23-v2/yenilenme.webp",
+      "title": "Planaryada yeni birey ve kertenkelede doku onarımı",
+      "page": 3,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "caf99b6683aa0f35f80bf0367b50e668ce1a5efc007d7636f11e8d68eb7a6729",
+      "size": [
+        830,
+        390
+      ],
+      "crop": [
+        63,
+        810,
+        893,
+        1200
+      ]
+    },
+    "ortam-etkisi": {
+      "asset": "assets/u23-v2/ortam-etkisi.webp",
+      "title": "Farklı büyüme koşullarındaki iki fide gözlemi",
+      "page": 8,
+      "unit": "u3",
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "40438db91c1c3a66b559ff82e5079a813f74ac6997214f64da7c297a57d2a1c2",
+      "size": [
+        830,
+        488
+      ],
+      "crop": [
+        63,
+        502,
+        893,
+        990
+      ]
+    }
+  }
+}

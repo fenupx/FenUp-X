@@ -1,0 +1,1356 @@
+{
+  "status": "provisional",
+  "cards": [
+    {
+      "id": "FB611-V1-K00",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 0,
+      "title": "Güneş Sistemindeki Gezegenler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Güneş’e yakınlık sırası ve asteroit kuşağı",
+        "Karasal (iç) ve gazsal (dış) gezegenler",
+        "Uydu ve halka özelliklerine göre sınıflandırma",
+        "Hacimce büyüklük sıralaması",
+        "Gök taşı, meteor ve meteorit"
+      ],
+      "body": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/yakinlik.webp",
+        "alt": "Gezegenlerin Güneş’e yakınlık sırası",
+        "caption": "Gezegenlerin Güneş’e yakınlık sırası",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K01",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 1,
+      "title": "Güneş çevresinde sekiz gezegen",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Güneş sisteminin merkezinde bir yıldız olan Güneş bulunur; sekiz gezegen kendi ekseni etrafında döner, Güneş çevresinde dolanır.",
+        "Güneş’e yakınlık sırası değişmez: Merkür → Venüs → Dünya → Mars → Jüpiter → Satürn → Uranüs → Neptün. Mars ile Jüpiter arasında asteroit kuşağı yer alır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/yakinlik.webp",
+        "alt": "Gezegenlerin Güneş’e yakınlık sırası",
+        "caption": "Gezegenlerin Güneş’e yakınlık sırası",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K02",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 2,
+      "title": "Karasal ve gazsal gezegenler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "İlk dört gezegen (Merkür, Venüs, Dünya, Mars) karasal (iç) gezegendir; katı ve kayalık yapıdadır, halkaları yoktur.",
+        "Son dört gezegen (Jüpiter, Satürn, Uranüs, Neptün) gazsal (dış) gezegendir; tamamının uyduları ve halkaları vardır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gruplar.webp",
+        "alt": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "caption": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K03",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 3,
+      "title": "Uydu ve halka ölçütüne göre gruplama",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Bir gezegen seçilen ölçüte göre farklı gruplarda yer alabilir. Merkür ve Venüs’ün doğal uydusu yoktur; diğer altı gezegenin uydusu vardır.",
+        "Halka yalnız Satürn’e ait değildir; Jüpiter, Satürn, Uranüs ve Neptün’ün halkaları vardır, Satürn’ün halkaları daha belirgindir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gruplar.webp",
+        "alt": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "caption": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K04",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 4,
+      "title": "Gezegenlerin öne çıkan özellikleri",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Güneş’e en yakın gezegen Merkür’dür; en sıcak gezegen ise Venüs’tür. Dünya yaşamın varlığı bilinen tek gezegendir, Mars kızıl görünümüyle tanınır.",
+        "Jüpiter en büyük gezegendir. Uranüs hacimce 3. büyük gezegendir; Neptün Güneş’e en uzak ve hacimce 4. sıradaki gezegendir.",
+        "Birunî, Güneş merkezli bir sistemin matematiksel açıdan mümkün olabileceğini öngördü ve gözlem araçlarında yenilikler yaptı."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/dunya-mars.webp",
+        "alt": "Dünya ve Mars ile karasal gezegenlerin ortak yanı",
+        "caption": "Dünya ve Mars ile karasal gezegenlerin ortak yanı",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K05",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 5,
+      "title": "Hacimce büyükten küçüğe sıralama",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Büyüklük sırası, Güneş’e yakınlık sırası değildir ve halkalar gövde boyutuna katılmaz.",
+        "Hacimce büyükten küçüğe: Jüpiter > Satürn > Uranüs > Neptün > Dünya > Venüs > Mars > Merkür. En büyük Jüpiter, en küçük Merkür’dür."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/hacim.webp",
+        "alt": "Gezegenlerin hacimce sıralaması",
+        "caption": "Gezegenlerin hacimce sıralaması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB611-V1-K06",
+      "outcome_id": "FB.6.1.1",
+      "sequence": 6,
+      "title": "Gök taşı, meteor ve meteorit",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Gök taşı atmosfere girdiğinde oluşan ışıklı olay meteordur; yüzeye ulaşan parça meteorit adını alır.",
+        "Her parça yüzeye ulaşmaz. Yüzeye ulaşan bazı parçalar bir çukur oluşturabilir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gok-taslari.webp",
+        "alt": "Gök taşı, meteor ve meteorit",
+        "caption": "Gök taşı, meteor ve meteorit",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB612-V1-K00",
+      "outcome_id": "FB.6.1.2",
+      "sequence": 0,
+      "title": "Güneş Sistemi Modeli",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Bilimsel modelin amacı",
+        "Modelde sıra ve niteliklerin yansıtılması",
+        "Kanıta göre model geliştirme",
+        "Ölçekli ve şematik modellerin sınırlılıkları"
+      ],
+      "body": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-plan.webp",
+        "alt": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+        "caption": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB612-V1-K01",
+      "outcome_id": "FB.6.1.2",
+      "sequence": 1,
+      "title": "Güneş sistemi modeli nasıl kurulur?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Çok büyük ve doğrudan gözlemlenmesi zor olan Güneş sistemini somutlaştırıp anlaşılır kılmak için bilimsel modeller oluşturulur.",
+        "Modelde önce sekiz gezegen doğru sıraya konur, ardından asteroit kuşağı Mars ile Jüpiter arasına yerleştirilir.",
+        "Neyi göstereceğine karar ver. Modeli sıraya ve seçilen niteliğe göre kur. Güvenilir veriyle karşılaştırıp eksik yeri düzelt."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-plan.webp",
+        "alt": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+        "caption": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB612-V1-K02",
+      "outcome_id": "FB.6.1.2",
+      "sequence": 2,
+      "title": "Özellikleri modele yansıtma",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Modelde karasal ve gazsal gezegenler ayırt edilmeli, halkalı gezegenler belirtilmelidir.",
+        "Büyüklük ilişkisi gösterilecekse hacim sıralaması bilimsel kaynakla karşılaştırılarak Jüpiter en büyük, Merkür en küçük seçilmelidir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gruplar.webp",
+        "alt": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "caption": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB612-V1-K03",
+      "outcome_id": "FB.6.1.2",
+      "sequence": 3,
+      "title": "Kanıta göre modeli düzeltme",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Bilimsel modeller yeni kanıtlar ve bilgiler doğrultusunda güncellenir ve geliştirilir.",
+        "Örneğin modelde halkayı yalnız Satürn’e eklediysen bu eksiktir; Jüpiter, Uranüs ve Neptün’ün de halkası olduğunu öğrenince modelini yenilemelisin.",
+        "Kullandığın kaynaktaki özellikleri modelinle karşılaştır. Uyuşmayan bir özelliği düzelt ve neyi değiştirdiğini kaydet."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-yenile.webp",
+        "alt": "Modeli yeni kanıta göre düzeltme ve kontrol etme",
+        "caption": "Modeli yeni kanıta göre düzeltme ve kontrol etme",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB612-V1-K04",
+      "outcome_id": "FB.6.1.2",
+      "sequence": 4,
+      "title": "Ölçekli model ve sınırlılıklar",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Gezegenler arasındaki uzaklıklar çaplarına göre çok büyüktür. Sınıf modelinde ikisini tek ölçekte okunur göstermek güç olabilir.",
+        "Ayrıca durağan masaüstü modellerde gezegenlerin dönme ve dolanma hareketleri doğrudan gösterilemez.",
+        "Şemadan yakınlık sırasını okuyabilirsin. Uzaklıklar ortak bir ölçekle gösterilmedikçe gerçek uzaklık oranlarını bu çizimden çıkaramazsın."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/hacim.webp",
+        "alt": "Gezegenlerin hacimce sıralaması",
+        "caption": "Gezegenlerin hacimce sıralaması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB613-V1-K00",
+      "outcome_id": "FB.6.1.3",
+      "sequence": 0,
+      "title": "Güneş ve Ay Tutulmaları",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Güneş tutulmasının oluşumu ve güvenlik",
+        "Ay tutulmasının oluşumu",
+        "İki tutulmanın karşılaştırılması",
+        "Tutulmaların her ay gerçekleşmeme nedeni"
+      ],
+      "body": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/karsilastir.webp",
+        "alt": "Güneş ve Ay tutulmasının karşılaştırılması",
+        "caption": "Güneş ve Ay tutulmasının karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB613-V1-K01",
+      "outcome_id": "FB.6.1.3",
+      "sequence": 1,
+      "title": "Güneş tutulması nasıl oluşur?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Güneş – Ay – Dünya diziliminde Ay, Güneş ile Dünya arasına girer ve Ay’ın gölgesi Dünya’nın sınırlı bir bölümüne düşer.",
+        "Tutulma, yeni ay evresinde ve gündüz gerçekleşebilir.",
+        "Güneş’e veya Güneş tutulmasına çıplak gözle ya da filtresiz dürbün ve teleskopla bakılmaz. Okuldaki gözlem, uzman veya öğretmen gözetiminde, Güneş gözlemi için uygun filtreli araçla yapılır."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gunes.webp",
+        "alt": "Güneş tutulmasının dizilimi ve gölge yolu",
+        "caption": "Güneş tutulmasının dizilimi ve gölge yolu",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB613-V1-K02",
+      "outcome_id": "FB.6.1.3",
+      "sequence": 2,
+      "title": "Ay tutulması nasıl oluşur?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Güneş – Dünya – Ay diziliminde Dünya, Güneş ile Ay arasına girer ve Ay, Dünya’nın gölgesinden geçer.",
+        "Dolunay evresinde ve gece, Ay’ın görülebildiği geniş bir bölgeden Güneş tutulmasına göre genellikle daha uzun süre izlenebilir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/ay.webp",
+        "alt": "Ay tutulmasının dizilimi ve gözlem koşulları",
+        "caption": "Ay tutulmasının dizilimi ve gözlem koşulları",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB613-V1-K03",
+      "outcome_id": "FB.6.1.3",
+      "sequence": 3,
+      "title": "İki tutulmanın karşılaştırılması",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Ortak yön: Işık doğrusal ilerler ve ışığı engelleyen cismin arkasında gölge oluşur; üç gök cismi aynı doğrultudadır.",
+        "Tam Güneş tutulması dar bir güzergâhtan, Ay tutulması Ay’ın görülebildiği daha geniş bölgeden izlenebilir. Karşılaştırma örneklerinde Ay tutulması genellikle daha uzun sürer."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/karsilastir.webp",
+        "alt": "Güneş ve Ay tutulmasının karşılaştırılması",
+        "caption": "Güneş ve Ay tutulmasının karşılaştırılması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB613-V1-K04",
+      "outcome_id": "FB.6.1.3",
+      "sequence": 4,
+      "title": "Neden her ay tutulma görmeyiz?",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Ay’ın dolanma düzlemi, Dünya’nın Güneş çevresindeki dolanma düzlemiyle tam çakışmaz.",
+        "Bu yüzden her yeni ay ve dolunayda uygun hizalanma oluşmaz; evre tek başına tutulma için yeterli değildir.",
+        "Fergânî, Güneş ve Ay tutulmalarının zamanlarını belirlemeye yönelik çalışmalar yaptı ve yöntemler geliştirdi."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/hizalanma.webp",
+        "alt": "Dolanma düzlemleri ve hizalanmanın önemi",
+        "caption": "Dolanma düzlemleri ve hizalanmanın önemi",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB614-V1-K00",
+      "outcome_id": "FB.6.1.4",
+      "sequence": 0,
+      "title": "Tutulma Modelleri",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [
+        "Işık kaynağı ve toplarla modelleme",
+        "Güneş ve Ay tutulması model kurgusu",
+        "Gözlem, kayıt ve çıkarım",
+        "Tutulma modellerinin sınırlılıkları"
+      ],
+      "body": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-gozlem.webp",
+        "alt": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "caption": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB614-V1-K01",
+      "outcome_id": "FB.6.1.4",
+      "sequence": 1,
+      "title": "Tutulma modelinde malzemeler",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Tutulma modelinde ışık kaynağı (el feneri) Güneş’i, büyük top Dünya’yı, küçük top ise Ay’ı temsil eder.",
+        "Küçük top ışık kaynağı ile büyük top arasına konulduğunda büyük top üzerinde gölge oluşur ve Güneş tutulması modellenir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gunes-model.webp",
+        "alt": "Güneş tutulması modelinin kurulması",
+        "caption": "Güneş tutulması modelinin kurulması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB614-V1-K02",
+      "outcome_id": "FB.6.1.4",
+      "sequence": 2,
+      "title": "Ay tutulması modelinde gözlem",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Büyük top ışık kaynağı ile küçük top arasına getirilir. Küçük top uygun hizada ayarlanırsa bütünüyle büyük topun gölgesine girebilir; bu Ay tutulması modelidir.",
+        "Güneş tutulması modelinde küçük topun gölgesi büyük topun dar bir bölümüne düşebilir."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/ay-model.webp",
+        "alt": "Ay tutulması modelinin kurulması",
+        "caption": "Ay tutulması modelinin kurulması",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB614-V1-K03",
+      "outcome_id": "FB.6.1.4",
+      "sequence": 3,
+      "title": "Gözlem, kayıt ve hizalanma çıkarımı",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Küçük top hizadan yeterince uzaklaştırıldığında gölgenin hedefe düşmediği gözlemlenir.",
+        "Bu gözlemden, tutulma oluşması için doğru sıra kadar uygun hizalanmanın da gerekli olduğu çıkarımı yapılır.",
+        "Hizayı değiştirip gölgenin hedef topa düşüp düşmediğini yeniden gözle. İlk gözlem ile yeni gözlemi kaydet; gerekirse modelini düzelt."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-gozlem.webp",
+        "alt": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "caption": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB614-V1-K04",
+      "outcome_id": "FB.6.1.4",
+      "sequence": 4,
+      "title": "Tutulma modelinin sınırlılıkları",
+      "eyebrow": "ÖĞRENME ÇIKTISI · KONU ÖZETİ",
+      "topics": [],
+      "body": [
+        "Masaüstü modellerde Güneş, Dünya ve Ay’ın gerçek büyüklük ve uzaklık oranları birebir korunamaz.",
+        "Aynı düzleme zorlayan düzenekte, uygun diziliş her turda yeniden oluşabilir. Gerçekte dolanma düzlemlerinin çakışmadığını dikkate al.",
+        "Model, gerçek uzaklık ve ölçek oranlarını bütünüyle temsil etmez."
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/model-gozlem.webp",
+        "alt": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "caption": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+        "fit": "contain"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "outcome_id": "FB.6.1.1",
+      "title": "Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme",
+      "short_title": "Gezegenler ve gök taşları",
+      "exam": 1,
+      "hero_summary": "Güneş’ten başlayarak sekiz gezegeni sırala. Mars ile Jüpiter arasında yer alan asteroit kuşağının konumunu aynı sırada işaretle. Bir gezegenin Güneş’e yakınlık sırasını, hacim sırasıyla karıştırma.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb611-1",
+          "label": "Gezegenlerin sırasını verilerle açıkla",
+          "step": 1
+        },
+        {
+          "id": "fb611-2",
+          "label": "Sınıflandırma ölçütünü seç",
+          "step": 2
+        },
+        {
+          "id": "fb611-3",
+          "label": "Hacim sırasını incele",
+          "step": 3
+        },
+        {
+          "id": "fb611-4",
+          "label": "Gök taşının üç durumunu ayır",
+          "step": 4
+        },
+        {
+          "id": "fb611-5",
+          "label": "Araştırma kaydı",
+          "step": 5
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb611-1",
+          "heading": "Gezegenlerin sırasını verilerle açıkla",
+          "paragraphs": [
+            "Güneş’ten başlayarak sekiz gezegeni sırala. Mars ile Jüpiter arasında yer alan asteroit kuşağının konumunu aynı sırada işaretle. Bir gezegenin Güneş’e yakınlık sırasını, hacim sırasıyla karıştırma."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/yakinlik.webp",
+                "alt": "Gezegenlerin Güneş’e yakınlık sırası",
+                "caption": "Gezegenlerin Güneş’e yakınlık sırası",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/merkur-venus.webp",
+                "alt": "Merkür ve Venüs’ün özellikleri",
+                "caption": "Merkür ve Venüs’ün özellikleri",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/dunya-mars.webp",
+                "alt": "Dünya ve Mars ile karasal gezegenlerin ortak yanı",
+                "caption": "Dünya ve Mars ile karasal gezegenlerin ortak yanı",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/uranus-neptun.webp",
+                "alt": "Uranüs ve Neptün; uzaklık ve büyüklük",
+                "caption": "Uranüs ve Neptün; uzaklık ve büyüklük",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb611-2",
+          "heading": "Sınıflandırma ölçütünü seç",
+          "paragraphs": [
+            "Aynı gezegen birden fazla sınıflandırmada yer alabilir. Önce gezegenlerin yapısını karşılaştır. Ardından uydusu olanlar ve olmayanlar, halkası olanlar ve olmayanlar olarak ayrı sınıflamalar yap. Örneğin Dünya karasal bir gezegendir ve doğal uydusu vardır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/gruplar.webp",
+                "alt": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+                "caption": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/jupiter-saturn.webp",
+                "alt": "Jüpiter ve Satürn ile halka örnekleri",
+                "caption": "Jüpiter ve Satürn ile halka örnekleri",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb611-3",
+          "heading": "Hacim sırasını incele",
+          "paragraphs": [
+            "En büyük ve en küçük gezegeni görselden bul. Halka, gezegen gövdesinin hacmine katılmaz. Uranüs ile Neptün’ün büyüklük sırasını ve Güneş’e yakınlık sırasını ayrı satırlarda karşılaştır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/hacim.webp",
+                "alt": "Gezegenlerin hacimce sıralaması",
+                "caption": "Gezegenlerin hacimce sıralaması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb611-4",
+          "heading": "Gök taşının üç durumunu ayır",
+          "paragraphs": [
+            "Parçanın uzayda bulunduğu durumu, atmosfer girişinde görülen ışıklı olayı ve yere ulaşan parçayı birbirinden ayır. Her parça yere ulaşmaz."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/gok-taslari.webp",
+                "alt": "Gök taşı, meteor ve meteorit",
+                "caption": "Gök taşı, meteor ve meteorit",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/biruni.webp",
+                "alt": "Bilimden bir iz: Birunî",
+                "caption": "Bilimden bir iz: Birunî",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb611-5",
+          "heading": "Araştırma kaydı",
+          "paragraphs": [
+            "Varsa araştırmanda kaynak, gözlem ve yorumunu ayrı yaz. Yaşama elverişli olabilecek koşulların araştırılması yeni bir yaşam bulgusu olduğu anlamına gelmez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/kaynak.webp",
+                "alt": "Araştırmada bilgi toplama, karşılaştırma ve gerekçeleri tartışma",
+                "caption": "Araştırmada bilgi toplama, karşılaştırma ve gerekçeleri tartışma",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Dünya yapı ölçütüne göre hangi gruptadır, uydu ölçütüne göre hangi gruptadır?",
+          "a": "Dünya karasaldır ve doğal uydusu olan gezegenler grubundadır."
+        }
+      ],
+      "study_only": false
+    },
+    {
+      "outcome_id": "FB.6.1.2",
+      "title": "Güneş sistemi ile ilgili bilimsel model oluşturabilme",
+      "short_title": "Güneş sistemi modeli",
+      "exam": 1,
+      "hero_summary": "Uzaklık sırasını mı, gezegenlerin göreli büyüklüklerini mi göstereceğini belirle. Yakınlık sırasını bir şeritte, gövde büyüklüklerini ikinci bir görünümde göstermek okunurluğu artırabilir.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb612-1",
+          "label": "Ne göstermek istediğine karar ver",
+          "step": 1
+        },
+        {
+          "id": "fb612-2",
+          "label": "Malzemeyi seç ve modelini kur",
+          "step": 2
+        },
+        {
+          "id": "fb612-3",
+          "label": "Yeni bilgiyle modeli değiştir",
+          "step": 3
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb612-1",
+          "heading": "Ne göstermek istediğine karar ver",
+          "paragraphs": [
+            "Uzaklık sırasını mı, gezegenlerin göreli büyüklüklerini mi göstereceğini belirle. Yakınlık sırasını bir şeritte, gövde büyüklüklerini ikinci bir görünümde göstermek okunurluğu artırabilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/model-plan.webp",
+                "alt": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+                "caption": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb612-2",
+          "heading": "Malzemeyi seç ve modelini kur",
+          "paragraphs": [
+            "Hamur, karton veya başka bir uygun malzeme seç. Her simgenin neyi temsil ettiğini belirt. Ölçek verilmediyse modelden uzaklık oranı çıkarılamayacağını yaz."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/hacim.webp",
+                "alt": "Gezegenlerin hacimce sıralaması",
+                "caption": "Gezegenlerin hacimce sıralaması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb612-3",
+          "heading": "Yeni bilgiyle modeli değiştir",
+          "paragraphs": [
+            "Kullandığın kaynağı modelinle karşılaştır. Bir uyumsuzluk bulduğunda modelini güncelle. İlk modelim, karşılaştırdığım bilgi ve yaptığım değişiklik başlıklarıyla üç adımı kaydet."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/model-yenile.webp",
+                "alt": "Modeli yeni kanıta göre düzeltme ve kontrol etme",
+                "caption": "Modeli yeni kanıta göre düzeltme ve kontrol etme",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "İlk modelinde yalnız bir halkalı gezegen vardı. Kaynak farklı bilgi verirse neyi kaydedersin?",
+          "a": "İlk modelimi, güvenilir kaynaktan öğrendiğim bilgiyi ve diğer halkalı gezegenleri ekleyerek yaptığım değişikliği kaydederim."
+        }
+      ],
+      "study_only": true
+    },
+    {
+      "outcome_id": "FB.6.1.3",
+      "title": "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+      "short_title": "Güneş ve Ay tutulması",
+      "exam": 1,
+      "hero_summary": "Güneş, Ay ve Dünya bu sırada hizalandığında Ay’ın gölgesi Dünya’nın bir bölümüne düşebilir. Tutulmanın evresini, görüldüğü zaman dilimini ve gölgenin düştüğü yeri ayrı satırlara yaz. Güneş’e veya Güneş tutulmasına çıplak gözle ya da filtresiz dürbün ve teleskopla bakılmaz. Okuldaki gözlem, uzman veya öğretmen gözetiminde, Güneş gözlemi için uygun filtreli araçla yapılır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb613-1",
+          "label": "Güneş tutulmasını gözlem verisiyle açıkla",
+          "step": 1
+        },
+        {
+          "id": "fb613-2",
+          "label": "Ay tutulmasında gölgenin yolunu izle",
+          "step": 2
+        },
+        {
+          "id": "fb613-3",
+          "label": "İki gözlem kaydını karşılaştır",
+          "step": 3
+        },
+        {
+          "id": "fb613-4",
+          "label": "Evreye ek olarak hizalanmayı değerlendir",
+          "step": 4
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb613-1",
+          "heading": "Güneş tutulmasını gözlem verisiyle açıkla",
+          "paragraphs": [
+            "Güneş, Ay ve Dünya bu sırada hizalandığında Ay’ın gölgesi Dünya’nın bir bölümüne düşebilir. Tutulmanın evresini, görüldüğü zaman dilimini ve gölgenin düştüğü yeri ayrı satırlara yaz. Güneş’e veya Güneş tutulmasına çıplak gözle ya da filtresiz dürbün ve teleskopla bakılmaz. Okuldaki gözlem, uzman veya öğretmen gözetiminde, Güneş gözlemi için uygun filtreli araçla yapılır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/gunes.webp",
+                "alt": "Güneş tutulmasının dizilimi ve gölge yolu",
+                "caption": "Güneş tutulmasının dizilimi ve gölge yolu",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/guvenlik.webp",
+                "alt": "Güneş tutulmasına güvenli yaklaşım",
+                "caption": "Güneş tutulmasına güvenli yaklaşım",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb613-2",
+          "heading": "Ay tutulmasında gölgenin yolunu izle",
+          "paragraphs": [
+            "Güneş, Dünya ve Ay bu sırada hizalandığında Dünya’nın gölgesi Ay’ın üzerine düşebilir. Bu da dolunay koşullarında, Ay’ın ufkun üzerinde görülebildiği yerlerden gözlenebilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/ay.webp",
+                "alt": "Ay tutulmasının dizilimi ve gözlem koşulları",
+                "caption": "Ay tutulmasının dizilimi ve gözlem koşulları",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb613-3",
+          "heading": "İki gözlem kaydını karşılaştır",
+          "paragraphs": [
+            "Gözlem yeri, zaman dilimi, evre, gölgenin kaynağı, gölgenin düştüğü cisim ve çıkarım için tabloda ayrı alan kullan. Tam Güneş tutulması dar bir güzergâhtan, Ay tutulması Ay’ın görülebildiği daha geniş bölgeden izlenebilir. Karşılaştırma örneklerinde Ay tutulması genellikle daha uzun sürer."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/karsilastir.webp",
+                "alt": "Güneş ve Ay tutulmasının karşılaştırılması",
+                "caption": "Güneş ve Ay tutulmasının karşılaştırılması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb613-4",
+          "heading": "Evreye ek olarak hizalanmayı değerlendir",
+          "paragraphs": [
+            "Evre koşulu uygun olsa bile dolanma düzlemleri tam çakışmadığından gölge her ay hedefe ulaşmaz. Fergânî, Güneş ve Ay tutulmalarının zamanlarını belirlemeye yönelik çalışmalar yaptı ve yöntemler geliştirdi."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/hizalanma.webp",
+                "alt": "Dolanma düzlemleri ve hizalanmanın önemi",
+                "caption": "Dolanma düzlemleri ve hizalanmanın önemi",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/fergani.webp",
+                "alt": "Bilimden bir iz: Fergânî",
+                "caption": "Bilimden bir iz: Fergânî",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Yeni ay varken neden her seferinde tutulma olmaz?",
+          "a": "Ay’ın evresi uygun olsa da Güneş, Ay ve Dünya gölgenin Dünya’ya ulaşacağı biçimde hizalanmayabilir."
+        }
+      ],
+      "study_only": false,
+      "comparison_tables": [
+        {
+          "headers": [
+            "Kayıt",
+            "Zaman dilimi",
+            "Gözlem yeri",
+            "Evre",
+            "Gölgenin kaynağı",
+            "Gölgenin düştüğü cisim",
+            "Çıkarım"
+          ],
+          "rows": [
+            [
+              "A",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "B",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.1.4",
+      "title": "Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme",
+      "short_title": "Tutulma modeli",
+      "exam": 1,
+      "hero_summary": "Feneri ve iki farklı boydaki topu kullanan modelde her nesnenin neyi temsil ettiğini yaz. Gölgenin nereye düştüğünü gözlemeden önce yerleşim önerini kaydet.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb614-1",
+          "label": "Güneş tutulması düzeneğini öner",
+          "step": 1
+        },
+        {
+          "id": "fb614-2",
+          "label": "Ay tutulması düzeneğini öner",
+          "step": 2
+        },
+        {
+          "id": "fb614-3",
+          "label": "Hizayı değiştir ve yeni sonuçla düzelt",
+          "step": 3
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb614-1",
+          "heading": "Güneş tutulması düzeneğini öner",
+          "paragraphs": [
+            "Feneri ve iki farklı boydaki topu kullanan modelde her nesnenin neyi temsil ettiğini yaz. Gölgenin nereye düştüğünü gözlemeden önce yerleşim önerini kaydet."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/gunes-model.webp",
+                "alt": "Güneş tutulması modelinin kurulması",
+                "caption": "Güneş tutulması modelinin kurulması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb614-2",
+          "heading": "Ay tutulması düzeneğini öner",
+          "paragraphs": [
+            "İkinci modelde hangi topun fener ile diğer top arasında kaldığını çiz. Gölgenin hangi topta görüleceğini öngör ve gözlemini önerinle karşılaştır.",
+            "Küçük top uygun hizada ayarlanırsa bütünüyle gölgeye girebilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/ay-model.webp",
+                "alt": "Ay tutulması modelinin kurulması",
+                "caption": "Ay tutulması modelinin kurulması",
+                "fit": "contain"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb614-3",
+          "heading": "Hizayı değiştir ve yeni sonuçla düzelt",
+          "paragraphs": [
+            "Her düzenek için sıra, gölgenin kaynağı, hedefi ve hizayı değiştirince gözlediğin durumu yaz. Modelin gerçek büyüklükleri ve uzaklık oranlarını bütünüyle temsil etmediğini kaydına ekle.",
+            "Küçük top hizadan yeterince uzaklaştırıldığında gölge hedefe ulaşmayabilir. Aynı düzleme zorlayan düzenekte, uygun diziliş her turda yeniden oluşabilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "fit": "contain",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/u1-v2/model-gozlem.webp",
+                "alt": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+                "caption": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+                "fit": "contain"
+              }
+            ]
+          }
+        }
+      ],
+      "quick_checks": [
+        {
+          "q": "Doğru sıra korunurken küçük top hizadan ayrıldığında neyi kontrol edersin?",
+          "a": "Gölgenin hedef topa ulaşıp ulaşmadığını kontrol ederim."
+        }
+      ],
+      "study_only": true
+    }
+  ],
+  "visualCredits": {
+    "yakinlik": {
+      "asset": "assets/u1-v2/yakinlik.webp",
+      "title": "Gezegenlerin Güneş’e yakınlık sırası",
+      "page": 2,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "74e6a1987bfef07b7b10f5c8aaeba64151f436bec9e4a94f69f9613fcbeb3d51",
+      "size": [
+        823,
+        716
+      ],
+      "crop": [
+        62,
+        492,
+        885,
+        1208
+      ]
+    },
+    "merkur-venus": {
+      "asset": "assets/u1-v2/merkur-venus.webp",
+      "title": "Merkür ve Venüs’ün özellikleri",
+      "page": 3,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "0eb55a26d8df45f39cf53afea1387f12d7c09cc38f33bc23ce1fab0822de96f4",
+      "size": [
+        823,
+        671
+      ],
+      "crop": [
+        62,
+        255,
+        885,
+        926
+      ]
+    },
+    "dunya-mars": {
+      "asset": "assets/u1-v2/dunya-mars.webp",
+      "title": "Dünya ve Mars ile karasal gezegenlerin ortak yanı",
+      "page": 4,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "351d5a5ccb50258d2edb5410c5b5bc9a151d563d48f3b943d930d4f4afa62ca3",
+      "size": [
+        823,
+        949
+      ],
+      "crop": [
+        62,
+        255,
+        885,
+        1204
+      ]
+    },
+    "jupiter-saturn": {
+      "asset": "assets/u1-v2/jupiter-saturn.webp",
+      "title": "Jüpiter ve Satürn ile halka örnekleri",
+      "page": 5,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "4bef9b240ad417e4034d48e5c1ac77a366db6c148e4064a2179a361eb3336a41",
+      "size": [
+        823,
+        945
+      ],
+      "crop": [
+        62,
+        260,
+        885,
+        1205
+      ]
+    },
+    "uranus-neptun": {
+      "asset": "assets/u1-v2/uranus-neptun.webp",
+      "title": "Uranüs ve Neptün; uzaklık ve büyüklük",
+      "page": 6,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "9fd888bbc4fa8b17e16f70b4d5d5c2b8bfec85993fbdfed49d32e04d41e8ef76",
+      "size": [
+        823,
+        947
+      ],
+      "crop": [
+        62,
+        259,
+        885,
+        1206
+      ]
+    },
+    "gruplar": {
+      "asset": "assets/u1-v2/gruplar.webp",
+      "title": "Gezegen sınıflandırma tablosu ve gruplandırma ölçütü",
+      "page": 7,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "469b401720474d0f3a05b8313f87bd58e15f45c0e06214f3d6d81affd88405f4",
+      "size": [
+        823,
+        814
+      ],
+      "crop": [
+        62,
+        392,
+        885,
+        1206
+      ]
+    },
+    "gok-taslari": {
+      "asset": "assets/u1-v2/gok-taslari.webp",
+      "title": "Gök taşı, meteor ve meteorit",
+      "page": 8,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "3b600f253a7e74038a7d1d0bb96ea9ba12c539034d959dd42ad7e7e31df3b7b7",
+      "size": [
+        823,
+        334
+      ],
+      "crop": [
+        62,
+        516,
+        885,
+        850
+      ]
+    },
+    "biruni": {
+      "asset": "assets/u1-v2/biruni.webp",
+      "title": "Bilimden bir iz: Birunî",
+      "page": 8,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "68ccfe5f6845ae1001d6d85f5a18d13170ed59e0c8ec7600774e899d3930477b",
+      "size": [
+        823,
+        198
+      ],
+      "crop": [
+        62,
+        1006,
+        885,
+        1204
+      ],
+      "book_print_pages": [
+        24
+      ],
+      "book_pdf_pages": [
+        26
+      ]
+    },
+    "hacim": {
+      "asset": "assets/u1-v2/hacim.webp",
+      "title": "Gezegenlerin hacimce sıralaması",
+      "page": 9,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "409b964e40c0bfd5424d6cb9fa37625ee1e70132cd3e21fd4729d7d726a616e5",
+      "size": [
+        823,
+        951
+      ],
+      "crop": [
+        62,
+        257,
+        885,
+        1208
+      ]
+    },
+    "model-plan": {
+      "asset": "assets/u1-v2/model-plan.webp",
+      "title": "Modelde gösterilecek özellikler ve şematik gezegen dizisi",
+      "page": 10,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "bb257e09e4a0da7b887d470d4c13b0b7633cd60d3150bd444a0f4d6b3be546f8",
+      "size": [
+        823,
+        574
+      ],
+      "crop": [
+        62,
+        247,
+        885,
+        821
+      ]
+    },
+    "model-yenile": {
+      "asset": "assets/u1-v2/model-yenile.webp",
+      "title": "Modeli yeni kanıta göre düzeltme ve kontrol etme",
+      "page": 10,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "388ba45d4cf25e5dfa5e38ed2dda7fd505d72c56106a8bbdb53820e969795c13",
+      "size": [
+        823,
+        382
+      ],
+      "crop": [
+        62,
+        826,
+        885,
+        1208
+      ]
+    },
+    "kaynak": {
+      "asset": "assets/u1-v2/kaynak.webp",
+      "title": "Araştırmada bilgi toplama, karşılaştırma ve gerekçeleri tartışma",
+      "page": 11,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "4c59c12dd9328a7bbf70855c628d6c66f686f2151585cf9033faa40e0764e353",
+      "size": [
+        823,
+        957
+      ],
+      "crop": [
+        62,
+        255,
+        885,
+        1212
+      ]
+    },
+    "gunes": {
+      "asset": "assets/u1-v2/gunes.webp",
+      "title": "Güneş tutulmasının dizilimi ve gölge yolu",
+      "page": 12,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "9dbe0e694ffc28c4f0bea9f30ef5da5f33da6c7a6413b9703a044558d831a43d",
+      "size": [
+        823,
+        557
+      ],
+      "crop": [
+        62,
+        235,
+        885,
+        792
+      ]
+    },
+    "guvenlik": {
+      "asset": "assets/u1-v2/guvenlik.webp",
+      "title": "Güneş tutulmasına güvenli yaklaşım",
+      "page": 12,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "0d587aa3a617a4fe31bf213d34d6661045039eae013a14e7147ddfeeea42f3d5",
+      "size": [
+        823,
+        228
+      ],
+      "crop": [
+        62,
+        984,
+        885,
+        1212
+      ],
+      "book_print_pages": [
+        34,
+        35
+      ],
+      "book_pdf_pages": [
+        36,
+        37
+      ]
+    },
+    "ay": {
+      "asset": "assets/u1-v2/ay.webp",
+      "title": "Ay tutulmasının dizilimi ve gözlem koşulları",
+      "page": 13,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "bab4b06aabb2f8cb50badf7378466a1874e5372abdce805906f4e1c01852fbaa",
+      "size": [
+        823,
+        898
+      ],
+      "crop": [
+        62,
+        128,
+        885,
+        1026
+      ]
+    },
+    "karsilastir": {
+      "asset": "assets/u1-v2/karsilastir.webp",
+      "title": "Güneş ve Ay tutulmasının karşılaştırılması",
+      "page": 14,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "5ae02d30360bb4fc25da0ada1d105aae2fdb2bc7b2d5dbc54ab885f6733a8b5e",
+      "size": [
+        823,
+        735
+      ],
+      "crop": [
+        62,
+        401,
+        885,
+        1136
+      ]
+    },
+    "hizalanma": {
+      "asset": "assets/u1-v2/hizalanma.webp",
+      "title": "Dolanma düzlemleri ve hizalanmanın önemi",
+      "page": 15,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "0ae60e92f0a3e4b0bea00ccfc397d5392348fd7364e2ad8a9495bad4528e19c8",
+      "size": [
+        823,
+        829
+      ],
+      "crop": [
+        62,
+        129,
+        885,
+        958
+      ]
+    },
+    "fergani": {
+      "asset": "assets/u1-v2/fergani.webp",
+      "title": "Bilimden bir iz: Fergânî",
+      "page": 15,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "061b7a09f5c41080a6c4a0d059287f70e356ed28309da5126d11a7eefb3a3833",
+      "size": [
+        823,
+        226
+      ],
+      "crop": [
+        62,
+        980,
+        885,
+        1206
+      ],
+      "book_print_pages": [
+        35
+      ],
+      "book_pdf_pages": [
+        37
+      ]
+    },
+    "gunes-model": {
+      "asset": "assets/u1-v2/gunes-model.webp",
+      "title": "Güneş tutulması modelinin kurulması",
+      "page": 16,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "3f2a5761db20be3468a52d890420d6093b30954fb2b69975bc85c2db79705984",
+      "size": [
+        823,
+        277
+      ],
+      "crop": [
+        62,
+        316,
+        885,
+        593
+      ]
+    },
+    "ay-model": {
+      "asset": "assets/u1-v2/ay-model.webp",
+      "title": "Ay tutulması modelinin kurulması",
+      "page": 16,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "ceb54e574ba9e8a9f9ca464195833654a599817d112831d6c92eadffb4694e71",
+      "size": [
+        823,
+        247
+      ],
+      "crop": [
+        62,
+        595,
+        885,
+        842
+      ]
+    },
+    "model-gozlem": {
+      "asset": "assets/u1-v2/model-gozlem.webp",
+      "title": "Tutulma modelinde gözlem, kayıt ve çıkarım",
+      "page": 16,
+      "source_sha256": "15d472764636f6f21800ea99d5e4cd2192a6da68da52af25c94a82b5f5fdf24a",
+      "sha256": "56876757ef0a39daa32a56ad7689f015e71a2cf84e667ff39fe5856cb8f9024e",
+      "size": [
+        823,
+        360
+      ],
+      "crop": [
+        62,
+        842,
+        885,
+        1202
+      ]
+    }
+  }
+}

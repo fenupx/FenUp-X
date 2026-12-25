@@ -1,0 +1,5203 @@
+{
+  "status": "provisional",
+  "version": "g6-u1-v2",
+  "questions": [
+    {
+      "id": "FB611-V2-E01",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Gezegen kartları",
+      "stem": "Kartlarda Mars, Neptün, Dünya, Jüpiter, Merkür, Uranüs, Venüs ve Satürn yer alıyor. Gezegenleri yapılarına göre iki gruba ayırınız. Her gruba uygun bilimsel adı veriniz.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gezegen-kartlari.svg",
+        "alt": "Gezegen adlarının karışık sırada verilmiş kartları",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB611-V2-E01-R1",
+          "text": "Merkür gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R2",
+          "text": "Venüs gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R3",
+          "text": "Dünya gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R4",
+          "text": "Mars gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R5",
+          "text": "Jüpiter gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R6",
+          "text": "Satürn gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R7",
+          "text": "Uranüs gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R8",
+          "text": "Neptün gezegenini doğru gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R9",
+          "text": "Karasal grubu adlandırır.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        },
+        {
+          "id": "FB611-V2-E01-R10",
+          "text": "Gazsal grubu adlandırır.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "Karasal: Merkür, Venüs, Dünya, Mars. Gazsal: Jüpiter, Satürn, Uranüs, Neptün.",
+      "accepted_alternatives": "Kayalık ve gaz yapılı kabul. Aynı gezegen iki gruba yazılırsa o gezegenin yerleştirme puanı verilmez. Grup adı, öğrencinin kurduğu baskın doğru gruplamaya göre değerlendirilir.",
+      "academic_review_notes": "Karasal: Merkür, Venüs, Dünya, Mars. Gazsal: Jüpiter, Satürn, Uranüs, Neptün. “Kayalık” ve “gaz yapılı” kabul. Sekiz doğru yerleştirme ve iki doğru grup adı ayrı ölçüt. 10: her biri 1, 20: her biri 2. Grup adını, öğrencinin o grupta kurduğu baskın ve doğru ayrım üzerinden değerlendir. Aynı gezegeni iki gruba yazarsa o gezegenin yerleştirme puanı verilmez.",
+      "source": "U1 s. 7, MEB s. 19–25",
+      "supersedes": "FB611-V1-E01",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E01-R1",
+            "text": "Merkür gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R2",
+            "text": "Venüs gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R3",
+            "text": "Dünya gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R4",
+            "text": "Mars gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R5",
+            "text": "Jüpiter gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R6",
+            "text": "Satürn gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R7",
+            "text": "Uranüs gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R8",
+            "text": "Neptün gezegenini doğru gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R9",
+            "text": "Karasal grubu adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R10",
+            "text": "Gazsal grubu adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E01-R1",
+            "text": "Merkür gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R2",
+            "text": "Venüs gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R3",
+            "text": "Dünya gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R4",
+            "text": "Mars gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R5",
+            "text": "Jüpiter gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R6",
+            "text": "Satürn gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R7",
+            "text": "Uranüs gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R8",
+            "text": "Neptün gezegenini doğru gruba yerleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R9",
+            "text": "Karasal grubu adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          },
+          {
+            "id": "FB611-V2-E01-R10",
+            "text": "Gazsal grubu adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-M02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-E02",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Şemadaki X kuşağı",
+      "stem": "Şemada Güneş’e yakınlık sırasına göre dizilen gezegenler arasında yer alan X Kuşağı’nın bilimsel adını ve hangi iki gezegen arasında bulunduğunu yazınız.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gezegenler-kusak.svg",
+        "alt": "Güneş ve X kuşağıyla işaretlenmiş gezegen dizisi",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB611-V2-E02-R1",
+          "text": "Asteroit Kuşağı adını verir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-V2-E02-R2",
+          "text": "Kuşağın Mars ile Jüpiter arasında olduğunu belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "İki komşu gezegenden yalnız birini doğru belirtir."
+        }
+      ],
+      "sample_answer": "X, Mars ile Jüpiter arasındaki Asteroit Kuşağı’dır.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Sınır ölçütünde iki komşudan yalnız biri doğruysa kayıtlı kısmi puan uygulanır.",
+      "supersedes": "FB611-V1-E02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K01"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E02-R1",
+            "text": "Asteroit Kuşağı adını verir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-V2-E02-R2",
+            "text": "Kuşağın Mars ile Jüpiter arasında olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki komşu gezegenden yalnız birini doğru belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E02-R1",
+            "text": "Asteroit Kuşağı adını verir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-V2-E02-R2",
+            "text": "Kuşağın Mars ile Jüpiter arasında olduğunu belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K01"
+            ],
+            "partial_points": 5,
+            "partial_description": "İki komşu gezegenden yalnız birini doğru belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-E03",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "En büyük ve en küçük gezegen",
+      "stem": "Güneş sistemindeki gezegenler büyüklük bakımından birbirinden farklıdır. Hacimce en büyük ve en küçük gezegenin adını yazarak her ikisinin hangi gruba (iç/dış) ait olduğunu belirtiniz.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-E03-R1",
+          "text": "Jüpiter’i en büyük olarak verir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E03-R2",
+          "text": "Jüpiter’in gazsal/dış gezegen olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E03-R3",
+          "text": "Merkür’ü en küçük olarak verir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E03-R4",
+          "text": "Merkür’ün karasal/iç gezegen olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K05"
+          ]
+        }
+      ],
+      "sample_answer": "Jüpiter hacimce en büyük, gazsal (dış) gezegendir. Merkür hacimce en küçük, karasal (iç) gezegendir.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB611-V1-E03",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K02",
+        "FB611-V1-K05"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E03-R1",
+            "text": "Jüpiter’i en büyük olarak verir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R2",
+            "text": "Jüpiter’in gazsal/dış gezegen olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R3",
+            "text": "Merkür’ü en küçük olarak verir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R4",
+            "text": "Merkür’ün karasal/iç gezegen olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E03-R1",
+            "text": "Jüpiter’i en büyük olarak verir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R2",
+            "text": "Jüpiter’in gazsal/dış gezegen olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R3",
+            "text": "Merkür’ü en küçük olarak verir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E03-R4",
+            "text": "Merkür’ün karasal/iç gezegen olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-E04",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Halka özelliği",
+      "stem": "İç gezegenler ile dış gezegenleri halkalarının olup olmamasına göre karşılaştırınız. Her grup için sonucu ayrı yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-E04-R1",
+          "text": "İç gezegenlerin halkası olmadığını belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-E04-R2",
+          "text": "Dış gezegenlerin tamamının halkaları olduğunu belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "İç gezegenlerin halkası yoktur. Dış gezegenlerin hepsinin halkası vardır.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "İç gezegenlerin halkası yoktur. Dış gezegenlerin hepsinin halkası vardır. Ölçütler iki grup için doğru genelleme. İki eşit ölçüt. Tek tek ad listesi şart değil.",
+      "source": "U1 s. 5, 7, MEB s. 20–25",
+      "supersedes": "FB611-V1-E04",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K02",
+        "FB611-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E04-R1",
+            "text": "İç gezegenlerin halkası olmadığını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-E04-R2",
+            "text": "Dış gezegenlerin tamamının halkaları olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E04-R1",
+            "text": "İç gezegenlerin halkası olmadığını belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-E04-R2",
+            "text": "Dış gezegenlerin tamamının halkaları olduğunu belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-H01",
+        "FB611-V2-M02",
+        "FB612-V2-H01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-E05",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Atmosferde ve yeryüzünde",
+      "stem": "Uzayda dolaşan bir gök taşının Dünya atmosferine girmesiyle gözlenen ışık izine ve yeryüzüne ulaşmayı başaran kaya parçasına verilen bilimsel adları yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-E05-R1",
+          "text": "Atmosferdeki ışık izini meteor olarak adlandırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-E05-R2",
+          "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        }
+      ],
+      "sample_answer": "Işıklı olay meteor, yeryüzüne ulaşan parça meteorit olarak adlandırılır.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB611-V1-E05",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E05-R1",
+            "text": "Atmosferdeki ışık izini meteor olarak adlandırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-R2",
+            "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E05-R1",
+            "text": "Atmosferdeki ışık izini meteor olarak adlandırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-R2",
+            "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-H02",
+        "FB611-V2-M03"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-E06",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Üç gezegen ipucu",
+      "stem": "Her tanıma uyan gezegenin adını yazınız.\na) Kızıl görünümüyle tanınan gezegen.\nb) Güneş’e en uzak gezegen.\nc) Hacimce en büyük iç gezegen.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-E06-R1",
+          "text": "Mars’ı doğru belirler.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E06-R2",
+          "text": "Neptün’ü doğru belirler.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E06-R3",
+          "text": "Dünya’yı doğru belirler.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        }
+      ],
+      "sample_answer": "Mars, Neptün, Dünya.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Mars, Neptün, Dünya. Üç bağımsız eşit tanıma. 15 [5,5,5].",
+      "source": "U1 s. 4, 6, 9, MEB s. 20–25",
+      "supersedes": "FB611-V1-E06",
+      "study_only": false,
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB611-V1-K04",
+        "FB611-V1-K05"
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB611-V2-E06-R1",
+            "text": "Mars’ı doğru belirler.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E06-R2",
+            "text": "Neptün’ü doğru belirler.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E06-R3",
+            "text": "Dünya’yı doğru belirler.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-M01",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "medium",
+      "title": "Aynı gezegenler, farklı ölçütler",
+      "stem": "Tabloyu inceleyiniz.\na) Gezegenleri doğal uydu özelliğine göre iki gruba ayırıp grupları adlandırınız.\nb) Aynı gezegenleri yapılarına göre gruplandırınız. Mars ve Venüs’ün birbirine göre gruplardaki yerini iki ölçütte karşılaştırıp nedenini açıklayınız.\nc) Tablodaki halkalı gezegenlerden doğal uydusu olmayan var mı? Kararınızı ilgili tablo satırlarıyla gerekçelendiriniz.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-M01-R1",
+          "text": "Venüs’ü uydusuz gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R2",
+          "text": "Mars’ı uydulu gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R3",
+          "text": "Jüpiter’i uydulu gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R4",
+          "text": "Neptün’ü uydulu gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R5",
+          "text": "Uydusuz grubu doğru adlandırır.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R6",
+          "text": "Uydulu grubu doğru adlandırır.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R7",
+          "text": "Venüs’ü karasal gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R8",
+          "text": "Mars’ı karasal gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R9",
+          "text": "Jüpiter’i gazsal gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R10",
+          "text": "Neptün’ü gazsal gruba yerleştirir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R11",
+          "text": "Mars ile Venüs’ün aynı yapıda fakat farklı uydu gruplarında olduğunu açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortak yapı veya yalnız doğal uydu farkını doğru açıklar."
+        },
+        {
+          "id": "FB611-V2-M01-R12",
+          "text": "Halkalı gezegenler arasında uydusuz örnek olmadığını belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R13",
+          "text": "Jüpiter satırındaki iki özelliği kanıt olarak gösterir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M01-R14",
+          "text": "Neptün satırındaki iki özelliği kanıt olarak gösterir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Uydu ölçütünde Venüs uydusuz, Mars–Jüpiter–Neptün uyduludur. Yapı ölçütünde Venüs ve Mars karasal, Jüpiter ve Neptün gazsaldır. Mars ve Venüs yapı bakımından aynı gruptadır; Mars’ın doğal uydusu olduğu, Venüs’ün olmadığı için uydu ölçütünde ayrılırlar. Tablodaki halkalı gezegenlerden doğal uydusu olmayan yoktur. Hem Jüpiter hem Neptün satırında iki özellik de “var”dır.",
+      "accepted_alternatives": "Kayalık ve doğal uydusu bulunan/bulunmayan ifadeleri eşdeğerdir. Dört satırdan bütün gezegenler için genelleme aranmaz.",
+      "academic_review_notes": "a’da dört yerleştirme ve iki grup etiketi birer puan; b’de dört yerleştirme birer puan, Mars–Venüs açıklaması iki puan; c’de sonuç ve iki satır kanıtı birer puan. **15 puan.** **20 puan** ölçeğinde yerleştirme ve etiketler aynı kalır; Mars–Venüs açıklaması 4, c’nin üç ölçütü ikişer puandır. b açıklamasında yalnız ortak yapı ya da yalnız uydu farkı doğru açıklanırsa 15/20’de 1/2 puan. **10 ölçeği yok.**",
+      "source": "U1 fiziksel s. 7, MEB basılı s. 19–25 / PDF s. 21–27",
+      "supersedes": "FB611-V1-M01",
+      "study_only": false,
+      "allowed_points": [
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K02",
+        "FB611-V1-K03"
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB611-V2-M01-R1",
+            "text": "Venüs’ü uydusuz gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R2",
+            "text": "Mars’ı uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R3",
+            "text": "Jüpiter’i uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R4",
+            "text": "Neptün’ü uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R5",
+            "text": "Uydusuz grubu doğru adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R6",
+            "text": "Uydulu grubu doğru adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R7",
+            "text": "Venüs’ü karasal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R8",
+            "text": "Mars’ı karasal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R9",
+            "text": "Jüpiter’i gazsal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R10",
+            "text": "Neptün’ü gazsal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R11",
+            "text": "Mars ile Venüs’ün aynı yapıda fakat farklı uydu gruplarında olduğunu açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortak yapı veya yalnız doğal uydu farkını doğru açıklar."
+          },
+          {
+            "id": "FB611-V2-M01-R12",
+            "text": "Halkalı gezegenler arasında uydusuz örnek olmadığını belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R13",
+            "text": "Jüpiter satırındaki iki özelliği kanıt olarak gösterir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R14",
+            "text": "Neptün satırındaki iki özelliği kanıt olarak gösterir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-M01-R1",
+            "text": "Venüs’ü uydusuz gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R2",
+            "text": "Mars’ı uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R3",
+            "text": "Jüpiter’i uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R4",
+            "text": "Neptün’ü uydulu gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R5",
+            "text": "Uydusuz grubu doğru adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R6",
+            "text": "Uydulu grubu doğru adlandırır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R7",
+            "text": "Venüs’ü karasal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R8",
+            "text": "Mars’ı karasal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R9",
+            "text": "Jüpiter’i gazsal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R10",
+            "text": "Neptün’ü gazsal gruba yerleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R11",
+            "text": "Mars ile Venüs’ün aynı yapıda fakat farklı uydu gruplarında olduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ortak yapı veya yalnız doğal uydu farkını doğru açıklar."
+          },
+          {
+            "id": "FB611-V2-M01-R12",
+            "text": "Halkalı gezegenler arasında uydusuz örnek olmadığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R13",
+            "text": "Jüpiter satırındaki iki özelliği kanıt olarak gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M01-R14",
+            "text": "Neptün satırındaki iki özelliği kanıt olarak gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-H01"
+      ],
+      "prefer_separate_from": [],
+      "table": {
+        "headers": [
+          "Gezegen",
+          "Yapı",
+          "Doğal uydu",
+          "Halka"
+        ],
+        "rows": [
+          [
+            "Venüs",
+            "Karasal",
+            "Yok",
+            "Yok"
+          ],
+          [
+            "Mars",
+            "Karasal",
+            "Var",
+            "Yok"
+          ],
+          [
+            "Jüpiter",
+            "Gazsal",
+            "Var",
+            "Var"
+          ],
+          [
+            "Neptün",
+            "Gazsal",
+            "Var",
+            "Var"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB611-V2-M02",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "medium",
+      "title": "Güneş ve A–H ile işaretlenen sekiz gezegen konumu",
+      "stem": "Şemada A–H ile gösterilen gezegenler Güneş’e yakınlıklarına göre soldan sağa sıralanmıştır.\na) C ve F hangi gezegenlerdir?\nb) A–D ve E–H gruplarını yapı ve halka özelliklerine göre karşılaştırınız.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gezegenler-ah.svg",
+        "alt": "Güneş ve A–H ile işaretlenen sekiz gezegen konumu",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB611-V2-M02-R1",
+          "text": "C’yi Dünya olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M02-R2",
+          "text": "F’yi Satürn olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ]
+        },
+        {
+          "id": "FB611-V2-M02-R3",
+          "text": "A–D’yi karasal, E–H’yi gazsal olarak karşılaştırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yapı karşılaştırmasında yalnız bir grubu doğru tanımlar."
+        },
+        {
+          "id": "FB611-V2-M02-R4",
+          "text": "A–D’yi halkasız, E–H’yi halkalı olarak karşılaştırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Halka karşılaştırmasında yalnız bir grubu doğru tanımlar."
+        }
+      ],
+      "sample_answer": "C Dünya, F Satürn. A–D karasal/kayalık ve halkasız; E–H gazsal ve halkalı. C adı, F adı, iki grubun yapı karşılaştırması, iki grubun halka karşılaştırması.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "C Dünya, F Satürn. A–D karasal/kayalık ve halkasız; E–H gazsal ve halkalı. C adı, F adı, iki grubun yapı karşılaştırması, iki grubun halka karşılaştırması. 10 [2,2,3,3], 20 [4,4,6,6]. Tek tarafı doğru olan yapı veya halka karşılaştırmasına 10’lukta 1, 20’likte 3 puan.",
+      "source": "U1 s. 2, 5, 7, MEB s. 19–25",
+      "supersedes": "FB611-V1-M02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K01",
+        "FB611-V1-K02",
+        "FB611-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-M02-R1",
+            "text": "C’yi Dünya olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M02-R2",
+            "text": "F’yi Satürn olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M02-R3",
+            "text": "A–D’yi karasal, E–H’yi gazsal olarak karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yapı karşılaştırmasında yalnız bir grubu doğru tanımlar."
+          },
+          {
+            "id": "FB611-V2-M02-R4",
+            "text": "A–D’yi halkasız, E–H’yi halkalı olarak karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Halka karşılaştırmasında yalnız bir grubu doğru tanımlar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-M02-R1",
+            "text": "C’yi Dünya olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M02-R2",
+            "text": "F’yi Satürn olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ]
+          },
+          {
+            "id": "FB611-V2-M02-R3",
+            "text": "A–D’yi karasal, E–H’yi gazsal olarak karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yapı karşılaştırmasında yalnız bir grubu doğru tanımlar."
+          },
+          {
+            "id": "FB611-V2-M02-R4",
+            "text": "A–D’yi halkasız, E–H’yi halkalı olarak karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Halka karşılaştırmasında yalnız bir grubu doğru tanımlar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-E01",
+        "FB611-V2-E04"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-M03",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "medium",
+      "title": "Gece görülen ışık izi",
+      "stem": "Gece parlak bir ışık izi gören bir öğrenci ‘Bir yıldız yerinden kopup Dünya’ya düştü’ diyor. Öğrencinin hatasını düzeltiniz. İzin hangi olayla oluştuğunu ve bilimsel adını yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-M03-R1",
+          "text": "Yıldız düşmesi yanılgısını düzeltir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-M03-R2",
+          "text": "Işık izini atmosfer girişine bağlar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-M03-R3",
+          "text": "Meteor terimini kullanır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        }
+      ],
+      "sample_answer": "Bir yıldız düşmemiştir. Uzaydaki küçük bir kaya parçası Dünya’nın atmosferine girince ışıklı iz oluşur. Bu olay meteordur.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Bir yıldız düşmemiştir. Uzaydaki küçük bir kaya parçası Dünya’nın atmosferine girince ışıklı iz oluşur. Bu olay meteordur. Ölçütler yıldız düşmesi yanılgısının düzeltilmesi, atmosfer girişinin açıklanması, meteor terimi. 10 [4,3,3], 15 [5,5,5], 20 [8,6,6]. Isınma veya sürtünme mekanizması aranmaz.",
+      "source": "U1 s. 8, MEB s. 23",
+      "supersedes": "FB611-V1-M03",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-M03-R1",
+            "text": "Yıldız düşmesi yanılgısını düzeltir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R2",
+            "text": "Işık izini atmosfer girişine bağlar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R3",
+            "text": "Meteor terimini kullanır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-V2-M03-R1",
+            "text": "Yıldız düşmesi yanılgısını düzeltir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R2",
+            "text": "Işık izini atmosfer girişine bağlar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R3",
+            "text": "Meteor terimini kullanır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-M03-R1",
+            "text": "Yıldız düşmesi yanılgısını düzeltir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R2",
+            "text": "Işık izini atmosfer girişine bağlar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-R3",
+            "text": "Meteor terimini kullanır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-E05",
+        "FB611-V2-H02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB611-V2-M04",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "medium",
+      "title": "P, R, S ve T gözlem notları",
+      "stem": "Dört gezegenle ilgili notlar şöyledir. P: Güneş’e ikinci en yakın gezegen. R: Hacimce ikinci en büyük gezegen. S: Güneş’ten uzaklaşırken asteroit kuşağından önceki son gezegen. T: Güneş’e en uzak gezegen. Her gezegenin adını ve ait olduğu yapı grubunu yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-M04-R1",
+          "text": "P: Venüs.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R2",
+          "text": "P: karasal/iç.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R3",
+          "text": "R: Satürn.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R4",
+          "text": "R: gazsal/dış.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R5",
+          "text": "S: Mars.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R6",
+          "text": "S: karasal/iç.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R7",
+          "text": "T: Neptün.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-M04-R8",
+          "text": "T: gazsal/dış.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K02",
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        }
+      ],
+      "sample_answer": "P Venüs/karasal, R Satürn/gazsal, S Mars/karasal, T Neptün/gazsal.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "P Venüs/karasal, R Satürn/gazsal, S Mars/karasal, T Neptün/gazsal. Her satırda ad 3, grup 2 puan; biri yanlışsa diğeri bağımsız puanlanır. 20 [3,2,3,2,3,2,3,2]. “İç/dış” bağlama uygun eşdeğer grup adı olarak kabul.",
+      "source": "U1 s. 2–7, 9, MEB s. 19–28",
+      "supersedes": "FB611-V1-M04",
+      "study_only": false,
+      "allowed_points": [
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K01",
+        "FB611-V1-K02",
+        "FB611-V1-K04",
+        "FB611-V1-K05"
+      ],
+      "rubrics": {
+        "20": [
+          {
+            "id": "FB611-V2-M04-R1",
+            "text": "P: Venüs.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R2",
+            "text": "P: karasal/iç.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R3",
+            "text": "R: Satürn.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R4",
+            "text": "R: gazsal/dış.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R5",
+            "text": "S: Mars.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R6",
+            "text": "S: karasal/iç.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R7",
+            "text": "T: Neptün.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-M04-R8",
+            "text": "T: gazsal/dış.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K02",
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": [],
+      "table": {
+        "headers": [
+          "Not",
+          "Gözlem"
+        ],
+        "rows": [
+          [
+            "P",
+            "Güneş’e ikinci en yakın gezegen"
+          ],
+          [
+            "R",
+            "Hacimce ikinci en büyük gezegen"
+          ],
+          [
+            "S",
+            "Güneş’ten uzaklaşırken asteroit kuşağından önceki son gezegen"
+          ],
+          [
+            "T",
+            "Güneş’e en uzak gezegen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB611-V2-H01",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "İki koşullu gezegen seçimi",
+      "stem": "Bir sergiye hem halkası bulunan hem de gövde hacmi bakımından ilk üçte yer alan gezegenler seçilecektir.\na) K, L, M ve N kartlarının hangi gezegenlere ait olduğunu yazınız.\nb) Sergiye seçilen ve seçilmeyen kartları ayrı listeleyiniz. L kartı için kararınızı iki koşula bakarak açıklayınız.\nc) Ek bir kartta Satürn’ün halkası olduğu ve hacimce ikinci sırada bulunduğu yazıyor. Satürn sergiye alınır mı? İki koşula dayanarak açıklayınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-H01-R1",
+          "text": "K kartının Merkür olduğunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R2",
+          "text": "L kartının Neptün olduğunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R3",
+          "text": "M kartının Jüpiter olduğunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R4",
+          "text": "N kartının Uranüs olduğunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R5",
+          "text": "Seçilenler kümesini M ve N olarak verir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R6",
+          "text": "Seçilmeyenler kümesini K ve L olarak verir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R7",
+          "text": "L kartının halka koşulunu karşılayıp ilk üç koşulunu karşılamadığını açıklar.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R8",
+          "text": "Satürn’ün alınacağını belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-H01-R9",
+          "text": "Satürn’ün hem halkalı hem hacimce ikinci olduğunu gerekçe gösterir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K01",
+            "FB611-V1-K03",
+            "FB611-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Satürn için yalnız halka ya da yalnız hacim sırası koşulunu doğru açıklar."
+        }
+      ],
+      "sample_answer": "K Merkür, L Neptün, M Jüpiter, N Uranüs. Seçilenler M ve N; seçilmeyenler K ve L. L halkalıdır, ancak gövde hacmi sırası dördüncü olduğu için ilk üçe girmez. Satürn halkalı ve hacimce ikinci olduğu için alınır.",
+      "accepted_alternatives": "b’de kart kodları yerine doğru gezegen adları kabul. L için tam gerekçe, hangi koşulu sağladığını ve hangi koşulu sağlamadığını açıklar.",
+      "academic_review_notes": "Dört kimlik ayrı; ardından doğru seçilenler kümesi, doğru seçilmeyenler kümesi, L gerekçesi, Satürn kararı, Satürn’ün iki koşulla gerekçesi. **10 `[1,1,1,1,1,1,1,1,2]`**, **15 `[1,1,1,1,2,2,1,2,4]`**, **20 `[2,2,2,2,2,2,2,2,4]`**. Satürn gerekçesinde tek doğru koşul sırasıyla 1/2/2 puan. L için tam gerekçe, iki koşuldan hangisini sağladığını ve hangisini sağlamadığını açıklar.",
+      "source": "U1 fiziksel s. 2, 5–7, 9; MEB basılı s. 19–25 / PDF s. 21–27",
+      "supersedes": "FB611-V1-H01",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K01",
+        "FB611-V1-K03",
+        "FB611-V1-K05"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-H01-R1",
+            "text": "K kartının Merkür olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R2",
+            "text": "L kartının Neptün olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R3",
+            "text": "M kartının Jüpiter olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R4",
+            "text": "N kartının Uranüs olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R5",
+            "text": "Seçilenler kümesini M ve N olarak verir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R6",
+            "text": "Seçilmeyenler kümesini K ve L olarak verir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R7",
+            "text": "L kartının halka koşulunu karşılayıp ilk üç koşulunu karşılamadığını açıklar.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R8",
+            "text": "Satürn’ün alınacağını belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R9",
+            "text": "Satürn’ün hem halkalı hem hacimce ikinci olduğunu gerekçe gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Satürn için yalnız halka ya da yalnız hacim sırası koşulunu doğru açıklar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-V2-H01-R1",
+            "text": "K kartının Merkür olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R2",
+            "text": "L kartının Neptün olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R3",
+            "text": "M kartının Jüpiter olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R4",
+            "text": "N kartının Uranüs olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R5",
+            "text": "Seçilenler kümesini M ve N olarak verir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R6",
+            "text": "Seçilmeyenler kümesini K ve L olarak verir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R7",
+            "text": "L kartının halka koşulunu karşılayıp ilk üç koşulunu karşılamadığını açıklar.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R8",
+            "text": "Satürn’ün alınacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R9",
+            "text": "Satürn’ün hem halkalı hem hacimce ikinci olduğunu gerekçe gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Satürn için yalnız halka ya da yalnız hacim sırası koşulunu doğru açıklar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-H01-R1",
+            "text": "K kartının Merkür olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R2",
+            "text": "L kartının Neptün olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R3",
+            "text": "M kartının Jüpiter olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R4",
+            "text": "N kartının Uranüs olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R5",
+            "text": "Seçilenler kümesini M ve N olarak verir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R6",
+            "text": "Seçilmeyenler kümesini K ve L olarak verir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R7",
+            "text": "L kartının halka koşulunu karşılayıp ilk üç koşulunu karşılamadığını açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R8",
+            "text": "Satürn’ün alınacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-H01-R9",
+            "text": "Satürn’ün hem halkalı hem hacimce ikinci olduğunu gerekçe gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K01",
+              "FB611-V1-K03",
+              "FB611-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Satürn için yalnız halka ya da yalnız hacim sırası koşulunu doğru açıklar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-E04",
+        "FB611-V2-M01"
+      ],
+      "prefer_separate_from": [],
+      "table": {
+        "headers": [
+          "Kart",
+          "Güneş’e yakınlık sırası",
+          "Gövde hacmi sırası, büyükten küçüğe",
+          "Halka"
+        ],
+        "rows": [
+          [
+            "K",
+            "1",
+            "8",
+            "Yok"
+          ],
+          [
+            "L",
+            "8",
+            "4",
+            "Var"
+          ],
+          [
+            "M",
+            "5",
+            "1",
+            "Var"
+          ],
+          [
+            "N",
+            "7",
+            "3",
+            "Var"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB611-V2-H02",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "Uzay, atmosfer ve yüzey",
+      "stem": "Uzaydan Dünya’ya yaklaşan küçük bir kaya parçasını düşününüz.\na) Uzaydaki parça, atmosferde oluşan ışıklı olay ve yeryüzüne ulaşan parça için kullanılan terimleri sırasıyla yazınız.\nb) Bu parçaların hepsi yeryüzüne ulaşır mı? Yere ulaşmayan ve ulaşabilen parçaların durumunu birer cümleyle açıklayınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB611-V2-H02-R1",
+          "text": "Uzaydaki parçayı gök taşı olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-H02-R2",
+          "text": "Atmosferdeki olayı meteor olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-H02-R3",
+          "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-H02-R4",
+          "text": "Bazı parçaların atmosferde tamamen parçalandığını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-H02-R5",
+          "text": "Tamamen parçalanmayan bir bölümün yere ulaşabildiğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        }
+      ],
+      "sample_answer": "Gök taşı → meteor → meteorit. Bazı parçalar atmosferde tamamen parçalanabilir. Tamamen parçalanmayan bir bölüm yüzeye ulaşabilir.",
+      "accepted_alternatives": "Krater ve ısınma mekanizması açıklaması aranmaz.",
+      "academic_review_notes": "Gök taşı → meteor → meteorit. Bazı parçalar atmosferde tamamen parçalanabilir. Tamamen parçalanmayan bir bölüm yüzeye ulaşabilir. Üç terim ve iki olası sonucu bağımsız puanlayın. Beş eşit ölçüt. Meteor çukuru ve ayrıntılı ısınma mekanizması şart değil.",
+      "source": "U1 s. 8, MEB s. 23",
+      "supersedes": "FB611-V1-H02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-H02-R1",
+            "text": "Uzaydaki parçayı gök taşı olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R2",
+            "text": "Atmosferdeki olayı meteor olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R3",
+            "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R4",
+            "text": "Bazı parçaların atmosferde tamamen parçalandığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R5",
+            "text": "Tamamen parçalanmayan bir bölümün yere ulaşabildiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-V2-H02-R1",
+            "text": "Uzaydaki parçayı gök taşı olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R2",
+            "text": "Atmosferdeki olayı meteor olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R3",
+            "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R4",
+            "text": "Bazı parçaların atmosferde tamamen parçalandığını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R5",
+            "text": "Tamamen parçalanmayan bir bölümün yere ulaşabildiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-H02-R1",
+            "text": "Uzaydaki parçayı gök taşı olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R2",
+            "text": "Atmosferdeki olayı meteor olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R3",
+            "text": "Yere ulaşan parçayı meteorit olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R4",
+            "text": "Bazı parçaların atmosferde tamamen parçalandığını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-H02-R5",
+            "text": "Tamamen parçalanmayan bir bölümün yere ulaşabildiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-E05",
+        "FB611-V2-M03"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-E01",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "easy",
+      "title": "Bilimsel modelin amacı",
+      "stem": "Fen bilimleri dersinde Güneş sistemini doğrudan sınıfa getiremediğimiz için çeşitli malzemelerle modeller hazırlarız. Güneş sistemi modeli oluşturmanın temel amacını yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB612-V2-E01-R1",
+          "text": "Modelin Güneş sistemini somutlaştırıp anlaşılır kıldığını açıklar.",
+          "points": 10,
+          "return_card_ids": [
+            "FB612-V1-K01"
+          ]
+        }
+      ],
+      "sample_answer": "Güneş sistemini sınıfta bir temsil üzerinden incelememizi ve anlamamızı sağlar.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB612-V1-E01",
+      "study_only": true,
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB612-V1-K01"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-E01-R1",
+            "text": "Modelin Güneş sistemini somutlaştırıp anlaşılır kıldığını açıklar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB612-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-E02",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "easy",
+      "title": "Güneş ve A–H olarak işaretlenmiş gezegen dizisi",
+      "stem": "Güneş ve gezegenleri gösteren şemayı inceleyiniz.\na) Gezegenlerin soldan sağa dizilişi neyi gösterir?\nb) Yalnız bu şemaya bakarak iki gezegenin Güneş’e uzaklıklarının kaç kat farklı olduğunu güvenle söyleyebilir misiniz? Neden?",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/gezegenler-ah.svg",
+        "alt": "Güneş ve A–H olarak işaretlenmiş gezegen dizisi",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB612-V2-E02-R1",
+          "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-E02-R2",
+          "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-E02-R3",
+          "text": "Ortak uzaklık ölçeğinin verilmediğini açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "Güneş’e yakınlık sırası gösterilir. Uzaklıkların oranı güvenle çıkarılamaz, çünkü uzaklıklar için ortak bir ölçek verilmemiştir.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Güneş’e yakınlık sırası gösterilir. Uzaklıkların oranı güvenle çıkarılamaz, çünkü uzaklıklar için ortak bir ölçek verilmemiştir. Ölçütler sıra, oran hakkında karar, ölçek gerekçesi. 10 [4,2,4], 15 [6,3,6], 20 [8,4,8].",
+      "source": "U1 s. 2, 10, MEB s. 26–28",
+      "supersedes": "FB612-V1-E02",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB612-V1-K02",
+        "FB612-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-E02-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R3",
+            "text": "Ortak uzaklık ölçeğinin verilmediğini açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB612-V2-E02-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R3",
+            "text": "Ortak uzaklık ölçeğinin verilmediğini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB612-V2-E02-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-E02-R3",
+            "text": "Ortak uzaklık ölçeğinin verilmediğini açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB612-V2-H01",
+        "FB612-V2-M01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-E03",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "easy",
+      "title": "Model küreleri",
+      "stem": "Sadece Güneş sistemindeki sekiz gezegeni oyun hamuruyla modelleyeceksiniz. Hacim sırasını kabaca göstermek için en büyük ve en küçük hamur kürelerini hangi gezegenlere ayırırsınız?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB612-V2-E03-R1",
+          "text": "En büyük küreyi Jüpiter’e ayırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB612-V1-K02"
+          ]
+        },
+        {
+          "id": "FB612-V2-E03-R2",
+          "text": "En küçük küreyi Merkür’e ayırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB612-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "En büyük Jüpiter, en küçük Merkür.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "En büyük Jüpiter, en küçük Merkür. İki eşit ölçüt. Güneş seçenek kümesinin dışında.",
+      "source": "U1 s. 9–10, MEB s. 26–28",
+      "supersedes": "FB612-V1-E03",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB612-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-E03-R1",
+            "text": "En büyük küreyi Jüpiter’e ayırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB612-V1-K02"
+            ]
+          },
+          {
+            "id": "FB612-V2-E03-R2",
+            "text": "En küçük küreyi Merkür’e ayırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB612-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB612-V2-E03-R1",
+            "text": "En büyük küreyi Jüpiter’e ayırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB612-V1-K02"
+            ]
+          },
+          {
+            "id": "FB612-V2-E03-R2",
+            "text": "En küçük küreyi Merkür’e ayırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB612-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-M01",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "medium",
+      "title": "İki afişin gösterdikleri",
+      "stem": "Birinci afişte sekiz gezegen Güneş’e yakınlık sırasıyla dizilmiş, hepsi eşit çapta çizilmiştir. İkinci afişte Jüpiter’in Merkür’den daha büyük olduğu gösterilmiş, diğer gezegenlerin boyları belirtilmemiştir.\na) Birinci afişten neyi öğrenebilir, neyi öğrenemezsiniz?\nb) İkinci afiş, boyutlar hakkında hangi sonucu destekler? Sekiz gezegenin tamamını boyutça sıralamak için yeterli midir?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB612-V2-M01-R1",
+          "text": "İlk afişin yakınlık sırasını gösterdiğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-M01-R2",
+          "text": "İlk afişin farklı hacimleri gösteremediğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-M01-R3",
+          "text": "İkinci afişte Jüpiter’in Merkür’den büyük olduğunu belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-M01-R4",
+          "text": "İkinci afişten sekiz gezegen için tam sıra çıkarılamayacağını gerekçelendirir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "İlk afiş yakınlık sırasını gösterir; farklı hacimleri göstermez. İkinci afiş Jüpiter’in Merkür’den büyük olduğunu gösterir; diğer gezegenler verilmediğinden tam hacim sırası çıkarılamaz.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "İlk afiş yakınlık sırasını gösterir; farklı hacimleri göstermez. İkinci afiş Jüpiter’in Merkür’den büyük olduğunu gösterir; diğer gezegenler verilmediğinden tam hacim sırası çıkarılamaz. Dört ölçüt bu sırada. 10 [2,2,3,3], 20 [4,4,6,6].",
+      "source": "U1 s. 2, 9–10, MEB s. 26–28",
+      "supersedes": "FB612-V1-M01",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB612-V1-K02",
+        "FB612-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-M01-R1",
+            "text": "İlk afişin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R2",
+            "text": "İlk afişin farklı hacimleri gösteremediğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R3",
+            "text": "İkinci afişte Jüpiter’in Merkür’den büyük olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R4",
+            "text": "İkinci afişten sekiz gezegen için tam sıra çıkarılamayacağını gerekçelendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB612-V2-M01-R1",
+            "text": "İlk afişin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R2",
+            "text": "İlk afişin farklı hacimleri gösteremediğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R3",
+            "text": "İkinci afişte Jüpiter’in Merkür’den büyük olduğunu belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M01-R4",
+            "text": "İkinci afişten sekiz gezegen için tam sıra çıkarılamayacağını gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB612-V2-E02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-M02",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "medium",
+      "title": "A4 üzerinde modelleme",
+      "stem": "Bir öğrenci, gezegenlerin Güneş’e uzaklık oranlarını A4 kâğıda sığdıracak bir ölçek seçiyor. Aynı ölçeği gezegen çaplarına uyguladığında birçok gezegen kâğıtta ayırt edilemeyecek kadar küçük kalıyor.\na) Bu güçlüğü açıklayınız.\nb) Hem uzaklık sırasını hem büyüklük farklarını anlaşılır gösterecek bir düzenleme öneriniz.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB612-V2-M02-R1",
+          "text": "Gerçek uzaklıkların gezegen çaplarından çok büyük olduğunu açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-M02-R2",
+          "text": "Uzaklık sırasını ve göreli büyüklükleri ayıran okunur bir çözüm önerir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "Uzaklıklar gezegen çaplarından çok büyük olduğu için tek ölçekte ikisini birden okunur çizmek zordur. Uzaklık sırası ve göreli büyüklük ayrı iki görünümde gösterilebilir.",
+      "accepted_alternatives": "İki panel, büyütme penceresi veya iki ölçeği açıkça ayıran eşdeğer çözüm kabul.",
+      "academic_review_notes": "Uzaklıklar gezegen çaplarından çok büyük olduğu için ikisini tek görsel ölçekte okunur tutmak zordur. Uzaklık sırasını ve göreli büyüklükleri iki ayrı görünümde gösterebiliriz. İki panel, açıklamalı büyütme penceresi veya iki ölçeği açıkça ayıran eşdeğer çözüm kabul. İki eşit ölçüt.",
+      "source": "U1 s. 2, 9–10, MEB s. 26–28",
+      "supersedes": "FB612-V1-M02",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB612-V1-K02",
+        "FB612-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-M02-R1",
+            "text": "Gerçek uzaklıkların gezegen çaplarından çok büyük olduğunu açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M02-R2",
+            "text": "Uzaklık sırasını ve göreli büyüklükleri ayıran okunur bir çözüm önerir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB612-V2-M02-R1",
+            "text": "Gerçek uzaklıkların gezegen çaplarından çok büyük olduğunu açıklar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-M02-R2",
+            "text": "Uzaklık sırasını ve göreli büyüklükleri ayıran okunur bir çözüm önerir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB612-V2-H01",
+      "outcome_id": "FB.6.1.2",
+      "difficulty": "hard",
+      "title": "Modeli yeni bilgiyle düzeltme",
+      "stem": "Bir grup, sekiz gezegeni Güneş’e yakınlık sırasıyla bir karton üzerine yerleştirmiş. Uzaklıklar için modelde bir ölçek belirtilmemiş. Grup yalnız Satürn’e halka eklemiş. Güvenilir kaynak kartında Jüpiter, Satürn, Uranüs ve Neptün’ün halkalı olduğu yazıyor.\na) Model gezegenlerin konumu hakkında hangi bilgiyi verir? Gerçek uzaklık oranlarını bulmak için yeterli midir? Neden?\nb) Kaynak kartına göre modelde hangi değişikliği yaparsınız? Düzeltilen modeli kaynak kartıyla nasıl kontrol edersiniz?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB612-V2-H01-R1",
+          "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K03",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-H01-R2",
+          "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K03",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-H01-R3",
+          "text": "Ortak ölçek bulunmadığını gerekçe gösterir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K03",
+            "FB612-V1-K04"
+          ]
+        },
+        {
+          "id": "FB612-V2-H01-R4",
+          "text": "Jüpiter, Uranüs ve Neptün için doğru model değişikliğini yapar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K03",
+            "FB612-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Bir veya iki doğru gezegen ekler ve yanlış bir gezegen eklemez."
+        },
+        {
+          "id": "FB612-V2-H01-R5",
+          "text": "Halkalı gösterilen gezegenleri kaynak kartındaki listeyle karşılaştırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB612-V1-K02",
+            "FB612-V1-K03",
+            "FB612-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "Model yakınlık sırasını gösterir. Ortak ölçek bulunmadığından gerçek uzaklık oranı çıkarılmaz. Jüpiter, Uranüs ve Neptün’e halka eklenir; Satürn’ün halkası kalır. Son modelde halkalı gösterilen gezegenler kaynak kartındaki listeyle karşılaştırılır.",
+      "accepted_alternatives": "Halkaları yeniden çizmek veya etiketle işaretlemek eşdeğer model değişikliğidir.",
+      "academic_review_notes": "Yakınlık sırası, oran hakkında karar, ölçek gerekçesi, doğru model değişikliği, kaynakla yeniden kontrol. Beş eşit ölçüt: **10’da 2’şer, 15’te 3’er, 20’de 4’er puan**. Değişiklikte üç doğru ek tam puan; bir veya iki doğru ek ve yanlış ek yoksa 1/1/2 puan. Dört kusur veya dört bağımsız düzeltme aranmaz.",
+      "source": "U1 fiziksel s. 7, 10; TYMM FB.6.1.2",
+      "supersedes": "FB612-V1-H01",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB612-V1-K02",
+        "FB612-V1-K03",
+        "FB612-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB612-V2-H01-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R3",
+            "text": "Ortak ölçek bulunmadığını gerekçe gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R4",
+            "text": "Jüpiter, Uranüs ve Neptün için doğru model değişikliğini yapar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Bir veya iki doğru gezegen ekler ve yanlış bir gezegen eklemez."
+          },
+          {
+            "id": "FB612-V2-H01-R5",
+            "text": "Halkalı gösterilen gezegenleri kaynak kartındaki listeyle karşılaştırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB612-V2-H01-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R3",
+            "text": "Ortak ölçek bulunmadığını gerekçe gösterir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R4",
+            "text": "Jüpiter, Uranüs ve Neptün için doğru model değişikliğini yapar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Bir veya iki doğru gezegen ekler ve yanlış bir gezegen eklemez."
+          },
+          {
+            "id": "FB612-V2-H01-R5",
+            "text": "Halkalı gösterilen gezegenleri kaynak kartındaki listeyle karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB612-V2-H01-R1",
+            "text": "Modelin yakınlık sırasını gösterdiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R2",
+            "text": "Gerçek uzaklık oranının çıkarılamayacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R3",
+            "text": "Ortak ölçek bulunmadığını gerekçe gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          },
+          {
+            "id": "FB612-V2-H01-R4",
+            "text": "Jüpiter, Uranüs ve Neptün için doğru model değişikliğini yapar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Bir veya iki doğru gezegen ekler ve yanlış bir gezegen eklemez."
+          },
+          {
+            "id": "FB612-V2-H01-R5",
+            "text": "Halkalı gösterilen gezegenleri kaynak kartındaki listeyle karşılaştırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB612-V1-K02",
+              "FB612-V1-K03",
+              "FB612-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB612-V2-E02",
+        "FB611-V2-E04"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E01",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulma konumlarını tanıma",
+      "stem": "Şemada Güneş ve Dünya ile aynı doğrultuda verilen Ay’ın iki farklı konumu gösterilmiştir. Ay’ın 1. konumda ve 2. konumda bulunması hâlinde gerçekleşen tutulma türlerinin adlarını yazınız.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/iki-ay-konumu.svg",
+        "alt": "Güneş, Dünya ve Ay’ın 1 ve 2 numaralı konumları",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB613-V2-E01-R1",
+          "text": "1. konumu Güneş tutulması olarak adlandırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        },
+        {
+          "id": "FB613-V2-E01-R2",
+          "text": "2. konumu Ay tutulması olarak adlandırır.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "1. konum Güneş tutulması, 2. konum Ay tutulması.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-E01",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E01-R1",
+            "text": "1. konumu Güneş tutulması olarak adlandırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E01-R2",
+            "text": "2. konumu Ay tutulması olarak adlandırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E01-R1",
+            "text": "1. konumu Güneş tutulması olarak adlandırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E01-R2",
+            "text": "2. konumu Ay tutulması olarak adlandırır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-E03",
+        "FB613-V2-H02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E02",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulma evreleri",
+      "stem": "Güneş tutulması ve Ay tutulması gerçekleşirken Ay’ın hangi ana evrelerde bulunduğunu ayrı ayrı yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-E02-R1",
+          "text": "Güneş tutulması için yeni ayı belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        },
+        {
+          "id": "FB613-V2-E02-R2",
+          "text": "Ay tutulması için dolunayı belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "Güneş tutulması yeni ay, Ay tutulması dolunay evresinde gerçekleşebilir.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-E02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E02-R1",
+            "text": "Güneş tutulması için yeni ayı belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E02-R2",
+            "text": "Ay tutulması için dolunayı belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E02-R1",
+            "text": "Güneş tutulması için yeni ayı belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E02-R2",
+            "text": "Ay tutulması için dolunayı belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-H02",
+        "FB613-V2-M04"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E03",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Gölgeyi oluşturan gök cismi",
+      "stem": "Şemadaki 1. konum ve 2. konumda gerçekleşen tutulmalarda gölgesi diğer gök cisminin üzerine düşen gök cismini her iki durum için ayrı ayrı belirtiniz.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/iki-ay-konumu.svg",
+        "alt": "Güneş, Dünya ve Ay’ın iki konumu",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB613-V2-E03-R1",
+          "text": "1. konum için gölgeyi oluşturan cismin Ay olduğunu belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        },
+        {
+          "id": "FB613-V2-E03-R2",
+          "text": "2. konum için gölgeyi oluşturan cismin Dünya olduğunu belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "1. konumda gölgeyi Ay, 2. konumda Dünya oluşturur.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-E03",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E03-R1",
+            "text": "1. konum için gölgeyi oluşturan cismin Ay olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E03-R2",
+            "text": "2. konum için gölgeyi oluşturan cismin Dünya olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E03-R1",
+            "text": "1. konum için gölgeyi oluşturan cismin Ay olduğunu belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          },
+          {
+            "id": "FB613-V2-E03-R2",
+            "text": "2. konum için gölgeyi oluşturan cismin Dünya olduğunu belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-E01",
+        "FB613-V2-H02",
+        "FB613-V2-M01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E04",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulmaların gözlendiği zaman dilimi",
+      "stem": "Güneş tutulması ve Ay tutulması olaylarının Dünya’dan gündüz mü yoksa gece mi gözlemlendiğini her iki tutulma için yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-E04-R1",
+          "text": "Güneş tutulması için gündüzü belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-E04-R2",
+          "text": "Ay tutulması için geceyi belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Güneş tutulması gündüz, Ay tutulması gece gözlemlenir.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-E04",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E04-R1",
+            "text": "Güneş tutulması için gündüzü belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E04-R2",
+            "text": "Ay tutulması için geceyi belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E04-R1",
+            "text": "Güneş tutulması için gündüzü belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E04-R2",
+            "text": "Ay tutulması için geceyi belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-H02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E05",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Işığın yayılması",
+      "stem": "Güneş ve Ay tutulmalarında bir gök cisminin arkasında gölge oluşur. Bunu mümkün kılan ışığın yayılma özelliği nedir?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-E05-R1",
+          "text": "Işığın doğrusal yayıldığını belirtir.",
+          "points": 10,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Işık doğrusal, yani düz çizgiler boyunca yayılır.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Işık doğrusal, yani düz çizgiler boyunca yayılır. Tek bağımsız ölçüt, 10 [10]. Kök gölgeyi zaten veriyor; öğrencinin gölgeyi yeniden açıklaması gerekmez.",
+      "source": "U1 s. 14, MEB s. 34–35",
+      "supersedes": "FB613-V1-E05",
+      "study_only": false,
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E05-R1",
+            "text": "Işığın doğrusal yayıldığını belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-M01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-E06",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Gözlem güvenliği",
+      "stem": "Bir öğrenci Güneş tutulmasını çıplak gözle izlemek istiyor.\na) Bu neden tehlikelidir?\nb) Okuldaki güvenli bir gözlem için kullanılacak aracın özelliğini ve gözlemin kimin gözetiminde yapılacağını yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-E06-R1",
+          "text": "Güneş ışığının göze zarar verebileceğini belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01"
+          ]
+        },
+        {
+          "id": "FB613-V2-E06-R2",
+          "text": "Güneş gözlemine uygun filtreli araç önerir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01"
+          ]
+        },
+        {
+          "id": "FB613-V2-E06-R3",
+          "text": "Uzman ya da bu konuda eğitimli öğretmen gözetimini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K01"
+          ]
+        }
+      ],
+      "sample_answer": "Güneş ışığı göze zarar verebilir. Güneş gözlemi için üretilmiş uygun filtreli tutulma gözlüğü veya Güneş gözlemine uygun filtreli gözlem aracı kullanılır; gözlem uzman ya da bu konuda eğitimli öğretmen gözetiminde yapılır.",
+      "accepted_alternatives": "Normal güneş gözlüğü, filtresiz dürbün veya teleskop kabul edilmez. Filtre standart numarası aranmaz.",
+      "academic_review_notes": "Göz hasarı, uygun Güneş filtresi, uzman veya eğitimli öğretmen gözetimi. **10 `[4,4,2]`**, **15 `[6,6,3]`**, **20 `[8,8,4]`**. Görsel yok. U1 s. 12, MEB basılı s. 34–35; dönüş `FB613-V1-K01`. Güvenlik cevabını gösteren öğretim paneli öğrenci sorusuna eklenmez.",
+      "source": "U1 fiziksel s. 12; MEB basılı s. 34–35 / PDF s. 36–37",
+      "supersedes": "FB613-V1-E06",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E06-R1",
+            "text": "Güneş ışığının göze zarar verebileceğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R2",
+            "text": "Güneş gözlemine uygun filtreli araç önerir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R3",
+            "text": "Uzman ya da bu konuda eğitimli öğretmen gözetimini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB613-V2-E06-R1",
+            "text": "Güneş ışığının göze zarar verebileceğini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R2",
+            "text": "Güneş gözlemine uygun filtreli araç önerir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R3",
+            "text": "Uzman ya da bu konuda eğitimli öğretmen gözetimini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E06-R1",
+            "text": "Güneş ışığının göze zarar verebileceğini belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R2",
+            "text": "Güneş gözlemine uygun filtreli araç önerir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-R3",
+            "text": "Uzman ya da bu konuda eğitimli öğretmen gözetimini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-M01",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "medium",
+      "title": "İki gözlem kaydı",
+      "stem": "a) A ve B kayıtlarında hangi tutulmalar gözlenmiştir? Her kayıt için tablodan bir kanıt yazınız.\nb) Her tutulmada gölgeyi oluşturan cismi ve gölgenin düştüğü cismi belirtiniz. Işığın hangi yayılma özelliği bu gölgelerin oluşmasını açıklar?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-M01-R1",
+          "text": "A kaydını Güneş tutulması olarak belirler.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M01-R2",
+          "text": "B kaydını Ay tutulması olarak belirler.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M01-R3",
+          "text": "A için kayıtla uyumlu gözlem kanıtı verir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M01-R4",
+          "text": "B için kayıtla uyumlu gözlem kanıtı verir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M01-R5",
+          "text": "A’da Ay’ın gölgesinin Dünya’ya düştüğünü belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Gölge ilişkisinde yalnız kaynak veya hedefi doğru belirtir."
+        },
+        {
+          "id": "FB613-V2-M01-R6",
+          "text": "B’de Dünya’nın gölgesinin Ay’a düştüğünü belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Gölge ilişkisinde yalnız kaynak veya hedefi doğru belirtir."
+        },
+        {
+          "id": "FB613-V2-M01-R7",
+          "text": "Işığın doğrusal yayıldığını belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "A Güneş tutulmasıdır; gündüz Güneş diskinin örtülmesi kanıttır. B Ay tutulmasıdır; gece gözlenen Ay’ın kararması kanıttır. A’da Ay’ın gölgesi Dünya’ya, B’de Dünya’nın gölgesi Ay’a düşer. Işık doğrusal yayılır.",
+      "accepted_alternatives": "A için dar güzergâh, B için Ay’ın kararmasının geniş bir bölgeden izlenmesi de kayıtla ilişkilendirilirse kabul. Süre farkı ve evre puanlanmaz.",
+      "academic_review_notes": "**15 puan.** a **6 puan:** iki olay adı `2+2`, iki ayrı kanıt `1+1`. b **9 puan:** Ay → Dünya `3`, Dünya → Ay `3`, ışığın doğrusal yayılması `3`. Her gölge ilişkisinde yalnız kaynak veya hedef doğruysa 1 puan. Süre farkı ve tutulma evresi bu kökte puanlanmaz.",
+      "source": "U1 fiziksel s. 12–14; MEB basılı s. 34–35 / PDF s. 36–37",
+      "supersedes": "FB613-V1-M01",
+      "study_only": false,
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB613-V2-M01-R1",
+            "text": "A kaydını Güneş tutulması olarak belirler.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M01-R2",
+            "text": "B kaydını Ay tutulması olarak belirler.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M01-R3",
+            "text": "A için kayıtla uyumlu gözlem kanıtı verir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M01-R4",
+            "text": "B için kayıtla uyumlu gözlem kanıtı verir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M01-R5",
+            "text": "A’da Ay’ın gölgesinin Dünya’ya düştüğünü belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Gölge ilişkisinde yalnız kaynak veya hedefi doğru belirtir."
+          },
+          {
+            "id": "FB613-V2-M01-R6",
+            "text": "B’de Dünya’nın gölgesinin Ay’a düştüğünü belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Gölge ilişkisinde yalnız kaynak veya hedefi doğru belirtir."
+          },
+          {
+            "id": "FB613-V2-M01-R7",
+            "text": "Işığın doğrusal yayıldığını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-E03",
+        "FB613-V2-E05",
+        "FB613-V2-H02",
+        "FB613-V2-M04"
+      ],
+      "prefer_separate_from": [],
+      "table": {
+        "headers": [
+          "Kayıt",
+          "Gözlem"
+        ],
+        "rows": [
+          [
+            "A",
+            "Gündüz, belirli bir güzergâhtaki gözlemciler Güneş diskinin bir süre tamamen örtüldüğünü kaydetti."
+          ],
+          [
+            "B",
+            "Gece, birbirinden uzak yerlerde Ay’ı görebilen gözlemciler Ay’ın giderek karardığını kaydetti."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB613-V2-M02",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "medium",
+      "title": "Neden her ay tutulma olmaz?",
+      "stem": "Ay her ay bir kez Yeni Ay ve bir kez Dolunay evresinden geçmesine rağmen her ay Güneş veya Ay tutulması gerçekleşmez. Bu durumun bilimsel nedenini açıklayınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-M02-R1",
+          "text": "Dolanma düzlemlerinin tam çakışmadığını belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K04"
+          ]
+        },
+        {
+          "id": "FB613-V2-M02-R2",
+          "text": "Her uygun evrede doğru hizalanma olmadığını açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "Ay’ın dolanma düzlemi Dünya’nın Güneş çevresindeki dolanma düzlemiyle tam çakışmaz. Bu nedenle her yeni ay veya dolunayda uygun hizalanma oluşmaz.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-M02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-M02-R1",
+            "text": "Dolanma düzlemlerinin tam çakışmadığını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-M02-R2",
+            "text": "Her uygun evrede doğru hizalanma olmadığını açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-M02-R1",
+            "text": "Dolanma düzlemlerinin tam çakışmadığını belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-M02-R2",
+            "text": "Her uygun evrede doğru hizalanma olmadığını açıklar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB613-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-H01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-M03",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "medium",
+      "title": "Tutulmaların benzerlik ve farklılıkları",
+      "stem": "Güneş tutulması ile Ay tutulmasını karşılaştırarak bir ortak özelliğini ve iki farklı özelliğini yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-M03-R1",
+          "text": "Bir doğru ortak özellik belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M03-R2",
+          "text": "Birinci doğru farkı açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M03-R3",
+          "text": "Öncekinden farklı ikinci doğru farkı açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Her ikisi de hizalanmayla gerçekleşen gölge olaylarıdır. Güneş tutulması yeni ay ve gündüz, Ay tutulması dolunay ve gece koşullarında gerçekleşebilir.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-M03",
+      "study_only": false,
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB613-V2-M03-R1",
+            "text": "Bir doğru ortak özellik belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M03-R2",
+            "text": "Birinci doğru farkı açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M03-R3",
+            "text": "Öncekinden farklı ikinci doğru farkı açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-M04",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "medium",
+      "title": "Konum ve evre eşleştirme çıkarımı",
+      "stem": "Bir gözlemci gece gökyüzüne baktığında Dolunay evresindeki Ay’ın giderek karardığını gözlemliyor.\n1) Bu olayın hangi tutulma olduğunu yazınız.\n2) Bu anda Güneş, Dünya ve Ay’ın dizilim sırasını belirtiniz.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-M04-R1",
+          "text": "Olayı Ay tutulması olarak belirler.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M04-R2",
+          "text": "Aradaki cismin Dünya olduğunu sıra içinde gösterir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-M04-R3",
+          "text": "Üç gök cisminin tam sırasını verir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Ay tutulması; Güneş → Dünya → Ay.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB613-V1-M04",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-M04-R1",
+            "text": "Olayı Ay tutulması olarak belirler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M04-R2",
+            "text": "Aradaki cismin Dünya olduğunu sıra içinde gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M04-R3",
+            "text": "Üç gök cisminin tam sırasını verir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-M04-R1",
+            "text": "Olayı Ay tutulması olarak belirler.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M04-R2",
+            "text": "Aradaki cismin Dünya olduğunu sıra içinde gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-M04-R3",
+            "text": "Üç gök cisminin tam sırasını verir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-E02",
+        "FB613-V2-M01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-H01",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "hard",
+      "title": "İki tutulma iddiası",
+      "stem": "Bir öğrenci ‘Ay tutulması olduğunda Dünya’daki herkes onu aynı anda izleyebilir. Ay, bu tutulmaya uygun ana evreye her geldiğinde de tutulma mutlaka olur’ diyor. İki iddianın her birini ayrı ayrı değerlendiriniz. Her biri için doğru açıklamayı yazınız.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB613-V2-H01-R1",
+          "text": "İlk iddiayı reddeder.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K04"
+          ]
+        },
+        {
+          "id": "FB613-V2-H01-R2",
+          "text": "Gece tarafı ve Ay’ın ufkun üzerinde olmasıyla gerekçelendirir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K04"
+          ]
+        },
+        {
+          "id": "FB613-V2-H01-R3",
+          "text": "İkinci iddiayı reddeder.",
+          "points": 2,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K04"
+          ]
+        },
+        {
+          "id": "FB613-V2-H01-R4",
+          "text": "Düzlemler ve hizalanma ilişkisini açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K02",
+            "FB613-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "İlk iddia yanlış; Ay tutulması, Dünya’nın gece tarafında Ay’ın ufkun üstünde görülebildiği yerlerden gözlenebilir. İkinci iddia yanlış; Ay’ın ve Dünya’nın dolanma düzlemleri tam çakışmadığından uygun evre her seferinde doğru hizalanmayı sağlamaz.",
+      "accepted_alternatives": "Uygun evre ile hizalanma ilişkisi yeterlidir. “Ay’ın ufkun üzerinde görülebildiği yerler” tam görünürlük gerekçesidir. 5° veya dolunay sözcüğü zorunlu değildir.",
+      "academic_review_notes": "İlk iddia yanlış; Ay tutulması, Dünya’nın gece tarafında Ay’ın ufkun üstünde görülebildiği yerlerden gözlenebilir. İkinci iddia yanlış; Ay’ın ve Dünya’nın dolanma düzlemleri tam çakışmadığından uygun evre her seferinde doğru hizalanmayı sağlamaz. Ölçütler ilk iddiaya karar/görünürlük gerekçesi, ikinci iddiaya karar/hizalanma gerekçesi. 10 [2,3,2,3], 20 [4,6,4,6]. “Dolunay” adı ve açının sayısal değeri zorunlu değil.",
+      "source": "U1 s. 13, 15, MEB s. 34–35",
+      "supersedes": "FB613-V1-H01",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K02",
+        "FB613-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-H01-R1",
+            "text": "İlk iddiayı reddeder.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R2",
+            "text": "Gece tarafı ve Ay’ın ufkun üzerinde olmasıyla gerekçelendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R3",
+            "text": "İkinci iddiayı reddeder.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R4",
+            "text": "Düzlemler ve hizalanma ilişkisini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-H01-R1",
+            "text": "İlk iddiayı reddeder.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R2",
+            "text": "Gece tarafı ve Ay’ın ufkun üzerinde olmasıyla gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R3",
+            "text": "İkinci iddiayı reddeder.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          },
+          {
+            "id": "FB613-V2-H01-R4",
+            "text": "Düzlemler ve hizalanma ilişkisini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K02",
+              "FB613-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-M02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB613-V2-H02",
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "hard",
+      "title": "Güneş, Dünya ve Ay’ın iki olası konumu",
+      "stem": "Şemada Ay’ın biri Dünya’nın Güneş’e bakan tarafında, diğeri Dünya’nın arkasında olmak üzere iki olası konumu gösteriliyor.\na) 1 ve 2 numaralı konumların her biri için tutulmanın gerçekleşebileceği Ay evresini ve Dünya’dan gündüz mü gece mi görülebileceğini yazınız.\nb) Bir kayıtta Dünya’nın yalnız dar bir bölgesindeki gözlemciler örtülme görüyor. Bu kayıt hangi konumla uyumludur? Gölgesi düşen cismi ve gölgenin nereye düştüğünü belirterek gerekçelendiriniz.",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/u1-v2/iki-ay-konumu.svg",
+        "alt": "Güneş, Dünya ve Ay’ın iki olası konumu",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB613-V2-H02-R1",
+          "text": "1: Yeni ay.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-H02-R2",
+          "text": "1: Gündüz.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-H02-R3",
+          "text": "2: Dolunay.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-H02-R4",
+          "text": "2: Gece.",
+          "points": 1,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-H02-R5",
+          "text": "1. konumu seçer.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-H02-R6",
+          "text": "Gölgenin kaynağının Ay, hedefinin Dünya olduğunu belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Gölgenin kaynağı ve hedefinden yalnız birini doğru belirtir."
+        }
+      ],
+      "sample_answer": "1: Yeni ay ve gündüz. 2: Dolunay ve gece. Dar bölge kaydı 1 ile uyumludur çünkü Ay’ın gölgesi Dünya’nın sınırlı bir bölümüne düşer.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "1 yeni ay/gündüz, 2 dolunay/gece. Kayıt 1 ile uyumludur; Ay’ın gölgesi Dünya’nın sınırlı bir bölümüne düşer. İlk dört cevap ayrı ölçüt. Son iki ölçüt konum seçimi ve gölgenin kaynağı–hedefi. 10 [1,1,1,1,3,3], 15 [2,2,2,2,3,4], 20 [2,2,2,2,6,6]. Gölgenin kaynağı veya hedefinden yalnız biri doğruysa son ölçütten 1/2/3 puan.",
+      "source": "U1 s. 12–15, MEB s. 34–35",
+      "supersedes": "FB613-V1-H02",
+      "study_only": false,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-H02-R1",
+            "text": "1: Yeni ay.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R2",
+            "text": "1: Gündüz.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R3",
+            "text": "2: Dolunay.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R4",
+            "text": "2: Gece.",
+            "points": 1,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R5",
+            "text": "1. konumu seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R6",
+            "text": "Gölgenin kaynağının Ay, hedefinin Dünya olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Gölgenin kaynağı ve hedefinden yalnız birini doğru belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB613-V2-H02-R1",
+            "text": "1: Yeni ay.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R2",
+            "text": "1: Gündüz.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R3",
+            "text": "2: Dolunay.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R4",
+            "text": "2: Gece.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R5",
+            "text": "1. konumu seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R6",
+            "text": "Gölgenin kaynağının Ay, hedefinin Dünya olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Gölgenin kaynağı ve hedefinden yalnız birini doğru belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-H02-R1",
+            "text": "1: Yeni ay.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R2",
+            "text": "1: Gündüz.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R3",
+            "text": "2: Dolunay.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R4",
+            "text": "2: Gece.",
+            "points": 2,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R5",
+            "text": "1. konumu seçer.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-H02-R6",
+            "text": "Gölgenin kaynağının Ay, hedefinin Dünya olduğunu belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Gölgenin kaynağı ve hedefinden yalnız birini doğru belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-E01",
+        "FB613-V2-E02",
+        "FB613-V2-E03",
+        "FB613-V2-E04",
+        "FB613-V2-M01"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-E01",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "easy",
+      "title": "Tutulma modelinde malzemeler",
+      "stem": "Bir öğrenci el feneri, büyük futbol topu ve küçük pinpon topu kullanarak tutulma modeli kuracaktır. Bu malzemelerin Güneş, Dünya ve Ay’dan hangilerini temsil ettiğini eşleştiriniz.",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-E01-R1",
+          "text": "El fenerini Güneş’le eşleştirir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB614-V1-K01"
+          ]
+        },
+        {
+          "id": "FB614-V2-E01-R2",
+          "text": "Futbol topunu Dünya’yla eşleştirir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB614-V1-K01"
+          ]
+        },
+        {
+          "id": "FB614-V2-E01-R3",
+          "text": "Pinpon topunu Ay’la eşleştirir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB614-V1-K01"
+          ]
+        }
+      ],
+      "sample_answer": "El feneri Güneş’i, futbol topu Dünya’yı, pinpon topu Ay’ı temsil eder.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB614-V1-E01",
+      "study_only": true,
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB614-V1-K01"
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB614-V2-E01-R1",
+            "text": "El fenerini Güneş’le eşleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01"
+            ]
+          },
+          {
+            "id": "FB614-V2-E01-R2",
+            "text": "Futbol topunu Dünya’yla eşleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01"
+            ]
+          },
+          {
+            "id": "FB614-V2-E01-R3",
+            "text": "Pinpon topunu Ay’la eşleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-E02",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "easy",
+      "title": "Modelde Güneş tutulması dizilimi",
+      "stem": "El feneri, pinpon topu ve futbol topuyla Güneş tutulmasını modellemek isteyen bir öğrenci bu üç malzemeyi masaya hangi sırayla yerleştirmelidir?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-E02-R1",
+          "text": "El feneri → pinpon topu → futbol topu sırasını malzemelerle doğru gösterir.",
+          "points": 10,
+          "return_card_ids": [
+            "FB614-V1-K01"
+          ]
+        }
+      ],
+      "sample_answer": "El feneri → pinpon topu → futbol topu.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB614-V1-E02",
+      "study_only": true,
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB614-V1-K01"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB614-V2-E02-R1",
+            "text": "El feneri → pinpon topu → futbol topu sırasını malzemelerle doğru gösterir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB614-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB614-V2-M02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-E03",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "easy",
+      "title": "El feneri ve iki top",
+      "stem": "El fenerinin önüne önce futbol topunu, arkasına da pinpon topunu koyan bir öğrenci pinpon topunun tamamen karanlıkta kaldığını görüyor. Bu düzenek hangi tutulmayı temsil etmektedir?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-E03-R1",
+          "text": "Düzeneği Ay tutulması olarak tanır.",
+          "points": 10,
+          "return_card_ids": [
+            "FB614-V1-K02"
+          ]
+        }
+      ],
+      "sample_answer": "Ay tutulması.",
+      "source": "TYMM /409, onaylı U1 özeti ve MEB 1. kitap",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "supersedes": "FB614-V1-E03",
+      "study_only": true,
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB614-V1-K02"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB614-V2-E03-R1",
+            "text": "Düzeneği Ay tutulması olarak tanır.",
+            "points": 10,
+            "return_card_ids": [
+              "FB614-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB614-V2-M02"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-M01",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "medium",
+      "title": "İlk deney düzeneği",
+      "stem": "Bir öğrenci Güneş tutulması modelinde el feneri, Dünya için futbol topu ve Ay için futbol topuna yakın büyüklükte bir voleybol topu kullanıyor. Futbol topunda beklediğinden geniş bir gölge görüyor. Fenerin ve iki topun konumları aynı tutulacaksa hangi malzemeyi nasıl değiştirirsiniz? Gölge karşılaştırmasını nasıl yaparsınız?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-M01-R1",
+          "text": "Ay için daha küçük bir küre seçer.",
+          "points": 4,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K03"
+          ]
+        },
+        {
+          "id": "FB614-V2-M01-R2",
+          "text": "Işığın ve top merkezlerinin yerlerini sabit tutarak iki gözlemi karşılaştırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K03"
+          ]
+        },
+        {
+          "id": "FB614-V2-M01-R3",
+          "text": "Daha dar gölge beklediğini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "Ay’ı temsil eden voleybol topunu daha küçük bir küreyle değiştiririm. Feneri ve top merkezlerinin konumlarını aynı tutup futbol topundaki gölge genişliğini iki denemede karşılaştırırım; daha küçük Ay modeliyle daha dar gölge beklerim.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Ay’ı temsil eden voleybol topunu daha küçük bir küreyle değiştiririm. Feneri ve top merkezlerinin konumlarını aynı tutup futbol topundaki gölge genişliğini iki denemede karşılaştırırım; daha küçük Ay modeliyle daha dar gölge beklerim. Ölçütler uygun malzeme değişikliği, karşılaştırmada diğer koşulların sabitliği, beklenen gözlem. 10 [4,3,3], 15 [5,5,5], 20 [8,6,6]. Pinpon topu, küçük köpük küre veya işlevsel eşdeğer kabul.",
+      "source": "U1 s. 12, 16, MEB s. 31, 36–37",
+      "supersedes": "FB614-V1-M01",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB614-V1-K01",
+        "FB614-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB614-V2-M01-R1",
+            "text": "Ay için daha küçük bir küre seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R2",
+            "text": "Işığın ve top merkezlerinin yerlerini sabit tutarak iki gözlemi karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R3",
+            "text": "Daha dar gölge beklediğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB614-V2-M01-R1",
+            "text": "Ay için daha küçük bir küre seçer.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R2",
+            "text": "Işığın ve top merkezlerinin yerlerini sabit tutarak iki gözlemi karşılaştırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R3",
+            "text": "Daha dar gölge beklediğini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB614-V2-M01-R1",
+            "text": "Ay için daha küçük bir küre seçer.",
+            "points": 8,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R2",
+            "text": "Işığın ve top merkezlerinin yerlerini sabit tutarak iki gözlemi karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M01-R3",
+            "text": "Daha dar gölge beklediğini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-M02",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "medium",
+      "title": "Öğrencinin ilk düzeneği",
+      "stem": "Bir öğrenci el fenerinin önüne önce küçük topu, sonra büyük topu yerleştiriyor ve Ay tutulması modellediğini söylüyor. El feneri Güneş’i, büyük top Dünya’yı ve küçük top Ay’ı temsil ediyor.\na) Bu ilk düzende hangi topun gölgesinin hangi topa düşmesi beklenir?\nb) Ay tutulmasını göstermek için topları hangi sıraya koyarsınız? Düzeltilmiş düzende gölgeyi hangi topta ararsınız?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-M02-R1",
+          "text": "İlk düzende küçük topun gölgesinin büyük topa düştüğünü belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K02",
+            "FB614-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "İlk düzende gölgenin kaynağı veya hedefinden yalnız birini doğru belirtir."
+        },
+        {
+          "id": "FB614-V2-M02-R2",
+          "text": "Fener → büyük top → küçük top sırasını kurar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K02",
+            "FB614-V1-K03"
+          ]
+        },
+        {
+          "id": "FB614-V2-M02-R3",
+          "text": "Gölgenin küçük topta aranacağını belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K01",
+            "FB614-V1-K02",
+            "FB614-V1-K03"
+          ]
+        }
+      ],
+      "sample_answer": "İlk düzenekte küçük topun gölgesi büyük topa düşer. Ay tutulması modeli fener → büyük top → küçük top sırasıyla kurulur. Gölge küçük topta gözlenir.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "İlk düzende küçük topun gölgesi büyük topa düşer. Doğru sıra fener → büyük top → küçük top; gölge küçük topta aranır. Üç ölçüt: ilk gölgenin kaynağı–hedefi, düzeltilmiş sıra, düzeltilmiş gözlem hedefi. 10 [4,3,3], 15 [5,5,5], 20 [8,6,6]. a’daki kaynak veya hedeften yalnız biri doğruysa 2/2/4 puan.",
+      "source": "U1 s. 16, MEB s. 31–32, 36–37",
+      "supersedes": "FB614-V1-M02",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB614-V1-K01",
+        "FB614-V1-K02",
+        "FB614-V1-K03"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB614-V2-M02-R1",
+            "text": "İlk düzende küçük topun gölgesinin büyük topa düştüğünü belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "İlk düzende gölgenin kaynağı veya hedefinden yalnız birini doğru belirtir."
+          },
+          {
+            "id": "FB614-V2-M02-R2",
+            "text": "Fener → büyük top → küçük top sırasını kurar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M02-R3",
+            "text": "Gölgenin küçük topta aranacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB614-V2-M02-R1",
+            "text": "İlk düzende küçük topun gölgesinin büyük topa düştüğünü belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "İlk düzende gölgenin kaynağı veya hedefinden yalnız birini doğru belirtir."
+          },
+          {
+            "id": "FB614-V2-M02-R2",
+            "text": "Fener → büyük top → küçük top sırasını kurar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M02-R3",
+            "text": "Gölgenin küçük topta aranacağını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB614-V2-M02-R1",
+            "text": "İlk düzende küçük topun gölgesinin büyük topa düştüğünü belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "İlk düzende gölgenin kaynağı veya hedefinden yalnız birini doğru belirtir."
+          },
+          {
+            "id": "FB614-V2-M02-R2",
+            "text": "Fener → büyük top → küçük top sırasını kurar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          },
+          {
+            "id": "FB614-V2-M02-R3",
+            "text": "Gölgenin küçük topta aranacağını belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K01",
+              "FB614-V1-K02",
+              "FB614-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB614-V2-E02",
+        "FB614-V2-E03"
+      ],
+      "prefer_separate_from": []
+    },
+    {
+      "id": "FB614-V2-H01",
+      "outcome_id": "FB.6.1.4",
+      "difficulty": "hard",
+      "title": "İlk modelin hareket düzlemi",
+      "stem": "Bir öğrenci küçük topu büyük topun etrafında hep aynı yatay düzlemde dolaştırıyor. Modelde gölge yeniden hedefe düştüğünde ‘Gerçek tutulmalar da her ay gerçekleşir’ diyor.\na) Öğrencinin çıkarımını gerçek dolanma düzlemleriyle ilişkilendirerek değerlendiriniz.\nb) Modeli nasıl değiştirir ve değişikliğin işe yaradığını hangi gözlemle sınarsınız?",
+      "visual": null,
+      "rubric": [
+        {
+          "id": "FB614-V2-H01-R1",
+          "text": "Her ay tutulma olmadığını dolanma düzlemleri ve hizalanmayla açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB614-V1-K03",
+            "FB614-V1-K04"
+          ]
+        },
+        {
+          "id": "FB614-V2-H01-R2",
+          "text": "Küçük topun dolanma düzlemini eğik kurmayı önerir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K03",
+            "FB614-V1-K04"
+          ]
+        },
+        {
+          "id": "FB614-V2-H01-R3",
+          "text": "Farklı konumlarda gölgeyi gözlemleyip kaydeder.",
+          "points": 3,
+          "return_card_ids": [
+            "FB614-V1-K03",
+            "FB614-V1-K04"
+          ]
+        }
+      ],
+      "sample_answer": "Her ay tutulma gerçekleşmez. Ay’ın dolanma düzlemi, Dünya’nın Güneş çevresindeki dolanma düzlemiyle tam çakışmaz; uygun sıra her defasında uygun hizalanma sağlamaz. Küçük topun dolanma düzlemini biraz eğik kurarım. Birkaç konumda gölgenin hedef topa düşüp düşmediğini karşılaştırıp kaydederim.",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler kabul edilir.",
+      "academic_review_notes": "Her ay tutulma gerçekleşmez. Ay’ın dolanma düzlemi, Dünya’nın Güneş çevresindeki dolanma düzlemiyle tam çakışmaz; uygun sıra her defasında uygun hizalanma sağlamaz. Küçük topun dolanma düzlemini biraz eğik kurarım. Birkaç konumda gölgenin hedef topa düşüp düşmediğini karşılaştırıp kaydederim. Ölçütler gerçek çıkarım ve gerekçe, modelin değiştirilmesi, gözleme dayalı sınama. 10 [4,3,3], 15 [5,5,5], 20 [8,6,6]. Sayısal açı aranmaz.",
+      "source": "U1 s. 15–16, MEB s. 36–37 ve TYMM model yenileme süreci",
+      "supersedes": "FB614-V1-H01",
+      "study_only": true,
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB614-V1-K03",
+        "FB614-V1-K04"
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB614-V2-H01-R1",
+            "text": "Her ay tutulma olmadığını dolanma düzlemleri ve hizalanmayla açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R2",
+            "text": "Küçük topun dolanma düzlemini eğik kurmayı önerir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R3",
+            "text": "Farklı konumlarda gölgeyi gözlemleyip kaydeder.",
+            "points": 3,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB614-V2-H01-R1",
+            "text": "Her ay tutulma olmadığını dolanma düzlemleri ve hizalanmayla açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R2",
+            "text": "Küçük topun dolanma düzlemini eğik kurmayı önerir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R3",
+            "text": "Farklı konumlarda gölgeyi gözlemleyip kaydeder.",
+            "points": 5,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB614-V2-H01-R1",
+            "text": "Her ay tutulma olmadığını dolanma düzlemleri ve hizalanmayla açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R2",
+            "text": "Küçük topun dolanma düzlemini eğik kurmayı önerir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          },
+          {
+            "id": "FB614-V2-H01-R3",
+            "text": "Farklı konumlarda gölgeyi gözlemleyip kaydeder.",
+            "points": 6,
+            "return_card_ids": [
+              "FB614-V1-K03",
+              "FB614-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "prefer_separate_from": []
+    }
+  ]
+}
