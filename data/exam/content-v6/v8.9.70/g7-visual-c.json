@@ -1,0 +1,5558 @@
+{
+  "version": "g7-visual-c-v1",
+  "questions": [
+    {
+      "id": "FB711-C-V1-E01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A ve B fotoğraflarında iki farklı uzay aracı görülüyor. Her birinin araç türünü ve temel görevini yazınız. Uzay çalışmaları açısından bu iki aracın ortak bir özelliğini belirtiniz.",
+      "sample_answer": "A uzay mekiği; insan ve yük taşımıştır. B uzay istasyonu; yörüngede astronotların yaşayabildiği ve araştırma yapabildiği bir ortam sağlar. İkisi de insanlı uzay çalışmalarında kullanılmıştır.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-C-V1-E01-R1",
+            "text": "A uzay mekiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R2",
+            "text": "B uzay istasyonu",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R3",
+            "text": "A insan ve yük taşır",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R4",
+            "text": "B yaşam ve araştırma ortamı sağlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R5",
+            "text": "Geçerli ortak özellik",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-C-V1-E01-R1",
+            "text": "A uzay mekiği",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R2",
+            "text": "B uzay istasyonu",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R3",
+            "text": "A insan ve yük taşır",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R4",
+            "text": "B yaşam ve araştırma ortamı sağlar",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R5",
+            "text": "Geçerli ortak özellik",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-C-V1-E01-R1",
+          "text": "A uzay mekiği",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R2",
+          "text": "B uzay istasyonu",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R3",
+          "text": "A insan ve yük taşır",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R4",
+          "text": "B yaşam ve araştırma ortamı sağlar",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R5",
+          "text": "Geçerli ortak özellik",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Özel ad zorunlu değil. Özel ad tek başına ancak araç türü anlamı açık olduğunda kabul edilir.",
+      "return_card_ids": [
+        "FB711-V6-K04",
+        "FB711-V6-K05",
+        "FB711-V6-K07"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-aircraft-pair.svg",
+        "alt": "A kanatlı ve kısa kuyruklu bir araç. B uzun taşıyıcı kollar ve geniş paneller taşıyan modüllü bir yapı. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA / Discovery (ISS011-E-11263). B: NASA / Uluslararası Uzay İstasyonu (S133-E-006859)."
+      }
+    },
+    {
+      "id": "FB711-C-V1-M01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Üç yapay uydudan gelen kayıtlar şöyledir: U1: tarım arazilerinin görüntüleri. U2: şehirler arasındaki yayın ve haberleşme sinyalleri. U3: bulut ve yağış alanlarının gözlemleri. Her uyduyu temel kullanım amacına göre sınıflandırınız. Bu üç aracı yapay uydu yapan görevlerinden bağımsız bir ortak özellik yazınız. İMECE ile TÜRKSAT 6A’yı uygun kaydın yanına yerleştiriniz.",
+      "sample_answer": "U1 yer gözlem, U2 haberleşme, U3 meteoroloji. İnsan yapımıdırlar ve bu örnekte Dünya’nın yörüngesinde çalışırlar. İMECE U1, TÜRKSAT 6A U2.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-C-V1-M01-R1",
+            "text": "U1 yer gözlem",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R2",
+            "text": "U2 haberleşme",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R3",
+            "text": "U3 meteoroloji",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R4",
+            "text": "Yörüngede çalışma veya insan yapımı olma",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R5",
+            "text": "İMECE U1",
+            "points": 1,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R6",
+            "text": "TÜRKSAT 6A U2",
+            "points": 1,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-C-V1-M01-R1",
+            "text": "U1 yer gözlem",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R2",
+            "text": "U2 haberleşme",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R3",
+            "text": "U3 meteoroloji",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R4",
+            "text": "Yörüngede çalışma veya insan yapımı olma",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R5",
+            "text": "İMECE U1",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R6",
+            "text": "TÜRKSAT 6A U2",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-C-V1-M01-R1",
+            "text": "U1 yer gözlem",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R2",
+            "text": "U2 haberleşme",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R3",
+            "text": "U3 meteoroloji",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R4",
+            "text": "Yörüngede çalışma veya insan yapımı olma",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R5",
+            "text": "İMECE U1",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-M01-R6",
+            "text": "TÜRKSAT 6A U2",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K03",
+              "FB711-V6-K08",
+              "FB711-V6-K12"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-C-V1-M01-R1",
+          "text": "U1 yer gözlem",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-M01-R2",
+          "text": "U2 haberleşme",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-M01-R3",
+          "text": "U3 meteoroloji",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-M01-R4",
+          "text": "Yörüngede çalışma veya insan yapımı olma",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-M01-R5",
+          "text": "İMECE U1",
+          "points": 1,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-M01-R6",
+          "text": "TÜRKSAT 6A U2",
+          "points": 1,
+          "return_card_ids": [
+            "FB711-V6-K03",
+            "FB711-V6-K08",
+            "FB711-V6-K12"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Ortak özellik insan yapımı olma veya Dünya çevresinde yörüngede görev yapmadır.",
+      "return_card_ids": [
+        "FB711-V6-K03",
+        "FB711-V6-K08",
+        "FB711-V6-K12"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "table": {
+        "caption": "Üç uydu kaydı",
+        "headers": [
+          "Kayıt",
+          "Veri"
+        ],
+        "rows": [
+          [
+            "U1",
+            "Tarım arazilerinin görüntüleri"
+          ],
+          [
+            "U2",
+            "Şehirler arasındaki yayın ve haberleşme sinyalleri"
+          ],
+          [
+            "U3",
+            "Bulut ve yağış alanlarının gözlemleri"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB711-C-V1-H01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir ekip yerden optik gözlem için iki yer inceliyor. X: alçak, sık bulutlu, çevresinde yoğun gece aydınlatması var. Y: yüksek, açık geceleri daha çok, çevresi daha karanlık. Hangi yeri seçerdiniz? Yükseklik, bulutluluk ve gece aydınlatmasını ayrı ayrı değerlendiriniz. Bir uzay teleskobunun ve bir yer teleskobunun birer farklı avantajını yazınız.",
+      "sample_answer": "Y. Yüksek yer gözlem için avantaj sağlayabilir; ancak tek ölçüt değildir. Daha az bulut gökyüzünü daha sık görmeyi, daha az yapay ışık sönük cisimleri ayırt etmeyi kolaylaştırır. Uzay teleskobu, Dünya atmosferinin bozucu etkilerinden uzakta çalışır. Yer teleskobuna bakım ve onarım için ulaşmak daha kolaydır.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB711-C-V1-H01-R1",
+            "text": "Y seçimi",
+            "points": 1,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R2",
+            "text": "Yükseklik gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R3",
+            "text": "Bulutluluk gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R4",
+            "text": "Gece aydınlatması gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R5",
+            "text": "Uzay teleskobu avantajı",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R6",
+            "text": "Yer teleskobu avantajı",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-C-V1-H01-R1",
+          "text": "Y seçimi",
+          "points": 1,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R2",
+          "text": "Yükseklik gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R3",
+          "text": "Bulutluluk gerekçesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R4",
+          "text": "Gece aydınlatması gerekçesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R5",
+          "text": "Uzay teleskobu avantajı",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R6",
+          "text": "Yer teleskobu avantajı",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Yer teleskobunda bakım ve onarım ya da donanım yenileme kolaylığı kabul edilir.",
+      "return_card_ids": [
+        "FB711-V6-K06",
+        "FB711-V6-K09",
+        "FB711-V6-K11"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "table": {
+        "caption": "Gözlem yeri kayıtları",
+        "headers": [
+          "Yer",
+          "Yükseklik",
+          "Bulutluluk",
+          "Gece aydınlatması"
+        ],
+        "rows": [
+          [
+            "X",
+            "Alçak",
+            "Sık bulutlu",
+            "Yoğun"
+          ],
+          [
+            "Y",
+            "Yüksek",
+            "Daha çok açık gece",
+            "Daha karanlık"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB714-C-V1-E01",
+      "outcome_id": "FB.7.1.4",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Görselde yıldız oluşumunun üç aşaması sırayla gösteriliyor. 1 numarada geniş bir gaz ve toz bulutu, 2 numarada bulutun merkezinde yoğunlaşmış bir yapı, 3 numarada yeni oluşmuş bir yıldız görülüyor. 1 ve 2’nin adlarını yazınız. Gaz ve tozu bir araya getiren etkiyi belirtiniz. Yıldızın daha sonra izleyeceği yaşam yolunu belirleyen temel özelliği yazınız.",
+      "sample_answer": "1 bulutsu, 2 önyıldız. Gaz ve toz kütle çekimiyle bir araya gelir. Daha sonraki yaşam yolunu yıldızın başlangıç kütlesi belirler.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-C-V1-E01-R1",
+            "text": "Bulutsu",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R2",
+            "text": "Önyıldız",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R3",
+            "text": "Kütle çekimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R4",
+            "text": "Başlangıç kütlesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-C-V1-E01-R1",
+            "text": "Bulutsu",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R2",
+            "text": "Önyıldız",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R3",
+            "text": "Kütle çekimi",
+            "points": 6,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-E01-R4",
+            "text": "Başlangıç kütlesi",
+            "points": 6,
+            "return_card_ids": [
+              "FB714-V7-K01",
+              "FB714-V7-K02",
+              "FB714-V7-K03",
+              "FB714-V7-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB714-C-V1-E01-R1",
+          "text": "Bulutsu",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K01",
+            "FB714-V7-K02",
+            "FB714-V7-K03",
+            "FB714-V7-K04"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-E01-R2",
+          "text": "Önyıldız",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K01",
+            "FB714-V7-K02",
+            "FB714-V7-K03",
+            "FB714-V7-K04"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-E01-R3",
+          "text": "Kütle çekimi",
+          "points": 3,
+          "return_card_ids": [
+            "FB714-V7-K01",
+            "FB714-V7-K02",
+            "FB714-V7-K03",
+            "FB714-V7-K04"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-E01-R4",
+          "text": "Başlangıç kütlesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB714-V7-K01",
+            "FB714-V7-K02",
+            "FB714-V7-K03",
+            "FB714-V7-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "“Ön yıldız”, “çekim kuvveti” ve bağlamda başlangıç kütlesini anlatan “kütle” kabul edilir.",
+      "return_card_ids": [
+        "FB714-V7-K01",
+        "FB714-V7-K02",
+        "FB714-V7-K03",
+        "FB714-V7-K04"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/714-formation.svg",
+        "alt": "1 geniş gaz ve toz bulutu, 2 merkezinde yoğunlaşma olan bulut, 3 belirgin parlak küre. Üç temsilî aşama.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB714-C-V1-M01",
+      "outcome_id": "FB.7.1.4",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A yıldızı mavi-beyaz, B sarı, C kırmızı görünmektedir. Bu yıldızları yüzey sıcaklığı en yüksekten en düşüğe sıralayınız. Bir öğrenci “C kırmızı olduğuna göre kesinlikle en uzun yaşayan yıldız odur” diyor. Bu iddiayı değerlendiriniz ve yıldızın yaşam yolunu değerlendirmek için gereken bilgiyi yazınız.",
+      "sample_answer": "A > B > C. Renk yüzey sıcaklığı hakkında bilgi verir; tek başına C’nin en uzun yaşayacağını göstermez. Başlangıç kütlesi gerekir.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB714-C-V1-M01-R1",
+            "text": "Sıcaklık sırası A > B > C",
+            "points": 5,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir doğru komşu karşılaştırma."
+          },
+          {
+            "id": "FB714-C-V1-M01-R2",
+            "text": "Renkle ömür çıkarımının sınırı",
+            "points": 5,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız iddiayı reddeder."
+          },
+          {
+            "id": "FB714-C-V1-M01-R3",
+            "text": "Başlangıç kütlesi",
+            "points": 5,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K06"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB714-C-V1-M01-R1",
+          "text": "Sıcaklık sırası A > B > C",
+          "points": 5,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K06"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir doğru komşu karşılaştırma."
+        },
+        {
+          "id": "FB714-C-V1-M01-R2",
+          "text": "Renkle ömür çıkarımının sınırı",
+          "points": 5,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K06"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız iddiayı reddeder."
+        },
+        {
+          "id": "FB714-C-V1-M01-R3",
+          "text": "Başlangıç kütlesi",
+          "points": 5,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K06"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Sırada yalnız bir komşu karşılaştırma doğruysa kısmi puan uygulanır.",
+      "return_card_ids": [
+        "FB714-V7-K03",
+        "FB714-V7-K04",
+        "FB714-V7-K06"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/714-stellar.svg",
+        "alt": "A mavi-beyaz, B sarı, C kırmızı. Üç temsilî yıldız diski benzer görünür çapta.",
+        "fit": "contain"
+      },
+      "table": {
+        "caption": "Gözlenen renkler",
+        "headers": [
+          "Yıldız",
+          "Görünen renk"
+        ],
+        "rows": [
+          [
+            "A",
+            "Mavi-beyaz"
+          ],
+          [
+            "B",
+            "Sarı"
+          ],
+          [
+            "C",
+            "Kırmızı"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB714-C-V1-H01",
+      "outcome_id": "FB.7.1.4",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir yıldız yaşamı modelinde iki yol şöyle gösteriliyor. Küçük başlangıç kütlesi: yıldız → K → gezegenimsi bulutsu → L. Büyük başlangıç kütlesi: yıldız → M → süpernova → N₁ veya N₂. Boş yerleri tamamlayınız. İki yolun neden ayrıldığını ve Güneş’in hangi yolu izleyeceğini açıklayınız.",
+      "sample_answer": "K kırmızı dev, L beyaz cüce, M kırmızı süperdev. N₁/N₂ nötron yıldızı ve kara deliktir; sıraları önemli değil. Yollar başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yolu izler ve sonunda beyaz cüce kalır.",
+      "allowed_points": [
+        15,
+        20
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB714-C-V1-H01-R1",
+            "text": "K kırmızı dev",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R2",
+            "text": "L beyaz cüce",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R3",
+            "text": "M kırmızı süperdev",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R4",
+            "text": "Nötron yıldızı",
+            "points": 1,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R5",
+            "text": "Kara delik",
+            "points": 1,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R6",
+            "text": "Başlangıç kütlesine göre iki yol",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R7",
+            "text": "Güneş’in küçük kütleli yolu",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-C-V1-H01-R1",
+            "text": "K kırmızı dev",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R2",
+            "text": "L beyaz cüce",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R3",
+            "text": "M kırmızı süperdev",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R4",
+            "text": "Nötron yıldızı",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R5",
+            "text": "Kara delik",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R6",
+            "text": "Başlangıç kütlesine göre iki yol",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R7",
+            "text": "Güneş’in küçük kütleli yolu",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB714-C-V1-H01-R1",
+          "text": "K kırmızı dev",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R2",
+          "text": "L beyaz cüce",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R3",
+          "text": "M kırmızı süperdev",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R4",
+          "text": "Nötron yıldızı",
+          "points": 1,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R5",
+          "text": "Kara delik",
+          "points": 1,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R6",
+          "text": "Başlangıç kütlesine göre iki yol",
+          "points": 4,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R7",
+          "text": "Güneş’in küçük kütleli yolu",
+          "points": 3,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        }
+      ],
+      "accepted_alternatives": "N₁ ve N₂’nin sırası önemli değildir. Güneş için küçük kütleli yol yeterlidir.",
+      "return_card_ids": [
+        "FB714-V7-K03",
+        "FB714-V7-K04",
+        "FB714-V7-K05"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/714-branch-question.svg",
+        "alt": "Üst yol yıldız, K, gezegenimsi bulutsu ve L sırasıyla. Alt yol yıldız, M, süpernova ve N₁ ya da N₂ şeklinde iki ayrı sonla gösteriliyor.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB715-C-V1-E01",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "P ve Q fotoğraflarında iki farklı gök yapısı görülüyor. Her birinin türünü yazınız. Bir öğrencinin, “İkisi de ışıklı göründüğüne göre ikisinin de içeriği aynıdır” sonucunu, iki yapının içeriği açısından değerlendiriniz.",
+      "sample_answer": "P bir yıldız, Q bir galaksidir. P tek yıldızdır; Q çok sayıda yıldızın yanı sıra gaz ve toz gibi maddeleri içeren bir sistemdir. İkisinin ışıklı görünmesi aynı tür olduklarını göstermez.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB715-C-V1-E01-R1",
+            "text": "P yıldız",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-E01-R2",
+            "text": "Q galaksi",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-E01-R3",
+            "text": "İki yapının içerik farkıyla gerekçeli karşılaştırması",
+            "points": 7,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir tarafı doğru açıklar."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-C-V1-E01-R1",
+          "text": "P yıldız",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-E01-R2",
+          "text": "Q galaksi",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-E01-R3",
+          "text": "İki yapının içerik farkıyla gerekçeli karşılaştırması",
+          "points": 7,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "partial_points": 3,
+          "partial_description": "Yalnız bir tarafı doğru açıklar."
+        }
+      ],
+      "accepted_alternatives": "Gök yapılarının özel adları puanlanmaz.",
+      "return_card_ids": [
+        "FB715-V6-K01",
+        "FB715-V6-K02"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-star-field-pair.svg",
+        "alt": "P parlak yuvarlak bir disk ve yüzey ayrıntıları. Q parlak merkez ve daha uzaklara uzanan noktalı bir yapı. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "P: NASA/SDO, ALMA (ESO/NAOJ/NRAO). Q: NASA, ESA ve PHAT ekibi; Andromeda’nın bir bölümüne ait Hubble mozaiği."
+      }
+    },
+    {
+      "id": "FB715-C-V1-M01",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde 4 en içte, 1 en dışta olmak üzere dört kapsama alanı var. Bunlar uzaydaki gerçek uzaklık veya şekilleri göstermiyor. Samanyolu, Dünya, Evren, Güneş Sistemi adlarını uygun alanlara yerleştiriniz. Samanyolu dışında başka bir galaksi eklenecekse bu galaksinin hangi alanın içinde, hangi alanın dışında kalacağını yazıp açıklayınız.",
+      "sample_answer": "4 Dünya, 3 Güneş Sistemi, 2 Samanyolu, 1 Evren. Başka galaksi 1’in içinde, 2’nin dışında. İki galaksi evrenin parçalarıdır; biri ötekinin parçası olmak zorunda değildir.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-C-V1-M01-R1",
+            "text": "4 Dünya",
+            "points": 1,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R2",
+            "text": "3 Güneş Sistemi",
+            "points": 1,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R3",
+            "text": "2 Samanyolu",
+            "points": 2,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R4",
+            "text": "1 Evren",
+            "points": 2,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R5",
+            "text": "Başka galaksi 1 içinde ve 2 dışında ve kapsama gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ],
+            "partial_levels": [
+              {
+                "points": 1,
+                "description": "Yalnız bir sınır doğru."
+              },
+              {
+                "points": 2,
+                "description": "İki sınır doğru, kapsama gerekçesi eksik."
+              }
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-C-V1-M01-R1",
+            "text": "4 Dünya",
+            "points": 2,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R2",
+            "text": "3 Güneş Sistemi",
+            "points": 2,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R3",
+            "text": "2 Samanyolu",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R4",
+            "text": "1 Evren",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-M01-R5",
+            "text": "Başka galaksi 1 içinde ve 2 dışında ve kapsama gerekçesi",
+            "points": 8,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04"
+            ],
+            "partial_levels": [
+              {
+                "points": 2,
+                "description": "Yalnız bir sınır doğru."
+              },
+              {
+                "points": 4,
+                "description": "İki sınır doğru, kapsama gerekçesi eksik."
+              }
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-C-V1-M01-R1",
+          "text": "4 Dünya",
+          "points": 1,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-M01-R2",
+          "text": "3 Güneş Sistemi",
+          "points": 1,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-M01-R3",
+          "text": "2 Samanyolu",
+          "points": 2,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-M01-R4",
+          "text": "1 Evren",
+          "points": 2,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-M01-R5",
+          "text": "Başka galaksi 1 içinde ve 2 dışında ve kapsama gerekçesi",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04"
+          ],
+          "partial_levels": [
+            {
+              "points": 1,
+              "description": "Yalnız bir sınır doğru."
+            },
+            {
+              "points": 2,
+              "description": "İki sınır doğru, kapsama gerekçesi eksik."
+            }
+          ]
+        }
+      ],
+      "accepted_alternatives": "İki galaksi evrenin ayrı parçalarıdır. Kapsama alanları şekil veya uzaklık bildirmez.",
+      "return_card_ids": [
+        "FB715-V6-K02",
+        "FB715-V6-K03",
+        "FB715-V6-K04"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-capsama.svg",
+        "alt": "Dört kapsama alanı. 4 en içte, 1 en dışta.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB715-C-V1-H01",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "İki öğrenci şöyle düşünüyor. I. “Büyükayı’nın kepçeye benzeyen görünen desenindeki yıldızlar yan yana görünüyor; bu desen tek bir galaksidir.” II. “Güneş Sistemi Samanyolu’nda olduğuna göre evren de Samanyolu’nun içindedir.” İki görüşü ayrı ayrı değerlendiriniz. Birincisinde görünen desenin neyi kanıtlamadığını, ikincisinde doğru kapsama sırasını açıklayınız.",
+      "sample_answer": "I desteklenmez. Bu, gökyüzündeki görünür yıldız desenidir; görünürde yakın duran yıldızların eşit uzaklıkta bulunduğunu veya desenin tek bir galaksi olduğunu göstermez. II’de kapsama ters: Güneş Sistemi Samanyolu’nun, Samanyolu evrenin içindedir.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB715-C-V1-H01-R1",
+            "text": "Takımyıldız bağlamıyla görünen desen",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R2",
+            "text": "Görünür komşuluğun fiziksel yakınlığı, eş uzaklığı veya tek galaksiyi kanıtlamaması",
+            "points": 5,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R3",
+            "text": "Güneş Sistemi Samanyolu içinde",
+            "points": 3,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R4",
+            "text": "Samanyolu evren içinde",
+            "points": 3,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-C-V1-H01-R1",
+          "text": "Takımyıldız bağlamıyla görünen desen",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R2",
+          "text": "Görünür komşuluğun fiziksel yakınlığı, eş uzaklığı veya tek galaksiyi kanıtlamaması",
+          "points": 5,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R3",
+          "text": "Güneş Sistemi Samanyolu içinde",
+          "points": 3,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R4",
+          "text": "Samanyolu evren içinde",
+          "points": 3,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Gökyüzündeki görünür desen tek başına fiziksel yakınlığı kanıtlamaz.",
+      "return_card_ids": [
+        "FB715-V6-K02",
+        "FB715-V6-K03",
+        "FB715-V6-K04",
+        "FB714-V7-K08"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB736-V2-E02",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "I ve II, aynı kişinin normal solunumundaki iki anı gösteriyor. Her modelin soluk alma mı, soluk verme mi olduğunu yazınız. I’de akciğer hacmi nasıl değişir ve hava hangi yönde hareket eder?",
+      "sample_answer": "I soluk alma, II soluk verme. I’de akciğer hacmi artar; hava içeri, akciğerlere doğru girer.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-V2-E02-R1",
+            "text": "I soluk alma",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R2",
+            "text": "II soluk verme",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R3",
+            "text": "I’de akciğer hacmi artar",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R4",
+            "text": "Hava içeri girer",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-V2-E02-R1",
+            "text": "I soluk alma",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R2",
+            "text": "II soluk verme",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R3",
+            "text": "I’de akciğer hacmi artar",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R4",
+            "text": "Hava içeri girer",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-V2-E02-R1",
+            "text": "I soluk alma",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R2",
+            "text": "II soluk verme",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R3",
+            "text": "I’de akciğer hacmi artar",
+            "points": 6,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-V2-E02-R4",
+            "text": "Hava içeri girer",
+            "points": 6,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-V2-E02-R1",
+          "text": "I soluk alma",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-V2-E02-R2",
+          "text": "II soluk verme",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-V2-E02-R3",
+          "text": "I’de akciğer hacmi artar",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-V2-E02-R4",
+          "text": "Hava içeri girer",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Akciğerlerin genişlemesi ve havanın dış ortamdan akciğerlere gelmesi eşdeğerdir.",
+      "return_card_ids": [
+        "FB736-V1-K03"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "second",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-m02.svg",
+        "alt": "I’de göğüs bölgesi daha geniş, alt kas çizgisi daha alçak ve düz; II’de göğüs daha dar, alt çizgi yukarı doğru kubbeli.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB736-V2-E03",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde küçük bir hava keseciği ve çevresindeki damar görülüyor. Keseciğin adını yazınız. X kesecikten damara, Y damardan keseciğe yöneliyor. X ve Y oklarının gösterdiği gazları ayrı ayrı yazınız.",
+      "sample_answer": "Kesecik alveol; X oksijen, Y karbondioksit.",
+      "allowed_points": [
+        10,
+        15
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-V2-E03-R1",
+            "text": "Alveol",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V2-E03-R2",
+            "text": "X oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V2-E03-R3",
+            "text": "Y karbondioksit",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-V2-E03-R1",
+            "text": "Alveol",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V2-E03-R2",
+            "text": "X oksijen",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V2-E03-R3",
+            "text": "Y karbondioksit",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-V2-E03-R1",
+          "text": "Alveol",
+          "points": 4,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-V2-E03-R2",
+          "text": "X oksijen",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-V2-E03-R3",
+          "text": "Y karbondioksit",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Alveoller, O₂ ve CO₂ kabul edilir. “Hava keseciği” adı kökte zaten verildiğinden tek başına yeterli değildir.",
+      "return_card_ids": [
+        "FB736-V1-K02"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "second",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/736-alveol.svg",
+        "alt": "X keseciğin içinden damar içine yöneliyor. Y damar içinden keseciğin içine yöneliyor.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB711-C-P1-E01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.1-transport",
+      "title": "Soru",
+      "stem": "Cassini sondası ile bir uzay roketini temel görevleri bakımından karşılaştırınız. Aralarındaki bir farkı ve uzay çalışmaları açısından bir ortak yönü yazınız.",
+      "sample_answer": "Sonda bilimsel inceleme yapar; roket aracı/yükü uzaya taşır. İkisi de uzay çalışmalarında kullanılır.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-E01-P10-R1",
+            "text": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+            "points": 4,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K01"
+            ],
+            "scoring": {
+              "full": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P10-R2",
+            "text": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K02"
+            ],
+            "scoring": {
+              "full": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P10-R3",
+            "text": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-E01-P20-R1",
+            "text": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+            "points": 8,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K01"
+            ],
+            "scoring": {
+              "full": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P20-R2",
+            "text": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K02"
+            ],
+            "scoring": {
+              "full": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P20-R3",
+            "text": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-V8-E01-P15-R1",
+            "text": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+            "points": 6,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K01"
+            ],
+            "scoring": {
+              "full": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P15-R2",
+            "text": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K02"
+            ],
+            "scoring": {
+              "full": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E01-P15-R3",
+            "text": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-E01-P10-R1",
+          "text": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB711-V6-K01"
+          ],
+          "scoring": {
+            "full": "Sondanın bilimsel inceleme görevini doğru belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E01-P10-R2",
+          "text": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K02"
+          ],
+          "scoring": {
+            "full": "Roketin uzaya araç/yük taşıma görevini doğru belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E01-P10-R3",
+          "text": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K07"
+          ],
+          "scoring": {
+            "full": "Uzay çalışmalarına katkı gibi geçerli bir ortak yön sunar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-M01",
+        "FB711-V6-M02",
+        "FB711-V6-H01"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K01",
+        "FB711-V6-K02"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-archived-pair-1.svg",
+        "alt": "A üst kısmında dairesel yüzey bulunan araç, B göğe doğru uzanan silindirik araç.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA/JPL, B: NASA."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-V8-E01",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB711-C-P1-E02",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.1-observatory",
+      "title": "Soru",
+      "stem": "a) Uluslararası Uzay İstasyonu ile Hubble Uzay Teleskobu’nun temel görevlerini ayrı ayrı yazınız.\nb) Bu iki aracın görev yaptıkları konum bakımından bir ortak özelliğini yazınız.",
+      "sample_answer": "ISS, astronotların bilimsel deney ve araştırma yaptığı bir istasyondur. Hubble, gök cisimlerini gözlemler. İkisi de Dünya çevresindeki yörüngede görev yapar.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-E02-P10-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P10-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P10-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-V8-E02-P15-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P15-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P15-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-E02-P20-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P20-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P20-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-E02-P10-R1",
+          "text": "ISS’nin araştırma ve deney görevini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "ISS’nin araştırma ve deney görevini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        },
+        {
+          "id": "FB711-V8-E02-P10-R2",
+          "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        },
+        {
+          "id": "FB711-V8-E02-P10-R3",
+          "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-E04",
+        "FB711-V8-E04",
+        "FB711-V6-M03",
+        "FB711-V8-M03",
+        "FB711-V6-H02"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K05",
+        "FB711-V6-K06"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "“İkisi de Dünya’nın çevresinde uzayda çalışır” kabul edilir. ISS’de yaşam veya deney bilgisi yalnız a maddesinde puanlanır.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-archived-pair-2.svg",
+        "alt": "A geniş panelli yapı ve B iki kanat benzeri paneli olan silindirik araç.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA, B: NASA."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-V8-E02",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB711-C-P1-E04",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.1-crewed",
+      "title": "Soru",
+      "stem": "Discovery mekiği ile Uluslararası Uzay İstasyonu, astronotlarla ilgili farklı görevler üstlenmiştir. Bu görev farkını açıklayınız; Dünya’ya dönüş özelliklerini karşılaştırınız.",
+      "sample_answer": "Mekik astronot/yük taşır ve Dünya’ya döner. İstasyon yörüngede yaşam ve araştırma merkezidir; astronotlar başka araçlarla döner.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-E04-P10-R1",
+            "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R2",
+            "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R3",
+            "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "points": 2,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R4",
+            "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "points": 2,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-E04-P20-R1",
+            "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R2",
+            "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R3",
+            "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "points": 4,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R4",
+            "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "points": 4,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-E04-P10-R1",
+          "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K04"
+          ],
+          "scoring": {
+            "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R2",
+          "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K05"
+          ],
+          "scoring": {
+            "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R3",
+          "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+          "points": 2,
+          "weight": 2,
+          "return_card_ids": [
+            "FB711-V6-K04"
+          ],
+          "scoring": {
+            "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R4",
+          "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+          "points": 2,
+          "weight": 2,
+          "return_card_ids": [
+            "FB711-V6-K05"
+          ],
+          "scoring": {
+            "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-E02",
+        "FB711-V8-E02",
+        "FB711-V6-M03",
+        "FB711-V8-M03",
+        "FB711-V6-H02",
+        "FB711-V6-M01",
+        "FB711-V6-M02"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K04",
+        "FB711-V6-K05"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-aircraft-pair.svg",
+        "alt": "A kanatlı araç, B uzun kollu ve geniş panelli modüler yapı.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA / Discovery (ISS011-E-11263). B: NASA / Uluslararası Uzay İstasyonu (S133-E-006859)."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-V8-E04",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB711-C-P1-M03",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "medium",
+      "family_id": "FB.7.1.1-imaging",
+      "title": "Soru",
+      "stem": "Bir uzay teleskobu ile bir yer gözlem uydusunda görüntüleme sistemleri bulunuyor. Bu bilgiye dayanarak “İkisi de aynı amaçla kullanılır.” denilebilir mi? İki aracın gözlem hedeflerini belirterek açıklayınız.",
+      "sample_answer": "Hayır. Uzay teleskobu uzak gök cisimlerini; yer gözlem uydusu yeryüzünü inceler. Aynı tür donanım aynı amaç anlamına gelmez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-M03-P10-R1",
+            "text": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P10-R2",
+            "text": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K03"
+            ],
+            "scoring": {
+              "full": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P10-R3",
+            "text": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+            "points": 4,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-M03-P20-R1",
+            "text": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P20-R2",
+            "text": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K03"
+            ],
+            "scoring": {
+              "full": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P20-R3",
+            "text": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+            "points": 8,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-V8-M03-P15-R1",
+            "text": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+            "points": 4,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P15-R2",
+            "text": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+            "points": 4,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K03"
+            ],
+            "scoring": {
+              "full": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-M03-P15-R3",
+            "text": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+            "points": 7,
+            "weight": 4,
+            "return_card_ids": [
+              "FB711-V6-K07"
+            ],
+            "scoring": {
+              "full": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-M03-P10-R1",
+          "text": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "Uzay teleskobunun gök cisimlerini gözlediğini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-M03-P10-R2",
+          "text": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K03"
+          ],
+          "scoring": {
+            "full": "Yer gözlem uydusunun yeryüzünü incelediğini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-M03-P10-R3",
+          "text": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB711-V6-K07"
+          ],
+          "scoring": {
+            "full": "Ortak görüntüleme donanımının aynı kullanım amacını kanıtlamadığını açıklar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-E02",
+        "FB711-V8-E02",
+        "FB711-V6-E04",
+        "FB711-V8-E04",
+        "FB711-V6-H02"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K03",
+        "FB711-V6-K06",
+        "FB711-V6-K07"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/hubble.jpg",
+        "alt": "Silindirik gövdenin iki yanında geniş panelleri olan, yörüngede çekilmiş tek araç.",
+        "fit": "contain",
+        "teacher_credit": "NASA; Hubble in Flight, 1997."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-V8-M03",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB715-C-P1-M02",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "family_id": "FB.7.1.5-appearance",
+      "title": "Soru",
+      "stem": "Bir öğrenci, Güneş ile uzak bir galaksinin ikisinin de ışık yaydığını söyleyerek aynı tür gök cismi olduklarını savunuyor. Bu sonuca katılır mısınız? Her iki yapının içeriği üzerinden gerekçelendiriniz.",
+      "sample_answer": "Katılmam. Güneş tek bir yıldızdır; galaksi çok sayıda yıldız, gaz ve toz içeren bir sistemdir. Işık yaymak tek başına aynı tür olmayı göstermez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-M02-P10-R1",
+            "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB715-V8-M02-P10-R2",
+            "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-M02-P20-R1",
+            "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB715-V8-M02-P20-R2",
+            "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB715-V8-M02-P15-R1",
+            "text": "Güneş’in tek bir yıldız olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş’in tek bir yıldız olduğunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB715-V8-M02-P15-R2",
+            "text": "Galaksinin çok sayıda yıldız ve diğer maddelerden oluşan sistem olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Galaksinin çok sayıda yıldız ve diğer maddelerden oluşan sistem olduğunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB715-V8-M02-P15-R3",
+            "text": "Işık yaymanın ortak olmasının aynı tür sonucunu vermediğini açıklar.",
+            "points": 7,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Işık yaymanın ortak olmasının aynı tür sonucunu vermediğini açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-V8-M02-P10-R1",
+          "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "scoring": {
+            "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB715-V8-M02-P10-R2",
+          "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "scoring": {
+            "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [],
+      "return_card_ids": [
+        "FB715-V6-K01",
+        "FB715-V6-K02"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-star-field-pair.svg",
+        "alt": "P parlak yuvarlak disk, Q geniş alana uzanan parlak bölgeler. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "P: NASA/SDO, ALMA (ESO/NAOJ/NRAO). Q: NASA, ESA ve PHAT ekibi; Andromeda’nın bir bölümüne ait Hubble mozaiği."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB715-V8-M02",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB721-C-P2-H01",
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A’da aynı kutuya küçük kuvvet uygulanıp kısa bir yer değiştirme sağlanıyor. B’de daha büyük kuvvet uygulanıp daha uzun bir yer değiştirme sağlanıyor. İki kuvvet de hareket yönündedir. Bir öğrenci “B’nin sonucu, yapılan işin yalnızca kuvvete bağlı olduğunu kanıtlıyor” diyor. Karşılaştırmanın kusurunu açıklayınız. Yalnız kuvvet büyüklüğünün etkisini sınamak için B’de neleri değiştirir, neleri aynı tutarsınız? Deneyde hangi sonucu karşılaştırırsınız?",
+      "sample_answer": "İki değişken birlikte değişti. B’de yer değiştirmeyi A ile eşitler, kuvvetin büyüklüğünü farklı tutarım; kuvvet hareket yönünde kalır. İki kuvvetin kutu üzerinde yaptığı işi karşılaştırırım. Bu, kuvvetin etkisini sınar; işin yalnız ona bağlı olduğunu göstermez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB721-B-V1-H01-R1",
+          "text": "Kuvvetin de değiştiği",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R2",
+          "text": "Yer değiştirmenin de değiştiği",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R3",
+          "text": "Tek etkinin ayrılamadığı",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R4",
+          "text": "Eşit yer değiştirme",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R5",
+          "text": "Farklı kuvvet",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R6",
+          "text": "Yapılan işin karşılaştırılması",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Kuvvetin hareket doğrultusunda olduğu kökte verildiğinden ayrı puanlanmaz.",
+      "return_card_ids": [
+        "FB721-V6-K04",
+        "FB721-V6-K07"
+      ],
+      "incompatible_with": [],
+      "content_family": "721-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "table": {
+        "caption": "Deney kayıtları",
+        "headers": [
+          "Durum",
+          "Kuvvet",
+          "Yer değiştirme"
+        ],
+        "rows": [
+          [
+            "A",
+            "Küçük",
+            "Kısa"
+          ],
+          [
+            "B",
+            "Büyük",
+            "Uzun"
+          ]
+        ]
+      },
+      "presentation_of": "FB721-B-V1-H01",
+      "visual_scope": "both",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/721-h01-kosullar.svg",
+        "alt": "A ve B’de aynı kutu ve ortak zemin. A’da küçük kuvvet ile kısa yer değiştirme, B’de büyük kuvvet ile uzun yer değiştirme. Düz ok kuvveti, kesik ok yer değiştirmeyi gösterir.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB714-C-P2-H01",
+      "outcome_id": "FB.7.1.4",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir yıldız yaşamı modelinde iki yol şöyle gösteriliyor. Küçük başlangıç kütlesi: yıldız → K → gezegenimsi bulutsu → L. Büyük başlangıç kütlesi: yıldız → M → süpernova → N₁ veya N₂. Boş yerleri tamamlayınız. İki yolun neden ayrıldığını ve Güneş’in hangi yolu izleyeceğini açıklayınız.",
+      "sample_answer": "K kırmızı dev, L beyaz cüce, M kırmızı süperdev. N₁/N₂ nötron yıldızı ve kara deliktir; sıraları önemli değil. Yollar başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yolu izler ve sonunda beyaz cüce kalır.",
+      "allowed_points": [
+        15,
+        20
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB714-C-V1-H01-R1",
+            "text": "K kırmızı dev",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R2",
+            "text": "L beyaz cüce",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R3",
+            "text": "M kırmızı süperdev",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R4",
+            "text": "Nötron yıldızı",
+            "points": 1,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R5",
+            "text": "Kara delik",
+            "points": 1,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R6",
+            "text": "Başlangıç kütlesine göre iki yol",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R7",
+            "text": "Güneş’in küçük kütleli yolu",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-C-V1-H01-R1",
+            "text": "K kırmızı dev",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R2",
+            "text": "L beyaz cüce",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R3",
+            "text": "M kırmızı süperdev",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R4",
+            "text": "Nötron yıldızı",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R5",
+            "text": "Kara delik",
+            "points": 2,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R6",
+            "text": "Başlangıç kütlesine göre iki yol",
+            "points": 4,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          },
+          {
+            "id": "FB714-C-V1-H01-R7",
+            "text": "Güneş’in küçük kütleli yolu",
+            "points": 3,
+            "return_card_ids": [
+              "FB714-V7-K03",
+              "FB714-V7-K04",
+              "FB714-V7-K05"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB714-C-V1-H01-R1",
+          "text": "K kırmızı dev",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R2",
+          "text": "L beyaz cüce",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R3",
+          "text": "M kırmızı süperdev",
+          "points": 2,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R4",
+          "text": "Nötron yıldızı",
+          "points": 1,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R5",
+          "text": "Kara delik",
+          "points": 1,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R6",
+          "text": "Başlangıç kütlesine göre iki yol",
+          "points": 4,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        },
+        {
+          "id": "FB714-C-V1-H01-R7",
+          "text": "Güneş’in küçük kütleli yolu",
+          "points": 3,
+          "return_card_ids": [
+            "FB714-V7-K03",
+            "FB714-V7-K04",
+            "FB714-V7-K05"
+          ]
+        }
+      ],
+      "accepted_alternatives": "N₁ ve N₂’nin sırası önemli değildir. Güneş için küçük kütleli yol yeterlidir.",
+      "return_card_ids": [
+        "FB714-V7-K03",
+        "FB714-V7-K04",
+        "FB714-V7-K05"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/714-h01-iki-yol.svg",
+        "alt": "Küçük başlangıç kütlesi: yıldız, K, gezegenimsi bulutsu, L. Büyük başlangıç kütlesi: yıldız, M, süpernova. Sonraki N₁ ve N₂ alternatif kollardır.",
+        "fit": "contain"
+      },
+      "presentation_of": "FB714-C-V1-H01"
+    },
+    {
+      "id": "FB715-C-P2-H01",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "İki öğrenci şöyle düşünüyor. I. “Büyükayı’nın kepçeye benzeyen görünen desenindeki yıldızlar yan yana görünüyor; bu desen tek bir galaksidir.” II. “Güneş Sistemi Samanyolu’nda olduğuna göre evren de Samanyolu’nun içindedir.” İki görüşü ayrı ayrı değerlendiriniz. Birincisinde görünen desenin neyi kanıtlamadığını, ikincisinde doğru kapsama sırasını açıklayınız.",
+      "sample_answer": "I desteklenmez. Bu, gökyüzündeki görünür yıldız desenidir; görünürde yakın duran yıldızların eşit uzaklıkta bulunduğunu veya desenin tek bir galaksi olduğunu göstermez. II’de kapsama ters: Güneş Sistemi Samanyolu’nun, Samanyolu evrenin içindedir.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB715-C-V1-H01-R1",
+            "text": "Takımyıldız bağlamıyla görünen desen",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R2",
+            "text": "Görünür komşuluğun fiziksel yakınlığı, eş uzaklığı veya tek galaksiyi kanıtlamaması",
+            "points": 5,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R3",
+            "text": "Güneş Sistemi Samanyolu içinde",
+            "points": 3,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-H01-R4",
+            "text": "Samanyolu evren içinde",
+            "points": 3,
+            "return_card_ids": [
+              "FB715-V6-K02",
+              "FB715-V6-K03",
+              "FB715-V6-K04",
+              "FB714-V7-K08"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-C-V1-H01-R1",
+          "text": "Takımyıldız bağlamıyla görünen desen",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R2",
+          "text": "Görünür komşuluğun fiziksel yakınlığı, eş uzaklığı veya tek galaksiyi kanıtlamaması",
+          "points": 5,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R3",
+          "text": "Güneş Sistemi Samanyolu içinde",
+          "points": 3,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-H01-R4",
+          "text": "Samanyolu evren içinde",
+          "points": 3,
+          "return_card_ids": [
+            "FB715-V6-K02",
+            "FB715-V6-K03",
+            "FB715-V6-K04",
+            "FB714-V7-K08"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Gökyüzündeki görünür desen tek başına fiziksel yakınlığı kanıtlamaz.",
+      "return_card_ids": [
+        "FB715-V6-K02",
+        "FB715-V6-K03",
+        "FB715-V6-K04",
+        "FB714-V7-K08"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "presentation_of": "FB715-C-V1-H01",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-h01-gorunen-desen.svg",
+        "alt": "Gökyüzünde yedi nokta, sap ve dört köşeli gövdeyle kepçeye benzeyen bir desen oluşturuyor. Noktaların gerçek derinlikleri gösterilmiyor.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB711-C-P2-H01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir ekip yerden optik gözlem için iki yer inceliyor. X: alçak, sık bulutlu, çevresinde yoğun gece aydınlatması var. Y: yüksek, açık geceleri daha çok, çevresi daha karanlık. Hangi yeri seçerdiniz? Yükseklik, bulutluluk ve gece aydınlatmasını ayrı ayrı değerlendiriniz. Bir uzay teleskobunun ve bir yer teleskobunun birer farklı avantajını yazınız.",
+      "sample_answer": "Y. Yüksek yer gözlem için avantaj sağlayabilir; ancak tek ölçüt değildir. Daha az bulut gökyüzünü daha sık görmeyi, daha az yapay ışık sönük cisimleri ayırt etmeyi kolaylaştırır. Uzay teleskobu, Dünya atmosferinin bozucu etkilerinden uzakta çalışır. Yer teleskobuna bakım ve onarım için ulaşmak daha kolaydır.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB711-C-V1-H01-R1",
+            "text": "Y seçimi",
+            "points": 1,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R2",
+            "text": "Yükseklik gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R3",
+            "text": "Bulutluluk gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R4",
+            "text": "Gece aydınlatması gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R5",
+            "text": "Uzay teleskobu avantajı",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-H01-R6",
+            "text": "Yer teleskobu avantajı",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K06",
+              "FB711-V6-K09",
+              "FB711-V6-K11"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-C-V1-H01-R1",
+          "text": "Y seçimi",
+          "points": 1,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R2",
+          "text": "Yükseklik gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R3",
+          "text": "Bulutluluk gerekçesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R4",
+          "text": "Gece aydınlatması gerekçesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R5",
+          "text": "Uzay teleskobu avantajı",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-H01-R6",
+          "text": "Yer teleskobu avantajı",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K06",
+            "FB711-V6-K09",
+            "FB711-V6-K11"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Yer teleskobunda bakım ve onarım ya da donanım yenileme kolaylığı kabul edilir.",
+      "return_card_ids": [
+        "FB711-V6-K06",
+        "FB711-V6-K09",
+        "FB711-V6-K11"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "table": {
+        "caption": "Gözlem yeri kayıtları",
+        "headers": [
+          "Yer",
+          "Yükseklik",
+          "Bulutluluk",
+          "Gece aydınlatması"
+        ],
+        "rows": [
+          [
+            "X",
+            "Alçak",
+            "Sık bulutlu",
+            "Yoğun"
+          ],
+          [
+            "Y",
+            "Yüksek",
+            "Daha çok açık gece",
+            "Daha karanlık"
+          ]
+        ]
+      },
+      "presentation_of": "FB711-C-V1-H01",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-h01-gozlem-yerleri.svg",
+        "alt": "X alçak, sık bulutlu ve çevresinde yoğun aydınlatma var. Y daha yüksek, daha çok açık gece görülüyor ve çevresi daha karanlık.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB711-C-P2-E01",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A ve B fotoğraflarında iki farklı uzay aracı görülüyor. Her birinin araç türünü ve temel görevini yazınız. Uzay çalışmaları açısından bu iki aracın ortak bir özelliğini belirtiniz.",
+      "sample_answer": "A uzay mekiği; insan ve yük taşımıştır. B uzay istasyonu; yörüngede astronotların yaşayabildiği ve araştırma yapabildiği bir ortam sağlar. İkisi de insanlı uzay çalışmalarında kullanılmıştır.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-C-V1-E01-R1",
+            "text": "A uzay mekiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R2",
+            "text": "B uzay istasyonu",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R3",
+            "text": "A insan ve yük taşır",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R4",
+            "text": "B yaşam ve araştırma ortamı sağlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R5",
+            "text": "Geçerli ortak özellik",
+            "points": 2,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-C-V1-E01-R1",
+            "text": "A uzay mekiği",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R2",
+            "text": "B uzay istasyonu",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R3",
+            "text": "A insan ve yük taşır",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R4",
+            "text": "B yaşam ve araştırma ortamı sağlar",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          },
+          {
+            "id": "FB711-C-V1-E01-R5",
+            "text": "Geçerli ortak özellik",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K04",
+              "FB711-V6-K05",
+              "FB711-V6-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-C-V1-E01-R1",
+          "text": "A uzay mekiği",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R2",
+          "text": "B uzay istasyonu",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R3",
+          "text": "A insan ve yük taşır",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R4",
+          "text": "B yaşam ve araştırma ortamı sağlar",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        },
+        {
+          "id": "FB711-C-V1-E01-R5",
+          "text": "Geçerli ortak özellik",
+          "points": 2,
+          "return_card_ids": [
+            "FB711-V6-K04",
+            "FB711-V6-K05",
+            "FB711-V6-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Özel ad zorunlu değil. Özel ad tek başına ancak araç türü anlamı açık olduğunda kabul edilir.",
+      "return_card_ids": [
+        "FB711-V6-K04",
+        "FB711-V6-K05",
+        "FB711-V6-K07"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-iki-fotograf.svg",
+        "alt": "A kanatlı ve kısa kuyruklu bir araç. B uzun taşıyıcı kollar ve geniş paneller taşıyan modüllü bir yapı. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA / Discovery (ISS011-E-11263). B: NASA / Uluslararası Uzay İstasyonu (S133-E-006859)."
+      },
+      "presentation_of": "FB711-C-V1-E01"
+    },
+    {
+      "id": "FB711-C-P2-E02",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.1-observatory",
+      "title": "Soru",
+      "stem": "a) Uluslararası Uzay İstasyonu ile Hubble Uzay Teleskobu’nun temel görevlerini ayrı ayrı yazınız.\nb) Bu iki aracın görev yaptıkları konum bakımından bir ortak özelliğini yazınız.",
+      "sample_answer": "ISS, astronotların bilimsel deney ve araştırma yaptığı bir istasyondur. Hubble, gök cisimlerini gözlemler. İkisi de Dünya çevresindeki yörüngede görev yapar.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-E02-P10-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P10-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P10-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-V8-E02-P15-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P15-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P15-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-E02-P20-R1",
+            "text": "ISS’nin araştırma ve deney görevini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "ISS’nin araştırma ve deney görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P20-R2",
+            "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB711-V8-E02-P20-R3",
+            "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB711-V6-K05",
+              "FB711-V6-K06"
+            ],
+            "scoring": {
+              "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-E02-P10-R1",
+          "text": "ISS’nin araştırma ve deney görevini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "ISS’nin araştırma ve deney görevini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        },
+        {
+          "id": "FB711-V8-E02-P10-R2",
+          "text": "Hubble’ın astronomik gözlem görevini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "Hubble’ın astronomik gözlem görevini belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        },
+        {
+          "id": "FB711-V8-E02-P10-R3",
+          "text": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB711-V6-K05",
+            "FB711-V6-K06"
+          ],
+          "scoring": {
+            "full": "İki aracın Dünya çevresindeki yörüngede görev yapma ortak konumunu belirtir.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          }
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-E04",
+        "FB711-V8-E04",
+        "FB711-V6-M03",
+        "FB711-V8-M03",
+        "FB711-V6-H02"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K05",
+        "FB711-V6-K06"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "“İkisi de Dünya’nın çevresinde uzayda çalışır” kabul edilir. ISS’de yaşam veya deney bilgisi yalnız a maddesinde puanlanır.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-istasyon-ve-gozlem.svg",
+        "alt": "A geniş panelli yapı ve B iki kanat benzeri paneli olan silindirik araç.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA, B: NASA."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-C-P1-E02",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB711-C-P2-E04",
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.1-crewed",
+      "title": "Soru",
+      "stem": "Discovery mekiği ile Uluslararası Uzay İstasyonu, astronotlarla ilgili farklı görevler üstlenmiştir. Bu görev farkını açıklayınız; Dünya’ya dönüş özelliklerini karşılaştırınız.",
+      "sample_answer": "Mekik astronot/yük taşır ve Dünya’ya döner. İstasyon yörüngede yaşam ve araştırma merkezidir; astronotlar başka araçlarla döner.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-V8-E04-P10-R1",
+            "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R2",
+            "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R3",
+            "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "points": 2,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P10-R4",
+            "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "points": 2,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-V8-E04-P20-R1",
+            "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R2",
+            "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R3",
+            "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "points": 4,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K04"
+            ],
+            "scoring": {
+              "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB711-V8-E04-P20-R4",
+            "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "points": 4,
+            "weight": 2,
+            "return_card_ids": [
+              "FB711-V6-K05"
+            ],
+            "scoring": {
+              "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB711-V8-E04-P10-R1",
+          "text": "Mekiğin astronot/yük taşıma görevini belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K04"
+          ],
+          "scoring": {
+            "full": "Mekiğin astronot/yük taşıma görevini belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R2",
+          "text": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB711-V6-K05"
+          ],
+          "scoring": {
+            "full": "İstasyonun yaşam ve araştırma merkezi olduğunu belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R3",
+          "text": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+          "points": 2,
+          "weight": 2,
+          "return_card_ids": [
+            "FB711-V6-K04"
+          ],
+          "scoring": {
+            "full": "Mekiğin Dünya’ya dönebildiğini belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB711-V8-E04-P10-R4",
+          "text": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+          "points": 2,
+          "weight": 2,
+          "return_card_ids": [
+            "FB711-V6-K05"
+          ],
+          "scoring": {
+            "full": "İstasyonun mekik gibi Dünya’ya inip kalkmadığını belirtir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [
+        "FB711-V6-E02",
+        "FB711-V8-E02",
+        "FB711-V6-M03",
+        "FB711-V8-M03",
+        "FB711-V6-H02",
+        "FB711-V6-M01",
+        "FB711-V6-M02"
+      ],
+      "return_card_ids": [
+        "FB711-V6-K04",
+        "FB711-V6-K05"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/711-iki-fotograf.svg",
+        "alt": "A kanatlı araç, B uzun kollu ve geniş panelli modüler yapı.",
+        "fit": "contain",
+        "teacher_credit": "A: NASA / Discovery (ISS011-E-11263). B: NASA / Uluslararası Uzay İstasyonu (S133-E-006859)."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB711-C-P1-E04",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB715-C-P2-E01",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "P ve Q fotoğraflarında iki farklı gök yapısı görülüyor. Her birinin türünü yazınız. Bir öğrencinin, “İkisi de ışıklı göründüğüne göre ikisinin de içeriği aynıdır” sonucunu, iki yapının içeriği açısından değerlendiriniz.",
+      "sample_answer": "P bir yıldız, Q bir galaksidir. P tek yıldızdır; Q çok sayıda yıldızın yanı sıra gaz ve toz gibi maddeleri içeren bir sistemdir. İkisinin ışıklı görünmesi aynı tür olduklarını göstermez.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB715-C-V1-E01-R1",
+            "text": "P yıldız",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-E01-R2",
+            "text": "Q galaksi",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ]
+          },
+          {
+            "id": "FB715-C-V1-E01-R3",
+            "text": "İki yapının içerik farkıyla gerekçeli karşılaştırması",
+            "points": 7,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir tarafı doğru açıklar."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-C-V1-E01-R1",
+          "text": "P yıldız",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-E01-R2",
+          "text": "Q galaksi",
+          "points": 4,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ]
+        },
+        {
+          "id": "FB715-C-V1-E01-R3",
+          "text": "İki yapının içerik farkıyla gerekçeli karşılaştırması",
+          "points": 7,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "partial_points": 3,
+          "partial_description": "Yalnız bir tarafı doğru açıklar."
+        }
+      ],
+      "accepted_alternatives": "Gök yapılarının özel adları puanlanmaz.",
+      "return_card_ids": [
+        "FB715-V6-K01",
+        "FB715-V6-K02"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "first",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-iki-gozlem.svg",
+        "alt": "P parlak yuvarlak bir disk ve yüzey ayrıntıları. Q parlak merkez ve daha uzaklara uzanan noktalı bir yapı. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "P: NASA/SDO, ALMA (ESO/NAOJ/NRAO). Q: NASA/JPL-Caltech/UCLA, WISE kızılötesi gözlemi (PIA12832); renkler dalga boylarını temsil eder."
+      },
+      "presentation_of": "FB715-C-V1-E01"
+    },
+    {
+      "id": "FB715-C-P2-M02",
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "family_id": "FB.7.1.5-appearance",
+      "title": "Soru",
+      "stem": "Bir öğrenci, Güneş ile uzak bir galaksinin ikisinin de ışık yaydığını söyleyerek aynı tür gök cismi olduklarını savunuyor. Bu sonuca katılır mısınız? Her iki yapının içeriği üzerinden gerekçelendiriniz.",
+      "sample_answer": "Katılmam. Güneş tek bir yıldızdır; galaksi çok sayıda yıldız, gaz ve toz içeren bir sistemdir. Işık yaymak tek başına aynı tür olmayı göstermez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-M02-P10-R1",
+            "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB715-V8-M02-P10-R2",
+            "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-M02-P20-R1",
+            "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB715-V8-M02-P20-R2",
+            "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB715-V8-M02-P15-R1",
+            "text": "Güneş’in tek bir yıldız olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Güneş’in tek bir yıldız olduğunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB715-V8-M02-P15-R2",
+            "text": "Galaksinin çok sayıda yıldız ve diğer maddelerden oluşan sistem olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Galaksinin çok sayıda yıldız ve diğer maddelerden oluşan sistem olduğunu belirtir.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          },
+          {
+            "id": "FB715-V8-M02-P15-R3",
+            "text": "Işık yaymanın ortak olmasının aynı tür sonucunu vermediğini açıklar.",
+            "points": 7,
+            "return_card_ids": [
+              "FB715-V6-K01",
+              "FB715-V6-K02"
+            ],
+            "scoring": {
+              "full": "Işık yaymanın ortak olmasının aynı tür sonucunu vermediğini açıklar.",
+              "zero": "Cevapta bu ölçüt karşılanmıyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            }
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB715-V8-M02-P10-R1",
+          "text": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "scoring": {
+            "full": "Güneş ve galaksinin tek yıldız/çok yıldızlı sistem ayrımını kurar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB715-V8-M02-P10-R2",
+          "text": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB715-V6-K01",
+            "FB715-V6-K02"
+          ],
+          "scoring": {
+            "full": "Ortak ışık yayma özelliğinin aynı tür sonucuna yeterli olmadığını açıklar.",
+            "zero": "Cevapta bu ölçüt karşılanmıyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [],
+      "return_card_ids": [
+        "FB715-V6-K01",
+        "FB715-V6-K02"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-iki-gozlem.svg",
+        "alt": "P parlak yuvarlak disk, Q geniş alana uzanan parlak bölgeler. Görüntüler ortak ölçekte değildir.",
+        "fit": "contain",
+        "teacher_credit": "P: NASA/SDO, ALMA (ESO/NAOJ/NRAO). Q: NASA/JPL-Caltech/UCLA, WISE kızılötesi gözlemi (PIA12832); renkler dalga boylarını temsil eder."
+      },
+      "neutral_title": true,
+      "presentation_of": "FB715-C-P1-M02",
+      "visual_scope": "first"
+    },
+    {
+      "id": "FB723-C-P2-E04",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "stem": "Bir bisikletli fren yapınca bisiklet yavaşlıyor. Ölçümde fren parçalarının sıcaklığının arttığı görülüyor.\na) Sıcaklık artışı, bisikletin azalan kinetik enerjisinin bir bölümünün hangi enerjiye dönüştüğünü gösterir?\nb) Bir öğrenci “Bisiklet durduğunda azalan enerji yok olmuştur.” diyor. Bisiklet, fren parçaları ve çevreyi birlikte düşünerek bu görüşü değerlendiriniz.",
+      "sample_answer": "Kinetik enerjinin bir bölümü ısınmaya neden olan enerjiye dönüşür. Öğrencinin görüşü yanlıştır. Fren parçaları ısınabilir, çevreye enerji aktarılabilir. Bisiklet, fren parçaları ve çevre birlikte düşünüldüğünde toplam enerji korunur.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-V1-E04-R1",
+            "text": "Isınma yönündeki dönüşüm",
+            "points": 5,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R2",
+            "text": "iddiayı reddetme",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R3",
+            "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-V1-E04-R1",
+            "text": "Isınma yönündeki dönüşüm",
+            "points": 10,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R2",
+            "text": "iddiayı reddetme",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R3",
+            "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-V1-E04-R1",
+          "text": "Isınma yönündeki dönüşüm",
+          "points": 5,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E04-R2",
+          "text": "iddiayı reddetme",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E04-R3",
+          "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        }
+      ],
+      "accepted_alternatives": "“Isı enerjisi”, “ısıl enerji” ve “parçaların ısınmasına giden enerji” kabul edilir. Ses örneği ek olarak verilebilir. Sıcaklık bulgusunun yerine geçmez.",
+      "content_family": "723-fren-isinma",
+      "source": "R5 s.13–17; MEB s.72–76; TYMM 429",
+      "return_card_ids": [
+        "FB723-V1-K00"
+      ],
+      "incompatible_with": [],
+      "prefer_separate_from": [],
+      "visual_required": true,
+      "neutral_title": true,
+      "presentation_of": "FB723-B-P1-E04",
+      "visual_scope": "second",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/bisiklet-fren.webp",
+        "alt": "Bir bisikletin lastik, jant ve fren düzeneğinin yakın görünümü.",
+        "fit": "contain"
+      }
+    }
+  ],
+  "archive_ids": [
+    "FB711-V8-E02",
+    "FB714-V8-E01",
+    "FB714-V8-E05",
+    "FB711-V8-E01",
+    "FB711-V8-E04",
+    "FB711-V8-M03",
+    "FB715-V8-M02",
+    "FB721-B-V1-H01",
+    "FB714-C-V1-H01",
+    "FB715-C-V1-H01",
+    "FB711-C-V1-H01",
+    "FB711-C-V1-E01",
+    "FB711-C-P1-E02",
+    "FB711-C-P1-E04",
+    "FB715-C-V1-E01",
+    "FB715-C-P1-M02",
+    "FB723-B-P1-E04"
+  ],
+  "decisions": {
+    "FB714-V8-H01": "retain",
+    "FB714-V8-H02": "retain",
+    "FB711-V8-E02": "presentation",
+    "FB711-V8-M04": "retain",
+    "FB714-V8-E02": "retain",
+    "FB714-V8-E03": "retain",
+    "FB714-V8-E04": "retain",
+    "FB714-V8-M01": "retain",
+    "FB714-V8-M02": "retain",
+    "FB714-V8-M04": "retain",
+    "FB715-V8-E01": "retain",
+    "FB715-V8-M04": "retain",
+    "FB715-V8-H02": "retain",
+    "FB714-V8-E01": "archive",
+    "FB714-V8-E05": "archive",
+    "FB714-V8-E06": "retain",
+    "FB714-V8-M03": "retain",
+    "FB711-V8-E01": "presentation",
+    "FB711-V8-E03": "retain",
+    "FB711-V8-E06": "retain",
+    "FB711-V8-E04": "presentation",
+    "FB711-V8-E05": "retain",
+    "FB711-V8-M03": "presentation",
+    "FB715-V8-M01": "retain",
+    "FB715-V8-M03": "retain",
+    "FB715-V8-E02": "retain",
+    "FB715-V8-E05": "retain",
+    "FB715-V8-H01": "retain",
+    "FB715-V8-E03": "retain",
+    "FB715-V8-E04": "retain",
+    "FB715-V8-E06": "retain",
+    "FB715-V8-M02": "presentation",
+    "FB711-V6-M01": "legacy",
+    "FB711-V6-M02": "legacy",
+    "FB711-V6-H02": "legacy"
+  },
+  "incompatible_pairs": [
+    [
+      "FB711-C-P1-E02",
+      "FB711-C-V1-E01"
+    ],
+    [
+      "FB711-C-P1-E04",
+      "FB711-C-V1-E01"
+    ],
+    [
+      "FB711-C-P2-E01",
+      "FB711-C-P2-E02"
+    ],
+    [
+      "FB711-C-P2-E01",
+      "FB711-C-P2-E04"
+    ],
+    [
+      "FB711-C-P2-E01",
+      "FB711-V6-H02"
+    ],
+    [
+      "FB711-C-P2-E01",
+      "FB711-V6-M01"
+    ],
+    [
+      "FB711-C-P2-E01",
+      "FB711-V6-M02"
+    ],
+    [
+      "FB711-C-P2-H01",
+      "FB711-V8-E05"
+    ],
+    [
+      "FB711-C-V1-E01",
+      "FB711-V6-H02"
+    ],
+    [
+      "FB711-C-V1-E01",
+      "FB711-V6-M01"
+    ],
+    [
+      "FB711-C-V1-E01",
+      "FB711-V6-M02"
+    ],
+    [
+      "FB711-C-V1-H01",
+      "FB711-V8-E05"
+    ],
+    [
+      "FB711-C-V1-M01",
+      "FB711-V8-E03"
+    ],
+    [
+      "FB711-C-V1-M01",
+      "FB711-V8-E06"
+    ],
+    [
+      "FB711-C-V1-M01",
+      "FB711-V8-M04"
+    ],
+    [
+      "FB711-C-V1-M01",
+      "FB713-V8-E04"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-E02"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-E03"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-H01"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-H02"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-M01"
+    ],
+    [
+      "FB714-C-P2-H01",
+      "FB714-V8-M04"
+    ],
+    [
+      "FB714-C-V1-E01",
+      "FB714-V8-E02"
+    ],
+    [
+      "FB714-C-V1-E01",
+      "FB714-V8-H02"
+    ],
+    [
+      "FB714-C-V1-E01",
+      "FB714-V8-M04"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-E02"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-E03"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-H01"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-H02"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-M01"
+    ],
+    [
+      "FB714-C-V1-H01",
+      "FB714-V8-M04"
+    ],
+    [
+      "FB714-C-V1-M01",
+      "FB714-V8-E02"
+    ],
+    [
+      "FB714-C-V1-M01",
+      "FB714-V8-E05"
+    ],
+    [
+      "FB714-C-V1-M01",
+      "FB714-V8-M02"
+    ],
+    [
+      "FB715-C-P1-M02",
+      "FB715-C-V1-E01"
+    ],
+    [
+      "FB715-C-P2-E01",
+      "FB715-C-P2-M02"
+    ],
+    [
+      "FB715-C-P2-E01",
+      "FB715-V8-E01"
+    ],
+    [
+      "FB715-C-P2-E01",
+      "FB715-V8-E03"
+    ],
+    [
+      "FB715-C-P2-E01",
+      "FB715-V8-E05"
+    ],
+    [
+      "FB715-C-P2-E01",
+      "FB715-V8-M04"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-C-V1-M01"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-E02"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-E04"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-H01"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-H02"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-M01"
+    ],
+    [
+      "FB715-C-P2-H01",
+      "FB715-V8-M03"
+    ],
+    [
+      "FB715-C-V1-E01",
+      "FB715-V8-E01"
+    ],
+    [
+      "FB715-C-V1-E01",
+      "FB715-V8-E03"
+    ],
+    [
+      "FB715-C-V1-E01",
+      "FB715-V8-E05"
+    ],
+    [
+      "FB715-C-V1-E01",
+      "FB715-V8-M04"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-C-V1-M01"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-E02"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-E04"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-H01"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-H02"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-M01"
+    ],
+    [
+      "FB715-C-V1-H01",
+      "FB715-V8-M03"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-E02"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-E04"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-H01"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-H02"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-M01"
+    ],
+    [
+      "FB715-C-V1-M01",
+      "FB715-V8-M03"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-C-P2-H01"
+    ],
+    [
+      "FB721-C-P2-H01",
+      "FB721-V8-M03"
+    ],
+    [
+      "FB733-A-V1-H01",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB733-A-V1-M01",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB733-PILOT-V2-5",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB733-V1-H02",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB733-V1-M01",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB736-A-V1-E01",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB736-A-V1-H01",
+      "FB736-V2-E02"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB736-A-V1-M02",
+      "FB736-V2-E02"
+    ],
+    [
+      "FB736-V1-E04",
+      "FB736-V2-E03"
+    ],
+    [
+      "FB736-V1-H01",
+      "FB736-V2-E02"
+    ],
+    [
+      "FB736-V1-H02",
+      "FB736-V2-E02"
+    ],
+    [
+      "FB736-V1-M02",
+      "FB736-V2-E02"
+    ],
+    [
+      "FB723-PILOT-V2-2",
+      "FB723-C-P2-E04"
+    ],
+    [
+      "FB723-B-V1-H01",
+      "FB723-C-P2-E04"
+    ]
+  ],
+  "quick_visuals": {
+    "FB711-V6-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-space-photos.svg",
+      "caption": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir.",
+      "alt": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir."
+    },
+    "FB711-V6-K05": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-space-photos.svg",
+      "caption": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir.",
+      "alt": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir."
+    },
+    "FB711-V6-K06": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/hubble.jpg",
+      "caption": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+      "alt": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+      "credit_ref": "hubble"
+    },
+    "FB711-V6-K07": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-space-photos.svg",
+      "caption": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir.",
+      "alt": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir."
+    },
+    "FB711-V6-K09": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/hubble.jpg",
+      "caption": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+      "alt": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+      "credit_ref": "hubble"
+    },
+    "FB711-V6-K11": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-lights.svg",
+      "caption": "Aşağı yönlendirilen dış aydınlatma gereksiz gökyüzü aydınlanmasını azaltır.",
+      "alt": "Aşağı yönlendirilen dış aydınlatma gereksiz gökyüzü aydınlanmasını azaltır."
+    },
+    "FB714-V7-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/714-formation.svg",
+      "caption": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur.",
+      "alt": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur."
+    },
+    "FB714-V7-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/714-formation.svg",
+      "caption": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur.",
+      "alt": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur."
+    },
+    "FB714-V7-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-cycle.svg",
+      "caption": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir.",
+      "alt": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir."
+    },
+    "FB714-V7-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-cycle.svg",
+      "caption": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir.",
+      "alt": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir."
+    },
+    "FB714-V7-K05": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-cycle.svg",
+      "caption": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir.",
+      "alt": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir."
+    },
+    "FB714-V7-K06": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/714-stellar.svg",
+      "caption": "Mavi-beyaz, sarı ve kırmızı renkler yüzey sıcaklığıyla ilişkilidir. Renk tek başına yaşam süresi hakkında kesin sonuç vermez.",
+      "alt": "Mavi-beyaz, sarı ve kırmızı renkler yüzey sıcaklığıyla ilişkilidir. Renk tek başına yaşam süresi hakkında kesin sonuç vermez."
+    },
+    "FB715-V6-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-full-galaxy.svg",
+      "caption": "Güneş bir yıldızdır. Andromeda bir galaksidir. Sağdaki tam galaksi gözlemi kızılötesi WISE verisinin renklerle temsilidir. NASA/JPL-Caltech/UCLA.",
+      "alt": "Güneş bir yıldızdır. Andromeda bir galaksidir. Q görseli galaksinin bir bölümünü gösteren NASA/ESA Hubble mozaiğidir. Güneş görseli NASA/SDO ve ALMA kaynaklıdır."
+    },
+    "FB715-V6-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/teach-full-galaxy.svg",
+      "caption": "Güneş bir yıldızdır. Andromeda bir galaksidir. Sağdaki tam galaksi gözlemi kızılötesi WISE verisinin renklerle temsilidir. NASA/JPL-Caltech/UCLA.",
+      "alt": "Güneş bir yıldızdır. Andromeda bir galaksidir. Q görseli galaksinin bir bölümünü gösteren NASA/ESA Hubble mozaiğidir. Güneş görseli NASA/SDO ve ALMA kaynaklıdır."
+    },
+    "FB715-V6-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/715-capsama.svg",
+      "caption": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez.",
+      "alt": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez."
+    },
+    "FB715-V6-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-visual-c-v1/715-capsama.svg",
+      "caption": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez.",
+      "alt": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez."
+    }
+  },
+  "section_visuals": {
+    "FB.7.1.1": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/teach-space-photos.svg",
+        "caption": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir.",
+        "alt": "Discovery ile yörüngedeki Uluslararası Uzay İstasyonu iki ayrı araçtır. Fotoğraflar NASA, ölçek ortak değildir."
+      },
+      null,
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/hubble.jpg",
+        "caption": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+        "alt": "Yer teleskoplarından farklı olarak Hubble atmosferin dışında gözlem yapar. NASA.",
+        "credit_ref": "hubble"
+      },
+      null,
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/teach-lights.svg",
+        "caption": "Aşağı yönlendirilen dış aydınlatma gereksiz gökyüzü aydınlanmasını azaltır.",
+        "alt": "Aşağı yönlendirilen dış aydınlatma gereksiz gökyüzü aydınlanmasını azaltır."
+      }
+    ],
+    "FB.7.1.4": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/714-stellar.svg",
+        "caption": "Mavi-beyaz, sarı ve kırmızı renkler yüzey sıcaklığıyla ilişkilidir. Renk tek başına yaşam süresi hakkında kesin sonuç vermez.",
+        "alt": "Mavi-beyaz, sarı ve kırmızı renkler yüzey sıcaklığıyla ilişkilidir. Renk tek başına yaşam süresi hakkında kesin sonuç vermez."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/714-formation.svg",
+        "caption": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur.",
+        "alt": "Bulutsudaki gaz ve toz, kütle çekimiyle bir araya gelir. Yoğunlaşan önyıldızdan yeni yıldız oluşur."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/teach-cycle.svg",
+        "caption": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir.",
+        "alt": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir."
+      },
+      null,
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/teach-cycle.svg",
+        "caption": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir.",
+        "alt": "Yaşam yolu başlangıç kütlesine göre ayrılır. Güneş küçük kütleli yaşam yolunu izler. Büyük kütleli yol süpernovadan sonra iki olası sonuca ayrılabilir."
+      }
+    ],
+    "FB.7.1.5": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/teach-full-galaxy.svg",
+        "caption": "Güneş bir yıldızdır. Andromeda bir galaksidir. Sağdaki tam galaksi gözlemi kızılötesi WISE verisinin renklerle temsilidir. NASA/JPL-Caltech/UCLA.",
+        "alt": "Güneş bir yıldızdır. Andromeda bir galaksidir. Q görseli galaksinin bir bölümünü gösteren NASA/ESA Hubble mozaiğidir. Güneş görseli NASA/SDO ve ALMA kaynaklıdır."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-visual-c-v1/715-capsama.svg",
+        "caption": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez.",
+        "alt": "Dünya Güneş Sistemi’nin; Güneş Sistemi Samanyolu’nun; Samanyolu evrenin içindedir. Şema uzaklıkları ve fiziksel şekilleri göstermez."
+      }
+    ]
+  },
+  "section_tables": {
+    "fb711-araclar": {
+      "caption": "Uzay araçları",
+      "headers": [
+        "Araç",
+        "Örnek görev"
+      ],
+      "rows": [
+        [
+          "Uzay sondası",
+          "Gök cisimlerini araştırır."
+        ],
+        [
+          "Uzay roketi",
+          "Araç veya yükü uzaya taşır."
+        ],
+        [
+          "Yapay uydu",
+          "Yörüngede gözlem veya iletişim sağlar."
+        ],
+        [
+          "Uzay mekiği",
+          "İnsan ve yük taşır."
+        ],
+        [
+          "Uzay istasyonu",
+          "Yörüngede yaşam ve araştırma ortamı sağlar."
+        ],
+        [
+          "Uzay teleskobu",
+          "Uzaydan gözlem yapar."
+        ]
+      ]
+    }
+  },
+  "source_sha256": "c37f4b9422cf92d7500853c266f5147286d3703cb6b80dd754200cf16adf0241",
+  "sam_sha256": "9f1c84f0da03fd0ab4bc34ebbe0b1aa8e8bbbea66132c5e5b9638cf34d6505c7",
+  "image_sources": {
+    "cycle": {
+      "original_sha256": "652f7e59d53e04b6f4b73845f8d9b334aa9092e01b8498735f669fb6fc615736",
+      "webp_sha256": "f231258f9085cb32996542c47c459badf97d64707a0a1da3bba073351ec24861",
+      "bytes": 231042,
+      "dimensions": [
+        970,
+        647
+      ]
+    },
+    "formation": {
+      "original_sha256": "892bf5dbbae35e1187e7347aa8139fc64642a62e06027c068674f0a492d03007",
+      "webp_sha256": "68b1719ea8556d634393736e8101f3ebbd3317f598a75ae309a46d5d98120045",
+      "bytes": 114860,
+      "dimensions": [
+        970,
+        323
+      ]
+    },
+    "lights": {
+      "original_sha256": "eec7f95b425fd928881d313ef75822a5d68b49de5efd8e6c4873f1c9995fcef7",
+      "webp_sha256": "c571bd1b84fc751d80301176a3b53f9a99cc2d5e9284f20066a434fb8ffe96b6",
+      "bytes": 107206,
+      "dimensions": [
+        970,
+        485
+      ]
+    },
+    "stellar": {
+      "original_sha256": "1eaf40380fcc3c0293bfbfe9e899967099008672d4184ba9c6e5e5deeede7a11",
+      "webp_sha256": "1860976f085d2a85d8e37291ca40470ef69ffb7822bdeb799035d3e8996c019d",
+      "bytes": 109992,
+      "dimensions": [
+        970,
+        325
+      ]
+    },
+    "bicycle_brake": {
+      "original_sha256": "76006c5c81ab94d4b9ae6b30ad5f4577eeb2576d137e19702ab71daa92435028",
+      "webp_sha256": "f40d9fe3f386ba603078114c9c7bdb7f3729939352822fd9b19660f71ef3e68d",
+      "bytes": 133274,
+      "dimensions": [
+        960,
+        640
+      ]
+    }
+  },
+  "photo_sources": {
+    "WISE": {
+      "id": "PIA12832",
+      "url": "https://science.nasa.gov/photojournal/our-neighbor-andromeda/",
+      "credit": "NASA/JPL-Caltech/UCLA",
+      "sha256": "8aa8e83eb31467e0a80493a91e88f4cb33fb109ed8869297d3185358afcdd5fc"
+    },
+    "ISS": {
+      "id": "S133-E-006859",
+      "url": "https://www.nasa.gov/image-article/international-space-station-40/",
+      "credit": "NASA",
+      "crop": [
+        0,
+        0,
+        1041,
+        692
+      ]
+    }
+  }
+}

@@ -1,0 +1,1219 @@
+{
+  "questions": [
+    {
+      "id": "FB722-PILOT-V2-1",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Görselde dört deney arabasının kütlesi, sürati ve aynı zemin düzeyinden yüksekliği verilmiştir. K ile L’nin kinetik enerjilerini, M ile N’nin çekim potansiyel enerjilerini karşılaştırınız. Her karşılaştırmada sonucun hangi özelliğe bağlı olduğunu ve hangi özelliğin aynı kaldığını yazınız.",
+      "sample_answer": "L’nin kinetik enerjisi daha büyük. Süratleri aynı, L’nin kütlesi daha büyük. N’nin çekim potansiyel enerjisi daha büyük. Arabalar aynı yerde ve eşit kütlede; N daha yüksekte.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 2
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 2
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul doğru."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 3
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 3
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul doğru."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 4
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 4
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir sabit koşul doğru."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB722-PILOT-V2-1-R1",
+          "text": "L’yi seçer.",
+          "points": 3
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R2",
+          "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+          "points": 3
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R3",
+          "text": "N’yi seçer.",
+          "points": 3
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R4",
+          "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+          "points": 3
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R5",
+          "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul doğru."
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s1.svg",
+        "alt": "Ortak zemin üzerine yerleştirilmiş dört özdeş araba. K ile L zeminde, M ile N yükseltilmiş platformlarda. Ölçümler tabloda.",
+        "fit": "contain"
+      },
+      "table": {
+        "headers": [
+          "Araba",
+          "Kütle",
+          "Yükseklik",
+          "Sürat"
+        ],
+        "rows": [
+          [
+            "K",
+            "2 kg",
+            "0 m",
+            "6 m/s"
+          ],
+          [
+            "L",
+            "3 kg",
+            "0 m",
+            "6 m/s"
+          ],
+          [
+            "M",
+            "4 kg",
+            "2 m",
+            "Durgun"
+          ],
+          [
+            "N",
+            "4 kg",
+            "4 m",
+            "Durgun"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB723-PILOT-V2-2",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Özdeş toplar, aynı biçimdeki iki pistte A noktasından durgun hâlde bırakılıyor. İkisi de en alttaki B’den geçip karşı yamaca çıkıyor. P pistinde sürtünme ihmal ediliyor. R pistinde pürüzlü bölüm var; top karşı yamaçta daha alçak bir noktaya ulaşıyor. Örnek kayıtta R’nin temas bölgesinde bir miktar ısınma da görülüyor.\n\na) P’de top A’dan B’ye inerken baskın enerji dönüşümü nedir?\nb) R’deki topun daha az yükselmesi, enerjinin yok olduğunu gösterir mi? İki gözlemden yararlanarak açıklayınız.",
+      "sample_answer": "P’de çekim potansiyel enerjisi kinetik enerjiye dönüşür. R’de top daha az yükselir. Temas bölgesinin ısınması, sürtünmeyle enerjinin bir bölümünün ısıl enerjiye dönüştüğünü destekler. Top ve çevre birlikte düşünüldüğünde enerji yok olmaz.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir enerji türü doğru."
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 2
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 3
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir enerji türü doğru."
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 3
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 4
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 4
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 6,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir enerji türü doğru."
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 4
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 6
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 4
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-PILOT-V2-2-R1",
+          "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+          "points": 4,
+          "partial_points": 2,
+          "partial_description": "Yalnız bir enerji türü doğru."
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R2",
+          "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+          "points": 3
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R3",
+          "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+          "points": 4
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R4",
+          "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+          "points": 4
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s2.svg",
+        "alt": "A, B ve karşı yamaçlı iki aynı pist. Toplar A’da eş yükseklikte. R’nin temas bölümünde pürüzlü şerit var ve sağdaki top daha alçak.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB731-PILOT-V2-3",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Sindirim sistemi modelinde K, L ve M işaretlenmiştir.\n\na) Karbonhidratların ve proteinlerin kimyasal sindiriminin başladığı organları harf ve adlarıyla yazınız.\nb) L’de sindirim gerçekleşir mi? L’nin görevini yazınız.",
+      "sample_answer": "Karbonhidratların kimyasal sindirimi K, ağızda; proteinlerin kimyasal sindirimi M, midede başlar. L, yemek borusudur. Burada sindirim gerçekleşmez; besinleri yutaktan mideye iletir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 4
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-PILOT-V2-3-R1",
+          "text": "K harfini belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R2",
+          "text": "Ağzı belirtir.",
+          "points": 3
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R3",
+          "text": "M harfini belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R4",
+          "text": "Mideyi belirtir.",
+          "points": 3
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R5",
+          "text": "L’de sindirim gerçekleşmediğini belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R6",
+          "text": "L’nin besinleri mideye ilettiğini belirtir.",
+          "points": 3
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s3.svg",
+        "alt": "K, yüzün alt tarafındaki iç boşluğu gösterir. L, göğsün ortasındaki uzun dar yapıyı; M, göğsün altında sağdaki kıvrımlı yapıyı gösterir.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB731-PILOT-V2-4",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "hard",
+      "title": "",
+      "stem": "Bir sindirim modeli üç tüpte eşit miktarda yağ gösteriyor. Sıcaklık ve karıştırma koşulları aynı. 2 ve 3’te eşit miktarda Y var.\n\n\na) X ve Y’yi üreten organları, salgıların adlarını ve her salgının yardımcı olduğu sindirim türünü yazınız.\nb) Bu salgılar sindirim kanalında nereye ulaşır? X’in 3. tüpteki sonuca nasıl katkı sağladığını açıklayınız.",
+      "sample_answer": "X karaciğerin ürettiği safra sıvısıdır; yağı damlacıklara ayırarak fiziksel sindirime yardımcı olur. Y pankreas öz suyudur; yağların kimyasal sindirimine yardımcı olur. İki salgı ince bağırsağa ulaşır. Küçük damlacıklarda temas yüzeyi arttığı için Y daha kolay etki eder.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-PILOT-V2-4-R1",
+          "text": "X’i karaciğerle eşleştirir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R2",
+          "text": "Safrayı belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R3",
+          "text": "Fiziksel veya mekanik sindirimi belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R4",
+          "text": "Y’yi pankreasla eşleştirir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R5",
+          "text": "Pankreas öz suyunu belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R6",
+          "text": "Kimyasal sindirimi belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R7",
+          "text": "İnce bağırsağı belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R8",
+          "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik."
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s4.svg",
+        "alt": "Aynı boy, biçim ve sıvı seviyesinde 1, 2 ve 3 numaralı tüpler. Yalnız 1’in yanında küçük damlacık ayrıntısı vardır.",
+        "fit": "contain"
+      },
+      "table": {
+        "headers": [
+          "Tüp",
+          "İçerik",
+          "Model kaydı"
+        ],
+        "rows": [
+          [
+            "1",
+            "Yağ + X",
+            "Yağ küçük damlacıklara ayrılıyor. Yağın yapısı değişmiyor."
+          ],
+          [
+            "2",
+            "Yağ + Y",
+            "Kimyasal değişim gerçekleşiyor."
+          ],
+          [
+            "3",
+            "Yağ + X + Y",
+            "Kimyasal değişim 2’ye göre daha kısa sürede gerçekleşiyor."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB733-PILOT-V2-5",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Modelde kanın izlediği yönler oklarla, dört damar 1–4 ile gösterilmiştir.\n\na) Damarları atardamar ve toplardamar olarak sınıflandırınız. Kararınızda kullandığınız kuralı yazınız.\nb) Küçük ve büyük kan dolaşımında kullanılan damar numaralarını yazınız. Bu yolların her birinde, kan organ veya dokulardan geçerken oksijen oranı nasıl değişir?",
+      "sample_answer": "1 ve 3 atardamar, 2 ve 4 toplardamar. Atardamar kanı kalpten götürür; toplardamar kalbe getirir. Küçük dolaşım 1–2; akciğerlerde kandaki oksijen artar. Büyük dolaşım 3–4; vücut dokularında kandaki oksijen azalır.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 1
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 2
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir yön doğru."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara."
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 2
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-PILOT-V2-5-R1",
+          "text": "1’i atardamar olarak belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R2",
+          "text": "2’yi toplardamar olarak belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R3",
+          "text": "3’ü atardamar olarak belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R4",
+          "text": "4’ü toplardamar olarak belirtir.",
+          "points": 1
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R5",
+          "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Yalnız bir yön doğru."
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R6",
+          "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız tek doğru numara."
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R7",
+          "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız tek doğru numara."
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R8",
+          "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R9",
+          "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+          "points": 2
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s5.svg",
+        "alt": "Akciğerler üstte, kalp ortada, dokular altta. 1 sol üstte yukarı, 2 sağ üstte aşağı, 3 sağ altta aşağı, 4 sol altta yukarı yönlü.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB733-PILOT-V2-6",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Aşağıdaki görevleri yerine getiren kan bileşenlerini sırasıyla yazınız:\n\n1. Yaralanmada pıhtılaşmaya yardım eder.\n2. Mikroplara karşı savunmada görev alır.\n3. Oksijen ve karbondioksit taşınmasında görev alır.\n4. Kanın sıvı bölümüdür; besin ve atık maddelerin taşınmasına yardım eder.\n\nKan ile doku hücreleri arasında madde alışverişinin gerçekleştiği damar türünü yazınız. Bu alışverişte taşınan bir maddeye örnek verip hangi yönde geçtiğini belirtiniz.",
+      "sample_answer": "1 kan pulcukları, 2 akyuvarlar, 3 alyuvarlar, 4 kan plazması. Kılcal damar, kan ile doku hücreleri arasında madde alışverişini sağlar. Örneğin oksijen kandan doku hücrelerine geçer.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 1
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-PILOT-V2-6-R1",
+          "text": "Kan pulcuklarını belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R2",
+          "text": "Akyuvarları belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R3",
+          "text": "Alyuvarları belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R4",
+          "text": "Plazmayı belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R5",
+          "text": "Kılcal damarı belirtir.",
+          "points": 3
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R6",
+          "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+          "points": 4,
+          "partial_points": 2,
+          "partial_description": "Geçerli madde örneği var, yön eksik."
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 15
+    },
+    {
+      "id": "FB734-PILOT-V2-7",
+      "outcome_id": "FB.7.3.4",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Bir yetişkin “Yalnız yakınım kana ihtiyaç duyarsa bağış yaparım” diyor.\n\na) Herkes böyle davransa ihtiyaç anında ne sorun yaşanabilir? Düzenli gönüllü bağışın bu sorunu nasıl azalttığını açıklayınız.\nb) Okul çevresindeki uygun yetişkinlere yönelik bir bilgilendirme önerisi yazınız. Önerinizde başvurulabilecek bir kurum veya yetkili birim belirtiniz.",
+      "sample_answer": "İhtiyaç beklenmedik anda ortaya çıkabilir ve herkesin uygun bir bağışçı yakını olmayabilir. Uygun yetişkinlerin ihtiyaç çıkmadan düzenli bağış yapması stokları destekler ve tanımadığımız kişilere de yardım eder. Okul, Türk Kızılay ile bir bilgilendirme etkinliği düzenleyip yetişkinlere resmî başvuru yollarını duyurabilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 3
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 3
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 4
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 5
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 6
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 6
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 4
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB734-PILOT-V2-7-R1",
+          "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+          "points": 2
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R2",
+          "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+          "points": 3
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R3",
+          "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+          "points": 3
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R4",
+          "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+          "points": 2
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "pilot_points": 10
+    }
+  ],
+  "teaching": {
+    "FB.7.3.1": {
+      "quick": "Besin, ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa, kalın bağırsağa ve anüse ilerler. Yutak ve yemek borusu iletir. Çiğneme ve midenin kas hareketleri fiziksel sindirime örnektir. Fiziksel sindirim besinin yapısını değiştirmeden parça boyutunu küçültür. Kimyasal sindirimde enzim ve su yardımıyla besin daha küçük yapı taşlarına ayrılır. Karbonhidratların kimyasal sindirimi ağızda, proteinlerinki midede, yağlarınki ince bağırsakta başlar. Üçü de ince bağırsakta tamamlanır.",
+      "deep": "Karaciğerin ürettiği safra yağları küçük damlacıklara ayırmaya yardım eder. Pankreas öz suyu ince bağırsakta kimyasal sindirime yardımcı olur. Besinler karaciğer ve pankreasın içinden geçmez; salgılar sindirim kanalına ulaşır. Sindirilen besinlerin emilimi ince bağırsakta gerçekleşir. Villuslar, ince bağırsağın iç yüzeyindeki çıkıntılardır; emilim yüzeyini artırır. Bu temel görev MEB basılı s.95 ve onaylı U3 fiziksel s.4’te açıkça var. Kılcal damar veya molekül ayrıntısına girmeden öğretimde korunur. Kalın bağırsakta kalan suyun ve bazı mineral/vitaminlerin bir bölümü emilir; artıklar anüsten uzaklaştırılır."
+    },
+    "FB.7.3.3": {
+      "quick": "Kalp kanı pompalar. Nabız kalp atış hızını gösterir. Atardamar kalpten götürür, toplardamar kalbe getirir, kılcal damar kan ile dokular arasında madde alışverişini sağlar. Küçük dolaşım kalp–akciğer–kalp, büyük dolaşım kalp–vücut dokuları–kalp yoludur. Akciğerlerde oksijen artar, dokularda azalır.",
+      "deep": "Damar türünü taşıdığı oksijen oranından önce kalbe göre akış yönüyle tanı. Akciğere giden kanın oksijen oranı düşük olabilir; damar yine kalpten çıktığı için atardamardır. Akciğerden dönen damar, oksijen oranı artmış kan taşısa da toplardamardır. Küçük kan dolaşımını açıklayan İbnü’n Nefîs bilim tarihi notunda yer alır. Plazma kanın sıvı bölümüdür ve maddelerin taşınmasına yardım eder. Alyuvarlar oksijen ve karbondioksit taşınmasına, akyuvarlar savunmaya, kan pulcukları pıhtılaşmaya katkı sağlar. Kan pulcukları biyolojik olarak hücre parçacıklarıdır; öğrenci metninde bileşen adı ve görevi yeterli. Kalp odacığı, özel damar adı, kan bileşeninin yapısı ve normal nabız aralığı ezberletilmez."
+    },
+    "FB.7.3.4": {
+      "quick": "Uygun gönüllü yetişkinlerin düzenli kan bağışı, ihtiyaç ortaya çıkmadan kan teminine katkı sağlar. Türkiye’de Türk Kızılay ve ilgili yetkili sağlık birimleri bilgilendirme ve başvuru için örnektir. Kan ve organ bağışı toplumsal dayanışmayı güçlendirir.",
+      "deep": "Bir ameliyat veya acil durumda kişinin uygun bağışçı yakını olmayabilir. Bu nedenle gönüllü bağışın ihtiyaç haberinden önce de yapılması topluma yarar sağlar. Öğrencilerin rolü güvenilir bilgilendirme yapmak ve uygun yetişkinleri resmî kaynaklara yönlendirmektir. Organ bağışı, ihtiyacı olan kişinin tedavisine ve yaşam kalitesine katkı sağlayabilir. Organ bağışı ayrı başvuru ve uzman değerlendirmesi gerektiren bir süreçtir; pilotta organ bağışı mevzuatı, tıbbi koşullar veya yaş/kilo sayıları ölçülmez. MEB’in ilgili sayfası gönüllü ve sürekli bağışı destekliyor; mutlak “yapay üretilemez” cümlesi bu sorunun gerekçesine alınmadı."
+    }
+  },
+  "illustrations": {
+    "FB.7.2.2": "assets/g7-s5-pilot-v1/s1.svg",
+    "FB.7.2.3": "assets/g7-s5-pilot-v1/s2.svg",
+    "FB.7.3.1": "assets/g7-s5-pilot-v1/study-digest.svg",
+    "FB.7.3.3": "assets/g7-s5-pilot-v1/study-circulation.svg"
+  },
+  "sources": {
+    "cart": {
+      "sha256_source": "f591bc90d1dec795a00aa5930edf80885edf6bb0f006e9521c4d059d33219316",
+      "sha256_webp": "20ed3ab91839b8fa3e261aee5091e8fd922f101163c4703f57b3d61156ca1e2a",
+      "size": 36016,
+      "dimensions": [
+        900,
+        300
+      ]
+    },
+    "track": {
+      "sha256_source": "bf69360d2e2dc5c65060a5c5e43903cbf34285e3dcabc5a28943d1b84e72fcb9",
+      "sha256_webp": "aed16ec740fb1b1fe8c1aeb3fd10ea03c50b47cd82c4e40c85760c4ec2f2b50d",
+      "size": 38042,
+      "dimensions": [
+        1050,
+        350
+      ]
+    },
+    "digest": {
+      "sha256_source": "a0671d40af11d5c8ed466eef94cb1e75ea9e1cb16879be8469f3bd9d5e51ab0d",
+      "sha256_webp": "0a1f1e97fda39dd119572a68b0de7b3d5d38667989855efddaf1e3364170ea13",
+      "size": 74440,
+      "dimensions": [
+        830,
+        1107
+      ]
+    },
+    "circulation": {
+      "sha256_source": "459ed5df2f3135068e3a45880430acba396e88875ce8e6cdda1604c40868d1bd",
+      "sha256_webp": "b8e357542d5e1d3d7511181208d377c281858fff6d2d5ee8a4b1ac4e4620a0d5",
+      "size": 129872,
+      "dimensions": [
+        830,
+        1107
+      ]
+    },
+    "tube": {
+      "sha256_source": "6409e71156637d453ec62b7d9e372ec03049126d91f580bd41ced4f434c62ea4",
+      "sha256_webp": "808dcbe390abef564f668d4a9270efba1bbf85e2184f2bd2ad818c427b7a0a90",
+      "size": 74914,
+      "dimensions": [
+        610,
+        915
+      ]
+    }
+  }
+}

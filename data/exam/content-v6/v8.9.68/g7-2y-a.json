@@ -1,0 +1,4600 @@
+{
+  "version": "g7-2y-a-v1",
+  "exam": 2,
+  "questions": [
+    {
+      "id": "FB731-A-V1-E01",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde besin 1 → 2 → 3 → 4 yolunu izliyor. Bu dört bölümün hangilerinde sindirim gerçekleşmez? İki numarayı ve adlarını yazınız. 5’in sindirim kanalına dahil olup olmadığını ve sindirime nasıl yardımcı olduğunu açıklayınız.",
+      "sample_answer": "1 yemek borusu, 4 kalın bağırsak. 5 karaciğerdir; besin kanalının üzerinde yer almaz, ürettiği safra ince bağırsağa ulaşarak yağların fiziksel sindirimine yardım eder.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-A-V1-E01-R1",
+            "text": "1 ve yemek borusu",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru ad veya numara."
+          },
+          {
+            "id": "FB731-A-V1-E01-R2",
+            "text": "4 ve kalın bağırsak",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru ad veya numara."
+          },
+          {
+            "id": "FB731-A-V1-E01-R3",
+            "text": "Besin yolu ile yardımcı organı ayırır",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-E01-R4",
+            "text": "Safranın yağların fiziksel sindirimine katkısı",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız safra veya yalnız doğru etki."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-A-V1-E01-R1",
+            "text": "1 ve yemek borusu",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru ad veya numara."
+          },
+          {
+            "id": "FB731-A-V1-E01-R2",
+            "text": "4 ve kalın bağırsak",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru ad veya numara."
+          },
+          {
+            "id": "FB731-A-V1-E01-R3",
+            "text": "Besin yolu ile yardımcı organı ayırır",
+            "points": 6,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-E01-R4",
+            "text": "Safranın yağların fiziksel sindirimine katkısı",
+            "points": 6,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K04",
+              "FB731-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız safra veya yalnız doğru etki."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-A-V1-E01-R1",
+          "text": "1 ve yemek borusu",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K04",
+            "FB731-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru ad veya numara."
+        },
+        {
+          "id": "FB731-A-V1-E01-R2",
+          "text": "4 ve kalın bağırsak",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K04",
+            "FB731-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru ad veya numara."
+        },
+        {
+          "id": "FB731-A-V1-E01-R3",
+          "text": "Besin yolu ile yardımcı organı ayırır",
+          "points": 3,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K04",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-E01-R4",
+          "text": "Safranın yağların fiziksel sindirimine katkısı",
+          "points": 3,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K04",
+            "FB731-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız safra veya yalnız doğru etki."
+        }
+      ],
+      "accepted_alternatives": "İlk iki ölçütte yalnız doğru ad veya numara kısmi puan alır. Son ölçütte yalnız safra veya yalnız doğru etki kısmi puan alır.",
+      "return_card_ids": [
+        "FB731-V1-K00",
+        "FB731-V1-K02",
+        "FB731-V1-K04",
+        "FB731-V1-K05"
+      ],
+      "content_family": "731-A-E01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/731-e01.svg",
+        "alt": "1 göğüsteki ince uzun bölümde, 2 kıvrımlı üst bölümde, 3 ortadaki kıvrımlarda, 4 bunların dış çerçevesinde, 5 üstteki geniş dokuda."
+      }
+    },
+    {
+      "id": "FB731-A-V1-M01",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "P ve R, ince ve kalın bağırsağın iç yüzeylerinden alınan iki modeldir. P’de parmak benzeri çıkıntılar görülüyor. R’de P’deki gibi çıkıntılar yok. P’deki çıkıntıların adını ve emilime nasıl katkı sağladığını yazınız. Sindirilmiş besinlerin emiliminin büyük bölümü hangi modelde, geriye kalan suyun bir bölümünün emilimi hangi modelde gerçekleşir?",
+      "sample_answer": "“Villuslar, temas yüzeyini artırarak emilimi kolaylaştırır. Sindirilmiş besinlerin emiliminin büyük bölümü P’de, geriye kalan suyun bir bölümünün emilimi R’de gerçekleşir.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-A-V1-M01-R1",
+            "text": "Villus",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R2",
+            "text": "Yüzey artışı ile emilimi ilişkilendirir",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru yüzey artışı."
+          },
+          {
+            "id": "FB731-A-V1-M01-R3",
+            "text": "P’de sindirilmiş besin emilimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R4",
+            "text": "R’de kalan su emilimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-A-V1-M01-R1",
+            "text": "Villus",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R2",
+            "text": "Yüzey artışı ile emilimi ilişkilendirir",
+            "points": 6,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru yüzey artışı."
+          },
+          {
+            "id": "FB731-A-V1-M01-R3",
+            "text": "P’de sindirilmiş besin emilimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R4",
+            "text": "R’de kalan su emilimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-A-V1-M01-R1",
+            "text": "Villus",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R2",
+            "text": "Yüzey artışı ile emilimi ilişkilendirir",
+            "points": 8,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru yüzey artışı."
+          },
+          {
+            "id": "FB731-A-V1-M01-R3",
+            "text": "P’de sindirilmiş besin emilimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M01-R4",
+            "text": "R’de kalan su emilimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K03",
+              "FB731-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-A-V1-M01-R1",
+          "text": "Villus",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K03",
+            "FB731-V1-K04"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M01-R2",
+          "text": "Yüzey artışı ile emilimi ilişkilendirir",
+          "points": 4,
+          "return_card_ids": [
+            "FB731-V1-K03",
+            "FB731-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru yüzey artışı."
+        },
+        {
+          "id": "FB731-A-V1-M01-R3",
+          "text": "P’de sindirilmiş besin emilimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K03",
+            "FB731-V1-K04"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M01-R4",
+          "text": "R’de kalan su emilimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K03",
+            "FB731-V1-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Kalın bağırsakta bazı mineral ve vitaminlerin emilimi doğru ek bilgidir. Su yerine tek başına yeterli sayılmaz. İnce bağırsakta da su emilir.",
+      "return_card_ids": [
+        "FB731-V1-K03",
+        "FB731-V1-K04"
+      ],
+      "content_family": "731-A-M01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/731-m01.svg",
+        "alt": "P’de yüzeyden çıkan çok sayıda uzantı; R’de aynı tür uzantılar görünmüyor."
+      }
+    },
+    {
+      "id": "FB731-A-V1-M02",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Tabloda dört besin veya madde grubu için kayıt verilmiştir.\nK, L ve M’ye karşılık gelen besin gruplarını yazınız. N grubuna iki örnek verip bunların neden kimyasal sindirim gerektirmediğini açıklayınız.",
+      "sample_answer": "“K karbonhidrat, L protein, M yağ. Su ve vitamin örnektir; emilmek için kimyasal sindirimle daha küçük parçalara ayrılmaları gerekmez.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-A-V1-M02-R1",
+            "text": "K: karbonhidrat",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R2",
+            "text": "L: protein",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R3",
+            "text": "M: yağ",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R4",
+            "text": "İlk uygun N örneği",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R5",
+            "text": "Farklı ikinci N örneği",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R6",
+            "text": "Kimyasal sindirim gerekmemesini açıklar",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-A-V1-M02-R1",
+            "text": "K: karbonhidrat",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R2",
+            "text": "L: protein",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R3",
+            "text": "M: yağ",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R4",
+            "text": "İlk uygun N örneği",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R5",
+            "text": "Farklı ikinci N örneği",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R6",
+            "text": "Kimyasal sindirim gerekmemesini açıklar",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-A-V1-M02-R1",
+            "text": "K: karbonhidrat",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R2",
+            "text": "L: protein",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R3",
+            "text": "M: yağ",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R4",
+            "text": "İlk uygun N örneği",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R5",
+            "text": "Farklı ikinci N örneği",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-M02-R6",
+            "text": "Kimyasal sindirim gerekmemesini açıklar",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K06"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-A-V1-M02-R1",
+          "text": "K: karbonhidrat",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M02-R2",
+          "text": "L: protein",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M02-R3",
+          "text": "M: yağ",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M02-R4",
+          "text": "İlk uygun N örneği",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M02-R5",
+          "text": "Farklı ikinci N örneği",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-M02-R6",
+          "text": "Kimyasal sindirim gerekmemesini açıklar",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K06"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Mineral de kabul edilir. İki örnek farklı madde gruplarından olmalı. Emilime uygun büyüklükte veya yapıda olduklarını söylemek yeterli.",
+      "return_card_ids": [
+        "FB731-V1-K01",
+        "FB731-V1-K03",
+        "FB731-V1-K06"
+      ],
+      "content_family": "731-A-M02",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "table": {
+        "headers": [
+          "Kayıt",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "K",
+            "Kimyasal sindirim ağızda başlar, ince bağırsakta tamamlanır."
+          ],
+          [
+            "L",
+            "Midede başlar, ince bağırsakta tamamlanır."
+          ],
+          [
+            "M",
+            "İnce bağırsakta başlar ve orada tamamlanır."
+          ],
+          [
+            "N",
+            "Kimyasal sindirim geçirmeden emilebilir."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB731-A-V1-H01",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde A, B, C ve D işaretlidir. B ve C’den gelen salgıların D’ye ulaştığı gösteriliyor. Tostun A’da uğradığı fiziksel ve kimyasal sindirimi ayrı ayrı açıklayınız. B ve C’nin ürettiği salgıları yazınız. Bu iki salgının yağ üzerindeki farklı katkılarını karşılaştırınız.",
+      "sample_answer": "“A midede kas hareketleri besini karıştırıp parçalar. Mide öz suyundaki enzimler proteinlerin kimyasal sindirimini başlatır. B karaciğer safra, C pankreas pankreas öz suyu üretir. Safra yağı küçük damlacıklara ayırır; pankreas öz suyu yağların kimyasal sindirimine yardımcı olur.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-A-V1-H01-R1",
+            "text": "Mide kas hareketinin fiziksel etkisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R2",
+            "text": "Proteinin midede kimyasal sindirime başlaması",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R3",
+            "text": "Safra",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R4",
+            "text": "Pankreas öz suyu",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R5",
+            "text": "Safranın damlacık etkisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R6",
+            "text": "Pankreas öz suyunun kimyasal etkisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-A-V1-H01-R1",
+            "text": "Mide kas hareketinin fiziksel etkisi",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R2",
+            "text": "Proteinin midede kimyasal sindirime başlaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R3",
+            "text": "Safra",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R4",
+            "text": "Pankreas öz suyu",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R5",
+            "text": "Safranın damlacık etkisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R6",
+            "text": "Pankreas öz suyunun kimyasal etkisi",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-A-V1-H01-R1",
+            "text": "Mide kas hareketinin fiziksel etkisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R2",
+            "text": "Proteinin midede kimyasal sindirime başlaması",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R3",
+            "text": "Safra",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R4",
+            "text": "Pankreas öz suyu",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R5",
+            "text": "Safranın damlacık etkisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-A-V1-H01-R6",
+            "text": "Pankreas öz suyunun kimyasal etkisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-A-V1-H01-R1",
+          "text": "Mide kas hareketinin fiziksel etkisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-H01-R2",
+          "text": "Proteinin midede kimyasal sindirime başlaması",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-H01-R3",
+          "text": "Safra",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-H01-R4",
+          "text": "Pankreas öz suyu",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-H01-R5",
+          "text": "Safranın damlacık etkisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-A-V1-H01-R6",
+          "text": "Pankreas öz suyunun kimyasal etkisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Proteinin kimyasal sindiriminin midede başladığı açıklanır. Enzim adı zorunlu değildir.",
+      "return_card_ids": [
+        "FB731-V1-K01",
+        "FB731-V1-K03",
+        "FB731-V1-K05"
+      ],
+      "content_family": "731-A-H01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/731-h01.svg",
+        "alt": "A sağdaki kıvrımlı bölümde, B sol üstteki geniş dokuda, C alttaki uzunca dokuda. B ve C’den D’ye uzanan iki yol var."
+      }
+    },
+    {
+      "id": "FB733-A-V1-E01",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde X, Y ve Z damarları işaretlidir. Okları izleyerek üçünün damar türünü yazınız. Y’de kan ile doku arasında gerçekleşen olayı açıklayınız. Kandan dokuya geçebilen bir maddeye örnek veriniz.",
+      "sample_answer": "“X atardamar, Y kılcal damar, Z toplardamar. Y’de kan ve doku arasında madde alışverişi olur. Oksijen veya besin kandan dokuya geçebilir.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-A-V1-E01-R1",
+            "text": "X atardamar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R2",
+            "text": "Y kılcal damar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R3",
+            "text": "Z toplardamar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R4",
+            "text": "Madde alışverişi",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R5",
+            "text": "Kandan dokuya geçen madde örneği",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-A-V1-E01-R1",
+            "text": "X atardamar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R2",
+            "text": "Y kılcal damar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R3",
+            "text": "Z toplardamar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R4",
+            "text": "Madde alışverişi",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R5",
+            "text": "Kandan dokuya geçen madde örneği",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-A-V1-E01-R1",
+            "text": "X atardamar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R2",
+            "text": "Y kılcal damar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R3",
+            "text": "Z toplardamar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R4",
+            "text": "Madde alışverişi",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-E01-R5",
+            "text": "Kandan dokuya geçen madde örneği",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-A-V1-E01-R1",
+          "text": "X atardamar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-E01-R2",
+          "text": "Y kılcal damar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-E01-R3",
+          "text": "Z toplardamar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-E01-R4",
+          "text": "Madde alışverişi",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-E01-R5",
+          "text": "Kandan dokuya geçen madde örneği",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Oksijen veya besin örneği kabul edilir. Bu bağlamda kandan dokuya karbondioksit geçişi kabul edilmez.",
+      "return_card_ids": [
+        "FB733-V1-K02",
+        "FB733-V1-K04"
+      ],
+      "content_family": "733-A-E01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/733-e01.svg",
+        "alt": "X kalpten gelip ortadaki Y ağına, Z bu ağdan kalbe yöneliyor. Y, iki hattı doku çevresinde birleştiriyor."
+      }
+    },
+    {
+      "id": "FB733-A-V1-M01",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde kalpten başlayıp kalbe dönen iki yol I ve II ile gösterilmiştir. Her yolun adını ve kanın geçtiği bölgeye bağlı temel işlevini yazınız. Bir öğrencinin yürüyüşten sonra nabzı artıyor. Daha sık kalp atışı, çalışan kasların gereksinimlerini karşılamaya nasıl katkı sağlayabilir?",
+      "sample_answer": "“I küçük dolaşımdır; akciğerlerde kan oksijen alır. II büyük dolaşımdır; kan, dokulara oksijen ve besin taşır. Kalp daha sık pompalayarak çalışan kasların gereksinim duyduğu maddelerin ulaşmasına katkı sağlayabilir.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-A-V1-M01-R1",
+            "text": "I küçük dolaşım",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R2",
+            "text": "I işlevi",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R3",
+            "text": "II büyük dolaşım",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R4",
+            "text": "II işlevi",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R5",
+            "text": "Nabız, pompalama ve kas gereksinimi arasındaki ilişki",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-A-V1-M01-R1",
+            "text": "I küçük dolaşım",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R2",
+            "text": "I işlevi",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R3",
+            "text": "II büyük dolaşım",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R4",
+            "text": "II işlevi",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R5",
+            "text": "Nabız, pompalama ve kas gereksinimi arasındaki ilişki",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-A-V1-M01-R1",
+            "text": "I küçük dolaşım",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R2",
+            "text": "I işlevi",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R3",
+            "text": "II büyük dolaşım",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R4",
+            "text": "II işlevi",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M01-R5",
+            "text": "Nabız, pompalama ve kas gereksinimi arasındaki ilişki",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K01",
+              "FB733-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-A-V1-M01-R1",
+          "text": "I küçük dolaşım",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K01",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M01-R2",
+          "text": "I işlevi",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K01",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M01-R3",
+          "text": "II büyük dolaşım",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K01",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M01-R4",
+          "text": "II işlevi",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K01",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M01-R5",
+          "text": "Nabız, pompalama ve kas gereksinimi arasındaki ilişki",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K01",
+            "FB733-V1-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Akciğerlerde kana ait karbondioksitin verilmesi de küçük dolaşımın doğru işlevidir. Nabız ölçümü kan akış hızını kesin belirlemez.",
+      "return_card_ids": [
+        "FB733-V1-K00",
+        "FB733-V1-K01",
+        "FB733-V1-K03"
+      ],
+      "content_family": "733-A-M01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/733-m01.svg",
+        "alt": "I kalp ile üst bölge, II kalp ile alt bölge arasında gidip dönüyor."
+      }
+    },
+    {
+      "id": "FB733-A-V1-M02",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Dört kan bileşeni için şu görev kayıtları tutulmuştur:\nP, R, S ve T’nin adlarını yazınız. “Bu kayıtta besin ve oksijenin taşınmasına aynı bileşen katkı sağlıyor” iddiasını gerekçesiyle değerlendiriniz.",
+      "sample_answer": "“P plazma, R alyuvar, S akyuvar, T kan pulcukları. İddia kayıtta desteklenmiyor: P besinlerin taşınmasına, R oksijen taşınmasına katkı sağlıyor.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-A-V1-M02-R1",
+            "text": "P plazma",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R2",
+            "text": "R alyuvar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R3",
+            "text": "S akyuvar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R4",
+            "text": "T kan pulcukları",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R5",
+            "text": "İki görevi ayırarak iddiayı değerlendirir",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-A-V1-M02-R1",
+            "text": "P plazma",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R2",
+            "text": "R alyuvar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R3",
+            "text": "S akyuvar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R4",
+            "text": "T kan pulcukları",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R5",
+            "text": "İki görevi ayırarak iddiayı değerlendirir",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-A-V1-M02-R1",
+            "text": "P plazma",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R2",
+            "text": "R alyuvar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R3",
+            "text": "S akyuvar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R4",
+            "text": "T kan pulcukları",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-M02-R5",
+            "text": "İki görevi ayırarak iddiayı değerlendirir",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-A-V1-M02-R1",
+          "text": "P plazma",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M02-R2",
+          "text": "R alyuvar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M02-R3",
+          "text": "S akyuvar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M02-R4",
+          "text": "T kan pulcukları",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-M02-R5",
+          "text": "İki görevi ayırarak iddiayı değerlendirir",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Trombosit, kırmızı kan hücresi ve beyaz kan hücresi eşdeğer ifadelerdir. Taşıma rolleri için mutlak ifadeler aranmaz.",
+      "return_card_ids": [
+        "FB733-V1-K04"
+      ],
+      "content_family": "733-A-M02",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "table": {
+        "headers": [
+          "Kayıt",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "P",
+            "sıvı bölümde besin ve atık madde taşınmasına yardım eder."
+          ],
+          [
+            "R",
+            "oksijen taşınmasında görev alır."
+          ],
+          [
+            "S",
+            "mikroplara karşı savunmaya yardım eder."
+          ],
+          [
+            "T",
+            "yaralanmada pıhtılaşmaya katılır."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB733-A-V1-H01",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Kalp ve akciğer arasında K ile L damarları gösterilmiştir. Bir öğrenci “Bütün atardamarlar oksijeni fazla, bütün toplardamarlar oksijeni az kan taşır” diyor. Her damarın türünü ve taşıdığı kanın oksijen durumunu diğeriyle karşılaştırarak yazınız. Bu modelin öğrencinin kuralına neden uymadığını açıklayınız.",
+      "sample_answer": "“K kalpten akciğere gider, atardamardır ve L’ye göre oksijeni daha az kan taşır. L akciğerden kalbe döner, toplardamardır ve K’ya göre oksijeni daha fazladır. Damar türünü oksijen oranı değil, kanın kalbe göre yönü belirler.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-A-V1-H01-R1",
+            "text": "K atardamar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R2",
+            "text": "K’da görece az oksijen",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R3",
+            "text": "L toplardamar",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R4",
+            "text": "L’de görece fazla oksijen",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R5",
+            "text": "Kalbe göre yön ilkesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru açıklanmıştır."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-A-V1-H01-R1",
+            "text": "K atardamar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R2",
+            "text": "K’da görece az oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R3",
+            "text": "L toplardamar",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R4",
+            "text": "L’de görece fazla oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R5",
+            "text": "Kalbe göre yön ilkesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru açıklanmıştır."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-A-V1-H01-R1",
+            "text": "K atardamar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R2",
+            "text": "K’da görece az oksijen",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R3",
+            "text": "L toplardamar",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R4",
+            "text": "L’de görece fazla oksijen",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-A-V1-H01-R5",
+            "text": "Kalbe göre yön ilkesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir yön doğru açıklanmıştır."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-A-V1-H01-R1",
+          "text": "K atardamar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-H01-R2",
+          "text": "K’da görece az oksijen",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-H01-R3",
+          "text": "L toplardamar",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-H01-R4",
+          "text": "L’de görece fazla oksijen",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-A-V1-H01-R5",
+          "text": "Kalbe göre yön ilkesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir yön doğru açıklanmıştır."
+        }
+      ],
+      "accepted_alternatives": "Oksijen durumu göreli olarak karşılaştırılabilir. Kalbe göre yön ilkesinde yalnız bir yön doğruysa kısmi puan uygulanır.",
+      "return_card_ids": [
+        "FB733-V1-K02",
+        "FB733-V1-K03"
+      ],
+      "content_family": "733-A-H01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/733-h01.svg",
+        "alt": "K, kalpten akciğere; L, akciğerden kalbe yöneliyor."
+      }
+    },
+    {
+      "id": "FB736-A-V1-E01",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Baş ve göğüs modelinde 1, 2 ve 3 işaretlidir. Soğuk, kuru ve tozlu havanın 1’den geçerken nasıl değiştiğini yazınız. 2 hangi geçiş bölgesidir? 3’ün havanın izlediği yoldaki görevini yazınız.",
+      "sample_answer": "“1’de hava ısınır, nemlenir ve tozların bir bölümü tutulur. 2 yutaktır; besin ve havanın ortak geçiş bölgesidir. 3 soluk borusudur; havayı akciğerlere doğru iletir.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-A-V1-E01-R1",
+            "text": "Havanın ısınması",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R2",
+            "text": "Havanın nemlenmesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R3",
+            "text": "Tozun bir bölümünün tutulması",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R4",
+            "text": "Yutak ya da ortak geçiş işlevi",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R5",
+            "text": "Havayı akciğerlere iletme",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-A-V1-E01-R1",
+            "text": "Havanın ısınması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R2",
+            "text": "Havanın nemlenmesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R3",
+            "text": "Tozun bir bölümünün tutulması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R4",
+            "text": "Yutak ya da ortak geçiş işlevi",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R5",
+            "text": "Havayı akciğerlere iletme",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V1-E01-R1",
+            "text": "Havanın ısınması",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R2",
+            "text": "Havanın nemlenmesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R3",
+            "text": "Tozun bir bölümünün tutulması",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R4",
+            "text": "Yutak ya da ortak geçiş işlevi",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-E01-R5",
+            "text": "Havayı akciğerlere iletme",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K01",
+              "FB736-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V1-E01-R1",
+          "text": "Havanın ısınması",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K01",
+            "FB736-V1-K04"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-E01-R2",
+          "text": "Havanın nemlenmesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K01",
+            "FB736-V1-K04"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-E01-R3",
+          "text": "Tozun bir bölümünün tutulması",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K01",
+            "FB736-V1-K04"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-E01-R4",
+          "text": "Yutak ya da ortak geçiş işlevi",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K01",
+            "FB736-V1-K04"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-E01-R5",
+          "text": "Havayı akciğerlere iletme",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K01",
+            "FB736-V1-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Yutak adı yerine ortak geçiş işlevi açıkça yazılabilir. Soluk borusunun adını tek başına yazmak iletim görevini karşılamaz.",
+      "return_card_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K01",
+        "FB736-V1-K04"
+      ],
+      "content_family": "736-A-E01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-e01.svg",
+        "alt": "1 yüzdeki iç boşluğa, 2 bunun arkasındaki geçişe, 3 boyundaki aşağı inen boruya işaret ediyor."
+      }
+    },
+    {
+      "id": "FB736-A-V1-M01",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Modelde geniş hava kanalı iki ana kola, ana kollar daha ince kollara ayrılıyor. İnce kolların ucunda, çevresinde kılcal damar bulunan bir kesecik gösteriliyor. Keseciği adlandırınız. İki ana kol ile daha ince kolların adını, havanın ilerleme sırasına göre yazınız. X kesecikten damara, Y damardan keseciğe yöneliyor. X ve Y’de hangi gazın geçtiğini belirtiniz.",
+      "sample_answer": "“Kesecik alveol. Hava bronşlardan bronşçuklara ilerler. X oksijen, Y karbondioksit.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-A-V1-M01-R1",
+            "text": "Alveol",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R4",
+            "text": "X oksijen",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-A-V1-M01-R1",
+            "text": "Alveol",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R4",
+            "text": "X oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V1-M01-R1",
+            "text": "Alveol",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R4",
+            "text": "X oksijen",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V1-M01-R1",
+          "text": "Alveol",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M01-R2",
+          "text": "Bronş, doğru sırada",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M01-R3",
+          "text": "Bronşçuk, doğru sırada",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M01-R4",
+          "text": "X oksijen",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M01-R5",
+          "text": "Y karbondioksit",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Bronş ve bronşçuk doğru sıra konumlarında ayrı puanlanır. “Hava keseciği” tek başına alveol ölçütünde tam puan almaz.",
+      "return_card_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K02"
+      ],
+      "content_family": "736-A-M01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-m01.svg",
+        "alt": "Gövde modelinde iki ana dal ve daha ince dallar var. Yakın kesitte X kesecikten damara, Y damardan keseciğe yöneliyor."
+      }
+    },
+    {
+      "id": "FB736-A-V1-M02",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "I ve II, aynı kişinin normal soluk alıp vermesinin iki anını gösteriyor. Her modelin evresini yazınız. Her biri için diyaframın ve kaburgalar arası kasların durumunu belirtiniz. Göğüs boşluğu hacmi ile havanın giriş veya çıkışını iki modelde karşılaştırınız.",
+      "sample_answer": "“I soluk alma: diyafram kasılır ve düzleşir, kaburgalar arası kaslar kasılır. Göğüs boşluğu genişler, hava girer. II soluk verme: diyafram gevşer ve kubbeleşir, kaburgalar arası kaslar gevşer. Göğüs boşluğu daralır, hava çıkar.”",
+      "allowed_points": [
+        15,
+        20
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB736-A-V1-M02-R1",
+            "text": "I soluk alma",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M02-R2",
+            "text": "II soluk verme",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M02-R3",
+            "text": "I’de diyafram ve kaburgalar arası kaslar",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kasın durumu doğru."
+          },
+          {
+            "id": "FB736-A-V1-M02-R4",
+            "text": "II’de diyafram ve kaburgalar arası kaslar",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kasın durumu doğru."
+          },
+          {
+            "id": "FB736-A-V1-M02-R5",
+            "text": "İki evrede hacim, hava yönü ve ilişki",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_levels": [
+              {
+                "points": 1,
+                "description": "Tek doğru özellik."
+              },
+              {
+                "points": 2,
+                "description": "Tek doğru evre zinciri veya iki doğru yön."
+              }
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V1-M02-R1",
+            "text": "I soluk alma",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M02-R2",
+            "text": "II soluk verme",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-M02-R3",
+            "text": "I’de diyafram ve kaburgalar arası kaslar",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kasın durumu doğru."
+          },
+          {
+            "id": "FB736-A-V1-M02-R4",
+            "text": "II’de diyafram ve kaburgalar arası kaslar",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kasın durumu doğru."
+          },
+          {
+            "id": "FB736-A-V1-M02-R5",
+            "text": "İki evrede hacim, hava yönü ve ilişki",
+            "points": 6,
+            "return_card_ids": [
+              "FB736-V1-K03"
+            ],
+            "partial_levels": [
+              {
+                "points": 1,
+                "description": "İki evrede hacim, hava yönü ve ilişkinin doğru ögelerinden 1 tanesi."
+              },
+              {
+                "points": 2,
+                "description": "İki evrede hacim, hava yönü ve ilişkinin doğru ögelerinden 2 tanesi."
+              },
+              {
+                "points": 3,
+                "description": "İki evrede hacim, hava yönü ve ilişkinin doğru ögelerinden 3 tanesi."
+              },
+              {
+                "points": 4,
+                "description": "İki evrede hacim, hava yönü ve ilişkinin doğru ögelerinden 4 tanesi."
+              },
+              {
+                "points": 5,
+                "description": "İki evrede hacim, hava yönü ve ilişkinin doğru ögelerinden 5 tanesi."
+              }
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V1-M02-R1",
+          "text": "I soluk alma",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M02-R2",
+          "text": "II soluk verme",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-M02-R3",
+          "text": "I’de diyafram ve kaburgalar arası kaslar",
+          "points": 4,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir kasın durumu doğru."
+        },
+        {
+          "id": "FB736-A-V1-M02-R4",
+          "text": "II’de diyafram ve kaburgalar arası kaslar",
+          "points": 4,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir kasın durumu doğru."
+        },
+        {
+          "id": "FB736-A-V1-M02-R5",
+          "text": "İki evrede hacim, hava yönü ve ilişki",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K03"
+          ],
+          "partial_levels": [
+            {
+              "points": 1,
+              "description": "Tek doğru özellik."
+            },
+            {
+              "points": 2,
+              "description": "Tek doğru evre zinciri veya iki doğru yön."
+            }
+          ]
+        }
+      ],
+      "accepted_alternatives": "Kas durumları ve hacim–hava ilişkisi, seçilen rubrikteki kısmi puan basamaklarına göre ayrı değerlendirilir.",
+      "return_card_ids": [
+        "FB736-V1-K03"
+      ],
+      "content_family": "736-A-M02",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-m02.svg",
+        "alt": "I’de göğüs daha geniş ve alt kıvrım daha alçak ve yatay. II’de göğüs daha dar ve alt kıvrım daha yüksek ve kubbeli."
+      }
+    },
+    {
+      "id": "FB736-A-V1-H01",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Şişe maketinde alttaki esnek zar aşağı çekildiğinde içerideki iki balon şişiyor. Zarı, balonları ve Y biçimli borunun gövdesiyle iki kolunu gerçek solunum yapılarıyla eşleştiriniz. Gözlemin hangi soluk evresini temsil ettiğini, hacim ve hava hareketiyle açıklayınız. Yalnız bu makete bakarak akciğer ile kan arasındaki gaz alışverişini gözleyebilir miyiz? Neden?",
+      "sample_answer": "“Zar diyaframı, balonlar akciğerleri, Y’nin gövdesi soluk borusunu, iki kolu bronşları temsil eder. Zar aşağı inince şişe içindeki boşluk genişler, borudan balonlara hava girer; bu soluk almadır. Maket gaz alışverişini göstermez, çünkü alveol–kan bağlantısını temsil etmez.”",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-A-V1-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V1-H01-R6",
+            "text": "Gözlenemeyen gaz alışverişi ve makette temsil edilmeyen bağlantı",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız gaz alışverişinin gösterilmediğini belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-A-V1-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V1-H01-R6",
+            "text": "Gözlenemeyen gaz alışverişi ve makette temsil edilmeyen bağlantı",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız gaz alışverişinin gösterilmediğini belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V1-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V1-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V1-H01-R6",
+            "text": "Gözlenemeyen gaz alışverişi ve makette temsil edilmeyen bağlantı",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız gaz alışverişinin gösterilmediğini belirtir."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V1-H01-R1",
+          "text": "Zar: diyafram",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-H01-R2",
+          "text": "Balonlar: akciğerler",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-H01-R3",
+          "text": "Boru gövdesi: soluk borusu",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-H01-R4",
+          "text": "İki kol: bronşlar",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V1-H01-R5",
+          "text": "Evre, hacim ve hava açıklaması",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru evre."
+        },
+        {
+          "id": "FB736-A-V1-H01-R6",
+          "text": "Gözlenemeyen gaz alışverişi ve makette temsil edilmeyen bağlantı",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız gaz alışverişinin gösterilmediğini belirtir."
+        }
+      ],
+      "accepted_alternatives": "Y’nin gövdesi ve iki kolu ayrı eşleştirilir. Yalnız evreyi doğru yazmak veya maketin gaz alışverişini göstermediğini açıklamasız belirtmek kısmi puan alır.",
+      "return_card_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K02",
+        "FB736-V1-K03"
+      ],
+      "content_family": "736-A-H01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-h01.svg",
+        "alt": "Şişenin dışına açılan Y borusunun her kolu bir balona bağlı. Alt tabandaki esnek zarın yanında aşağı yönlü bir ok var."
+      }
+    },
+    {
+      "id": "FB731-PILOT-V2-3",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Sindirim sistemi modelinde K, L ve M işaretlenmiştir.\n\na) Karbonhidratların ve proteinlerin kimyasal sindiriminin başladığı organları harf ve adlarıyla yazınız.\nb) L’de sindirim gerçekleşir mi? L’nin görevini yazınız.",
+      "sample_answer": "Karbonhidratların kimyasal sindirimi K, ağızda; proteinlerin kimyasal sindirimi M, midede başlar. L, yemek borusudur. Burada sindirim gerçekleşmez; besinleri yutaktan mideye iletir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-PILOT-V2-3-R1",
+            "text": "K harfini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R2",
+            "text": "Ağzı belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R3",
+            "text": "M harfini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R4",
+            "text": "Mideyi belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R5",
+            "text": "L’de sindirim gerçekleşmediğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-3-R6",
+            "text": "L’nin besinleri mideye ilettiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB731-V1-K00",
+              "FB731-V1-K02",
+              "FB731-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-PILOT-V2-3-R1",
+          "text": "K harfini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R2",
+          "text": "Ağzı belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R3",
+          "text": "M harfini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R4",
+          "text": "Mideyi belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R5",
+          "text": "L’de sindirim gerçekleşmediğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-3-R6",
+          "text": "L’nin besinleri mideye ilettiğini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB731-V1-K00",
+            "FB731-V1-K02",
+            "FB731-V1-K03"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s3.svg",
+        "alt": "K, yüzün alt tarafındaki iç boşluğu gösterir. L, göğsün ortasındaki uzun dar yapıyı; M, göğsün altında sağdaki kıvrımlı yapıyı gösterir.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB731-V1-K00",
+        "FB731-V1-K02",
+        "FB731-V1-K03"
+      ]
+    },
+    {
+      "id": "FB731-PILOT-V2-4",
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "hard",
+      "title": "",
+      "stem": "Bir sindirim modeli üç tüpte eşit miktarda yağ gösteriyor. Sıcaklık ve karıştırma koşulları aynı. 2 ve 3’te eşit miktarda Y var.\n\n\na) X ve Y’yi üreten organları, salgıların adlarını ve her salgının yardımcı olduğu sindirim türünü yazınız.\nb) Bu salgılar sindirim kanalında nereye ulaşır? X’in 3. tüpteki sonuca nasıl katkı sağladığını açıklayınız.",
+      "sample_answer": "X karaciğerin ürettiği safra sıvısıdır; yağı damlacıklara ayırarak fiziksel sindirime yardımcı olur. Y pankreas öz suyudur; yağların kimyasal sindirimine yardımcı olur. İki salgı ince bağırsağa ulaşır. Küçük damlacıklarda temas yüzeyi arttığı için Y daha kolay etki eder.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik.",
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik.",
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-PILOT-V2-4-R1",
+            "text": "X’i karaciğerle eşleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R2",
+            "text": "Safrayı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R3",
+            "text": "Fiziksel veya mekanik sindirimi belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R4",
+            "text": "Y’yi pankreasla eşleştirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R5",
+            "text": "Pankreas öz suyunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R6",
+            "text": "Kimyasal sindirimi belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R7",
+            "text": "İnce bağırsağı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          },
+          {
+            "id": "FB731-PILOT-V2-4-R8",
+            "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik.",
+            "return_card_ids": [
+              "FB731-V1-K01",
+              "FB731-V1-K03",
+              "FB731-V1-K05"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB731-PILOT-V2-4-R1",
+          "text": "X’i karaciğerle eşleştirir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R2",
+          "text": "Safrayı belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R3",
+          "text": "Fiziksel veya mekanik sindirimi belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R4",
+          "text": "Y’yi pankreasla eşleştirir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R5",
+          "text": "Pankreas öz suyunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R6",
+          "text": "Kimyasal sindirimi belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R7",
+          "text": "İnce bağırsağı belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        },
+        {
+          "id": "FB731-PILOT-V2-4-R8",
+          "text": "Damlacıkların temas yüzeyini artırmasıyla Y’nin daha kolay etki etmesini ilişkilendirir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Damlacık mekanizması doğru, Y ile bağlantı eksik.",
+          "return_card_ids": [
+            "FB731-V1-K01",
+            "FB731-V1-K03",
+            "FB731-V1-K05"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s4.svg",
+        "alt": "Aynı boy, biçim ve sıvı seviyesinde 1, 2 ve 3 numaralı tüpler. Yalnız 1’in yanında küçük damlacık ayrıntısı vardır.",
+        "fit": "contain"
+      },
+      "table": {
+        "headers": [
+          "Tüp",
+          "İçerik",
+          "Model kaydı"
+        ],
+        "rows": [
+          [
+            "1",
+            "Yağ + X",
+            "Yağ küçük damlacıklara ayrılıyor. Yağın yapısı değişmiyor."
+          ],
+          [
+            "2",
+            "Yağ + Y",
+            "Kimyasal değişim gerçekleşiyor."
+          ],
+          [
+            "3",
+            "Yağ + X + Y",
+            "Kimyasal değişim 2’ye göre daha kısa sürede gerçekleşiyor."
+          ]
+        ]
+      },
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB731-V1-K01",
+        "FB731-V1-K03",
+        "FB731-V1-K05"
+      ]
+    },
+    {
+      "id": "FB733-PILOT-V2-5",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Modelde kanın izlediği yönler oklarla, dört damar 1–4 ile gösterilmiştir.\n\na) Damarları atardamar ve toplardamar olarak sınıflandırınız. Kararınızda kullandığınız kuralı yazınız.\nb) Küçük ve büyük kan dolaşımında kullanılan damar numaralarını yazınız. Bu yolların her birinde, kan organ veya dokulardan geçerken oksijen oranı nasıl değişir?",
+      "sample_answer": "1 ve 3 atardamar, 2 ve 4 toplardamar. Atardamar kanı kalpten götürür; toplardamar kalbe getirir. Küçük dolaşım 1–2; akciğerlerde kandaki oksijen artar. Büyük dolaşım 3–4; vücut dokularında kandaki oksijen azalır.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir yön doğru.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-PILOT-V2-5-R1",
+            "text": "1’i atardamar olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R2",
+            "text": "2’yi toplardamar olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R3",
+            "text": "3’ü atardamar olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R4",
+            "text": "4’ü toplardamar olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R5",
+            "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir yön doğru.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R6",
+            "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R7",
+            "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız tek doğru numara.",
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R8",
+            "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-5-R9",
+            "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K00",
+              "FB733-V1-K02",
+              "FB733-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-PILOT-V2-5-R1",
+          "text": "1’i atardamar olarak belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R2",
+          "text": "2’yi toplardamar olarak belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R3",
+          "text": "3’ü atardamar olarak belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R4",
+          "text": "4’ü toplardamar olarak belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R5",
+          "text": "Atardamarın kalpten götürdüğünü ve toplardamarın kalbe getirdiğini belirtir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Yalnız bir yön doğru.",
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R6",
+          "text": "Küçük dolaşımı 1 ve 2 ile eşleştirir.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız tek doğru numara.",
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R7",
+          "text": "Büyük dolaşımı 3 ve 4 ile eşleştirir.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız tek doğru numara.",
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R8",
+          "text": "Akciğerden geçerken oksijen oranının arttığını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-5-R9",
+          "text": "Dokulardan geçerken oksijen oranının azaldığını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K00",
+            "FB733-V1-K02",
+            "FB733-V1-K03"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s5.svg",
+        "alt": "Akciğerler üstte, kalp ortada, dokular altta. 1 sol üstte yukarı, 2 sağ üstte aşağı, 3 sağ altta aşağı, 4 sol altta yukarı yönlü.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB733-V1-K00",
+        "FB733-V1-K02",
+        "FB733-V1-K03"
+      ]
+    },
+    {
+      "id": "FB733-PILOT-V2-6",
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Aşağıdaki görevleri yerine getiren kan bileşenlerini sırasıyla yazınız:\n\n1. Yaralanmada pıhtılaşmaya yardım eder.\n2. Mikroplara karşı savunmada görev alır.\n3. Oksijen ve karbondioksit taşınmasında görev alır.\n4. Kanın sıvı bölümüdür; besin ve atık maddelerin taşınmasına yardım eder.\n\nKan ile doku hücreleri arasında madde alışverişinin gerçekleştiği damar türünü yazınız. Bu alışverişte taşınan bir maddeye örnek verip hangi yönde geçtiğini belirtiniz.",
+      "sample_answer": "1 kan pulcukları, 2 akyuvarlar, 3 alyuvarlar, 4 kan plazması. Kılcal damar, kan ile doku hücreleri arasında madde alışverişini sağlar. Örneğin oksijen kandan doku hücrelerine geçer.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik.",
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik.",
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-PILOT-V2-6-R1",
+            "text": "Kan pulcuklarını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R2",
+            "text": "Akyuvarları belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R3",
+            "text": "Alyuvarları belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R4",
+            "text": "Plazmayı belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R5",
+            "text": "Kılcal damarı belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          },
+          {
+            "id": "FB733-PILOT-V2-6-R6",
+            "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Geçerli madde örneği var, yön eksik.",
+            "return_card_ids": [
+              "FB733-V1-K02",
+              "FB733-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB733-PILOT-V2-6-R1",
+          "text": "Kan pulcuklarını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R2",
+          "text": "Akyuvarları belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R3",
+          "text": "Alyuvarları belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R4",
+          "text": "Plazmayı belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R5",
+          "text": "Kılcal damarı belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        },
+        {
+          "id": "FB733-PILOT-V2-6-R6",
+          "text": "Geçerli bir maddeyi ve doğru geçiş yönünü örnek verir.",
+          "points": 4,
+          "partial_points": 2,
+          "partial_description": "Geçerli madde örneği var, yön eksik.",
+          "return_card_ids": [
+            "FB733-V1-K02",
+            "FB733-V1-K04"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB733-V1-K02",
+        "FB733-V1-K04"
+      ]
+    }
+  ],
+  "archive_ids": [
+    "FB731-V1-E01",
+    "FB731-V1-E03",
+    "FB731-V1-E04",
+    "FB731-V1-M02",
+    "FB733-V1-E02",
+    "FB733-V1-E04",
+    "FB733-V1-M01",
+    "FB733-V1-M02",
+    "FB733-V1-H01",
+    "FB733-V1-H02",
+    "FB736-V1-E01",
+    "FB736-V1-E03",
+    "FB736-V1-E04",
+    "FB736-V1-M02",
+    "FB736-V1-H01",
+    "FB736-V1-H02"
+  ],
+  "retained_ids": [
+    "FB731-V1-E02",
+    "FB731-V1-M01",
+    "FB731-V1-H01",
+    "FB731-V1-H02",
+    "FB733-V1-E01",
+    "FB733-V1-E03",
+    "FB733-V1-M03",
+    "FB736-V1-E02",
+    "FB736-V1-M01"
+  ],
+  "incompatible_pairs": [
+    [
+      "FB731-PILOT-V2-3",
+      "FB731-A-V1-E01"
+    ],
+    [
+      "FB731-PILOT-V2-3",
+      "FB731-A-V1-M02"
+    ],
+    [
+      "FB731-PILOT-V2-3",
+      "FB731-A-V1-H01"
+    ],
+    [
+      "FB731-PILOT-V2-3",
+      "FB731-V1-E02"
+    ],
+    [
+      "FB731-PILOT-V2-3",
+      "FB731-V1-M01"
+    ],
+    [
+      "FB731-PILOT-V2-4",
+      "FB731-A-V1-E01"
+    ],
+    [
+      "FB731-PILOT-V2-4",
+      "FB731-A-V1-H01"
+    ],
+    [
+      "FB731-PILOT-V2-4",
+      "FB731-V1-E02"
+    ],
+    [
+      "FB731-PILOT-V2-4",
+      "FB731-V1-M01"
+    ],
+    [
+      "FB731-PILOT-V2-4",
+      "FB731-V1-H01"
+    ],
+    [
+      "FB731-A-V1-E01",
+      "FB731-A-V1-H01"
+    ],
+    [
+      "FB731-A-V1-E01",
+      "FB731-V1-H01"
+    ],
+    [
+      "FB731-A-V1-M01",
+      "FB731-V1-H01"
+    ],
+    [
+      "FB731-A-V1-M01",
+      "FB731-V1-H02"
+    ],
+    [
+      "FB731-A-V1-M02",
+      "FB731-A-V1-H01"
+    ],
+    [
+      "FB731-A-V1-M02",
+      "FB731-V1-E02"
+    ],
+    [
+      "FB731-A-V1-M02",
+      "FB731-V1-M01"
+    ],
+    [
+      "FB731-A-V1-H01",
+      "FB731-V1-E02"
+    ],
+    [
+      "FB731-A-V1-H01",
+      "FB731-V1-M01"
+    ],
+    [
+      "FB731-A-V1-H01",
+      "FB731-V1-H01"
+    ],
+    [
+      "FB731-V1-M01",
+      "FB731-V1-H02"
+    ],
+    [
+      "FB733-PILOT-V2-5",
+      "FB733-A-V1-E01"
+    ],
+    [
+      "FB733-PILOT-V2-5",
+      "FB733-A-V1-M01"
+    ],
+    [
+      "FB733-PILOT-V2-5",
+      "FB733-A-V1-H01"
+    ],
+    [
+      "FB733-PILOT-V2-6",
+      "FB733-A-V1-E01"
+    ],
+    [
+      "FB733-PILOT-V2-6",
+      "FB733-A-V1-M02"
+    ],
+    [
+      "FB733-PILOT-V2-6",
+      "FB733-V1-E03"
+    ],
+    [
+      "FB733-A-V1-E01",
+      "FB733-A-V1-M01"
+    ],
+    [
+      "FB733-A-V1-E01",
+      "FB733-A-V1-H01"
+    ],
+    [
+      "FB733-A-V1-M01",
+      "FB733-A-V1-H01"
+    ],
+    [
+      "FB733-A-V1-M01",
+      "FB733-V1-E01"
+    ],
+    [
+      "FB733-A-V1-M01",
+      "FB733-V1-M03"
+    ],
+    [
+      "FB733-A-V1-M02",
+      "FB733-V1-E03"
+    ],
+    [
+      "FB733-V1-E01",
+      "FB733-V1-M03"
+    ],
+    [
+      "FB736-A-V1-E01",
+      "FB736-V1-E02"
+    ],
+    [
+      "FB736-A-V1-E01",
+      "FB736-V1-M01"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB736-A-V1-H01"
+    ],
+    [
+      "FB736-A-V1-M02",
+      "FB736-A-V1-H01"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB733-PILOT-V2-5"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB733-PILOT-V2-6"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB733-A-V1-E01"
+    ],
+    [
+      "FB736-A-V1-M01",
+      "FB733-A-V1-H01"
+    ]
+  ],
+  "quick_visuals": {
+    "FB731-V1-K00": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-s5-pilot-v1/study-digest.svg",
+      "caption": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır.",
+      "alt": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır."
+    },
+    "FB731-V1-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-accessory.svg",
+      "caption": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar.",
+      "alt": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar."
+    },
+    "FB731-V1-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-s5-pilot-v1/study-digest.svg",
+      "caption": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır.",
+      "alt": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır."
+    },
+    "FB731-V1-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-villus.svg",
+      "caption": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer.",
+      "alt": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer."
+    },
+    "FB731-V1-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-villus.svg",
+      "caption": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer.",
+      "alt": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer."
+    },
+    "FB731-V1-K05": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-accessory.svg",
+      "caption": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar.",
+      "alt": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar."
+    },
+    "FB731-V1-K06": null,
+    "FB733-V1-K00": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-capillary.svg",
+      "caption": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir.",
+      "alt": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir."
+    },
+    "FB733-V1-K01": null,
+    "FB733-V1-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-capillary.svg",
+      "caption": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir.",
+      "alt": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir."
+    },
+    "FB733-V1-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-s5-pilot-v1/study-circulation.svg",
+      "caption": "1 Kalpten akciğerlere. 2 Akciğerlerden kalbe. 3 Kalpten dokulara. 4 Dokulardan kalbe.",
+      "alt": "1 Kalpten akciğerlere. 2 Akciğerlerden kalbe. 3 Kalpten dokulara. 4 Dokulardan kalbe."
+    },
+    "FB733-V1-K04": null,
+    "FB736-V1-K00": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-resp.svg",
+      "caption": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler.",
+      "alt": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler."
+    },
+    "FB736-V1-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-resp.svg",
+      "caption": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler.",
+      "alt": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler."
+    },
+    "FB736-V1-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-alveolus.svg",
+      "caption": "Hava iki ana bronştan daha ince bronşçuklara ve alveollere ilerler. Alveolden kana oksijen, kandan alveole karbondioksit geçer.",
+      "alt": "Hava iki ana bronştan daha ince bronşçuklara ve alveollere ilerler. Alveolden kana oksijen, kandan alveole karbondioksit geçer."
+    },
+    "FB736-V1-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-diaphragm.svg",
+      "caption": "Soluk almada diyafram kasılır ve düzleşir. Soluk vermede gevşer ve kubbeleşir.",
+      "alt": "Soluk almada diyafram kasılır ve düzleşir. Soluk vermede gevşer ve kubbeleşir."
+    },
+    "FB736-V1-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-a-v1/teach-resp.svg",
+      "caption": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler.",
+      "alt": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler."
+    }
+  },
+  "section_visuals": {
+    "FB.7.3.1": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-s5-pilot-v1/study-digest.svg",
+        "caption": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır.",
+        "alt": "Besin ağızdan yutağa, yemek borusuna, mideye, ince bağırsağa ve kalın bağırsağa ilerler. Sindirilemeyen artıklar anüsten uzaklaştırılır."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-accessory.svg",
+        "caption": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar.",
+        "alt": "Karaciğerin ürettiği safra, yağları küçük damlacıklara ayırır. Pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-villus.svg",
+        "caption": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer.",
+        "alt": "Villuslar ince bağırsağın emilim yüzeyini artırır. Kalın bağırsakta geriye kalan suyun ve bazı minerallerin emilimi sürer."
+      }
+    ],
+    "FB.7.3.3": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-capillary.svg",
+        "caption": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir.",
+        "alt": "Atardamar kanı kalpten götürür. Kılcal damarlar dokularla madde alışverişine olanak verir. Toplardamar kanı kalbe getirir."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-s5-pilot-v1/study-circulation.svg",
+        "caption": "1 Kalpten akciğerlere. 2 Akciğerlerden kalbe. 3 Kalpten dokulara. 4 Dokulardan kalbe.",
+        "alt": "1 Kalpten akciğerlere. 2 Akciğerlerden kalbe. 3 Kalpten dokulara. 4 Dokulardan kalbe."
+      },
+      null
+    ],
+    "FB.7.3.6": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-resp.svg",
+        "caption": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler.",
+        "alt": "Burun havayı süzer, ısıtır ve nemlendirir. Yutak ortak geçiş bölgesidir. Hava gırtlak ve soluk borusundan akciğerlere ilerler."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-alveolus.svg",
+        "caption": "Hava iki ana bronştan daha ince bronşçuklara ve alveollere ilerler. Alveolden kana oksijen, kandan alveole karbondioksit geçer.",
+        "alt": "Hava iki ana bronştan daha ince bronşçuklara ve alveollere ilerler. Alveolden kana oksijen, kandan alveole karbondioksit geçer."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-diaphragm.svg",
+        "caption": "Soluk almada diyafram kasılır ve düzleşir. Soluk vermede gevşer ve kubbeleşir.",
+        "alt": "Soluk almada diyafram kasılır ve düzleşir. Soluk vermede gevşer ve kubbeleşir."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-a-v1/teach-bottle.svg",
+        "caption": "Y borusu hava yollarını, balonlar akciğerleri, esnek zar diyaframı modeller. Maket kanla gaz alışverişini göstermez.",
+        "alt": "Y borusu hava yollarını, balonlar akciğerleri, esnek zar diyaframı modeller. Maket kanla gaz alışverişini göstermez."
+      }
+    ]
+  },
+  "source_sha256": "eaff88c1ed1eeb92996f9198b0a1b39b810ae0480a2d09510ae1cb49bd20cb97",
+  "visual_sources": {
+    "accessory": {
+      "source_sha256": "de40fe76b6d54de6529c64620ad5d3300649f0b2aafb492d96e580df8899b128",
+      "sha256": "66f2e06e90587dbb75c81758c80f0403892705a306e4742c9c560fa731674f84",
+      "size": 99260
+    },
+    "alveolus": {
+      "source_sha256": "e5c09c284884b7e3237e775e4c6a3ab2ab98cce8f942d2a9e3973cd531a65227",
+      "sha256": "3d9ff3e1093514a5a8ded2d794587f52ea19d6b395c72dbccf7c4c18ae9eb772",
+      "size": 92602
+    },
+    "bottle": {
+      "source_sha256": "77980455bceedcec5c07129646e68a0bebb4b17f141ab5fe35855152ca418f72",
+      "sha256": "c698cc21b6f7e9c30885de73afa2d2e9359063769cb96570366f72ebc9522169",
+      "size": 58846
+    },
+    "capillary": {
+      "source_sha256": "fafb2c48f1d34304fcccba16df40ab4f04e7a22294d51dd2ef210105c782e7ce",
+      "sha256": "162bdd6ff25c88a55656998e0e42e0e6ad1e02bf09377281c95c386c133b2514",
+      "size": 68888
+    },
+    "diaphragm": {
+      "source_sha256": "437a802cf907433aa34c2122747223b8a675d32e8673d784a9d9eadf40297918",
+      "sha256": "8cb49b5bfe4273f63cf4f168aeba7678583335f8d458ade557195a77d481f6e4",
+      "size": 128868
+    },
+    "resp": {
+      "source_sha256": "49b7487550e9f1c98ab66e392b753a25b97926a9dd418a8501e4ab9421f71471",
+      "sha256": "6e6b13a3984171bb6ef72f5664fc1e1db720bec2f2eb67c2feb78cd06904af05",
+      "size": 103866
+    },
+    "villus": {
+      "source_sha256": "d9505af4965e6b96106b5bf6a9e873549c90de6fb61dcb48f6ca9e64bedc2914",
+      "sha256": "c8ee0c712a08d29fe9d2567277a8539d9f6010ff4d52857be98eeb00043b5d5a",
+      "size": 124152
+    }
+  },
+  "section_tables": {
+    "fb731-bolum-2": {
+      "headers": [
+        "Besin grubu",
+        "Kimyasal sindirim başlar",
+        "Kimyasal sindirim tamamlanır"
+      ],
+      "rows": [
+        [
+          "Karbonhidrat",
+          "Ağız",
+          "İnce bağırsak"
+        ],
+        [
+          "Protein",
+          "Mide",
+          "İnce bağırsak"
+        ],
+        [
+          "Yağ",
+          "İnce bağırsak",
+          "İnce bağırsak"
+        ]
+      ],
+      "caption": "Besin gruplarının kimyasal sindirimi"
+    },
+    "fb733-bolum-3": {
+      "headers": [
+        "Kan bileşeni",
+        "Temel görevi"
+      ],
+      "rows": [
+        [
+          "Plazma",
+          "Besin ve bazı atık maddelerin taşınmasına katkı sağlar."
+        ],
+        [
+          "Alyuvar",
+          "Oksijen taşınmasında görev alır. Karbondioksit taşınmasına da katkı sağlar."
+        ],
+        [
+          "Akyuvar",
+          "Savunmaya yardımcı olur."
+        ],
+        [
+          "Kan pulcukları",
+          "Pıhtılaşmaya katılır."
+        ]
+      ],
+      "caption": "Kan bileşenleri ve görevleri"
+    }
+  }
+}

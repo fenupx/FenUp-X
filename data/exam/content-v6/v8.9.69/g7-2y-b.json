@@ -1,0 +1,5363 @@
+{
+  "version": "g7-2y-b-v1",
+  "exam": 2,
+  "questions": [
+    {
+      "id": "FB723-B-V1-E01",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Sarkaç K noktasından durgun hâlde bırakılıyor, en alt nokta L’den geçiyor. İpin uzunluğu değişmiyor. Hava direnci ve sürtünme ihmal ediliyor. K’den L’ye inerken ve L’den sonra yükselirken hangi enerji dönüşümleri olur? Sarkaç karşıda ilk kez durduğunda K’ye göre hangi yüksekliğe ulaşmasını beklersiniz? Neden?",
+      "sample_answer": "İnişte çekim potansiyel enerjisi kinetik enerjiye, çıkışta kinetik enerji çekim potansiyel enerjisine dönüşür. Karşıda ilk durduğu yer K ile aynı yüksekliktedir. İki uçta da bir an durur ve verilen koşullarda mekanik enerji korunur.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-B-V1-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R4",
+            "text": "İdeal koşullar ve mekanik enerjinin korunumu",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-B-V1-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R4",
+            "text": "İdeal koşullar ve mekanik enerjinin korunumu",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-B-V1-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-E01-R4",
+            "text": "İdeal koşullar ve mekanik enerjinin korunumu",
+            "points": 8,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-B-V1-E01-R1",
+          "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-E01-R2",
+          "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-E01-R3",
+          "text": "K ile eşit yükseklik tahmini",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-E01-R4",
+          "text": "İdeal koşullar ve mekanik enerjinin korunumu",
+          "points": 4,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız korunum belirtilir."
+        }
+      ],
+      "accepted_alternatives": "Aynı yüksekliğe ilişkin tahmin verilen ideal koşullarda değerlendirilir.",
+      "return_card_ids": [
+        "FB723-V1-K02"
+      ],
+      "incompatible_with": [],
+      "content_family": "723-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-e01.svg",
+        "alt": "Sabit ipin dönme noktası üstte. Sarkaç K’de yanda, L’de yayın en alt noktasında. Karşı taraf için bir duruş noktası gösterilmiyor.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB723-B-V1-M01",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A’da sıkıştırılmış yay durgun arabaya temas ediyor. Araba yaydan ayrıldıktan sonra B’de yatay pistte ilerliyor ve rampada C’ye kadar çıkıp bir an duruyor. Sürtünme ve hava direnci ihmal ediliyor. A’dan B’ye ve B’den C’ye baskın enerji dönüşümlerini yazınız. Aynı yay esneklik sınırı içinde daha fazla sıkıştırılırsa, diğer koşullar aynıyken arabanın ulaşacağı yükseklik nasıl değişir? Neden?",
+      "sample_answer": "İlk aşamada esneklik potansiyel enerjisi kinetik enerjiye, ikinci aşamada kinetik enerji çekim potansiyel enerjisine dönüşür. Aynı yay daha fazla sıkışınca daha fazla enerji depolar; arabaya daha fazla enerji aktarılabildiği için çıkabileceği yükseklik artar.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-B-V1-M01-R1",
+            "text": "A–B esneklik potansiyelden kinetiğe",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R2",
+            "text": "B–C kinetikten çekim potansiyele",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R3",
+            "text": "Erişilen yüksekliğin artması",
+            "points": 1,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R4",
+            "text": "Aynı yayda daha çok depolanan enerjiyi yüksekliğe bağlama",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız yayın daha çok enerji depoladığı belirtilir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-B-V1-M01-R1",
+            "text": "A–B esneklik potansiyelden kinetiğe",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R2",
+            "text": "B–C kinetikten çekim potansiyele",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R3",
+            "text": "Erişilen yüksekliğin artması",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R4",
+            "text": "Aynı yayda daha çok depolanan enerjiyi yüksekliğe bağlama",
+            "points": 5,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız yayın daha çok enerji depoladığı belirtilir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-B-V1-M01-R1",
+            "text": "A–B esneklik potansiyelden kinetiğe",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R2",
+            "text": "B–C kinetikten çekim potansiyele",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R3",
+            "text": "Erişilen yüksekliğin artması",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-M01-R4",
+            "text": "Aynı yayda daha çok depolanan enerjiyi yüksekliğe bağlama",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız yayın daha çok enerji depoladığı belirtilir."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-B-V1-M01-R1",
+          "text": "A–B esneklik potansiyelden kinetiğe",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K03"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-M01-R2",
+          "text": "B–C kinetikten çekim potansiyele",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K03"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-M01-R3",
+          "text": "Erişilen yüksekliğin artması",
+          "points": 1,
+          "return_card_ids": [
+            "FB723-V1-K03"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-M01-R4",
+          "text": "Aynı yayda daha çok depolanan enerjiyi yüksekliğe bağlama",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız yayın daha çok enerji depoladığı belirtilir."
+        }
+      ],
+      "accepted_alternatives": "Aşamalar ayrı değerlendirilir. Rampa sonunda bir an durduğu kök verisidir.",
+      "return_card_ids": [
+        "FB723-V1-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "723-B-M01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-m01.svg",
+        "alt": "A’da yay arabaya bitişik. B’de araba yaydan ayrı ve yatay pistte. C’de araba rampanın yukarısında.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB723-B-V1-H01",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Özdeş arabalar, aynı rampada aynı yükseklikten bırakılıyor. Rampadan sonra P arabası pürüzsüz, R arabası pürüzlü yatay bölüme giriyor. Eşit süre sonunda P ilerliyor, R durmuş. R’nin tekerleğinde ve temas ettiği yüzeyde sıcaklık artışı kaydediliyor. Bir öğrenci “R durdu, enerjisi yok oldu” diyor. Gözlemler bu iddiayı destekler mi? Isınma ile hareket değişimini birlikte açıklayınız. P ve R’yi karşılaştırırken aynı tutulan bir koşulu belirtiniz.",
+      "sample_answer": "İddia desteklenmez. R’nin kinetik enerjisi azalırken sürtünme nedeniyle enerjinin bir bölümü ısıl enerjiye dönüşmüştür. Tekerlek ve yüzeydeki ısınma bunu destekler. Araba, yüzey ve yakın çevre birlikte düşünüldüğünde enerji yok olmaz.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-B-V1-H01-R1",
+            "text": "İddiayı reddetme",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R2",
+            "text": "R’de kinetik enerjinin azalması",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R3",
+            "text": "Isınmayı sürtünme ve dönüşümle açıklama",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R4",
+            "text": "Araba, yüzey ve çevreyi birlikte değerlendirme",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R5",
+            "text": "Bir geçerli sabit koşul",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-B-V1-H01-R1",
+            "text": "İddiayı reddetme",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R2",
+            "text": "R’de kinetik enerjinin azalması",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R3",
+            "text": "Isınmayı sürtünme ve dönüşümle açıklama",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R4",
+            "text": "Araba, yüzey ve çevreyi birlikte değerlendirme",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R5",
+            "text": "Bir geçerli sabit koşul",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-B-V1-H01-R1",
+            "text": "İddiayı reddetme",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R2",
+            "text": "R’de kinetik enerjinin azalması",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R3",
+            "text": "Isınmayı sürtünme ve dönüşümle açıklama",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R4",
+            "text": "Araba, yüzey ve çevreyi birlikte değerlendirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-B-V1-H01-R5",
+            "text": "Bir geçerli sabit koşul",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-B-V1-H01-R1",
+          "text": "İddiayı reddetme",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-H01-R2",
+          "text": "R’de kinetik enerjinin azalması",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-H01-R3",
+          "text": "Isınmayı sürtünme ve dönüşümle açıklama",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-H01-R4",
+          "text": "Araba, yüzey ve çevreyi birlikte değerlendirme",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-B-V1-H01-R5",
+          "text": "Bir geçerli sabit koşul",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K04"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Aynı rampa, araba özellikleri, başlangıç yüksekliği veya bırakma biçimi sabit koşul olarak geçerlidir.",
+      "return_card_ids": [
+        "FB723-V1-K04"
+      ],
+      "incompatible_with": [],
+      "content_family": "723-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-h01.svg",
+        "alt": "Aynı yükseklikte başlayan iki eş rampa ve aynı arabalar. P’de düz yatay yüzey, R’de dokulu yatay yüzey var.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB734-B-V1-E01",
+      "outcome_id": "FB.7.3.4",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir okul, kan bağışı ile organ bağışının önemini anlatan iki kısa bilgi kartı hazırlıyor. Kan bağışı için başvurulabilecek bir kurum veya yetkili birim ve bu birimin bir görevini yazınız. İki bağışın ortak toplumsal değerini ve aralarındaki bir farkı belirtiniz.",
+      "sample_answer": "Türk Kızılay gönüllü kan bağışlarının toplanmasına ve ihtiyaç duyulan yerlere ulaşmasına yardım eder. İkisi de hastalara yardım ve dayanışma sağlar. Birinde kan ihtiyacına, diğerinde organ nakli ihtiyacına katkı sunulur.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB734-B-V1-E01-R1",
+            "text": "Yetkili kan bağışı kurumu veya birimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R2",
+            "text": "Birimin geçerli görevi",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R3",
+            "text": "Ortak toplumsal değer",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R4",
+            "text": "Geçerli bir fark",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB734-B-V1-E01-R1",
+            "text": "Yetkili kan bağışı kurumu veya birimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R2",
+            "text": "Birimin geçerli görevi",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R3",
+            "text": "Ortak toplumsal değer",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R4",
+            "text": "Geçerli bir fark",
+            "points": 5,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB734-B-V1-E01-R1",
+            "text": "Yetkili kan bağışı kurumu veya birimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R2",
+            "text": "Birimin geçerli görevi",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R3",
+            "text": "Ortak toplumsal değer",
+            "points": 6,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-E01-R4",
+            "text": "Geçerli bir fark",
+            "points": 6,
+            "return_card_ids": [
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB734-B-V1-E01-R1",
+          "text": "Yetkili kan bağışı kurumu veya birimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-E01-R2",
+          "text": "Birimin geçerli görevi",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-E01-R3",
+          "text": "Ortak toplumsal değer",
+          "points": 3,
+          "return_card_ids": [
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-E01-R4",
+          "text": "Geçerli bir fark",
+          "points": 3,
+          "return_card_ids": [
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Yetkili hastane birimi kabul edilir. Bağışın konusu veya tedavide kullanım amacı geçerli farktır.",
+      "return_card_ids": [
+        "FB734-V1-K02",
+        "FB734-V1-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "734-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti"
+    },
+    {
+      "id": "FB734-B-V1-M01",
+      "outcome_id": "FB.7.3.4",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Temsilî grafikte üç dönemin hastane kan ihtiyacı ve gönüllü bağış düzeyi gösteriliyor. Bir öğrenci “Kan bağışına yalnız afet olduğunda gerek vardır” diyor. Bu görüşü grafikteki bir olağan dönem ve afet dönemi verisiyle değerlendiriniz. Bağışın sürekliliği hakkında çıkarımınızı yazınız.",
+      "sample_answer": "İddia doğru değil. Örneğin olağan 1’de ihtiyaç orta, bağış düşük. Afet döneminde ihtiyaç yüksek, bağış orta. İhtiyaç yalnız afetle başlamıyor; yeterli bağış için olağan dönemlerde de gönüllü katkının sürmesi gerekir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB734-B-V1-M01-R1",
+            "text": "İddia hakkında karar",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R2",
+            "text": "Doğru olağan dönem kanıtı",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R3",
+            "text": "Doğru afet dönemi kanıtı",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R4",
+            "text": "İki dönemi gerekçeli ilişkilendirme",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R5",
+            "text": "Süreklilik çıkarımı",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB734-B-V1-M01-R1",
+            "text": "İddia hakkında karar",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R2",
+            "text": "Doğru olağan dönem kanıtı",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R3",
+            "text": "Doğru afet dönemi kanıtı",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R4",
+            "text": "İki dönemi gerekçeli ilişkilendirme",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R5",
+            "text": "Süreklilik çıkarımı",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB734-B-V1-M01-R1",
+            "text": "İddia hakkında karar",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R2",
+            "text": "Doğru olağan dönem kanıtı",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R3",
+            "text": "Doğru afet dönemi kanıtı",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Tek doğru seri."
+          },
+          {
+            "id": "FB734-B-V1-M01-R4",
+            "text": "İki dönemi gerekçeli ilişkilendirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-M01-R5",
+            "text": "Süreklilik çıkarımı",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K01",
+              "FB734-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB734-B-V1-M01-R1",
+          "text": "İddia hakkında karar",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K01",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-M01-R2",
+          "text": "Doğru olağan dönem kanıtı",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K01",
+            "FB734-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Tek doğru seri."
+        },
+        {
+          "id": "FB734-B-V1-M01-R3",
+          "text": "Doğru afet dönemi kanıtı",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K01",
+            "FB734-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Tek doğru seri."
+        },
+        {
+          "id": "FB734-B-V1-M01-R4",
+          "text": "İki dönemi gerekçeli ilişkilendirme",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K01",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-M01-R5",
+          "text": "Süreklilik çıkarımı",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K01",
+            "FB734-V1-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Geçerli iki olağan dönemden biri kullanılabilir. Veri nitel, grafikte kişi ya da stok sayısı yoktur.",
+      "return_card_ids": [
+        "FB734-V1-K01",
+        "FB734-V1-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "734-B-M01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/734-m01.svg",
+        "alt": "Nitel grafikte olağan 1 ihtiyaç orta, bağış düşük; olağan 2 ihtiyaç orta, bağış yüksek; afet ihtiyaç yüksek, bağış orta.",
+        "fit": "contain"
+      },
+      "table": {
+        "caption": "Temsilî dönem kayıtları",
+        "headers": [
+          "Dönem",
+          "Kan ihtiyacı",
+          "Gönüllü bağış"
+        ],
+        "rows": [
+          [
+            "Olağan 1",
+            "Orta",
+            "Düşük"
+          ],
+          [
+            "Olağan 2",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Afet",
+            "Yüksek",
+            "Orta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB734-B-V1-H01",
+      "outcome_id": "FB.7.3.4",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir 7. sınıf öğrencisi “Kendim kan bağışı yapamadığıma göre bu konuda hiçbir katkı sunamam” diyor. Bu görüşü değerlendiriniz. Öğretmen rehberliğinde okul çevresindeki uygun yetişkinlere yönelik, birbirinden farklı iki bilgilendirme çalışması öneriniz. Bilginin doğruluğunu hangi kaynaktan kontrol edeceğinizi ve çalışmalarınızdan birinin hedefine ulaşıp ulaşmadığını nasıl anlayacağınızı yazınız.",
+      "sample_answer": "Bağış yapmadan da doğru bilgi paylaşabilirim. Öğretmenimle velilere kısa bir sunum yapabilir, ayrıca resmî başvuru bilgisini gösteren duyuru hazırlayabilirim. Bilgiyi Türk Kızılay’dan veya yetkili sağlık biriminden kontrol ederim. Sunum sonunda yetişkinlere doğru başvuru yerini sorarak bilginin ulaşıp ulaşmadığını kontrol edebilirim.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB734-B-V1-H01-R1",
+            "text": "Gerekçeli görüş",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R2",
+            "text": "İlk somut çalışma",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R3",
+            "text": "İkinci farklı çalışma",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R4",
+            "text": "Güvenilir doğrulama kaynağı",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R5",
+            "text": "Uygulanabilir etki kontrolü",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB734-B-V1-H01-R1",
+            "text": "Gerekçeli görüş",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R2",
+            "text": "İlk somut çalışma",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R3",
+            "text": "İkinci farklı çalışma",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R4",
+            "text": "Güvenilir doğrulama kaynağı",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R5",
+            "text": "Uygulanabilir etki kontrolü",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB734-B-V1-H01-R1",
+            "text": "Gerekçeli görüş",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R2",
+            "text": "İlk somut çalışma",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R3",
+            "text": "İkinci farklı çalışma",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R4",
+            "text": "Güvenilir doğrulama kaynağı",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-B-V1-H01-R5",
+            "text": "Uygulanabilir etki kontrolü",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB734-B-V1-H01-R1",
+          "text": "Gerekçeli görüş",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-H01-R2",
+          "text": "İlk somut çalışma",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-H01-R3",
+          "text": "İkinci farklı çalışma",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-H01-R4",
+          "text": "Güvenilir doğrulama kaynağı",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-B-V1-H01-R5",
+          "text": "Uygulanabilir etki kontrolü",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Aynı afişin basılı ve dijital sürümü iki ayrı çalışma sayılmaz.",
+      "return_card_ids": [
+        "FB734-V1-K00",
+        "FB734-V1-K02",
+        "FB734-V1-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "734-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti"
+    },
+    {
+      "id": "FB713-B-V1-E01",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "K görevini sürdüren bir uydu, L görev sonrası uzayda kalan işlevsiz bir roket parçası, M ise doğal bir gök taşıdır. Hangisi insan faaliyetlerinden kaynaklanan uzay kirliliğine örnektir? Seçiminizi açıklayınız. M neden aynı gruba girmez? L etkin bir uyduya çarparsa ortaya çıkabilecek iki farklı sonuç yazınız.",
+      "sample_answer": "L, insan yapımı ve artık kullanılmayan bir parçadır. M doğal kökenlidir. Çarpışma etkin uyduya hasar verip görevini aksatabilir; ayrıca yeni parçalar oluşabilir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-B-V1-E01-R1",
+            "text": "L seçimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R2",
+            "text": "İnsan yapımı ve işlevsiz parça gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R3",
+            "text": "M’nin doğal kökeni",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R4",
+            "text": "Uyduya veya göreve etki",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R5",
+            "text": "İlkinden farklı ikinci etki",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-B-V1-E01-R1",
+            "text": "L seçimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R2",
+            "text": "İnsan yapımı ve işlevsiz parça gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R3",
+            "text": "M’nin doğal kökeni",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R4",
+            "text": "Uyduya veya göreve etki",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R5",
+            "text": "İlkinden farklı ikinci etki",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-B-V1-E01-R1",
+            "text": "L seçimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R2",
+            "text": "İnsan yapımı ve işlevsiz parça gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R3",
+            "text": "M’nin doğal kökeni",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R4",
+            "text": "Uyduya veya göreve etki",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-E01-R5",
+            "text": "İlkinden farklı ikinci etki",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-B-V1-E01-R1",
+          "text": "L seçimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-E01-R2",
+          "text": "İnsan yapımı ve işlevsiz parça gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-E01-R3",
+          "text": "M’nin doğal kökeni",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-E01-R4",
+          "text": "Uyduya veya göreve etki",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-E01-R5",
+          "text": "İlkinden farklı ikinci etki",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Hasar ve görev aksaması aynı nedensel zincir olarak yazılmışsa tek sonuç sayılır. Yeni enkaz veya başka bağımsız sonuç kabul edilir.",
+      "return_card_ids": [
+        "FB713-V6-K01",
+        "FB713-V6-K02"
+      ],
+      "incompatible_with": [],
+      "content_family": "713-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/713-e01.svg",
+        "alt": "Dünya çevresinde K üstteki panelli araç, L sağ üstteki metal parça, M sağ alttaki taş biçimli cisim.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB713-B-V1-M01",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A, B ve C yörünge bölgelerinde izlenen enkaz yoğunluğu sırasıyla düşük, yüksek ve orta düzeydedir. Etkin uydular için diğer çarpışma koşullarını aynı kabul ediniz. En yüksek çarpışma riski hangi bölgededir? I. Etkin uydunun riskli karşılaşmadan kaçınması. II. Görevini tamamlayan uydunun planlı biçimde uygun bir konuma uzaklaştırılması. İki önlemin hangi farklı sorunlara katkı sağladığını açıklayınız. II’nin mevcut birikime etkisini de belirtiniz.",
+      "sample_answer": "B’de risk daha yüksek; diğer koşullar eşitken orada enkaz daha yoğun. I etkin uydunun belirli bir karşılaşmada çarpışma riskini azaltır. II görev biten uydunun riskli bölgede yeni enkaz olarak kalmasını önlemeye yardım eder; eskiden birikmiş parçaları ortadan kaldırmaz.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-B-V1-M01-R1",
+            "text": "B bölgesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R2",
+            "text": "Yoğunluk gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R3",
+            "text": "I ile yakın çarpışma riskinin azaltılması",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R4",
+            "text": "II ile yeni birikimin önlenmesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R5",
+            "text": "Mevcut birikimin kalması",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-B-V1-M01-R1",
+            "text": "B bölgesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R2",
+            "text": "Yoğunluk gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R3",
+            "text": "I ile yakın çarpışma riskinin azaltılması",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R4",
+            "text": "II ile yeni birikimin önlenmesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R5",
+            "text": "Mevcut birikimin kalması",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-B-V1-M01-R1",
+            "text": "B bölgesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R2",
+            "text": "Yoğunluk gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R3",
+            "text": "I ile yakın çarpışma riskinin azaltılması",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R4",
+            "text": "II ile yeni birikimin önlenmesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-M01-R5",
+            "text": "Mevcut birikimin kalması",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-B-V1-M01-R1",
+          "text": "B bölgesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-M01-R2",
+          "text": "Yoğunluk gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-M01-R3",
+          "text": "I ile yakın çarpışma riskinin azaltılması",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-M01-R4",
+          "text": "II ile yeni birikimin önlenmesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-M01-R5",
+          "text": "Mevcut birikimin kalması",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "II mevcut birikimi ortadan kaldırmaz.",
+      "return_card_ids": [
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "713-B-M01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "table": {
+        "caption": "Temsilî yörünge bölgeleri",
+        "headers": [
+          "Bölge",
+          "Enkaz yoğunluğu"
+        ],
+        "rows": [
+          [
+            "A",
+            "Düşük"
+          ],
+          [
+            "B",
+            "Yüksek"
+          ],
+          [
+            "C",
+            "Orta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB713-B-V1-H01",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Bir ekip, işlevsiz bir uydu için iki öneriyi karşılaştırıyor. A: Uyduyu küçük parçalara ayırıp bulunduğu bölgede bırakmak. B: Uygun ve güvenli olduğu doğrulanırsa uyduyu bütün olarak yakalayıp kontrollü biçimde riskli bölgeden uzaklaştırmak. Önerilerden birini seçiniz. Seçiminizi hem yeni enkaz hem etkin araçların güvenliği açısından ayrı ayrı gerekçelendiriniz. Yeni kurulacak bir uydu için görev bitmeden alınabilecek kalıcı bir önlem öneriniz.",
+      "sample_answer": "B. Uydunun bütün tutulması yeni küçük parça üretme riskini azaltır. Kontrollü biçimde uzaklaştırılması, riskli bölgedeki etkin araçlarla çarpışma tehlikesini azaltabilir. Yeni uydu için göreve başlamadan güvenli görev sonu uzaklaştırma planı hazırlanabilir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-B-V1-H01-R1",
+            "text": "Uygun öneri",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R2",
+            "text": "Yeni parça gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R3",
+            "text": "Etkin araç güvenliği gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R4",
+            "text": "Zamanında planlanan uygulanabilir önlem",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-B-V1-H01-R1",
+            "text": "Uygun öneri",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R2",
+            "text": "Yeni parça gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R3",
+            "text": "Etkin araç güvenliği gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R4",
+            "text": "Zamanında planlanan uygulanabilir önlem",
+            "points": 5,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-B-V1-H01-R1",
+            "text": "Uygun öneri",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R2",
+            "text": "Yeni parça gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R3",
+            "text": "Etkin araç güvenliği gerekçesi",
+            "points": 6,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-B-V1-H01-R4",
+            "text": "Zamanında planlanan uygulanabilir önlem",
+            "points": 6,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-B-V1-H01-R1",
+          "text": "Uygun öneri",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-H01-R2",
+          "text": "Yeni parça gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-H01-R3",
+          "text": "Etkin araç güvenliği gerekçesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-B-V1-H01-R4",
+          "text": "Zamanında planlanan uygulanabilir önlem",
+          "points": 3,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Her yörüngede atmosfere indirme şartı yoktur. Güvenli, planlı uzaklaştırma kabul edilir.",
+      "return_card_ids": [
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "incompatible_with": [],
+      "content_family": "713-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti"
+    },
+    {
+      "id": "FB721-B-V1-E01",
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Aynı kişi aynı kutuyu üç durumda elleriyle yukarı yönde destekliyor: I kutuyu yerden yukarı kaldırıyor, II kutuyu hareketsiz tutuyor, III kutuyu aynı yükseklikte yatay taşıyor. Ellerin kutuya uyguladığı yukarı yönlü kuvvet hangi durumda fiziksel iş yapar? Üç durumu yer değiştirmeye dayanarak açıklayınız.",
+      "sample_answer": "I’de yapar; kutu yukarı yönde yer değiştirir. II’de yapmaz; kutu yer değiştirmez. III’te yapmaz; yer değiştirme yataydır ve incelenen kuvvete diktir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-B-V1-E01-R1",
+            "text": "Yalnız I seçimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R2",
+            "text": "I’de aynı doğrultu",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R3",
+            "text": "II’de iş yapmama ve konumun değişmemesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru iş kararı."
+          },
+          {
+            "id": "FB721-B-V1-E01-R4",
+            "text": "III’te iş yapmama ve diklik",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru iş kararı."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB721-B-V1-E01-R1",
+            "text": "Yalnız I seçimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R2",
+            "text": "I’de aynı doğrultu",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R3",
+            "text": "II’de iş yapmama ve konumun değişmemesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru iş kararı."
+          },
+          {
+            "id": "FB721-B-V1-E01-R4",
+            "text": "III’te iş yapmama ve diklik",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru iş kararı."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-B-V1-E01-R1",
+            "text": "Yalnız I seçimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R2",
+            "text": "I’de aynı doğrultu",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-E01-R3",
+            "text": "II’de iş yapmama ve konumun değişmemesi",
+            "points": 6,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru iş kararı."
+          },
+          {
+            "id": "FB721-B-V1-E01-R4",
+            "text": "III’te iş yapmama ve diklik",
+            "points": 6,
+            "return_card_ids": [
+              "FB721-V6-K01",
+              "FB721-V6-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru iş kararı."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB721-B-V1-E01-R1",
+          "text": "Yalnız I seçimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K01",
+            "FB721-V6-K02"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-E01-R2",
+          "text": "I’de aynı doğrultu",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K01",
+            "FB721-V6-K02"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-E01-R3",
+          "text": "II’de iş yapmama ve konumun değişmemesi",
+          "points": 3,
+          "return_card_ids": [
+            "FB721-V6-K01",
+            "FB721-V6-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru iş kararı."
+        },
+        {
+          "id": "FB721-B-V1-E01-R4",
+          "text": "III’te iş yapmama ve diklik",
+          "points": 3,
+          "return_card_ids": [
+            "FB721-V6-K01",
+            "FB721-V6-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru iş kararı."
+        }
+      ],
+      "accepted_alternatives": "II ve III’te doğru karar gerekçesizse kısmi puan uygulanır.",
+      "return_card_ids": [
+        "FB721-V6-K01",
+        "FB721-V6-K02"
+      ],
+      "incompatible_with": [],
+      "content_family": "721-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/721-e01.svg",
+        "alt": "I, II ve III’te aynı kişi ve aynı kutu. Kuvvet yukarı yönlü. III’teki hareket oku yataydır.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB721-B-V1-M01",
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Özdeş kutular aynı zeminde uygulanan kuvvet yönünde yer değiştiriyor. Tablodaki üç durum için ölçülen değerler verilmiştir. Yer değiştirmenin işe etkisini incelemek için hangi iki durumu, kuvvetin etkisini incelemek için hangi iki durumu karşılaştırırsınız? Her çiftte sabit kalan büyüklüğü ve hangi durumda daha çok iş yapıldığını yazınız.",
+      "sample_answer": "1–2; kuvvet sabit, 2’de daha çok iş. 2–3; yer değiştirme sabit, 3’te daha çok iş.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-B-V1-M01-R1",
+            "text": "1–2 karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R2",
+            "text": "Kuvvet sabit",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R3",
+            "text": "2’de daha çok iş",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R4",
+            "text": "2–3 karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R5",
+            "text": "Yer değiştirme sabit",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R6",
+            "text": "3’te daha çok iş",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-B-V1-M01-R1",
+            "text": "1–2 karşılaştırması",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R2",
+            "text": "Kuvvet sabit",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R3",
+            "text": "2’de daha çok iş",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R4",
+            "text": "2–3 karşılaştırması",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R5",
+            "text": "Yer değiştirme sabit",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-M01-R6",
+            "text": "3’te daha çok iş",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K05",
+              "FB721-V6-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB721-B-V1-M01-R1",
+          "text": "1–2 karşılaştırması",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-M01-R2",
+          "text": "Kuvvet sabit",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-M01-R3",
+          "text": "2’de daha çok iş",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-M01-R4",
+          "text": "2–3 karşılaştırması",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-M01-R5",
+          "text": "Yer değiştirme sabit",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-M01-R6",
+          "text": "3’te daha çok iş",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K05",
+            "FB721-V6-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Sayısal joule hesabı aranmaz. İki kontrollü çift eşit ağırlıktadır.",
+      "return_card_ids": [
+        "FB721-V6-K04",
+        "FB721-V6-K05",
+        "FB721-V6-K07"
+      ],
+      "incompatible_with": [],
+      "content_family": "721-B-M01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/721-m01.svg",
+        "alt": "Aynı zemin üzerinde aynı büyüklükte 1, 2 ve 3 numaralı kutular. Uygulama yönleri aynıdır.",
+        "fit": "contain"
+      },
+      "table": {
+        "caption": "Ölçülen kuvvet ve yer değiştirme",
+        "headers": [
+          "Durum",
+          "Kuvvet",
+          "Yer değiştirme"
+        ],
+        "rows": [
+          [
+            "1",
+            "10 N",
+            "1 m"
+          ],
+          [
+            "2",
+            "10 N",
+            "3 m"
+          ],
+          [
+            "3",
+            "20 N",
+            "3 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB721-B-V1-H01",
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "A’da aynı kutuya küçük kuvvet uygulanıp kısa bir yer değiştirme sağlanıyor. B’de daha büyük kuvvet uygulanıp daha uzun bir yer değiştirme sağlanıyor. İki kuvvet de hareket yönündedir. Bir öğrenci “B’nin sonucu, yapılan işin yalnızca kuvvete bağlı olduğunu kanıtlıyor” diyor. Karşılaştırmanın kusurunu açıklayınız. Yalnız kuvvet büyüklüğünün etkisini sınamak için B’de neleri değiştirir, neleri aynı tutarsınız? Deneyde hangi sonucu karşılaştırırsınız?",
+      "sample_answer": "İki değişken birlikte değişti. B’de yer değiştirmeyi A ile eşitler, kuvvetin büyüklüğünü farklı tutarım; kuvvet hareket yönünde kalır. İki kuvvetin kutu üzerinde yaptığı işi karşılaştırırım. Bu, kuvvetin etkisini sınar; işin yalnız ona bağlı olduğunu göstermez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 1,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 3,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-B-V1-H01-R1",
+            "text": "Kuvvetin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R2",
+            "text": "Yer değiştirmenin de değiştiği",
+            "points": 2,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R3",
+            "text": "Tek etkinin ayrılamadığı",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R4",
+            "text": "Eşit yer değiştirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R5",
+            "text": "Farklı kuvvet",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          },
+          {
+            "id": "FB721-B-V1-H01-R6",
+            "text": "Yapılan işin karşılaştırılması",
+            "points": 4,
+            "return_card_ids": [
+              "FB721-V6-K04",
+              "FB721-V6-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB721-B-V1-H01-R1",
+          "text": "Kuvvetin de değiştiği",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R2",
+          "text": "Yer değiştirmenin de değiştiği",
+          "points": 1,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R3",
+          "text": "Tek etkinin ayrılamadığı",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R4",
+          "text": "Eşit yer değiştirme",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R5",
+          "text": "Farklı kuvvet",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        },
+        {
+          "id": "FB721-B-V1-H01-R6",
+          "text": "Yapılan işin karşılaştırılması",
+          "points": 2,
+          "return_card_ids": [
+            "FB721-V6-K04",
+            "FB721-V6-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Kuvvetin hareket doğrultusunda olduğu kökte verildiğinden ayrı puanlanmaz.",
+      "return_card_ids": [
+        "FB721-V6-K04",
+        "FB721-V6-K07"
+      ],
+      "incompatible_with": [],
+      "content_family": "721-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "table": {
+        "caption": "Deney kayıtları",
+        "headers": [
+          "Durum",
+          "Kuvvet",
+          "Yer değiştirme"
+        ],
+        "rows": [
+          [
+            "A",
+            "Küçük",
+            "Kısa"
+          ],
+          [
+            "B",
+            "Büyük",
+            "Uzun"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB722-B-V1-E01",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Aynı yay I’de doğal boyunda, II’de biraz sıkıştırılmış, III’te daha çok sıkıştırılmıştır. Yayın esneklik sınırı aşılmıyor. Sıkıştırılmış yayda depolanan enerji türünü yazınız. II ve III’ten hangisinde daha çok enerji depolanır? Neden? Enerji biriminin adını ve sembolünü yazınız.",
+      "sample_answer": "Esneklik potansiyel enerjisi. III’te daha fazla; aynı yay daha çok sıkıştırılmış. Birim joule, sembol J.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-B-V1-E01-R1",
+            "text": "Esneklik potansiyel enerjisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R2",
+            "text": "III seçimi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R3",
+            "text": "Aynı yay ve daha çok sıkışma",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R4",
+            "text": "Joule",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R5",
+            "text": "J",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-B-V1-E01-R1",
+            "text": "Esneklik potansiyel enerjisi",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R2",
+            "text": "III seçimi",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R3",
+            "text": "Aynı yay ve daha çok sıkışma",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R4",
+            "text": "Joule",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R5",
+            "text": "J",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-B-V1-E01-R1",
+            "text": "Esneklik potansiyel enerjisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R2",
+            "text": "III seçimi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R3",
+            "text": "Aynı yay ve daha çok sıkışma",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R4",
+            "text": "Joule",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-E01-R5",
+            "text": "J",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K00",
+              "FB722-V7-K07"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB722-B-V1-E01-R1",
+          "text": "Esneklik potansiyel enerjisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K00",
+            "FB722-V7-K07"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-E01-R2",
+          "text": "III seçimi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K00",
+            "FB722-V7-K07"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-E01-R3",
+          "text": "Aynı yay ve daha çok sıkışma",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K00",
+            "FB722-V7-K07"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-E01-R4",
+          "text": "Joule",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K00",
+            "FB722-V7-K07"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-E01-R5",
+          "text": "J",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K00",
+            "FB722-V7-K07"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Esnekliğin sınır içinde kalması kök verisidir.",
+      "return_card_ids": [
+        "FB722-V7-K00",
+        "FB722-V7-K07"
+      ],
+      "incompatible_with": [],
+      "content_family": "722-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/722-e01.svg",
+        "alt": "Aynı sarmal yay I, II ve III’te ortak dayanakla gösteriliyor. Sarmal uzunluğu üç konumda farklı.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB722-B-V1-M01",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Aynı yerde üç kutu, ortak zeminden ölçülen raflarda duruyor. X ve Y aynı yükseklikte; Y’nin kütlesi daha büyük. Z’nin kütlesi X ile aynı, Z daha yüksekte. Y ile X’in ağırlıklarını karşılaştırınız. Ağırlığın ve yüksekliğin çekim potansiyel enerjisine etkisini ayrı incelemek için hangi iki kutuyu seçersiniz? Her çiftte enerjisi daha büyük kutuyu yazınız.",
+      "sample_answer": "Y’nin ağırlığı daha büyük; aynı yerde daha büyük kütleye sahip. Ağırlık için X–Y: yükseklik aynı ve Y’nin enerjisi daha büyük. Yükseklik için X–Z: ağırlık aynı ve Z’nin enerjisi daha büyük.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-B-V1-M01-R1",
+            "text": "Ağırlık karşılaştırması ve aynı yer gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ağırlık kararı doğru."
+          },
+          {
+            "id": "FB722-B-V1-M01-R2",
+            "text": "X–Y çifti",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R3",
+            "text": "Y’nin daha büyük enerjisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R4",
+            "text": "X–Z çifti",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R5",
+            "text": "Z’nin daha büyük enerjisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-B-V1-M01-R1",
+            "text": "Ağırlık karşılaştırması ve aynı yer gerekçesi",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ağırlık kararı doğru."
+          },
+          {
+            "id": "FB722-B-V1-M01-R2",
+            "text": "X–Y çifti",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R3",
+            "text": "Y’nin daha büyük enerjisi",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R4",
+            "text": "X–Z çifti",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R5",
+            "text": "Z’nin daha büyük enerjisi",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-B-V1-M01-R1",
+            "text": "Ağırlık karşılaştırması ve aynı yer gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ağırlık kararı doğru."
+          },
+          {
+            "id": "FB722-B-V1-M01-R2",
+            "text": "X–Y çifti",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R3",
+            "text": "Y’nin daha büyük enerjisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R4",
+            "text": "X–Z çifti",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-M01-R5",
+            "text": "Z’nin daha büyük enerjisi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB722-B-V1-M01-R1",
+          "text": "Ağırlık karşılaştırması ve aynı yer gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ağırlık kararı doğru."
+        },
+        {
+          "id": "FB722-B-V1-M01-R2",
+          "text": "X–Y çifti",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-M01-R3",
+          "text": "Y’nin daha büyük enerjisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-M01-R4",
+          "text": "X–Z çifti",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-M01-R5",
+          "text": "Z’nin daha büyük enerjisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Aynı yerde ağırlıkla kütle ilişkilendirilebilir; farklı büyüklüklerdir.",
+      "return_card_ids": [
+        "FB722-V7-K04",
+        "FB722-V7-K05",
+        "FB722-V7-K06"
+      ],
+      "incompatible_with": [],
+      "content_family": "722-B-M01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/722-m01.svg",
+        "alt": "X ve Y aynı yükseklikte, Z daha yüksek rafta. Üç kutu aynı boyutta.",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB722-B-V1-H01",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Arabalar aynı yerde, yatay raylarda ilerliyor. Yükseklikler ortak zemin düzeyinden ölçülüyor. Üç arabanın verileri tabloda verilmiştir. K ve L’nin kinetik ve çekim potansiyel enerjilerini ayrı ayrı karşılaştırıp gerekçelendiriniz. Bir öğrenci “M’nin kütlesi daha büyük olduğundan kinetik enerjisi kesinlikle K’den büyüktür” diyor. Veriden bu sonuca varılabilir mi? Yalnız kütle etkisini incelemek için hareket koşulunda neyi eşitlersiniz?",
+      "sample_answer": "K/L’nin kinetik enerjileri eşit: kütle ve sürat eşit. L’nin çekim potansiyel enerjisi daha büyük: aynı yerde ağırlıklar eşit, L daha yukarıda. K/M karşılaştırmasında M daha kütleli ama daha yavaş; yalnız kütleden sonuca varılamaz. Süratleri eşitlerim.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-B-V1-H01-R1",
+            "text": "K/L kinetik enerji karşılaştırması",
+            "points": 1,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R2",
+            "text": "Kütle ve sürat gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R3",
+            "text": "K/L çekim potansiyel enerji karşılaştırması",
+            "points": 1,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R4",
+            "text": "Ağırlık ve yükseklik gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R5",
+            "text": "M iddiasını iki değişkenle değerlendirme",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız kesin söylenemeyeceği belirtilir."
+          },
+          {
+            "id": "FB722-B-V1-H01-R6",
+            "text": "Süratleri eşitleme",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-B-V1-H01-R1",
+            "text": "K/L kinetik enerji karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R2",
+            "text": "Kütle ve sürat gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R3",
+            "text": "K/L çekim potansiyel enerji karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R4",
+            "text": "Ağırlık ve yükseklik gerekçesi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R5",
+            "text": "M iddiasını iki değişkenle değerlendirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız kesin söylenemeyeceği belirtilir."
+          },
+          {
+            "id": "FB722-B-V1-H01-R6",
+            "text": "Süratleri eşitleme",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-B-V1-H01-R1",
+            "text": "K/L kinetik enerji karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R2",
+            "text": "Kütle ve sürat gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R3",
+            "text": "K/L çekim potansiyel enerji karşılaştırması",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R4",
+            "text": "Ağırlık ve yükseklik gerekçesi",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          },
+          {
+            "id": "FB722-B-V1-H01-R5",
+            "text": "M iddiasını iki değişkenle değerlendirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız kesin söylenemeyeceği belirtilir."
+          },
+          {
+            "id": "FB722-B-V1-H01-R6",
+            "text": "Süratleri eşitleme",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03",
+              "FB722-V7-K04",
+              "FB722-V7-K05",
+              "FB722-V7-K06",
+              "FB722-V7-K08"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB722-B-V1-H01-R1",
+          "text": "K/L kinetik enerji karşılaştırması",
+          "points": 1,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-H01-R2",
+          "text": "Kütle ve sürat gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-H01-R3",
+          "text": "K/L çekim potansiyel enerji karşılaştırması",
+          "points": 1,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-H01-R4",
+          "text": "Ağırlık ve yükseklik gerekçesi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ]
+        },
+        {
+          "id": "FB722-B-V1-H01-R5",
+          "text": "M iddiasını iki değişkenle değerlendirme",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız kesin söylenemeyeceği belirtilir."
+        },
+        {
+          "id": "FB722-B-V1-H01-R6",
+          "text": "Süratleri eşitleme",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03",
+            "FB722-V7-K04",
+            "FB722-V7-K05",
+            "FB722-V7-K06",
+            "FB722-V7-K08"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Yalnız kütleye dayanılarak çıkarım yapılamaz. Sayısal enerji hesabı aranmaz.",
+      "return_card_ids": [
+        "FB722-V7-K02",
+        "FB722-V7-K03",
+        "FB722-V7-K04",
+        "FB722-V7-K05",
+        "FB722-V7-K06",
+        "FB722-V7-K08"
+      ],
+      "incompatible_with": [],
+      "content_family": "722-B-H01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/722-h01.svg",
+        "alt": "K, L ve M ortak zemin referansına göre üç ayrı yatay rayda ilerliyor. K ve L yükseltilmiş raylarda, M zeminde.",
+        "fit": "contain"
+      },
+      "table": {
+        "caption": "Araba kayıtları",
+        "headers": [
+          "Araba",
+          "Kütle",
+          "Yükseklik",
+          "Sürat"
+        ],
+        "rows": [
+          [
+            "K",
+            "2 kg",
+            "2 m",
+            "4 m/s"
+          ],
+          [
+            "L",
+            "2 kg",
+            "4 m",
+            "4 m/s"
+          ],
+          [
+            "M",
+            "3 kg",
+            "0 m",
+            "2 m/s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FB722-PILOT-V2-1",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "easy",
+      "title": "",
+      "stem": "Görselde dört deney arabasının kütlesi, sürati ve aynı zemin düzeyinden yüksekliği verilmiştir. K ile L’nin kinetik enerjilerini, M ile N’nin çekim potansiyel enerjilerini karşılaştırınız. Her karşılaştırmada sonucun hangi özelliğe bağlı olduğunu ve hangi özelliğin aynı kaldığını yazınız.",
+      "sample_answer": "L’nin kinetik enerjisi daha büyük. Süratleri aynı, L’nin kütlesi daha büyük. N’nin çekim potansiyel enerjisi daha büyük. Arabalar aynı yerde ve eşit kütlede; N daha yüksekte.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul doğru.",
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul doğru.",
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-PILOT-V2-1-R1",
+            "text": "L’yi seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R2",
+            "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R3",
+            "text": "N’yi seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R4",
+            "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          },
+          {
+            "id": "FB722-PILOT-V2-1-R5",
+            "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir sabit koşul doğru.",
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K05",
+              "FB722-V7-K06"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB722-PILOT-V2-1-R1",
+          "text": "L’yi seçer.",
+          "points": 3,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R2",
+          "text": "L’nin daha büyük kütlesini gerekçe gösterir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R3",
+          "text": "N’yi seçer.",
+          "points": 3,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R4",
+          "text": "N’nin daha yüksek olduğunu gerekçe gösterir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        },
+        {
+          "id": "FB722-PILOT-V2-1-R5",
+          "text": "K/L’de süratin, M/N’de aynı yerde kütlenin veya ağırlığın eşit kaldığını belirtir.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul doğru.",
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K05",
+            "FB722-V7-K06"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s1.svg",
+        "alt": "Ortak zemin üzerine yerleştirilmiş dört özdeş araba. K ile L zeminde, M ile N yükseltilmiş platformlarda. Ölçümler tabloda.",
+        "fit": "contain"
+      },
+      "table": {
+        "headers": [
+          "Araba",
+          "Kütle",
+          "Yükseklik",
+          "Sürat"
+        ],
+        "rows": [
+          [
+            "K",
+            "2 kg",
+            "0 m",
+            "6 m/s"
+          ],
+          [
+            "L",
+            "3 kg",
+            "0 m",
+            "6 m/s"
+          ],
+          [
+            "M",
+            "4 kg",
+            "2 m",
+            "Durgun"
+          ],
+          [
+            "N",
+            "4 kg",
+            "4 m",
+            "Durgun"
+          ]
+        ]
+      },
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB722-V7-K02",
+        "FB722-V7-K05",
+        "FB722-V7-K06"
+      ]
+    },
+    {
+      "id": "FB723-PILOT-V2-2",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Özdeş toplar, aynı biçimdeki iki pistte A noktasından durgun hâlde bırakılıyor. İkisi de en alttaki B’den geçip karşı yamaca çıkıyor. P pistinde sürtünme ihmal ediliyor. R pistinde pürüzlü bölüm var; top karşı yamaçta daha alçak bir noktaya ulaşıyor. Örnek kayıtta R’nin temas bölgesinde bir miktar ısınma da görülüyor.\n\na) P’de top A’dan B’ye inerken baskın enerji dönüşümü nedir?\nb) R’deki topun daha az yükselmesi, enerjinin yok olduğunu gösterir mi? İki gözlemden yararlanarak açıklayınız.",
+      "sample_answer": "P’de çekim potansiyel enerjisi kinetik enerjiye dönüşür. R’de top daha az yükselir. Temas bölgesinin ısınması, sürtünmeyle enerjinin bir bölümünün ısıl enerjiye dönüştüğünü destekler. Top ve çevre birlikte düşünüldüğünde enerji yok olmaz.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız bir enerji türü doğru.",
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir enerji türü doğru.",
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-PILOT-V2-2-R1",
+            "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+            "points": 6,
+            "partial_points": 2,
+            "partial_description": "Yalnız bir enerji türü doğru.",
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R2",
+            "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R3",
+            "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          },
+          {
+            "id": "FB723-PILOT-V2-2-R4",
+            "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K01",
+              "FB723-V1-K02",
+              "FB723-V1-K04"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-PILOT-V2-2-R1",
+          "text": "Çekim potansiyel enerjisinden kinetik enerjiye dönüşümü belirtir.",
+          "points": 4,
+          "partial_points": 2,
+          "partial_description": "Yalnız bir enerji türü doğru.",
+          "return_card_ids": [
+            "FB723-V1-K01",
+            "FB723-V1-K02",
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R2",
+          "text": "R’nin daha alçak noktaya ulaşmasını dönüşümle ilişkilendirir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K01",
+            "FB723-V1-K02",
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R3",
+          "text": "Isınmayı sürtünme ve ısıl enerjiyle ilişkilendirir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB723-V1-K01",
+            "FB723-V1-K02",
+            "FB723-V1-K04"
+          ]
+        },
+        {
+          "id": "FB723-PILOT-V2-2-R4",
+          "text": "Top ve çevre birlikte ele alındığında enerjinin yok olmadığını açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB723-V1-K01",
+            "FB723-V1-K02",
+            "FB723-V1-K04"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-s5-pilot-v1/s2.svg",
+        "alt": "A, B ve karşı yamaçlı iki aynı pist. Toplar A’da eş yükseklikte. R’nin temas bölümünde pürüzlü şerit var ve sağdaki top daha alçak.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB723-V1-K01",
+        "FB723-V1-K02",
+        "FB723-V1-K04"
+      ]
+    },
+    {
+      "id": "FB734-PILOT-V2-7",
+      "outcome_id": "FB.7.3.4",
+      "difficulty": "medium",
+      "title": "",
+      "stem": "Bir yetişkin “Yalnız yakınım kana ihtiyaç duyarsa bağış yaparım” diyor.\n\na) Herkes böyle davransa ihtiyaç anında ne sorun yaşanabilir? Düzenli gönüllü bağışın bu sorunu nasıl azalttığını açıklayınız.\nb) Okul çevresindeki uygun yetişkinlere yönelik bir bilgilendirme önerisi yazınız. Önerinizde başvurulabilecek bir kurum veya yetkili birim belirtiniz.",
+      "sample_answer": "İhtiyaç beklenmedik anda ortaya çıkabilir ve herkesin uygun bir bağışçı yakını olmayabilir. Uygun yetişkinlerin ihtiyaç çıkmadan düzenli bağış yapması stokları destekler ve tanımadığımız kişilere de yardım eder. Okul, Türk Kızılay ile bir bilgilendirme etkinliği düzenleyip yetişkinlere resmî başvuru yollarını duyurabilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB734-PILOT-V2-7-R1",
+            "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R2",
+            "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R3",
+            "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          },
+          {
+            "id": "FB734-PILOT-V2-7-R4",
+            "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB734-V1-K00",
+              "FB734-V1-K02",
+              "FB734-V1-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB734-PILOT-V2-7-R1",
+          "text": "İhtiyaç anındaki somut bir sorunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R2",
+          "text": "Düzenli gönüllü bağışın hazırlık veya dayanışmaya katkısını açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R3",
+          "text": "Uygun yetişkinler için uygulanabilir bir bilgilendirme önerir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        },
+        {
+          "id": "FB734-PILOT-V2-7-R4",
+          "text": "Türk Kızılayı veya hastanenin yetkili kan bağışı birimini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB734-V1-K00",
+            "FB734-V1-K02",
+            "FB734-V1-K03"
+          ]
+        }
+      ],
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "neutral_title": true,
+      "return_card_ids": [
+        "FB734-V1-K00",
+        "FB734-V1-K02",
+        "FB734-V1-K03"
+      ]
+    },
+    {
+      "id": "FB723-B-P1-E01",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "stem": "Bir basketbol topu belirli bir yükseklikten ilk sürati sıfır olacak şekilde serbest bırakılıyor. Hava direnci ihmal ediliyor.\na) Top yere değmeden düşerken çekim potansiyel enerjisi ile kinetik enerjisi nasıl değişir?\nb) Düşüş boyunca bu iki enerjinin toplamı nasıl değişir? Açıklayınız.",
+      "sample_answer": "Top alçaldıkça çekim potansiyel enerjisi azalır, sürati arttıkça kinetik enerjisi artar. Hava direnci ihmal edildiği için azalan çekim potansiyel enerjisi kinetik enerjiye dönüşür ve ikisinin toplamı sabit kalır.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-V1-E01-R1",
+            "text": "Potansiyel azalır",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R2",
+            "text": "kinetik artar",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R3",
+            "text": "toplam sabittir",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R4",
+            "text": "dönüşümle gerekçelendirme",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-V1-E01-R1",
+            "text": "Potansiyel azalır",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R2",
+            "text": "kinetik artar",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R3",
+            "text": "toplam sabittir",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E01-R4",
+            "text": "dönüşümle gerekçelendirme",
+            "points": 8,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-V1-E01-R1",
+          "text": "Potansiyel azalır",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E01-R2",
+          "text": "kinetik artar",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E01-R3",
+          "text": "toplam sabittir",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E01-R4",
+          "text": "dönüşümle gerekçelendirme",
+          "points": 4,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        }
+      ],
+      "accepted_alternatives": "“Hareket enerjisi” kabul edilir.",
+      "content_family": "723-serbest-dusme",
+      "source": "R5 s.13–17; MEB s.72–76; TYMM 429",
+      "return_card_ids": [
+        "FB723-V1-K00"
+      ],
+      "incompatible_with": [],
+      "prefer_separate_from": [
+        "FB723-V1-H02"
+      ],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-retained-fall.svg",
+        "alt": "Aynı konumdaki düşey yolun üç farklı anında aynı top gösteriliyor.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "presentation_of": "FB723-V1-E01"
+    },
+    {
+      "id": "FB723-B-P1-E04",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "stem": "Bir bisikletli fren yapınca bisiklet yavaşlıyor. Ölçümde fren parçalarının sıcaklığının arttığı görülüyor.\na) Sıcaklık artışı, bisikletin azalan kinetik enerjisinin bir bölümünün hangi enerjiye dönüştüğünü gösterir?\nb) Bir öğrenci “Bisiklet durduğunda azalan enerji yok olmuştur.” diyor. Bisiklet, fren parçaları ve çevreyi birlikte düşünerek bu görüşü değerlendiriniz.",
+      "sample_answer": "Kinetik enerjinin bir bölümü ısınmaya neden olan enerjiye dönüşür. Öğrencinin görüşü yanlıştır. Fren parçaları ısınabilir, çevreye enerji aktarılabilir. Bisiklet, fren parçaları ve çevre birlikte düşünüldüğünde toplam enerji korunur.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-V1-E04-R1",
+            "text": "Isınma yönündeki dönüşüm",
+            "points": 5,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R2",
+            "text": "iddiayı reddetme",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R3",
+            "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-V1-E04-R1",
+            "text": "Isınma yönündeki dönüşüm",
+            "points": 10,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R2",
+            "text": "iddiayı reddetme",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          },
+          {
+            "id": "FB723-V1-E04-R3",
+            "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K00"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-V1-E04-R1",
+          "text": "Isınma yönündeki dönüşüm",
+          "points": 5,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E04-R2",
+          "text": "iddiayı reddetme",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        },
+        {
+          "id": "FB723-V1-E04-R3",
+          "text": "frenler ve çevreyi kapsayan korunum açıklaması",
+          "points": 3,
+          "return_card_ids": [
+            "FB723-V1-K00"
+          ]
+        }
+      ],
+      "accepted_alternatives": "“Isı enerjisi”, “ısıl enerji” ve “parçaların ısınmasına giden enerji” kabul edilir. Ses örneği ek olarak verilebilir. Sıcaklık bulgusunun yerine geçmez.",
+      "content_family": "723-fren-isinma",
+      "source": "R5 s.13–17; MEB s.72–76; TYMM 429",
+      "return_card_ids": [
+        "FB723-V1-K00"
+      ],
+      "incompatible_with": [],
+      "prefer_separate_from": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-retained-brake.svg",
+        "alt": "Yatay bir yol üzerinde tekerlekleri görülen bir araba. Isı veya hareket değişimi işaretlenmemiş.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "presentation_of": "FB723-V1-E04"
+    },
+    {
+      "id": "FB713-B-P1-E02",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "easy",
+      "family_id": "FB.7.1.3-collision",
+      "title": "Soru",
+      "stem": "İşlevsiz iki uzay aracının çarpışması sonucunda çok sayıda küçük parça oluşuyor. Bu olayın etkin uydular için sonucunu ve uygulanabilecek bir koruyucu önlemi yazınız.",
+      "sample_answer": "Yeni parçalar çarpışma riskini artırır. Parçaları izleme, riskli karşılaşmadan kaçınma manevrası gibi önlemler alınabilir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-V8-E02-P10-R1",
+            "text": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-E02-P10-R2",
+            "text": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+            "points": 5,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-V8-E02-P20-R1",
+            "text": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-E02-P20-R2",
+            "text": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+            "points": 10,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-V8-E02-P15-R1",
+            "text": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+            "points": 7,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-E02-P15-R2",
+            "text": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+            "points": 8,
+            "weight": 5,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-V8-E02-P10-R1",
+          "text": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB713-V6-K02"
+          ],
+          "scoring": {
+            "full": "Yeni parçaların etkin uydular için çarpışma/hasar tehlikesi doğurduğunu açıklar.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB713-V8-E02-P10-R2",
+          "text": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+          "points": 5,
+          "weight": 5,
+          "return_card_ids": [
+            "FB713-V6-K03"
+          ],
+          "scoring": {
+            "full": "İzlenebilen parçaların takibi ve uygun kaçınma planı gibi ilgili, uygulanabilir bir koruyucu önlem önerir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [],
+      "return_card_ids": [
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "neutral_title": true,
+      "presentation_of": "FB713-V8-E02",
+      "visual_required": false
+    },
+    {
+      "id": "FB713-B-P1-M03",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "medium",
+      "family_id": "FB.7.1.3-data",
+      "title": "Soru",
+      "stem": "Bir sınıfın yörünge modelinde aynı bölgedeki insan yapımı parça sayıları üç gözlemde grafikteki gibi kaydediliyor.\na) Parça sayısındaki değişimi belirtiniz.\nb) Bu değişime yol açabilecek bir olay öneriniz.\nc) Önerdiğiniz olaya uygun bir önlem yazınız.",
+      "sample_answer": "Parça sayısı gözlemler boyunca artmaktadır. Örneğin bir çarpışma yeni parçalar oluşturmuş veya görevlerde yeni parçalar bırakılmış olabilir. Çarpışma için izleme/kaçınma ve riskli enkazı güvenli uzaklaştırma; yeni parça bırakılması için parça bırakmayan görev tasarımı/görev sonu planı önerilebilir. Grafik artışın gerçek nedenini tek başına kanıtlamaz; b bölümünde uygun olası neden istenir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-V8-M03-P10-R1",
+            "text": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P10-R2",
+            "text": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+            "points": 3,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P10-R3",
+            "text": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+            "points": 4,
+            "weight": 4,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-V8-M03-P20-R1",
+            "text": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P20-R2",
+            "text": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+            "points": 6,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P20-R3",
+            "text": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+            "points": 8,
+            "weight": 4,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-V8-M03-P15-R1",
+            "text": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+            "points": 4,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P15-R2",
+            "text": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+            "points": 4,
+            "weight": 3,
+            "return_card_ids": [
+              "FB713-V6-K01",
+              "FB713-V6-K02"
+            ],
+            "scoring": {
+              "full": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          },
+          {
+            "id": "FB713-V8-M03-P15-R3",
+            "text": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+            "points": 7,
+            "weight": 4,
+            "return_card_ids": [
+              "FB713-V6-K03"
+            ],
+            "scoring": {
+              "full": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+              "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+              "equivalent_wording_accepted": true,
+              "unasked_details_are_not_required": true
+            },
+            "content_revision": "6.0.0"
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-V8-M03-P10-R1",
+          "text": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ],
+          "scoring": {
+            "full": "Parça sayısının gözlemler boyunca arttığını veriden belirler.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB713-V8-M03-P10-R2",
+          "text": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB713-V6-K01",
+            "FB713-V6-K02"
+          ],
+          "scoring": {
+            "full": "Yeni parça oluşumuna/birikimine yol açabilecek insan faaliyeti veya çarpışma gibi bilimsel açıdan uygun bir olası neden sunar.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        },
+        {
+          "id": "FB713-V8-M03-P10-R3",
+          "text": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB713-V6-K03"
+          ],
+          "scoring": {
+            "full": "Önerdiği neden ile ilişkili, riski/yeni parça birikimini azaltan bir önlem önerir.",
+            "zero": "Bu ölçüt cevapta karşılanmıyor veya cevap bu ölçütle çelişiyor.",
+            "equivalent_wording_accepted": true,
+            "unasked_details_are_not_required": true
+          },
+          "content_revision": "6.0.0"
+        }
+      ],
+      "incompatible_with": [],
+      "return_card_ids": [
+        "FB713-V6-K01",
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "content_revision": "g7-1d1y-v8-u1-r1",
+      "type": "open_response",
+      "accepted_alternatives": "Aynı bilimsel anlamı veren farklı ifadeler, açıklamalı çizim ve koşulları sağlayan geçerli alternatif çözümler kabul edilir. Anahtarla kelime eşleşmesi aranmaz.",
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/713-retained-records.svg",
+        "alt": "Ortak eksende 1. gözlem 40, 2. gözlem 55 ve 3. gözlem 70 parça.",
+        "fit": "contain"
+      },
+      "neutral_title": true,
+      "presentation_of": "FB713-V8-M03",
+      "visual_required": true,
+      "table": {
+        "caption": "Yörünge modeli kayıtları",
+        "headers": [
+          "Gözlem",
+          "Parça sayısı"
+        ],
+        "rows": [
+          [
+            "1",
+            "40"
+          ],
+          [
+            "2",
+            "55"
+          ],
+          [
+            "3",
+            "70"
+          ]
+        ]
+      }
+    }
+  ],
+  "archive_ids": [
+    "FB723-V1-E01",
+    "FB723-V1-E02",
+    "FB723-V1-E03",
+    "FB723-V1-E04",
+    "FB723-V1-M01",
+    "FB723-V1-M02",
+    "FB723-V1-H01",
+    "FB734-V1-M01",
+    "FB734-V1-H02",
+    "FB713-V8-M03",
+    "FB713-V8-E01",
+    "FB713-V8-E02",
+    "FB721-V8-E01",
+    "FB721-V8-M04",
+    "FB721-V8-H01",
+    "FB721-V8-H02",
+    "FB722-V8-E04",
+    "FB722-V8-E05",
+    "FB722-V8-M03",
+    "FB722-V8-H02"
+  ],
+  "decisions": {
+    "FB723-V1-E01": "presentation",
+    "FB723-V1-E02": "archive",
+    "FB723-V1-E03": "archive",
+    "FB723-V1-E04": "presentation",
+    "FB723-V1-M01": "archive",
+    "FB723-V1-M02": "archive",
+    "FB723-V1-H01": "archive",
+    "FB723-V1-H02": "retain",
+    "FB734-V1-E01": "retain",
+    "FB734-V1-E02": "retain",
+    "FB734-V1-E03": "retain",
+    "FB734-V1-E04": "retain",
+    "FB734-V1-M01": "archive",
+    "FB734-V1-M02": "retain",
+    "FB734-V1-H01": "retain",
+    "FB734-V1-H02": "archive",
+    "FB713-V8-M01": "retain",
+    "FB713-V8-M03": "presentation",
+    "FB713-V8-E01": "archive",
+    "FB713-V8-E02": "presentation",
+    "FB713-V8-E03": "retain",
+    "FB713-V8-E04": "retain",
+    "FB713-V8-E05": "retain",
+    "FB713-V8-E06": "retain",
+    "FB713-V8-M02": "retain",
+    "FB713-V8-H01": "retain",
+    "FB713-V8-H02": "retain",
+    "FB721-V8-E01": "archive",
+    "FB721-V8-E02": "retain",
+    "FB721-V8-E03": "retain",
+    "FB721-V8-E04": "retain",
+    "FB721-V8-E05": "retain",
+    "FB721-V8-E06": "retain",
+    "FB721-V8-M01": "retain",
+    "FB721-V8-M02": "retain",
+    "FB721-V8-M03": "retain",
+    "FB721-V8-M04": "archive",
+    "FB721-V8-H01": "archive",
+    "FB721-V8-H02": "archive",
+    "FB722-V8-E01": "retain",
+    "FB722-V8-E02": "retain",
+    "FB722-V8-E03": "retain",
+    "FB722-V8-E04": "archive",
+    "FB722-V8-E05": "archive",
+    "FB722-V8-E06": "retain",
+    "FB722-V8-M01": "retain",
+    "FB722-V8-M02": "retain",
+    "FB722-V8-M03": "archive",
+    "FB722-V8-M04": "retain",
+    "FB722-V8-H01": "retain",
+    "FB722-V8-H02": "archive"
+  },
+  "incompatible_pairs": [
+    [
+      "FB723-PILOT-V2-2",
+      "FB723-B-V1-H01"
+    ],
+    [
+      "FB723-PILOT-V2-2",
+      "FB723-B-P1-E04"
+    ],
+    [
+      "FB723-PILOT-V2-2",
+      "FB723-V1-H02"
+    ],
+    [
+      "FB723-B-V1-H01",
+      "FB723-B-P1-E04"
+    ],
+    [
+      "FB723-B-V1-H01",
+      "FB723-V1-H02"
+    ],
+    [
+      "FB723-B-V1-E01",
+      "FB723-V1-H02"
+    ],
+    [
+      "FB722-B-V1-E01",
+      "FB723-B-V1-M01"
+    ],
+    [
+      "FB722-V8-E06",
+      "FB723-B-V1-M01"
+    ],
+    [
+      "FB722-PILOT-V2-1",
+      "FB723-B-V1-E01"
+    ],
+    [
+      "FB722-PILOT-V2-1",
+      "FB723-B-V1-H01"
+    ],
+    [
+      "FB721-B-V1-E01",
+      "FB721-V8-E02"
+    ],
+    [
+      "FB721-B-V1-E01",
+      "FB721-V8-E06"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-V8-E03"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-V8-E04"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-V8-E05"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-V8-M01"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-V8-M02"
+    ],
+    [
+      "FB721-B-V1-H01",
+      "FB721-V8-M03"
+    ],
+    [
+      "FB721-B-V1-M01",
+      "FB721-B-V1-H01"
+    ],
+    [
+      "FB713-B-V1-H01",
+      "FB713-V8-E05"
+    ],
+    [
+      "FB713-B-V1-H01",
+      "FB713-V8-H01"
+    ]
+  ],
+  "pending_archived_pairs": [
+    [
+      "FB721-B-V1-H01",
+      "FB721-V8-H01"
+    ],
+    [
+      "FB723-B-V1-H01",
+      "FB723-V1-M02"
+    ],
+    [
+      "FB723-PILOT-V2-2",
+      "FB723-V1-M02"
+    ]
+  ],
+  "quick_visuals": {
+    "FB713-V6-K00": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/713-e01.svg",
+      "caption": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır.",
+      "alt": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır."
+    },
+    "FB713-V6-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/713-e01.svg",
+      "caption": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır.",
+      "alt": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır."
+    },
+    "FB713-V6-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/debris-impact.jpg",
+      "caption": "Solar Max deney panelindeki gerçek çarpma izi. Fotoğraf: NASA Orbital Debris Program Office.",
+      "alt": "Solar Max deney panelindeki gerçek çarpma izi. Fotoğraf: NASA Orbital Debris Program Office.",
+      "credit_ref": "debris-impact"
+    },
+    "FB713-V6-K03": null,
+    "FB721-V6-K00": null,
+    "FB721-V6-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-e01.svg",
+      "caption": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü.",
+      "alt": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü."
+    },
+    "FB721-V6-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-e01.svg",
+      "caption": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü.",
+      "alt": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü."
+    },
+    "FB721-V6-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-e01.svg",
+      "caption": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü.",
+      "alt": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü."
+    },
+    "FB721-V6-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-m01.svg",
+      "caption": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur.",
+      "alt": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur."
+    },
+    "FB721-V6-K05": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-m01.svg",
+      "caption": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur.",
+      "alt": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur."
+    },
+    "FB721-V6-K06": null,
+    "FB721-V6-K07": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/721-m01.svg",
+      "caption": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur.",
+      "alt": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur."
+    },
+    "FB722-V7-K00": null,
+    "FB722-V7-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-h01.svg",
+      "caption": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle.",
+      "alt": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle."
+    },
+    "FB722-V7-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-h01.svg",
+      "caption": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle.",
+      "alt": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle."
+    },
+    "FB722-V7-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-h01.svg",
+      "caption": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle.",
+      "alt": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle."
+    },
+    "FB722-V7-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-m01.svg",
+      "caption": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır.",
+      "alt": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır."
+    },
+    "FB722-V7-K05": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-m01.svg",
+      "caption": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır.",
+      "alt": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır."
+    },
+    "FB722-V7-K06": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-m01.svg",
+      "caption": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır.",
+      "alt": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır."
+    },
+    "FB722-V7-K07": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-e01.svg",
+      "caption": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir.",
+      "alt": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir."
+    },
+    "FB722-V7-K08": null,
+    "FB723-V1-K00": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/teach-pendulum.svg",
+      "caption": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür.",
+      "alt": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür."
+    },
+    "FB723-V1-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/723-retained-fall.svg",
+      "caption": "İdeal koşullarda düşen topun çekim potansiyel enerjisi azalırken kinetik enerjisi artar.",
+      "alt": "İdeal koşullarda düşen topun çekim potansiyel enerjisi azalırken kinetik enerjisi artar."
+    },
+    "FB723-V1-K02": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/teach-pendulum.svg",
+      "caption": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür.",
+      "alt": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür."
+    },
+    "FB723-V1-K03": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/723-m01.svg",
+      "caption": "Sıkışık yay arabaya kinetik enerji aktarır. Rampa çıkışında araba çekim potansiyel enerjisi kazanır.",
+      "alt": "Sıkışık yay arabaya kinetik enerji aktarır. Rampa çıkışında araba çekim potansiyel enerjisi kazanır."
+    },
+    "FB723-V1-K04": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/723-h01.svg",
+      "caption": "Sürtünme hareket enerjisinin bir bölümünü araba ve yakın çevrede ısıl enerjiye dönüştürür.",
+      "alt": "Sürtünme hareket enerjisinin bir bölümünü araba ve yakın çevrede ısıl enerjiye dönüştürür."
+    },
+    "FB734-V1-K00": null,
+    "FB734-V1-K01": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/734-m01.svg",
+      "caption": "Temsilî kayıtlar, kan ihtiyacının olağan dönemlerde de sürdüğünü gösteriyor.",
+      "alt": "Temsilî kayıtlar, kan ihtiyacının olağan dönemlerde de sürdüğünü gösteriyor."
+    },
+    "FB734-V1-K02": null,
+    "FB734-V1-K03": null
+  },
+  "section_visuals": {
+    "FB.7.1.3": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/713-e01.svg",
+        "caption": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır.",
+        "alt": "İnsan yapımı işlevsiz araç ve parçalar, doğal gök taşlarından ayrılır."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/debris-impact.jpg",
+        "caption": "Solar Max deney panelindeki gerçek çarpma izi. Fotoğraf: NASA Orbital Debris Program Office.",
+        "alt": "Solar Max deney panelindeki gerçek çarpma izi. Fotoğraf: NASA Orbital Debris Program Office.",
+        "credit_ref": "debris-impact"
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/713-retained-records.svg",
+        "caption": "Yörünge modeli: Aynı alandaki üç gözlemin parça sayısı.",
+        "alt": "Yörünge modeli: Aynı alandaki üç gözlemin parça sayısı."
+      },
+      null
+    ],
+    "FB.7.2.1": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/721-e01.svg",
+        "caption": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü.",
+        "alt": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/721-e01.svg",
+        "caption": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü.",
+        "alt": "I’de kuvvet ve yer değiştirme yukarı yönlü. II’de yer değiştirme yok. III’te yer değiştirme yatay, destek kuvveti yukarı yönlü."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/721-m01.svg",
+        "caption": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur.",
+        "alt": "Yer değiştirme incelenirken kuvvet, kuvvet incelenirken yer değiştirme sabit tutulur."
+      }
+    ],
+    "FB.7.2.2": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/722-h01.svg",
+        "caption": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle.",
+        "alt": "Hareket enerjisini karşılaştırırken önce kütle ve sürat koşullarını belirle."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/722-m01.svg",
+        "caption": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır.",
+        "alt": "Aynı yerde yükseklik sabitken ağırlığı, ağırlık sabitken yüksekliği karşılaştır."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/722-e01.svg",
+        "caption": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir.",
+        "alt": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir."
+      }
+    ],
+    "FB.7.2.3": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/teach-pendulum.svg",
+        "caption": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür.",
+        "alt": "Sarkaçta inişte çekim potansiyel enerjisi kinetiğe, çıkışta kinetik enerji çekim potansiyeline dönüşür."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/723-m01.svg",
+        "caption": "Sıkışık yay arabaya kinetik enerji aktarır. Rampa çıkışında araba çekim potansiyel enerjisi kazanır.",
+        "alt": "Sıkışık yay arabaya kinetik enerji aktarır. Rampa çıkışında araba çekim potansiyel enerjisi kazanır."
+      },
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/723-h01.svg",
+        "caption": "Sürtünme hareket enerjisinin bir bölümünü araba ve yakın çevrede ısıl enerjiye dönüştürür.",
+        "alt": "Sürtünme hareket enerjisinin bir bölümünü araba ve yakın çevrede ısıl enerjiye dönüştürür."
+      }
+    ],
+    "FB.7.3.4": [
+      {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/g7-2y-b-v1/734-m01.svg",
+        "caption": "Temsilî kayıtlar, kan ihtiyacının olağan dönemlerde de sürdüğünü gösteriyor.",
+        "alt": "Temsilî kayıtlar, kan ihtiyacının olağan dönemlerde de sürdüğünü gösteriyor."
+      },
+      null,
+      null
+    ]
+  },
+  "section_tables": {
+    "fb713-risk": {
+      "caption": "Temsilî yörünge verisi",
+      "headers": [
+        "Gözlem",
+        "Parça sayısı"
+      ],
+      "rows": [
+        [
+          "1",
+          "40"
+        ],
+        [
+          "2",
+          "55"
+        ],
+        [
+          "3",
+          "70"
+        ]
+      ]
+    },
+    "fb721-faktor": {
+      "caption": "Ölçülen kuvvet ve yer değiştirme",
+      "headers": [
+        "Durum",
+        "Kuvvet",
+        "Yer değiştirme"
+      ],
+      "rows": [
+        [
+          "1",
+          "10 N",
+          "1 m"
+        ],
+        [
+          "2",
+          "10 N",
+          "3 m"
+        ],
+        [
+          "3",
+          "20 N",
+          "3 m"
+        ]
+      ]
+    },
+    "fb722-kinetik": {
+      "caption": "Araba kayıtları",
+      "headers": [
+        "Araba",
+        "Kütle",
+        "Yükseklik",
+        "Sürat"
+      ],
+      "rows": [
+        [
+          "K",
+          "2 kg",
+          "2 m",
+          "4 m/s"
+        ],
+        [
+          "L",
+          "2 kg",
+          "4 m",
+          "4 m/s"
+        ],
+        [
+          "M",
+          "3 kg",
+          "0 m",
+          "2 m/s"
+        ]
+      ]
+    },
+    "fb734-bolum-1": {
+      "caption": "Temsilî dönem kayıtları",
+      "headers": [
+        "Dönem",
+        "Kan ihtiyacı",
+        "Gönüllü bağış"
+      ],
+      "rows": [
+        [
+          "Olağan 1",
+          "Orta",
+          "Düşük"
+        ],
+        [
+          "Olağan 2",
+          "Orta",
+          "Yüksek"
+        ],
+        [
+          "Afet",
+          "Yüksek",
+          "Orta"
+        ]
+      ]
+    }
+  },
+  "section_additional": {
+    "fb713-risk": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/713-retained-records.svg",
+      "caption": "Yörünge modeli: Aynı alandaki üç gözlemin parça sayısı.",
+      "alt": "Yörünge modeli: Aynı alandaki üç gözlemin parça sayısı."
+    },
+    "fb722-potansiyel": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/722-e01.svg",
+      "caption": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir.",
+      "alt": "Esneklik sınırındaki aynı yayda daha fazla sıkışma daha fazla esneklik potansiyel enerjisi demektir."
+    },
+    "fb723-bolum-1": {
+      "kind": "image",
+      "visual_type": "illustration",
+      "asset": "assets/g7-2y-b-v1/723-retained-fall.svg",
+      "caption": "İdeal koşullarda düşen topun çekim potansiyel enerjisi azalırken kinetik enerjisi artar.",
+      "alt": "İdeal koşullarda düşen topun çekim potansiyel enerjisi azalırken kinetik enerjisi artar."
+    }
+  },
+  "image_sources": {
+    "box": {
+      "original_sha256": "a8040c401fd45b7319727f1280b07651568a8b37119b11d9c075a749755e14f8",
+      "webp_sha256": "4126b61e9b442fd3cc54ef8f754851ce0f07c1997ee309941c992c302696a5a1",
+      "bytes": 54022,
+      "dimensions": [
+        796,
+        800
+      ]
+    },
+    "box-person": {
+      "original_sha256": "1ac850ff57913b674571cce3847d1fcb1318bf34ea8c8671808e9a61e1f59066",
+      "webp_sha256": "1d33e60772532291c7f1060cf9ada43e2a73eef28b8ca5c3241cc2537ba33a44",
+      "bytes": 75738,
+      "dimensions": [
+        970,
+        508
+      ]
+    },
+    "orbit": {
+      "original_sha256": "28b56b52e4fabb53e16bcba1e47f0c038b3accdae2aebed8080468787408ed75",
+      "webp_sha256": "5e2e693afa27aa7d008bc0845a3522dcfe59d29bc541fbc4193942961f648d4f",
+      "bytes": 144582,
+      "dimensions": [
+        970,
+        637
+      ]
+    },
+    "sphere": {
+      "original_sha256": "34046bab28c877292fa0bca98b420ed0103bb80afb8c4bd9f0a47d394ae48546",
+      "webp_sha256": "5312865c8d086e0018eb85158f5bbd6dcd656aa480377e021c225c370c03ecac",
+      "bytes": 38584,
+      "dimensions": [
+        797,
+        800
+      ]
+    },
+    "spring": {
+      "original_sha256": "d319077cd145816c1813c36b8dd5c1a73042d2078e542c80c8b7644cb7a6e1c8",
+      "webp_sha256": "2c134c44aed433442af173a13030fa97408e06b1753e0d90ad051ead35f98f60",
+      "bytes": 71430,
+      "dimensions": [
+        970,
+        334
+      ]
+    }
+  },
+  "source_sha256": "b4d479633222b0398c71f425ad3fa8a5d4e433b2962f7166cd0dccab91ef0471"
+}
