@@ -1,0 +1,2614 @@
+{
+  "exam": 2,
+  "cards": [
+    {
+      "id": "FB632-V1-K00",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 0,
+      "title": "Bitkinin yaşam döngüsü",
+      "body": [
+        "Çiçeğin yapılarını ve yeni bir bitkinin oluşumunu izle. Büyümeyi ölçümlerle, gelişmeyi yeni yapıların ortaya çıkışıyla değerlendir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/4a.webp",
+        "alt": "Çiçeğin kısımları ve görevleri",
+        "caption": "Çiçeğin kısımları ve görevleri",
+        "credit_ref": "g6-2y-4a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K01",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 1,
+      "title": "Çiçekli ve çiçeksiz bitkiler",
+      "body": [
+        "Elma, gül ve fasulye çiçekli bitkidir. Eğrelti otu ve kara yosunu çiçeksizdir. Çiçekli bitkilerin kökü, gövdesi ve yaprakları yaşamsal işlevlere katkı verir. Çiçek üremede görev alır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/4a.webp",
+        "alt": "Çiçeğin kısımları ve görevleri",
+        "caption": "Çiçeğin kısımları ve görevleri",
+        "credit_ref": "g6-2y-4a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K02",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 2,
+      "title": "Çiçeğin kısımları",
+      "body": [
+        "Taç yapraklar renk ve kokuyla tozlaştırıcıları çekebilir. Çanak yapraklar tomurcuğu korur. Erkek organın başçığında polen üretilir. Dişi organın yumurtalığında, tohum taslağı içinde yumurta hücresi bulunur."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/4a.webp",
+        "alt": "Çiçeğin kısımları ve görevleri",
+        "caption": "Çiçeğin kısımları ve görevleri",
+        "credit_ref": "g6-2y-4a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K03",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 3,
+      "title": "Tozlaşma ve döllenme",
+      "body": [
+        "Polenin başçıktan dişicik tepesine taşınması tozlaşmadır. Arılar, başka canlılar, rüzgâr veya su polen taşıyabilir. Üreme hücrelerinin birleşmesine döllenme denir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/5a.webp",
+        "alt": "Çiçek, polen ve döllenme modeli",
+        "caption": "Çiçek, polen ve döllenme modeli",
+        "credit_ref": "g6-2y-5a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K04",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 4,
+      "title": "Tohum, meyve ve yeni bitki",
+      "body": [
+        "Fasulyede tohum taslağı tohuma, yumurtalık meyveye dönüşür. Çimlenen tohumdan önce kök çıkar. Fide gelişir, olgun bitki çiçek açabilir ve yeni tohumlar oluşabilir. Çam, çiçeği olmadığı hâlde kozalaklarında tohum oluşturur."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/5b.webp",
+        "alt": "Meyve ve tohumun gelişimi",
+        "caption": "Meyve ve tohumun gelişimi",
+        "credit_ref": "g6-2y-5b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K05",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 5,
+      "title": "Büyüme ve gelişme",
+      "body": [
+        "Boy uzaması büyüme örneğidir. Yeni yaprak ya da tomurcuk oluşması gelişme göstergesi olabilir. Su, ışık, uygun sıcaklık ve mineral gibi koşullar bitkinin sağlıklı gelişimini etkileyebilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/8a.webp",
+        "alt": "Bitki boyu ve yaprak gelişimi gözlemleri",
+        "caption": "Bitki boyu ve yaprak gelişimi gözlemleri",
+        "credit_ref": "g6-2y-8a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB632-V1-K06",
+      "outcome_id": "FB.6.3.2",
+      "sequence": 6,
+      "title": "Veriyi gözden geçir",
+      "body": [
+        "Boyu, yaprak rengini ve ortaya çıkan yeni yapıları ayrı kaydet. Bahçede çiçek ziyaretçileri ile ürün sayısı birlikte değişirse olası açıklamalar geliştir. Tek bir gözlemle kesin neden belirlenemez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/8a.webp",
+        "alt": "Bitki boyu ve yaprak gelişimi gözlemleri",
+        "caption": "Bitki boyu ve yaprak gelişimi gözlemleri",
+        "credit_ref": "g6-2y-8a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K00",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 0,
+      "title": "Deney yol haritası",
+      "body": [
+        "Bir araştırma sorusu kur ve sonucunu bir tahminle ifade et. Tek koşulu değiştirip belirlenen zamanda aynı özelliği ölç."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/7a.webp",
+        "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+        "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+        "credit_ref": "g6-2y-7a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K01",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 1,
+      "title": "Çimlenme koşulları",
+      "body": [
+        "Çimlenme için su, oksijen ve uygun sıcaklık gerekir. Kapalı bir kap, içindeki havanın tamamen ortadan kalktığını göstermez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/6a.webp",
+        "alt": "Tohumdan fideye gelişim",
+        "caption": "Tohumdan fideye gelişim",
+        "credit_ref": "g6-2y-6a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K02",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 2,
+      "title": "Çimlenme ve fide",
+      "body": [
+        "Fasulye tohumu başlangıçta depoladığı besini kullanarak karanlıkta kök çıkarabilir. Yeşil fidenin sonraki sağlıklı gelişimi için ışık gerekir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/6a.webp",
+        "alt": "Tohumdan fideye gelişim",
+        "caption": "Tohumdan fideye gelişim",
+        "credit_ref": "g6-2y-6a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K03",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 3,
+      "title": "Sınanabilir hipotez",
+      "body": [
+        "Tahminin ölçülebilir bir sonuçla bitmeli. Örneğin nemi farklı iki eş grup tohumdan belirlenen günde kaçının çimleneceğini karşılaştır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/7a.webp",
+        "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+        "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+        "credit_ref": "g6-2y-7a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K04",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 4,
+      "title": "Değiştir, ölç, sabit tut",
+      "body": [
+        "Suyun etkisi inceleniyorsa nemi değiştir. Aynı tür ve sayıda tohum, benzer ortam ve eşit gözlem süresi kullan. Gün sonunda çimlenenleri say."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/7a.webp",
+        "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+        "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+        "credit_ref": "g6-2y-7a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB633-V1-K05",
+      "outcome_id": "FB.6.3.3",
+      "sequence": 5,
+      "title": "Sonucun sınırı",
+      "body": [
+        "Her grubu aynı gün say. Mümkünse deneyi tekrarla ve bütün kayıtları yaz. Bir grupta bugün sıfır görülmesi, tohumların daha sonra asla çimlenmeyeceğini göstermez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/7a.webp",
+        "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+        "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+        "credit_ref": "g6-2y-7a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K00",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 0,
+      "title": "Gözlem yol haritası",
+      "body": [
+        "Dünyaya geliş biçimini, yavru bakımını ve gelişme evrelerini birbirinden ayır. Farklı hayvanların kayıtlarını karşılaştır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/9a.webp",
+        "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "credit_ref": "g6-2y-9a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K01",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 1,
+      "title": "Dünyaya geliş",
+      "body": [
+        "Kedi ve köpek doğurur. Penguen, hamsi ve deniz kaplumbağası yumurtlar. Yumurtlamak yavrunun bakım görmeyeceği anlamına gelmez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/9a.webp",
+        "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "credit_ref": "g6-2y-9a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K02",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 2,
+      "title": "Yavru bakımı",
+      "body": [
+        "Kedi yavrusunu sütle besler. Penguen yavrusuna besin getirebilir veya onu sıcak tutabilir. Yuva, besleme ve tehlikeden koruma davranışları yavrunun yaşama şansını artırabilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/9a.webp",
+        "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "credit_ref": "g6-2y-9a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K03",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 3,
+      "title": "Yaşam koşulları",
+      "body": [
+        "Yeterli besin, su, uygun sıcaklık ve güvenli yaşam alanı gelişmeyi etkiler. Uygun yuva alanı azalırsa yavrunun barınması zorlaşabilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/9a.webp",
+        "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "credit_ref": "g6-2y-9a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K04",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 4,
+      "title": "Kurbağanın beş evresi",
+      "body": [
+        "Yumurta → yumurtadan yeni çıkan erken larva → iribaş → genç kurbağa → ergin kurbağa. Bacaklar gelişir, kuyruk giderek kısalır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/10a.webp",
+        "alt": "Kurbağanın gelişim evreleri",
+        "caption": "Kurbağanın gelişim evreleri",
+        "credit_ref": "g6-2y-10a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K05",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 5,
+      "title": "Kelebeğin dört evresi",
+      "body": [
+        "Yumurta → tırtıl → pupa → ergin kelebek. Tırtılın uzaması büyüme, pupaya geçmesi gelişmedir. Kurbağa ve kelebek başkalaşım geçirir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/10b.webp",
+        "alt": "Kelebeğin gelişim evreleri",
+        "caption": "Kelebeğin gelişim evreleri",
+        "credit_ref": "g6-2y-10b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB634-V1-K06",
+      "outcome_id": "FB.6.3.4",
+      "sequence": 6,
+      "title": "Yaşam alanı gözlemi",
+      "body": [
+        "Sulak alanda su, kirlilik ve canlı sayısı için ayrı kayıtlar tut. Su kaybı ve kirlilik için farklı koruma yolları gerekebilir. Birlikte değişim, tek başına kesin neden göstermez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/9a.webp",
+        "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+        "credit_ref": "g6-2y-9a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB635-V1-K00",
+      "outcome_id": "FB.6.3.5",
+      "sequence": 0,
+      "title": "Üreme yapıları",
+      "body": [
+        "Üreme hücresinin üretildiği yeri, taşındığı yolu ve gelişimin gerçekleştiği yeri ayır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/11a.webp",
+        "alt": "Yumurta üreten üreme sisteminin modeli",
+        "caption": "Yumurta üreten üreme sisteminin modeli",
+        "credit_ref": "g6-2y-11a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB635-V1-K01",
+      "outcome_id": "FB.6.3.5",
+      "sequence": 1,
+      "title": "Yumurta hücresinin yolu",
+      "body": [
+        "Yumurtalık yumurta hücresi üretir. Yumurta kanalı yumurtayı rahme doğru taşır; döllenme bu kanalda gerçekleşir. Embriyo rahme yerleşir. Vajina, rahim ile dış ortam arasındaki bağlantıda görev alır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/11a.webp",
+        "alt": "Yumurta üreten üreme sisteminin modeli",
+        "caption": "Yumurta üreten üreme sisteminin modeli",
+        "credit_ref": "g6-2y-11a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB635-V1-K02",
+      "outcome_id": "FB.6.3.5",
+      "sequence": 2,
+      "title": "Sperm hücresinin yolu",
+      "body": [
+        "Testisler sperm üretir. Sperm kanalı spermi penise doğru taşır. Salgı bezlerinin sıvısı spermlerin hareketini kolaylaştırır ve sperm yoluna katılır. Penis spermin vücut dışına iletilmesinde görev alır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/12a.webp",
+        "alt": "Sperm üreten üreme sisteminin modeli",
+        "caption": "Sperm üreten üreme sisteminin modeli",
+        "credit_ref": "g6-2y-12a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB635-V1-K03",
+      "outcome_id": "FB.6.3.5",
+      "sequence": 3,
+      "title": "Döllenmeden doğuma",
+      "body": [
+        "Sperm ve yumurta birleştiğinde zigot oluşur. Zigot bölünür; gelişen embriyo rahme yerleşir. Gelişim embriyo ve fetüs evrelerinden sonra doğumla sürer."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/13a.webp",
+        "alt": "Döllenmeden doğuma gelişim evreleri",
+        "caption": "Döllenmeden doğuma gelişim evreleri",
+        "credit_ref": "g6-2y-13a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB635-V1-K04",
+      "outcome_id": "FB.6.3.5",
+      "sequence": 4,
+      "title": "Âdet döngüsü",
+      "body": [
+        "Gebelik oluşmadığında rahmin iç tabakasının bir bölümü âdet kanamasıyla atılır. Âdet döngüsü bir kanamanın ilk gününden sonraki kanamanın ilk gününe kadardır; süre değişebilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/13b.webp",
+        "alt": "Âdet kanaması ve döngünün başlangıç günleri",
+        "caption": "Âdet kanaması ve döngünün başlangıç günleri",
+        "credit_ref": "g6-2y-13b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB636-V1-K00",
+      "outcome_id": "FB.6.3.6",
+      "sequence": 0,
+      "title": "Uyarı, ileti ve tepki",
+      "body": [
+        "Uyarıyı, iletinin yolunu, değerlendirmeyi ve tepkiyi ayrı değişkenler olarak izle."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/14a.webp",
+        "alt": "Merkezî ve çevresel sinir sistemi",
+        "caption": "Merkezî ve çevresel sinir sistemi",
+        "credit_ref": "g6-2y-14a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB636-V1-K01",
+      "outcome_id": "FB.6.3.6",
+      "sequence": 1,
+      "title": "Merkez ve çevre",
+      "body": [
+        "Merkezî sinir sistemi beyin ve omurilikten oluşur. Beyincik ve omurilik soğanı beynin bölümlerindendir. Çevresel sinirler merkezle vücudun bölümleri arasında ileti taşır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/14a.webp",
+        "alt": "Merkezî ve çevresel sinir sistemi",
+        "caption": "Merkezî ve çevresel sinir sistemi",
+        "credit_ref": "g6-2y-14a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB636-V1-K02",
+      "outcome_id": "FB.6.3.6",
+      "sequence": 2,
+      "title": "Merkezî yapıların görevleri",
+      "body": [
+        "Beyin öğrenme, hatırlama ve istemli hareketlerde; beyincik denge ve kas uyumunda; omurilik soğanı yaşamsal olayların düzenlenmesinde görev alır. Omurilik iletileri taşır ve birçok basit refleksi yönetir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/14a.webp",
+        "alt": "Merkezî ve çevresel sinir sistemi",
+        "caption": "Merkezî ve çevresel sinir sistemi",
+        "credit_ref": "g6-2y-14a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB636-V1-K03",
+      "outcome_id": "FB.6.3.6",
+      "sequence": 3,
+      "title": "Refleks örnekleri",
+      "body": [
+        "Refleks hızlı ve istemsiz tepkidir. Sıcaktan el çekme ve diz kapağı tepkisi doğuştan örneklerdir. Limonu görmeye karşı öğrenilmiş salya tepkisi ve pratikle otomatikleşen bazı hareketler kaynakta ayrı gösterilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/15a.webp",
+        "alt": "Doğuştan ve öğrenilmiş tepki örnekleri",
+        "caption": "Doğuştan ve öğrenilmiş tepki örnekleri",
+        "credit_ref": "g6-2y-15a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB636-V1-K04",
+      "outcome_id": "FB.6.3.6",
+      "sequence": 4,
+      "title": "İki yönlü ileti",
+      "body": [
+        "Duyusal bilgi merkeze, hareket komutu kaslara taşınabilir. Bilinçli bir hareket ile hızlı geri çekme tepkisinin yönetimi aynı değildir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/15a.webp",
+        "alt": "Doğuştan ve öğrenilmiş tepki örnekleri",
+        "caption": "Doğuştan ve öğrenilmiş tepki örnekleri",
+        "credit_ref": "g6-2y-15a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K00",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 0,
+      "title": "Bez ve hormon",
+      "body": [
+        "Bez, salgı ve görevi birbirinden ayır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/16a.webp",
+        "alt": "İç salgı bezlerinin vücuttaki konumları",
+        "caption": "İç salgı bezlerinin vücuttaki konumları",
+        "credit_ref": "g6-2y-16a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K01",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 1,
+      "title": "Hormonun taşınması",
+      "body": [
+        "İç salgı bezlerinin hormonları kanla taşınır. Sinir sistemi ve hormonlar vücut işlevlerinin düzenlenmesine birlikte katkı verir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/16a.webp",
+        "alt": "İç salgı bezlerinin vücuttaki konumları",
+        "caption": "İç salgı bezlerinin vücuttaki konumları",
+        "credit_ref": "g6-2y-16a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K02",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 2,
+      "title": "Hipofiz ve tiroit",
+      "body": [
+        "Hipofizin büyüme hormonu büyümeyi düzenler; hipofiz bazı başka bezlerin çalışmasını da düzenler. Tiroidin tiroksini bazı kimyasal olayların hızını, büyüme ve gelişmeyi etkiler."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/17b.webp",
+        "alt": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+        "caption": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+        "credit_ref": "g6-2y-17b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K03",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 3,
+      "title": "Böbrek üstü bezleri",
+      "body": [
+        "Böbrek üstü bezinin adrenalini korku, heyecan ve stres sırasında kalp atımı ve solunum gibi tepkilere katkı verir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/17b.webp",
+        "alt": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+        "caption": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+        "credit_ref": "g6-2y-17b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K04",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 4,
+      "title": "Pankreas",
+      "body": [
+        "Pankreasın insülini kan şekerini düşürmeye, glukagonu yükseltmeye katkı sağlar."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/17a.webp",
+        "alt": "İnsülin ve glukagonun etkileri",
+        "caption": "İnsülin ve glukagonun etkileri",
+        "credit_ref": "g6-2y-17a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB637-V1-K05",
+      "outcome_id": "FB.6.3.7",
+      "sequence": 5,
+      "title": "Eşeysel bezler",
+      "body": [
+        "Yumurtalık ve testis eşeysel bezlerdir. Östrojen ve testosteron, kaynakta verilen eşeysel hormon örnekleridir ve ergenlikteki bazı bedensel değişimlerin düzenlenmesinde rol alır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/16a.webp",
+        "alt": "İç salgı bezlerinin vücuttaki konumları",
+        "caption": "İç salgı bezlerinin vücuttaki konumları",
+        "credit_ref": "g6-2y-16a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB638-V1-K00",
+      "outcome_id": "FB.6.3.8",
+      "sequence": 0,
+      "title": "Ergenlik dönemi",
+      "body": [
+        "Ergenlik, çocukluktan yetişkinliğe geçiştir. Başlangıç ve değişim hızı kişiden kişiye değişebilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/18a.webp",
+        "alt": "Ergenlikte bedensel değişimlerin gözlenmesi",
+        "caption": "Ergenlikte bedensel değişimlerin gözlenmesi",
+        "credit_ref": "g6-2y-18a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB638-V1-K01",
+      "outcome_id": "FB.6.3.8",
+      "sequence": 1,
+      "title": "Kişisel farklılıklar",
+      "body": [
+        "İki yaşıt aynı değişimi aynı anda yaşamayabilir. Tek bir gözlemden sağlık tanısı çıkarılmaz."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/18a.webp",
+        "alt": "Ergenlikte bedensel değişimlerin gözlenmesi",
+        "caption": "Ergenlikte bedensel değişimlerin gözlenmesi",
+        "credit_ref": "g6-2y-18a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB638-V1-K02",
+      "outcome_id": "FB.6.3.8",
+      "sequence": 2,
+      "title": "Bedensel değişimler",
+      "body": [
+        "Boy ve kütle artışı, terleme ve sivilce her iki grupta da görülebilir. Âdet döngüsü ve meme gelişimi kızlarda; belirgin ses kalınlaşması ve sakal/bıyık gelişimi erkeklerde tipik örneklerdir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/18b.webp",
+        "alt": "Ergenlikte ortak ve farklı değişimler",
+        "caption": "Ergenlikte ortak ve farklı değişimler",
+        "credit_ref": "g6-2y-18b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB638-V1-K03",
+      "outcome_id": "FB.6.3.8",
+      "sequence": 3,
+      "title": "Duygular ve ilişkiler",
+      "body": [
+        "Duygular yoğunlaşabilir. Arkadaşların görüşü, bağımsız karar verme isteği ve ilgi alanları değişebilir. Bu örnekler her bireyde aynı şekilde görülmez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/19a.webp",
+        "alt": "Ergenlikte duygular ve sosyal ilişkiler",
+        "caption": "Ergenlikte duygular ve sosyal ilişkiler",
+        "credit_ref": "g6-2y-19a",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB638-V1-K04",
+      "outcome_id": "FB.6.3.8",
+      "sequence": 4,
+      "title": "Günlük bakım ve destek",
+      "body": [
+        "Düzenli uyku, dengeli beslenme ve temizlik bedensel bakımı destekler. Spor, sanat ve güvenilen kişilerle konuşmak ruhsal destek sağlayabilir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/19b.webp",
+        "alt": "Düzenli bakım ve güvenilir destek",
+        "caption": "Düzenli bakım ve güvenilir destek",
+        "credit_ref": "g6-2y-19b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB641-V1-K01",
+      "outcome_id": "FB.6.4.1",
+      "sequence": 1,
+      "title": "Işık nasıl geri döner?",
+      "body": [
+        "Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine yansıma denir. Çevremizdeki birçok cismi, onlardan yansıyan ışık gözümüze ulaştığı için görürüz."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-02.webp",
+        "alt": "Işığın yüzeyden yansımasına örnek",
+        "caption": "Işığın yüzeyden yansımasına örnek",
+        "credit_ref": "g6-2y-u4-02",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB641-V1-K02",
+      "outcome_id": "FB.6.4.1",
+      "sequence": 2,
+      "title": "Yüzey değişince ne olur?",
+      "body": [
+        "Birbirine paralel gelen ışınlar pürüzsüz bir yüzeyden paralel yansıyabilir. Bu düzgün yansımadır. Pürüzlü yüzeyde ışınlar farklı doğrultulara döner. Bu dağınık yansımadır. İkisinde de ışık geri döner."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-03.webp",
+        "alt": "Düzgün ve dağınık yansımada ışın yolları",
+        "caption": "Düzgün ve dağınık yansımada ışın yolları",
+        "credit_ref": "g6-2y-u4-03",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB641-V1-K03",
+      "outcome_id": "FB.6.4.1",
+      "sequence": 3,
+      "title": "Aynı malzemeyi karşılaştır",
+      "body": [
+        "Aynı folyonun düz ve buruşturulmuş hâlini karşılaştır. Işığın geliş biçimini koru, yüzeyin şeklini değiştir ve dönen ışığın hangi yönlerde görüldüğünü kaydet."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-03.webp",
+        "alt": "Düzgün ve dağınık yansımada ışın yolları",
+        "caption": "Düzgün ve dağınık yansımada ışın yolları",
+        "credit_ref": "g6-2y-u4-03",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB641-V1-K04",
+      "outcome_id": "FB.6.4.1",
+      "sequence": 4,
+      "title": "Görüntü ve kullanım",
+      "body": [
+        "Durgun su ve temiz ayna belirgin görüntü verebilir. Dalgalı su ve pürüzlü karton ışığı farklı yönlere yansıtır. Bir yüzeyde görüntü görememek, o yüzeyden ışık dönmediği anlamına gelmez."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-03.webp",
+        "alt": "Düzgün ve dağınık yansımada ışın yolları",
+        "caption": "Düzgün ve dağınık yansımada ışın yolları",
+        "credit_ref": "g6-2y-u4-03",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB642-V1-K01",
+      "outcome_id": "FB.6.4.2",
+      "sequence": 1,
+      "title": "İki ışın",
+      "body": [
+        "Yüzeye doğru ilerleyen ışın gelen ışın, yüzeyden geri dönen ışın yansıyan ışındır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-04.webp",
+        "alt": "Gelen ve yansıyan ışın ile yüzey normali",
+        "caption": "Gelen ve yansıyan ışın ile yüzey normali",
+        "credit_ref": "g6-2y-u4-04",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB642-V1-K02",
+      "outcome_id": "FB.6.4.2",
+      "sequence": 2,
+      "title": "Normal",
+      "body": [
+        "Yüzey normali, ışının yüzeye değdiği noktadan yüzeye dik geçen çizgidir. Gelme ve yansıma açıları bu çizgiyle ilgili ışın arasında ölçülür."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-04.webp",
+        "alt": "Gelen ve yansıyan ışın ile yüzey normali",
+        "caption": "Gelen ve yansıyan ışın ile yüzey normali",
+        "credit_ref": "g6-2y-u4-04",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB642-V1-K03",
+      "outcome_id": "FB.6.4.2",
+      "sequence": 3,
+      "title": "Ölçümleri karşılaştır",
+      "body": [
+        "Gelen ışın, yüzey normali ve yansıyan ışın aynı düzlemdedir. Gelme açısı ile yansıma açısı birbirine eşittir. Ölçümde açıölçerin merkezini ışının değdiği noktaya yerleştir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-04.webp",
+        "alt": "Gelen ve yansıyan ışın ile yüzey normali",
+        "caption": "Gelen ve yansıyan ışın ile yüzey normali",
+        "credit_ref": "g6-2y-u4-04",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB642-V1-K04",
+      "outcome_id": "FB.6.4.2",
+      "sequence": 4,
+      "title": "İki özel gözlem",
+      "body": [
+        "Yüzeye dik gelen ışının normalle açısı 0°’dir; kendi çizgisi üzerinden geri döner. Pürüzlü yüzeyde normalin yönü noktadan noktaya değişebilir. Yansıma kuralı her noktada uygulanır."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-04b.webp",
+        "alt": "Yansıma kuralı ve dik geliş gözlemi",
+        "caption": "Yansıma kuralı ve dik geliş gözlemi",
+        "credit_ref": "g6-2y-u4-04b",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB643-V1-K01",
+      "outcome_id": "FB.6.4.3",
+      "sequence": 1,
+      "title": "Yüzeye göre ayır",
+      "body": [
+        "Düz ayna düz yüzeylidir. Küresel aynalar çukur ve tümsek olarak ayrılır. Çukur ayna kürenin iç yüzeyine, tümsek ayna dış yüzeyine benzer. İbnülheysem düz ve küresel aynalarda ışığın davranışını deneyle incelemiştir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-05.webp",
+        "alt": "İbnülheysem ve aynalarla deney",
+        "caption": "İbnülheysem ve aynalarla deney",
+        "credit_ref": "g6-2y-u4-05",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB643-V1-K02",
+      "outcome_id": "FB.6.4.3",
+      "sequence": 2,
+      "title": "Düz ayna",
+      "body": [
+        "Görüntü dik, cisimle aynı boyda ve ayna düzlemine göre simetriktir. Cisim aynanın ne kadar önündeyse görüntü o kadar arkasında görünür."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-06.webp",
+        "alt": "Düz aynada görüntü ve simetri",
+        "caption": "Düz aynada görüntü ve simetri",
+        "credit_ref": "g6-2y-u4-06",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB643-V1-K03",
+      "outcome_id": "FB.6.4.3",
+      "sequence": 3,
+      "title": "Çukur ve tümsek ayna",
+      "body": [
+        "Çukur aynada görüntü uzaklığa bağlıdır. Çok yakında dik ve büyük; başka bir uzaklıkta baş aşağı görünebilir. Tümsek aynada görüntü dik ve cisimden küçüktür."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-07.webp",
+        "alt": "Çukur aynada farklı uzaklıklardaki gözlemler",
+        "caption": "Çukur aynada farklı uzaklıklardaki gözlemler",
+        "credit_ref": "g6-2y-u4-07",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "FB643-V1-K04",
+      "outcome_id": "FB.6.4.3",
+      "sequence": 4,
+      "title": "Kullanıma göre seç",
+      "body": [
+        "Boy aynasında eşit boy, yol köşesindeki güvenlik aynasında geniş görüş, yakındaki dişi inceleyen aynada büyük görüntü istenir."
+      ],
+      "topics": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g6-1d2y-study/u4-08.webp",
+        "alt": "Çukur ve tümsek aynaların kullanım örnekleri",
+        "caption": "Çukur ve tümsek aynaların kullanım örnekleri",
+        "credit_ref": "g6-2y-u4-08",
+        "fit": "contain"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "FB.6.3.2",
+      "title": "Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+      "short_title": "Bitkilerde üreme, büyüme ve gelişme"
+    },
+    {
+      "id": "FB.6.3.3",
+      "title": "Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme",
+      "short_title": "Çimlenmeye etki eden faktörler ve hipotez"
+    },
+    {
+      "id": "FB.6.3.4",
+      "title": "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+      "short_title": "Hayvanlarda üreme, büyüme ve gelişme"
+    },
+    {
+      "id": "FB.6.3.5",
+      "title": "İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme",
+      "short_title": "İnsanda üremeyi sağlayan yapılar"
+    },
+    {
+      "id": "FB.6.3.6",
+      "title": "Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Sinir sistemi"
+    },
+    {
+      "id": "FB.6.3.7",
+      "title": "İç salgı bezlerinin vücut için önemini yapılandırabilme",
+      "short_title": "İç salgı bezleri"
+    },
+    {
+      "id": "FB.6.3.8",
+      "title": "Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme",
+      "short_title": "Ergenlikte bedensel ve ruhsal değişimler"
+    },
+    {
+      "id": "FB.6.4.1",
+      "title": "Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme",
+      "short_title": "Yüzeyler ve yansıma"
+    },
+    {
+      "id": "FB.6.4.2",
+      "title": "Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme",
+      "short_title": "Yansımada açıların ölçülmesi"
+    },
+    {
+      "id": "FB.6.4.3",
+      "title": "Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme",
+      "short_title": "Ayna çeşitleri"
+    }
+  ],
+  "comprehensive": [
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.2",
+      "title": "Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+      "short_title": "Bitkilerde üreme, büyüme ve gelişme",
+      "hero_summary": "Çiçeğin yapılarını ve yeni bir bitkinin oluşumunu izle. Büyümeyi ölçümlerle, gelişmeyi yeni yapıların ortaya çıkışıyla değerlendir.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb632-bolum-1",
+          "step": 1,
+          "label": "Çiçeği ve yaşam döngüsünü incele"
+        },
+        {
+          "id": "fb632-bolum-2",
+          "step": 2,
+          "label": "Ölçüm ile yapısal değişimi ayır"
+        },
+        {
+          "id": "fb632-bolum-3",
+          "step": 3,
+          "label": "Bahçe verisinden gerekçeli çıkarım yap"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb632-bolum-1",
+          "heading": "Çiçeği ve yaşam döngüsünü incele",
+          "paragraphs": [
+            "Elma, gül ve fasulye çiçekli bitkidir. Eğrelti otu ve kara yosunu çiçeksizdir. Çiçekli bitkilerin kökü, gövdesi ve yaprakları yaşamsal işlevlere katkı verir. Çiçek üremede görev alır.",
+            "Taç yapraklar renk ve kokuyla tozlaştırıcıları çekebilir. Çanak yapraklar tomurcuğu korur. Erkek organın başçığında polen üretilir. Dişi organın yumurtalığında, tohum taslağı içinde yumurta hücresi bulunur.",
+            "Polenin başçıktan dişicik tepesine taşınması tozlaşmadır. Arılar, başka canlılar, rüzgâr veya su polen taşıyabilir. Üreme hücrelerinin birleşmesine döllenme denir.",
+            "Fasulyede tohum taslağı tohuma, yumurtalık meyveye dönüşür. Çimlenen tohumdan önce kök çıkar. Fide gelişir, olgun bitki çiçek açabilir ve yeni tohumlar oluşabilir. Çam, çiçeği olmadığı hâlde kozalaklarında tohum oluşturur."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/4a.webp",
+                "alt": "Çiçeğin kısımları ve görevleri",
+                "caption": "Çiçeğin kısımları ve görevleri",
+                "credit_ref": "g6-2y-4a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/5a.webp",
+                "alt": "Çiçek, polen ve döllenme modeli",
+                "caption": "Çiçek, polen ve döllenme modeli",
+                "credit_ref": "g6-2y-5a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/5b.webp",
+                "alt": "Meyve ve tohumun gelişimi",
+                "caption": "Meyve ve tohumun gelişimi",
+                "credit_ref": "g6-2y-5b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb632-bolum-2",
+          "heading": "Ölçüm ile yapısal değişimi ayır",
+          "paragraphs": [
+            "Boy uzaması büyüme örneğidir. Yeni yaprak ya da tomurcuk oluşması gelişme göstergesi olabilir. Su, ışık, uygun sıcaklık ve mineral gibi koşullar bitkinin sağlıklı gelişimini etkileyebilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/8a.webp",
+                "alt": "Bitki boyu ve yaprak gelişimi gözlemleri",
+                "caption": "Bitki boyu ve yaprak gelişimi gözlemleri",
+                "credit_ref": "g6-2y-8a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb632-bolum-3",
+          "heading": "Bahçe verisinden gerekçeli çıkarım yap",
+          "paragraphs": [
+            "Boyu, yaprak rengini ve ortaya çıkan yeni yapıları ayrı kaydet. Bahçede çiçek ziyaretçileri ile ürün sayısı birlikte değişirse olası açıklamalar geliştir. Tek bir gözlemle kesin neden belirlenemez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/8a.webp",
+                "alt": "Bitki boyu ve yaprak gelişimi gözlemleri",
+                "caption": "Bitki boyu ve yaprak gelişimi gözlemleri",
+                "credit_ref": "g6-2y-8a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Çanak yaprak tomurcuğa nasıl katkı verir?",
+          "a": "Tomurcuğu korur."
+        },
+        {
+          "q": "Tozlaşma ile döllenme arasında ne fark vardır?",
+          "a": "Tozlaşma polenin taşınması, döllenme üreme hücrelerinin birleşmesidir."
+        },
+        {
+          "q": "Bir fidenin yalnız boyunun uzaması sağlıklı geliştiğini kanıtlar mı?",
+          "a": "Hayır. Yaprak rengi, yeni yapılar ve yetişme koşulları da incelenir."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.3",
+      "title": "Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme",
+      "short_title": "Çimlenmeye etki eden faktörler ve hipotez",
+      "hero_summary": "Bir araştırma sorusu kur ve sonucunu bir tahminle ifade et. Tek koşulu değiştirip belirlenen zamanda aynı özelliği ölç.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb633-bolum-1",
+          "step": 1,
+          "label": "Çimlenme ile sonraki gelişimi ayır"
+        },
+        {
+          "id": "fb633-bolum-2",
+          "step": 2,
+          "label": "Tek etkenli düzenek kur"
+        },
+        {
+          "id": "fb633-bolum-3",
+          "step": 3,
+          "label": "Kayıttan hipotezi değerlendir"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb633-bolum-1",
+          "heading": "Çimlenme ile sonraki gelişimi ayır",
+          "paragraphs": [
+            "Çimlenme için su, oksijen ve uygun sıcaklık gerekir. Kapalı bir kap, içindeki havanın tamamen ortadan kalktığını göstermez.",
+            "Fasulye tohumu başlangıçta depoladığı besini kullanarak karanlıkta kök çıkarabilir. Yeşil fidenin sonraki sağlıklı gelişimi için ışık gerekir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/6a.webp",
+                "alt": "Tohumdan fideye gelişim",
+                "caption": "Tohumdan fideye gelişim",
+                "credit_ref": "g6-2y-6a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb633-bolum-2",
+          "heading": "Tek etkenli düzenek kur",
+          "paragraphs": [
+            "Tahminin ölçülebilir bir sonuçla bitmeli. Örneğin nemi farklı iki eş grup tohumdan belirlenen günde kaçının çimleneceğini karşılaştır.",
+            "Suyun etkisi inceleniyorsa nemi değiştir. Aynı tür ve sayıda tohum, benzer ortam ve eşit gözlem süresi kullan. Gün sonunda çimlenenleri say."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/7a.webp",
+                "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+                "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+                "credit_ref": "g6-2y-7a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb633-bolum-3",
+          "heading": "Kayıttan hipotezi değerlendir",
+          "paragraphs": [
+            "Her grubu aynı gün say. Mümkünse deneyi tekrarla ve bütün kayıtları yaz. Bir grupta bugün sıfır görülmesi, tohumların daha sonra asla çimlenmeyeceğini göstermez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/7a.webp",
+                "alt": "Çimlenme deneyinin düzenek ve kayıtları",
+                "caption": "Çimlenme deneyinin düzenek ve kayıtları",
+                "credit_ref": "g6-2y-7a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "İki koşulu birlikte değiştirirsen hangi sınıra dikkat edersin?",
+          "a": "Sonucun hangi koşuldan kaynaklandığını tek başına belirleyemezsin."
+        },
+        {
+          "q": "Bir grupta beşinci gün sıfır kaydı neyi gösterir?",
+          "a": "O gözlem süresinde ve o koşulda sayılan tohumların henüz çimlenmediğini."
+        },
+        {
+          "q": "Karanlıkta kök çıkaran fasulye fidesi neden sonra ışık ister?",
+          "a": "Yeşil fidenin sonraki sağlıklı gelişimi için ışığa ihtiyacı vardır."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.4",
+      "title": "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+      "short_title": "Hayvanlarda üreme, büyüme ve gelişme",
+      "hero_summary": "Dünyaya geliş biçimini, yavru bakımını ve gelişme evrelerini birbirinden ayır. Farklı hayvanların kayıtlarını karşılaştır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb634-bolum-1",
+          "step": 1,
+          "label": "Yavru dünyaya nasıl gelir, nasıl bakılır?"
+        },
+        {
+          "id": "fb634-bolum-2",
+          "step": 2,
+          "label": "İki başkalaşım dizisini karşılaştır"
+        },
+        {
+          "id": "fb634-bolum-3",
+          "step": 3,
+          "label": "Ortam koşullarını gözlemle ve çıkarımını sınırla"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb634-bolum-1",
+          "heading": "Yavru dünyaya nasıl gelir, nasıl bakılır?",
+          "paragraphs": [
+            "Kedi ve köpek doğurur. Penguen, hamsi ve deniz kaplumbağası yumurtlar. Yumurtlamak yavrunun bakım görmeyeceği anlamına gelmez.",
+            "Kedi yavrusunu sütle besler. Penguen yavrusuna besin getirebilir veya onu sıcak tutabilir. Yuva, besleme ve tehlikeden koruma davranışları yavrunun yaşama şansını artırabilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/9a.webp",
+                "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+                "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+                "credit_ref": "g6-2y-9a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb634-bolum-2",
+          "heading": "İki başkalaşım dizisini karşılaştır",
+          "paragraphs": [
+            "Yumurta → yumurtadan yeni çıkan erken larva → iribaş → genç kurbağa → ergin kurbağa. Bacaklar gelişir, kuyruk giderek kısalır.",
+            "Yumurta → tırtıl → pupa → ergin kelebek. Tırtılın uzaması büyüme, pupaya geçmesi gelişmedir. Kurbağa ve kelebek başkalaşım geçirir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/10a.webp",
+                "alt": "Kurbağanın gelişim evreleri",
+                "caption": "Kurbağanın gelişim evreleri",
+                "credit_ref": "g6-2y-10a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/10b.webp",
+                "alt": "Kelebeğin gelişim evreleri",
+                "caption": "Kelebeğin gelişim evreleri",
+                "credit_ref": "g6-2y-10b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb634-bolum-3",
+          "heading": "Ortam koşullarını gözlemle ve çıkarımını sınırla",
+          "paragraphs": [
+            "Yeterli besin, su, uygun sıcaklık ve güvenli yaşam alanı gelişmeyi etkiler. Uygun yuva alanı azalırsa yavrunun barınması zorlaşabilir.",
+            "Sulak alanda su, kirlilik ve canlı sayısı için ayrı kayıtlar tut. Su kaybı ve kirlilik için farklı koruma yolları gerekebilir. Birlikte değişim, tek başına kesin neden göstermez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/9a.webp",
+                "alt": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+                "caption": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+                "credit_ref": "g6-2y-9a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Yumurtlayan bir hayvanda yavru bakımına örnek ver.",
+          "a": "Penguen yavrusuna besin getirebilir ya da onu sıcak tutabilir."
+        },
+        {
+          "q": "Erken larva ile iribaş nasıl ilişkilidir?",
+          "a": "İribaş, yumurtadan yeni çıkan larvanın daha gelişmiş hâlidir."
+        },
+        {
+          "q": "Tırtılın uzaması ile pupaya geçmesi aynı tür değişim mi?",
+          "a": "Uzama büyüme, pupaya geçiş gelişmedir."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.5",
+      "title": "İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme",
+      "short_title": "İnsanda üremeyi sağlayan yapılar",
+      "hero_summary": "Üreme hücresinin üretildiği yeri, taşındığı yolu ve gelişimin gerçekleştiği yeri ayır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb635-bolum-1",
+          "step": 1,
+          "label": "Organı modelde bul"
+        },
+        {
+          "id": "fb635-bolum-2",
+          "step": 2,
+          "label": "Döllenme yeri ile gelişme yerini ayır"
+        },
+        {
+          "id": "fb635-bolum-3",
+          "step": 3,
+          "label": "Kanama süresi ile döngüyü ayır"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb635-bolum-1",
+          "heading": "Organı modelde bul",
+          "paragraphs": [
+            "Yumurtalık yumurta hücresi üretir. Yumurta kanalı yumurtayı rahme doğru taşır; döllenme bu kanalda gerçekleşir. Embriyo rahme yerleşir. Vajina, rahim ile dış ortam arasındaki bağlantıda görev alır.",
+            "Testisler sperm üretir. Sperm kanalı spermi penise doğru taşır. Salgı bezlerinin sıvısı spermlerin hareketini kolaylaştırır ve sperm yoluna katılır. Penis spermin vücut dışına iletilmesinde görev alır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/11a.webp",
+                "alt": "Yumurta üreten üreme sisteminin modeli",
+                "caption": "Yumurta üreten üreme sisteminin modeli",
+                "credit_ref": "g6-2y-11a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/12a.webp",
+                "alt": "Sperm üreten üreme sisteminin modeli",
+                "caption": "Sperm üreten üreme sisteminin modeli",
+                "credit_ref": "g6-2y-12a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb635-bolum-2",
+          "heading": "Döllenme yeri ile gelişme yerini ayır",
+          "paragraphs": [
+            "Sperm ve yumurta birleştiğinde zigot oluşur. Zigot bölünür; gelişen embriyo rahme yerleşir. Gelişim embriyo ve fetüs evrelerinden sonra doğumla sürer."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/13a.webp",
+                "alt": "Döllenmeden doğuma gelişim evreleri",
+                "caption": "Döllenmeden doğuma gelişim evreleri",
+                "credit_ref": "g6-2y-13a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb635-bolum-3",
+          "heading": "Kanama süresi ile döngüyü ayır",
+          "paragraphs": [
+            "Gebelik oluşmadığında rahmin iç tabakasının bir bölümü âdet kanamasıyla atılır. Âdet döngüsü bir kanamanın ilk gününden sonraki kanamanın ilk gününe kadardır; süre değişebilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/13b.webp",
+                "alt": "Âdet kanaması ve döngünün başlangıç günleri",
+                "caption": "Âdet kanaması ve döngünün başlangıç günleri",
+                "credit_ref": "g6-2y-13b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Döllenme ve embriyonun gelişimi hangi yapılarda gerçekleşir?",
+          "a": "Döllenme yumurta kanalında, embriyonun gelişimi rahimde gerçekleşir."
+        },
+        {
+          "q": "Salgı bezlerinin ve testislerin görevleri aynı mı?",
+          "a": "Testis sperm üretir. Salgı bezleri sperm hareketini kolaylaştıran sıvı üretir."
+        },
+        {
+          "q": "Âdet döngüsü yalnız kanama günlerinden mi oluşur?",
+          "a": "Hayır. Bir kanamanın ilk gününden sonraki kanamanın ilk gününe kadar sürer."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.6",
+      "title": "Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+      "short_title": "Sinir sistemi",
+      "hero_summary": "Uyarıyı, iletinin yolunu, değerlendirmeyi ve tepkiyi ayrı değişkenler olarak izle.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb636-bolum-1",
+          "step": 1,
+          "label": "Modelde merkez ve çevre"
+        },
+        {
+          "id": "fb636-bolum-2",
+          "step": 2,
+          "label": "Görev ve gözlemi eşleştir"
+        },
+        {
+          "id": "fb636-bolum-3",
+          "step": 3,
+          "label": "İstemli ve istemsiz tepkiyi karşılaştır"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb636-bolum-1",
+          "heading": "Modelde merkez ve çevre",
+          "paragraphs": [
+            "Merkezî sinir sistemi beyin ve omurilikten oluşur. Beyincik ve omurilik soğanı beynin bölümlerindendir. Çevresel sinirler merkezle vücudun bölümleri arasında ileti taşır.",
+            "Duyusal bilgi merkeze, hareket komutu kaslara taşınabilir. Bilinçli bir hareket ile hızlı geri çekme tepkisinin yönetimi aynı değildir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/14a.webp",
+                "alt": "Merkezî ve çevresel sinir sistemi",
+                "caption": "Merkezî ve çevresel sinir sistemi",
+                "credit_ref": "g6-2y-14a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/15a.webp",
+                "alt": "Doğuştan ve öğrenilmiş tepki örnekleri",
+                "caption": "Doğuştan ve öğrenilmiş tepki örnekleri",
+                "credit_ref": "g6-2y-15a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb636-bolum-2",
+          "heading": "Görev ve gözlemi eşleştir",
+          "paragraphs": [
+            "Beyin öğrenme, hatırlama ve istemli hareketlerde; beyincik denge ve kas uyumunda; omurilik soğanı yaşamsal olayların düzenlenmesinde görev alır. Omurilik iletileri taşır ve birçok basit refleksi yönetir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/14a.webp",
+                "alt": "Merkezî ve çevresel sinir sistemi",
+                "caption": "Merkezî ve çevresel sinir sistemi",
+                "credit_ref": "g6-2y-14a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb636-bolum-3",
+          "heading": "İstemli ve istemsiz tepkiyi karşılaştır",
+          "paragraphs": [
+            "Refleks hızlı ve istemsiz tepkidir. Sıcaktan el çekme ve diz kapağı tepkisi doğuştan örneklerdir. Limonu görmeye karşı öğrenilmiş salya tepkisi ve pratikle otomatikleşen bazı hareketler kaynakta ayrı gösterilir.",
+            "Duyusal bilgi merkeze, hareket komutu kaslara taşınabilir. Bilinçli bir hareket ile hızlı geri çekme tepkisinin yönetimi aynı değildir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/15a.webp",
+                "alt": "Doğuştan ve öğrenilmiş tepki örnekleri",
+                "caption": "Doğuştan ve öğrenilmiş tepki örnekleri",
+                "credit_ref": "g6-2y-15a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Çevresel sinirler tek yönde mi ileti taşır?",
+          "a": "Hayır. Duyu bilgisi merkeze, hareket komutu kaslara taşınabilir."
+        },
+        {
+          "q": "Beyincik hangi hareket özelliğine katkı verir?",
+          "a": "Dengeye ve kasların uyumlu çalışmasına katkı verir."
+        },
+        {
+          "q": "Bütün refleksler omurilikten mi yönetilir?",
+          "a": "Hayır. Omurilik birçok basit refleksi yönetir, tümünü yönetmez."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.7",
+      "title": "İç salgı bezlerinin vücut için önemini yapılandırabilme",
+      "short_title": "İç salgı bezleri",
+      "hero_summary": "Bez, salgı ve görevi birbirinden ayır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb637-bolum-1",
+          "step": 1,
+          "label": "Bezleri modelde bul"
+        },
+        {
+          "id": "fb637-bolum-2",
+          "step": 2,
+          "label": "Bez, hormon ve işlevi eşleştir"
+        },
+        {
+          "id": "fb637-bolum-3",
+          "step": 3,
+          "label": "İki farklı durumun kayıtlarını yorumla"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb637-bolum-1",
+          "heading": "Bezleri modelde bul",
+          "paragraphs": [
+            "İç salgı bezlerinin hormonları kanla taşınır. Sinir sistemi ve hormonlar vücut işlevlerinin düzenlenmesine birlikte katkı verir.",
+            "Yumurtalık ve testis eşeysel bezlerdir. Östrojen ve testosteron, kaynakta verilen eşeysel hormon örnekleridir ve ergenlikteki bazı bedensel değişimlerin düzenlenmesinde rol alır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/16a.webp",
+                "alt": "İç salgı bezlerinin vücuttaki konumları",
+                "caption": "İç salgı bezlerinin vücuttaki konumları",
+                "credit_ref": "g6-2y-16a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb637-bolum-2",
+          "heading": "Bez, hormon ve işlevi eşleştir",
+          "paragraphs": [
+            "Hipofizin büyüme hormonu büyümeyi düzenler; hipofiz bazı başka bezlerin çalışmasını da düzenler. Tiroidin tiroksini bazı kimyasal olayların hızını, büyüme ve gelişmeyi etkiler.",
+            "Böbrek üstü bezinin adrenalini korku, heyecan ve stres sırasında kalp atımı ve solunum gibi tepkilere katkı verir.",
+            "Pankreasın insülini kan şekerini düşürmeye, glukagonu yükseltmeye katkı sağlar."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/17b.webp",
+                "alt": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+                "caption": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+                "credit_ref": "g6-2y-17b",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/17a.webp",
+                "alt": "İnsülin ve glukagonun etkileri",
+                "caption": "İnsülin ve glukagonun etkileri",
+                "credit_ref": "g6-2y-17a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb637-bolum-3",
+          "heading": "İki farklı durumun kayıtlarını yorumla",
+          "paragraphs": [
+            "Böbrek üstü bezinin adrenalini korku, heyecan ve stres sırasında kalp atımı ve solunum gibi tepkilere katkı verir.",
+            "Pankreasın insülini kan şekerini düşürmeye, glukagonu yükseltmeye katkı sağlar."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/17b.webp",
+                "alt": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+                "caption": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+                "credit_ref": "g6-2y-17b",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/17a.webp",
+                "alt": "İnsülin ve glukagonun etkileri",
+                "caption": "İnsülin ve glukagonun etkileri",
+                "credit_ref": "g6-2y-17a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Düşük kan şekerinin yükselmesine hangi hormon katkı verir?",
+          "a": "Glukagon."
+        },
+        {
+          "q": "Büyüme hormonunu hangi bez salgılar?",
+          "a": "Hipofiz."
+        },
+        {
+          "q": "Tek kayıt hangi hormonun salgılandığını kanıtlar mı?",
+          "a": "Hayır. Tek gözlem doğrudan hormon ölçümü değildir."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.8",
+      "title": "Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme",
+      "short_title": "Ergenlikte bedensel ve ruhsal değişimler",
+      "hero_summary": "Ergenlik, çocukluktan yetişkinliğe geçiştir. Başlangıç ve değişim hızı kişiden kişiye değişebilir.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb638-bolum-1",
+          "step": 1,
+          "label": "Ortak ve farklı gözlemleri karşılaştır"
+        },
+        {
+          "id": "fb638-bolum-2",
+          "step": 2,
+          "label": "Duygu ve ilişki kayıtlarını yorumla"
+        },
+        {
+          "id": "fb638-bolum-3",
+          "step": 3,
+          "label": "Günlük kararı gerekçelendir"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb638-bolum-1",
+          "heading": "Ortak ve farklı gözlemleri karşılaştır",
+          "paragraphs": [
+            "İki yaşıt aynı değişimi aynı anda yaşamayabilir. Tek bir gözlemden sağlık tanısı çıkarılmaz.",
+            "Boy ve kütle artışı, terleme ve sivilce her iki grupta da görülebilir. Âdet döngüsü ve meme gelişimi kızlarda; belirgin ses kalınlaşması ve sakal/bıyık gelişimi erkeklerde tipik örneklerdir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/18a.webp",
+                "alt": "Ergenlikte bedensel değişimlerin gözlenmesi",
+                "caption": "Ergenlikte bedensel değişimlerin gözlenmesi",
+                "credit_ref": "g6-2y-18a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/18b.webp",
+                "alt": "Ergenlikte ortak ve farklı değişimler",
+                "caption": "Ergenlikte ortak ve farklı değişimler",
+                "credit_ref": "g6-2y-18b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb638-bolum-2",
+          "heading": "Duygu ve ilişki kayıtlarını yorumla",
+          "paragraphs": [
+            "Duygular yoğunlaşabilir. Arkadaşların görüşü, bağımsız karar verme isteği ve ilgi alanları değişebilir. Bu örnekler her bireyde aynı şekilde görülmez."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/19a.webp",
+                "alt": "Ergenlikte duygular ve sosyal ilişkiler",
+                "caption": "Ergenlikte duygular ve sosyal ilişkiler",
+                "credit_ref": "g6-2y-19a",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "fb638-bolum-3",
+          "heading": "Günlük kararı gerekçelendir",
+          "paragraphs": [
+            "Düzenli uyku, dengeli beslenme ve temizlik bedensel bakımı destekler. Spor, sanat ve güvenilen kişilerle konuşmak ruhsal destek sağlayabilir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/19b.webp",
+                "alt": "Düzenli bakım ve güvenilir destek",
+                "caption": "Düzenli bakım ve güvenilir destek",
+                "credit_ref": "g6-2y-19b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "İki yaşıt her değişimi aynı anda mı yaşar?",
+          "a": "Hayır. Başlangıç ve değişim hızı kişiye göre farklıdır."
+        },
+        {
+          "q": "Terlemenin artması ve bağımsız karar verme isteği aynı grupta mı?",
+          "a": "Terleme bedensel, bağımsız karar verme isteği ruhsal ve sosyal bir örnektir."
+        },
+        {
+          "q": "Bir kaygı sürüyorsa nasıl destek alınabilir?",
+          "a": "Güvenilen bir yetişkinle veya okul rehberliğiyle konuşulabilir."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.4.1",
+      "title": "Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme",
+      "short_title": "Yüzeyler ve yansıma",
+      "hero_summary": "Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine yansıma denir. Çevremizdeki birçok cismi, onlardan yansıyan ışık gözümüze ulaştığı için görürüz.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb641-bolum-1",
+          "step": 1,
+          "label": "Aynı ışıkla iki yüzeyi karşılaştır"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb641-bolum-1",
+          "heading": "Aynı ışıkla iki yüzeyi karşılaştır",
+          "paragraphs": [
+            "Düz bir folyo ile aynı folyonun buruşturulmuş hâlini karşılaştır. Aynı kaynaktan gelen paralel ışınlar düz folyoda düzenli bir yol izlerken buruşuk folyoda yüzeyin farklı eğimlerine çarpar ve farklı doğrultularda geri döner. Tek değişen yüzey biçimi olduğunda, gözlemdeki farkı yüzeyin düzgünlüğüyle ilişkilendirebilirsin. Durgun ve dalgalı su da aynı ilkeyi gösterir. Parlak bir lekenin görülmesi, yüzeyden dönen ışığın gözlemciye ulaşmasına bağlıdır. Mat bir sayfayı okuyabilmemiz de ışığın sayfadan gözümüze ulaştığını gösterir."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-02.webp",
+                "alt": "Işığın yüzeyden yansımasına örnek",
+                "caption": "Işığın yüzeyden yansımasına örnek",
+                "credit_ref": "g6-2y-u4-02",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-03.webp",
+                "alt": "Düzgün ve dağınık yansımada ışın yolları",
+                "caption": "Düzgün ve dağınık yansımada ışın yolları",
+                "credit_ref": "g6-2y-u4-03",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Düz bir metal yüzeye pürüzler eklendiğinde yansıyan paralel ışınların yolları nasıl değişebilir?",
+          "a": "Farklı doğrultulara dağılabilirler."
+        },
+        {
+          "q": "Bir yüzey görüntü oluşturmuyor. Işığı da geri döndürmediği sonucuna varabilir miyiz?",
+          "a": "Hayır. Yüzey dağınık yansıma yapabilir."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.4.2",
+      "title": "Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme",
+      "short_title": "Yansımada açıların ölçülmesi",
+      "hero_summary": "Yüzeye doğru ilerleyen ışın gelen ışın, yüzeyden geri dönen ışın yansıyan ışındır.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb642-bolum-1",
+          "step": 1,
+          "label": "Ölçümleri aynı referanstan kaydet"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb642-bolum-1",
+          "heading": "Ölçümleri aynı referanstan kaydet",
+          "paragraphs": [
+            "Bir düz aynada ışığın ulaştığı noktayı işaretle. O noktadan yüzeye dik çizgiyi belirle. Gelen ve yansıyan ışının yolunu gözlem kâğıdına aktar. İki açıyı da yüzey normalinden ölçüp aynı satıra yaz. Örnek kayıtlar 20°/20°, 40°/40° ve 0°/0° olabilir. Kayıtlarda sayılar değişse de her ölçüm çiftinde eşitlik görülür. Sonuçlar farklı çıkarsa önce ışığın değdiği noktayı, normal çizgisini ve açıölçerin yerleşimini kontrol et. Pürüzlü bir yüzeyde iki temas noktasının eğimi farklı olabilir. Her noktada kendi normalini kullanman gerekir. Bu yüzden yansıyan ışınların doğrultuları farklı olabilirken ölçülen açı çifti her noktada eşit kalır."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-04.webp",
+                "alt": "Gelen ve yansıyan ışın ile yüzey normali",
+                "caption": "Gelen ve yansıyan ışın ile yüzey normali",
+                "credit_ref": "g6-2y-u4-04",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-04b.webp",
+                "alt": "Yansıma kuralı ve dik geliş gözlemi",
+                "caption": "Yansıma kuralı ve dik geliş gözlemi",
+                "credit_ref": "g6-2y-u4-04b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Açıölçer aynı ışın için yüzeye göre 25°, normale göre 65° gösteriyor. Hangisini gelme açısı olarak kaydedersin?",
+          "a": "Normalden okunan 65°."
+        },
+        {
+          "q": "Aynaya yüzeye dik gelen ışık hangi yolu izler?",
+          "a": "Aynı çizgi üzerinde geldiği tarafa döner."
+        }
+      ]
+    },
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.4.3",
+      "title": "Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme",
+      "short_title": "Ayna çeşitleri",
+      "hero_summary": "Düz ayna düz yüzeylidir. Küresel aynalar çukur ve tümsek olarak ayrılır. Çukur ayna kürenin iç yüzeyine, tümsek ayna dış yüzeyine benzer. İbnülheysem düz ve küresel aynalarda ışığın davranışını deneyle incelemiştir.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb643-bolum-1",
+          "step": 1,
+          "label": "Gözlemden kullanım seç"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb643-bolum-1",
+          "heading": "Gözlemden kullanım seç",
+          "paragraphs": [
+            "Üç aynayı cisim aynı konumdayken gözle. Her aynada görüntünün yönünü ve boyunu ayrı ayrı kaydet. Sonra cismi yaklaştırıp uzaklaştır. Düz aynada boy ve yön korunur. Tümsek aynada görüntü dik ve küçük kalır, geniş bir alan görünür. Çukur aynada yakındaki cisim dik ve büyük görünebilir. Cisim farklı uzaklıklara alındığında baş aşağı görüntü de görülür. Baş aşağı görüntünün boyu gözleme göre büyük, eşit veya küçük olabilir. Bu gözlemleri aynaların kullanımına bağla. Yakında büyüten çukur ayna diş veya makyaj aynasında kullanılabilir. El feneri ve bazı araç lambalarında çukur yansıtıcı ışığı yönlendirmeye yardım eder. Tümsek ayna yol köşesinde ve bazı yan aynalarda daha geniş alanı gösterir. Düz ayna boy aynasında ve periskop düzeneklerinde kullanılabilir. Araç ön yazısının düz dikiz aynasında okunabilmesi ayna simetrisiyle ilgilidir. İbnülheysem’in örneğinde, gözlem kaydı ve tekrar bilimsel çıkarıma dayanak sağlar."
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-05.webp",
+                "alt": "İbnülheysem ve aynalarla deney",
+                "caption": "İbnülheysem ve aynalarla deney",
+                "credit_ref": "g6-2y-u4-05",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-06.webp",
+                "alt": "Düz aynada görüntü ve simetri",
+                "caption": "Düz aynada görüntü ve simetri",
+                "credit_ref": "g6-2y-u4-06",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-07.webp",
+                "alt": "Çukur aynada farklı uzaklıklardaki gözlemler",
+                "caption": "Çukur aynada farklı uzaklıklardaki gözlemler",
+                "credit_ref": "g6-2y-u4-07",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/u4-08.webp",
+                "alt": "Çukur ve tümsek aynaların kullanım örnekleri",
+                "caption": "Çukur ve tümsek aynaların kullanım örnekleri",
+                "credit_ref": "g6-2y-u4-08",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "Bir aynada yakın cisim dik ve büyük, daha uzaktaki konumda baş aşağı görünüyor. Ayna türü nedir?",
+          "a": "Çukur."
+        },
+        {
+          "q": "Koridor köşesinde daha çok yan bölgeyi görmek için ne seçersin?",
+          "a": "Tümsek."
+        },
+        {
+          "q": "Düz aynaya doğru bir adım atınca görüntünün boyu ne olur?",
+          "a": "Aynı kalır."
+        }
+      ]
+    }
+  ],
+  "studyOnly": [
+    {
+      "exam": 2,
+      "outcome_id": "FB.6.3.9",
+      "title": "Denetleyici ve düzenleyici sistemlerin sağlığı için yapılması gerekenlerle ilgili bilgi toplayabilme",
+      "short_title": "Denetleyici ve düzenleyici sistemlerin sağlığı",
+      "hero_summary": "Denetleyici ve düzenleyici sistemlerin sağlığı, vücudun diğer sistemlerinin çalışmasını da etkiler. Dengeli ve düzenli beslen, yeterli uyu, hareket et ve zararlı alışkanlıklardan uzak dur.",
+      "estimated_minutes": 6,
+      "roadmap": [
+        {
+          "id": "fb639-bolum-1",
+          "step": 1,
+          "label": "Koruyucu alışkanlıklar ve güvenilir bilgi"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fb639-bolum-1",
+          "heading": "Koruyucu alışkanlıklar ve güvenilir bilgi",
+          "paragraphs": [
+            "Denetleyici ve düzenleyici sistemler vücudun diğer sistemleriyle birlikte çalışır. Sağlığı korumak için dengeli ve düzenli beslenme, yeterli ve düzenli uyku, günlük hareket ve spor önemlidir. Koruyucu ekipman kullanmak başı ve omurgayı darbelere karşı korumaya yardım eder. Zararlı alışkanlıklardan uzak durmak ve bilinçsiz ilaç kullanmamak da koruyucu davranışlardır. Okuma, satranç, bulmaca ve sanatsal etkinlikler düzenli olarak yapılabilecek örneklerdir.",
+            "Bir alışkanlık seçip araştırılabilir bir soru yaz. Örneğin “Bisiklet sürerken darbelere karşı hangi önlemler öneriliyor?” sorusunu seçebilirsin. Basılı ders kitabını ve güvenilir bir kurumun yayınını karşılaştır veya bir alan uzmanına öğretmeninle birlikte soru sor. Her kaynağın adını, yazarı ya da kurumu, varsa tarihini ve soruna verdiği cevabı kaydet. Ortak ve farklı önerileri işaretle. Bir bilgi çelişiyorsa hangi kaynağın kanıt ve açıklama sunduğuna bak. Gerekirse öğretmenle yeniden doğrula. Ardından önerini, dayandığı bilgiyi ve kaynağını kısa bir notta paylaş. Kayıt alanları: Araştırma sorum · Kaynak 1 · Kaynak 2 · Doğruladığım bilgi · Bu bilgiyi nasıl kullanabilirim?"
+          ],
+          "visual": {
+            "visual_type": "diagram_gallery",
+            "items": [
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/20a.webp",
+                "alt": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+                "caption": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+                "credit_ref": "g6-2y-20a",
+                "fit": "contain"
+              },
+              {
+                "kind": "image",
+                "asset": "assets/g6-1d2y-study/20b.webp",
+                "alt": "Araştırma, karşılaştırma ve kaynakla kayıt",
+                "caption": "Araştırma, karşılaştırma ve kaynakla kayıt",
+                "credit_ref": "g6-2y-20b",
+                "fit": "contain"
+              }
+            ],
+            "fit": "contain"
+          }
+        }
+      ],
+      "comparison_tables": [],
+      "quick_checks": [
+        {
+          "q": "“Sağlıklı olmak istiyorum” ifadesini araştırılabilir bir soruya dönüştür.",
+          "a": "“Bisiklet sürerken bizi baş ve diz yaralanmalarına karşı hangi ekipmanlar korumaya yardımcı olur?”"
+        },
+        {
+          "q": "Yazarı belli olmayan paylaşım, ders kitabı ve güvenilir bir kurum yayını arasından karşılaştıracağın iki kaynağı seç. Neden?",
+          "a": "Ders kitabı ve kurum yayını; bilgiyi kimin hazırladığı ve önerinin dayanağı kontrol edilebilir."
+        },
+        {
+          "q": "İki yayında birbiriyle uyuşmayan iki koruyucu öneri buldun. Hangisini kayıt tablosuna doğrudan yazarsın?",
+          "a": "Önce yayınların dayanağını ve tarihini kontrol eder, gerekirse öğretmene veya alan uzmanına danışır, doğruladığım öneriyi kaynaklarıyla yazarım."
+        },
+        {
+          "q": "Kaynağını belirterek bir koruyucu alışkanlık ve uygulama örneği yaz.",
+          "a": "“MEB 6. Sınıf Fen Bilimleri, basılı s.125. Bisiklete binerken uygun kask takarım. Böylece başımı darbelerden korumaya yardım ederim.”"
+        }
+      ],
+      "cards": [
+        {
+          "id": "FB639-V1-K01",
+          "outcome_id": "FB.6.3.9",
+          "sequence": 1,
+          "title": "Sistemlerin sağlığı",
+          "body": [
+            "Denetleyici ve düzenleyici sistemlerin sağlığı, vücudun diğer sistemlerinin çalışmasını da etkiler. Dengeli ve düzenli beslen, yeterli uyu, hareket et ve zararlı alışkanlıklardan uzak dur."
+          ],
+          "topics": [],
+          "visual": {
+            "kind": "image",
+            "asset": "assets/g6-1d2y-study/20a.webp",
+            "alt": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+            "caption": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+            "credit_ref": "g6-2y-20a",
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "FB639-V1-K02",
+          "outcome_id": "FB.6.3.9",
+          "sequence": 2,
+          "title": "Kendini koru ve geliştir",
+          "body": [
+            "Bisiklet ve kayak gibi etkinliklerde uygun kask ve dizlik kullan. Bilinçsiz ilaç kullanma. Kitap okuma, bulmaca, satranç, sanat ve kültür etkinliklerine zaman ayır."
+          ],
+          "topics": [],
+          "visual": {
+            "kind": "image",
+            "asset": "assets/g6-1d2y-study/20a.webp",
+            "alt": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+            "caption": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+            "credit_ref": "g6-2y-20a",
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "FB639-V1-K03",
+          "outcome_id": "FB.6.3.9",
+          "sequence": 3,
+          "title": "Bir soru, iki kaynak",
+          "body": [
+            "“Bisiklet sürerken başı darbelerden korumak için ne yapabiliriz?” gibi açık bir soru seç. Ders kitabı, güvenilir kurum yayını veya alan uzmanı gibi kaynaklardan bilgi topla. Kaynağın kim tarafından hazırlandığını ve hangi bilgiye dayandığını kontrol et."
+          ],
+          "topics": [],
+          "visual": {
+            "kind": "image",
+            "asset": "assets/g6-1d2y-study/20b.webp",
+            "alt": "Araştırma, karşılaştırma ve kaynakla kayıt",
+            "caption": "Araştırma, karşılaştırma ve kaynakla kayıt",
+            "credit_ref": "g6-2y-20b",
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "FB639-V1-K04",
+          "outcome_id": "FB.6.3.9",
+          "sequence": 4,
+          "title": "Doğrula ve kaydet",
+          "body": [
+            "İki kaynaktaki bilgiyi karşılaştır. Çelişki varsa öğretmene veya güvenilir bir uzmana danış. Doğruladığın bilgiyi kaynak adı ve tarihiyle not et. Sonucu kendi cümlenle paylaş."
+          ],
+          "topics": [],
+          "visual": {
+            "kind": "image",
+            "asset": "assets/g6-1d2y-study/20b.webp",
+            "alt": "Araştırma, karşılaştırma ve kaynakla kayıt",
+            "caption": "Araştırma, karşılaştırma ve kaynakla kayıt",
+            "credit_ref": "g6-2y-20b",
+            "fit": "contain"
+          }
+        }
+      ],
+      "study_only": true,
+      "question_count": 0,
+      "quick_checks_in_quick": true
+    }
+  ],
+  "visualCredits": {
+    "g6-2y-4a": {
+      "asset": "assets/g6-1d2y-study/4a.webp",
+      "title": "Çiçeğin kısımları ve görevleri",
+      "page": 4,
+      "unit": "u3",
+      "crop": [
+        46,
+        104,
+        823,
+        740
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "278c8127a51ff9e49ffd07001984036b7fba202a61d297a15db97f4708252e21"
+    },
+    "g6-2y-5a": {
+      "asset": "assets/g6-1d2y-study/5a.webp",
+      "title": "Çiçek, polen ve döllenme modeli",
+      "page": 5,
+      "unit": "u3",
+      "crop": [
+        46,
+        115,
+        823,
+        653
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "110420f202f470cc304ecb493e8fc09f3af6fb85f218031732654d1af9684a9b"
+    },
+    "g6-2y-5b": {
+      "asset": "assets/g6-1d2y-study/5b.webp",
+      "title": "Meyve ve tohumun gelişimi",
+      "page": 5,
+      "unit": "u3",
+      "crop": [
+        47,
+        654,
+        801,
+        1100
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "872e25da490514dfc17af30ca6d297ffd283a7758eb9df121e1accced57b3dfa"
+    },
+    "g6-2y-8a": {
+      "asset": "assets/g6-1d2y-study/8a.webp",
+      "title": "Bitki boyu ve yaprak gelişimi gözlemleri",
+      "page": 8,
+      "unit": "u3",
+      "crop": [
+        72,
+        468,
+        800,
+        908
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "a4b458429277118d9f124c663664ccc0dd5fe4a049484a6826bd314e1af75636"
+    },
+    "g6-2y-7a": {
+      "asset": "assets/g6-1d2y-study/7a.webp",
+      "title": "Çimlenme deneyinin düzenek ve kayıtları",
+      "page": 7,
+      "unit": "u3",
+      "crop": [
+        124,
+        383,
+        744,
+        783
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "53fa61d1fb74605b3b395e649708cd0313c642bd8b6eb5932990430a2fd3b647"
+    },
+    "g6-2y-6a": {
+      "asset": "assets/g6-1d2y-study/6a.webp",
+      "title": "Tohumdan fideye gelişim",
+      "page": 6,
+      "unit": "u3",
+      "crop": [
+        72,
+        350,
+        805,
+        557
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "d10ff00aaafa80ce76cf3df1fae15fb47552daf3e18b8b6d4581d64545cc7776"
+    },
+    "g6-2y-9a": {
+      "asset": "assets/g6-1d2y-study/9a.webp",
+      "title": "Yumurtlama, doğum ve yavru bakımı örnekleri",
+      "page": 9,
+      "unit": "u3",
+      "crop": [
+        62,
+        111,
+        807,
+        869
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "8f99508522d22cb59c61c2ecc57b5d5dc80b118eab40cbd5d37539ef89dc7218"
+    },
+    "g6-2y-10a": {
+      "asset": "assets/g6-1d2y-study/10a.webp",
+      "title": "Kurbağanın gelişim evreleri",
+      "page": 10,
+      "unit": "u3",
+      "crop": [
+        45,
+        200,
+        826,
+        606
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "c52938423f8c9a75cae34ebbd5f7c3c332a94f55c6e0ca5b5bf2f3426241c401"
+    },
+    "g6-2y-10b": {
+      "asset": "assets/g6-1d2y-study/10b.webp",
+      "title": "Kelebeğin gelişim evreleri",
+      "page": 10,
+      "unit": "u3",
+      "crop": [
+        47,
+        623,
+        826,
+        969
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "770678d44eb03083317d4ae197ee763563ed8da02bb06b489305617be058a9bc"
+    },
+    "g6-2y-11a": {
+      "asset": "assets/g6-1d2y-study/11a.webp",
+      "title": "Yumurta üreten üreme sisteminin modeli",
+      "page": 11,
+      "unit": "u3",
+      "crop": [
+        60,
+        102,
+        811,
+        775
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "453a5889e864dcc3de5c94b746805781a89af6c87107110cd9d179a5c1d1f74f"
+    },
+    "g6-2y-12a": {
+      "asset": "assets/g6-1d2y-study/12a.webp",
+      "title": "Sperm üreten üreme sisteminin modeli",
+      "page": 12,
+      "unit": "u3",
+      "crop": [
+        58,
+        102,
+        815,
+        783
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "bc034c3738fa8aceda7a51abfe2897198412d63940012914721b46e58e94ceec"
+    },
+    "g6-2y-13a": {
+      "asset": "assets/g6-1d2y-study/13a.webp",
+      "title": "Döllenmeden doğuma gelişim evreleri",
+      "page": 13,
+      "unit": "u3",
+      "crop": [
+        87,
+        270,
+        795,
+        790
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "13eecd8a9fd0be14b1e8ced4256e245f4b7effa8240afc376b0d45bbfeb102d3"
+    },
+    "g6-2y-13b": {
+      "asset": "assets/g6-1d2y-study/13b.webp",
+      "title": "Âdet kanaması ve döngünün başlangıç günleri",
+      "page": 13,
+      "unit": "u3",
+      "crop": [
+        95,
+        792,
+        785,
+        1021
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "7c93cbd4c94591c7cad2005d396e4549c1e891cc3d67622c63f19e3eaafd8793"
+    },
+    "g6-2y-14a": {
+      "asset": "assets/g6-1d2y-study/14a.webp",
+      "title": "Merkezî ve çevresel sinir sistemi",
+      "page": 14,
+      "unit": "u3",
+      "crop": [
+        50,
+        236,
+        815,
+        734
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "2ede1e8a097c62c809bed639480431b454b952e2ecebfe50aa5dfdb99ff1c739"
+    },
+    "g6-2y-15a": {
+      "asset": "assets/g6-1d2y-study/15a.webp",
+      "title": "Doğuştan ve öğrenilmiş tepki örnekleri",
+      "page": 15,
+      "unit": "u3",
+      "crop": [
+        78,
+        187,
+        794,
+        927
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "b07d24a243bc99c13aebc48953d500046cf4702cd417b0ce50a76582afa65c0b"
+    },
+    "g6-2y-16a": {
+      "asset": "assets/g6-1d2y-study/16a.webp",
+      "title": "İç salgı bezlerinin vücuttaki konumları",
+      "page": 16,
+      "unit": "u3",
+      "crop": [
+        49,
+        250,
+        816,
+        1010
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "513258d501d75048755f2bace7bebeae24e6a2cc6ff5e257b5ddb4da6a7de226"
+    },
+    "g6-2y-17b": {
+      "asset": "assets/g6-1d2y-study/17b.webp",
+      "title": "Hipofiz, tiroit, böbrek üstü ve eşeysel bezler",
+      "page": 17,
+      "unit": "u3",
+      "crop": [
+        76,
+        474,
+        793,
+        1090
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "40e813ed2704b7f95e78026b02b3890f74c03a3da06daf0c074ba59b403e6c5a"
+    },
+    "g6-2y-17a": {
+      "asset": "assets/g6-1d2y-study/17a.webp",
+      "title": "İnsülin ve glukagonun etkileri",
+      "page": 17,
+      "unit": "u3",
+      "crop": [
+        75,
+        211,
+        795,
+        465
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "fc6bb6fa0010583d35541b9404308ce74e80f619e50b21186f2d92b4ed7dcb9d"
+    },
+    "g6-2y-18a": {
+      "asset": "assets/g6-1d2y-study/18a.webp",
+      "title": "Ergenlikte bedensel değişimlerin gözlenmesi",
+      "page": 18,
+      "unit": "u3",
+      "crop": [
+        82,
+        125,
+        763,
+        532
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "5a1ef895af5e006afa88cc13e1fcde2ea3e5d2991b2b2a5a495461aa9598c992"
+    },
+    "g6-2y-18b": {
+      "asset": "assets/g6-1d2y-study/18b.webp",
+      "title": "Ergenlikte ortak ve farklı değişimler",
+      "page": 18,
+      "unit": "u3",
+      "crop": [
+        55,
+        548,
+        811,
+        1030
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "2395afe3a209db85b3cb5bafbe8010311dea68b1043e3f6945aec87a53c4009c"
+    },
+    "g6-2y-19a": {
+      "asset": "assets/g6-1d2y-study/19a.webp",
+      "title": "Ergenlikte duygular ve sosyal ilişkiler",
+      "page": 19,
+      "unit": "u3",
+      "crop": [
+        47,
+        106,
+        820,
+        566
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "6293b5c39bafd48d748ee82ebcc5133a1c1eb3332e41793a28dce122caafad67"
+    },
+    "g6-2y-19b": {
+      "asset": "assets/g6-1d2y-study/19b.webp",
+      "title": "Düzenli bakım ve güvenilir destek",
+      "page": 19,
+      "unit": "u3",
+      "crop": [
+        69,
+        786,
+        819,
+        1100
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "b6be0c9aa83a75cce84584de8ce7697a73187baf75ae70cd9c0665122e322deb"
+    },
+    "g6-2y-u4-02": {
+      "asset": "assets/g6-1d2y-study/u4-02.webp",
+      "title": "Işığın yüzeyden yansımasına örnek",
+      "page": 2,
+      "unit": "u4",
+      "crop": [
+        72,
+        222,
+        806,
+        391
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "efa19d042bc30cd1a0e5142bce5716eaff1378185ac9bcbbd443c8569d53a8af"
+    },
+    "g6-2y-u4-03": {
+      "asset": "assets/g6-1d2y-study/u4-03.webp",
+      "title": "Düzgün ve dağınık yansımada ışın yolları",
+      "page": 3,
+      "unit": "u4",
+      "crop": [
+        73,
+        206,
+        798,
+        517
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "469f644722d1d0fc05ecd66ffde54cb95824e626c83b0b41f876c188d937387e"
+    },
+    "g6-2y-u4-04": {
+      "asset": "assets/g6-1d2y-study/u4-04.webp",
+      "title": "Gelen ve yansıyan ışın ile yüzey normali",
+      "page": 4,
+      "unit": "u4",
+      "crop": [
+        63,
+        210,
+        808,
+        540
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "ce6958d9c0fc5313ef457bfcf8646250b112fa6e583f5548ac0de51ad340a7ba"
+    },
+    "g6-2y-u4-04b": {
+      "asset": "assets/g6-1d2y-study/u4-04b.webp",
+      "title": "Yansıma kuralı ve dik geliş gözlemi",
+      "page": 4,
+      "unit": "u4",
+      "crop": [
+        64,
+        542,
+        805,
+        787
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "64bf95963e9dc1cfcf4cba943673f152a76e109caa88a813297eccc4e252a65e"
+    },
+    "g6-2y-u4-05": {
+      "asset": "assets/g6-1d2y-study/u4-05.webp",
+      "title": "İbnülheysem ve aynalarla deney",
+      "page": 5,
+      "unit": "u4",
+      "crop": [
+        65,
+        885,
+        805,
+        1069
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "e5421c38aadcdb90ec9195c3e6e7f43f0c827413f8a58de2763c3562493fbcfa"
+    },
+    "g6-2y-u4-06": {
+      "asset": "assets/g6-1d2y-study/u4-06.webp",
+      "title": "Düz aynada görüntü ve simetri",
+      "page": 6,
+      "unit": "u4",
+      "crop": [
+        63,
+        210,
+        817,
+        474
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "21e1e6bee9c829413ace56f8e811eebfa2ca517eac77c94d9ebcb9b9ca7b8c80"
+    },
+    "g6-2y-u4-07": {
+      "asset": "assets/g6-1d2y-study/u4-07.webp",
+      "title": "Çukur aynada farklı uzaklıklardaki gözlemler",
+      "page": 7,
+      "unit": "u4",
+      "crop": [
+        62,
+        228,
+        822,
+        746
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "a8146d3ccad6b567840bf96999b7fc81e6d47d455513b874b3702562818f6be4"
+    },
+    "g6-2y-u4-08": {
+      "asset": "assets/g6-1d2y-study/u4-08.webp",
+      "title": "Çukur ve tümsek aynaların kullanım örnekleri",
+      "page": 8,
+      "unit": "u4",
+      "crop": [
+        57,
+        457,
+        814,
+        801
+      ],
+      "source_sha256": "94b52f4cc989d96f506c751194e5109806d58818988a2d5a6c1d8378aa50a175",
+      "sha256": "3bb0efc43d226ca6826ef11d8a7abd0c9566ddbaccee8a87321a345293c3d0d0"
+    },
+    "g6-2y-20a": {
+      "asset": "assets/g6-1d2y-study/20a.webp",
+      "title": "Kask, dengeli beslenme ve zihinsel etkinlik örnekleri",
+      "page": 20,
+      "unit": "u3",
+      "crop": [
+        64,
+        218,
+        788,
+        646
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "8425432ab5a97f90309a310d27e877a2c55918c4b01e1bdf0014121d705abfbf"
+    },
+    "g6-2y-20b": {
+      "asset": "assets/g6-1d2y-study/20b.webp",
+      "title": "Araştırma, karşılaştırma ve kaynakla kayıt",
+      "page": 20,
+      "unit": "u3",
+      "crop": [
+        64,
+        864,
+        797,
+        1111
+      ],
+      "source_sha256": "583fa87f4e83948547533074c4deccb2cae602a49ad13f77022663844d15b869",
+      "sha256": "317bd831df29899c27024e2f9728890be2cb88e0b8d89717447cf6c08393a926"
+    }
+  }
+}
