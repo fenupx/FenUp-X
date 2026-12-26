@@ -1,0 +1,319 @@
+{
+  "status": "academic_review_revisions_applied_visual_and_runtime_acceptance_pending",
+  "gemini_response": "r_7e2e510262ebd428",
+  "outcomes": {
+    "FB.7.1.1": {
+      "title": "Uzay teknolojileri",
+      "bullets": [
+        "Roket uzay araçlarını taşır; mekik uzaya gidip dönebilir. İstasyon astronotların yaşam ve araştırma üssüdür; sonda insansız keşif yapar. Yapay uydular haberleşme, gözlem ve hava tahmini gibi görevlerde kullanılır.",
+        "Yer tabanlı teleskoplar yeryüzündeki gözlemevlerinde çalışır. Şehir ışıklarından uzak, açık gökyüzüne sahip yüksek yerler gözlem için elverişlidir. Hubble ve James Webb gibi uzay teleskopları atmosfer dışında gözlem yapar.",
+        "Alper Gezeravcı Türkiye'nin ilk uzay yolcusu; Nüzhet Gökdoğan ilk Türk kadın astronomdur. Türksat haberleşme, İMECE ve Göktürk gözlem uydularına örnektir. Uzay teknolojileri günlük yaşamı da destekler."
+      ],
+      "word_count": 82,
+      "legacy_return_ids": [
+        "FB711-V6-K00",
+        "FB711-V6-K10",
+        "FB711-V6-K01",
+        "FB711-V6-K02",
+        "FB711-V6-K03",
+        "FB711-V6-K04",
+        "FB711-V6-K05",
+        "FB711-V6-K06",
+        "FB711-V6-K07",
+        "FB711-V6-K08",
+        "FB711-V6-K09",
+        "FB711-V6-K11",
+        "FB711-V6-K12",
+        "FB711-V6-K13",
+        "FB711-V6-K14",
+        "FB711-V6-K15",
+        "FB711-V6-K16"
+      ],
+      "source_note": "Kaynak MEB 16–28, U1 R8 2–8.",
+      "visual_note": "Görsel: teach-space-photos.svg tek kez, ek roket/sonda/uydu fotoğrafları kapsamlıya; HTML kısa karşılaştırma."
+    },
+    "FB.7.1.2": {
+      "title": "Uzay gözlem araçlarına model",
+      "bullets": [
+        "Bilimsel model bir aracın ilgili yapılarını ve işlevini temsil eder.",
+        "Teleskop, dürbün, yapay uydu veya Ay'da inceleme yapacak araç için amaca uygun malzeme ve parçaları belirle. Modelin neyi açıkladığını göster.",
+        "Modeli sun, bilimsel kaynak ve geri bildirimlerle karşılaştır; yeni kanıtlara göre geliştir. Modelleme yalnızca dış görünüş çizmek değildir."
+      ],
+      "word_count": 48,
+      "legacy_return_ids": [
+        "FB712-V6-K00",
+        "FB712-V6-K01",
+        "FB712-V6-K02",
+        "FB712-V6-K03",
+        "FB712-V6-K04",
+        "FB712-V6-K05"
+      ],
+      "source_note": "Kaynak MEB U1 model etkinliği s.29, TYMM 416 L141–144; U1 R8 9. Study-only.",
+      "visual_note": "Görsel: model prototipi mevcut gerçek kaynak varsa tek; yoksa metin, yeni optik ayrıntı yok."
+    },
+    "FB.7.1.3": {
+      "title": "Uzay kirliliği",
+      "bullets": [
+        "Görevi biten yapay uydular, roket parçaları ve çarpışma kırıntıları uzay kirliliği oluşturur. Bunlar doğal gök taşı değildir.",
+        "Hızlı hareket eden enkaz, aktif uyduya ve uzay istasyonuna zarar verebilir; haberleşme veya gözlem aksayabilir.",
+        "İzleme ve kaçınma manevraları çarpışma riskini azaltır, mevcut enkazı ortadan kaldırmaz. Yeniden kullanılabilir araçlar atık oluşumunu azaltabilir. Görevi biten uygun uyduları güvenli biçimde yörüngeden çıkarma gibi çözümler değerlendirilir."
+      ],
+      "word_count": 60,
+      "legacy_return_ids": [
+        "FB713-V6-K00",
+        "FB713-V6-K01",
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "source_note": "Kaynak MEB 29–33, U1 R8 10.",
+      "visual_note": "Görsel: 713-e01.svg tek; kapsamlıda debris-impact.jpg ve çözüm metni. Mezarlık yörüngeye taşıma enkazı yok etmez."
+    },
+    "FB.7.1.4": {
+      "title": "Yıldızların yaşamı",
+      "bullets": [
+        "Bulutsudaki gaz ve toz, kütle çekimiyle yoğunlaşıp önyıldızı oluşturur. Yıldızın yaşam yolu başlangıç kütlesine bağlıdır.",
+        "Küçük kütleli (Güneş gibi): kırmızı dev → gezegenimsi bulutsu → beyaz cüce. Büyük kütleli: kırmızı süperdev → süpernova → nötron yıldızı VEYA kara delik.",
+        "Daha düşük yüzey sıcaklığındaki yıldızlar genellikle kırmızı veya turuncu, orta sıcaklıktakiler sarı, daha sıcak olanlar beyaz veya mavi görünür. Işık yılı bir uzaklık birimidir. Takımyıldızlar Dünya’dan bakıldığında şekil oluşturuyor gibi görünen yıldız gruplarıdır; Büyükayı, Küçükayı, Kraliçe ve Avcı örnektir."
+      ],
+      "word_count": 78,
+      "legacy_return_ids": [
+        "FB714-V7-K00",
+        "FB714-V7-K01",
+        "FB714-V7-K02",
+        "FB714-V7-K03",
+        "FB714-V7-K04",
+        "FB714-V7-K05",
+        "FB714-V7-K06",
+        "FB714-V7-K07",
+        "FB714-V7-K08"
+      ],
+      "source_note": "Kaynak MEB 35–45 (40 ışık yılı, 42 iki yaşam yolu), U1 R8 11–16. ",
+      "visual_note": "Görsel: teach-cycle.svg tek; kapsamlı oluşum/renk/gerçek bulutsu/ışık yılı/Kutup Yıldızı. Kitap s40 9,46 trilyon km ve yaklaşık 4,24 ışık yılı; s42 yaklaşık sekiz Güneş kütlesi eşiği açık, kaynak düzeyinde kapsamlıda korunabilir (matematiksel ayrıntıya girmeden)."
+    },
+    "FB.7.1.5": {
+      "title": "Yıldız, galaksi ve evren",
+      "bullets": [
+        "Güneş kendi ışığını üreten bir yıldızdır ve Samanyolu’ndaki çok sayıda yıldızdan biridir.",
+        "Galaksi yıldızlar ve başka gök cisimlerini içeren büyük sistemdir. Güneş sistemimiz Samanyolu'nun Avcı kolundadır. Andromeda yakın büyük komşu galaksilerden biridir.",
+        "Evren, uzayı, bütün gök cisimlerini, maddeyi ve enerjiyi kapsar. Küçükten büyüğe: Dünya → Güneş sistemi → Samanyolu → evren. Bu, oluşum sırası değil kapsama ilişkisidir."
+      ],
+      "word_count": 57,
+      "legacy_return_ids": [
+        "FB715-V6-K00",
+        "FB715-V6-K01",
+        "FB715-V6-K02",
+        "FB715-V6-K03",
+        "FB715-V6-K04"
+      ],
+      "source_note": "Kaynak MEB 46–49, U1 R8 17. Evrenin sonsuzluğu kesin bilgi gibi sunulmaz; galaksi türlerine girilmez.",
+      "visual_note": "Görsel: 715-capsama.svg tek; kapsamlı Sun/Andromeda gerçek, ortak ölçek iddiası yok."
+    },
+    "FB.7.2.1": {
+      "title": "Fiziksel anlamda iş",
+      "bullets": [
+        "Bir kuvvetin yaptığı işi değerlendirirken o kuvvetin yönüne ve cismin yer değiştirmesine bakarız. Cisim uygulanan kuvvetin yönünde yer değiştirirse o kuvvet cisim üzerinde iş yapar.",
+        "Duvar hareket etmezse itme kuvveti fiziksel iş yapmaz. Çantayı sabit yükseklikte yatay taşırken yukarı yönlü destek kuvveti de iş yapmaz. Kutuyu hareket yönünde itmek fiziksel işe örnektir.",
+        "Kuvvet hareket yönündeyken, diğer koşul aynı kalırsa kuvvet veya yer değiştirme arttıkça yapılan iş artar. İşin birimi joule’dür (J)."
+      ],
+      "word_count": 71,
+      "legacy_return_ids": [
+        "FB721-V6-K00",
+        "FB721-V6-K01",
+        "FB721-V6-K02",
+        "FB721-V6-K03",
+        "FB721-V6-K04",
+        "FB721-V6-K05",
+        "FB721-V6-K06",
+        "FB721-V6-K07"
+      ],
+      "source_note": "Kaynak MEB 60–63, TYMM 429 L114–115. ",
+      "visual_note": "Görsel: 721-e01.svg tek; kapsamlı 721-m01.svg kontrollü örnek; kuvvet ve yol doğru doğrultu."
+    },
+    "FB.7.2.2": {
+      "title": "Kinetik ve potansiyel enerji",
+      "bullets": [
+        "Enerji iş yapabilme yeteneğidir, birimi joule (J). Yere göre hareketli cismin kinetik enerjisi vardır; aynı kütlede sürat, aynı süratte kütle arttıkça kinetik enerji artar.",
+        "Aynı yerde ve aynı referansa göre, eşit yükseklikte daha ağır cismin; eşit ağırlıkta daha yüksekteki cismin çekim potansiyel enerjisi daha büyüktür. Aynı yerde kütlesi daha büyük olan cismin ağırlığı da daha büyüktür.",
+        "Aynı yay esneklik sınırı içinde daha çok sıkıştırılır veya gerilirse daha çok enerji depolar.",
+        "Yere göre duran cismin kinetik enerjisi yoktur; potansiyel enerjisi olabilir. Hareket eden yüksek cisim ikisine de sahip olabilir."
+      ],
+      "word_count": 88,
+      "legacy_return_ids": [
+        "FB722-V7-K00",
+        "FB722-V7-K01",
+        "FB722-V7-K02",
+        "FB722-V7-K03",
+        "FB722-V7-K04",
+        "FB722-V7-K05",
+        "FB722-V7-K06",
+        "FB722-V7-K07",
+        "FB722-V7-K08"
+      ],
+      "source_note": "Kaynak MEB 64–70; TYMM 429. Ağırlık/kütle ayrımı aynı yer; başka enerji türleri bu çıktı için yok.",
+      "visual_note": "Görsel: 722-h01 ve 722-m01 yerine gerekiyorsa birleşik tek tip karşılaştırma (şeffaf), mevcut iki görsel kullanılacaksa en fazla 2; kapsamlı ayrı yay 722-e01."
+    },
+    "FB.7.2.3": {
+      "title": "Enerji dönüşümleri",
+      "bullets": [
+        "Serbest bırakılan top düşerken, hava direnci ihmal edildiğinde, çekim potansiyel enerjisi azalır ve kinetik enerjisi artar.",
+        "Sıkışan veya gerilen yaydaki esneklik potansiyel enerjisi, hareket enerjisine dönüşebilir.",
+        "Sürtünme ve hava direnci ihmal edildiğinde kinetik ve potansiyel enerji toplamı korunur. Sürtünme olduğunda mekanik enerjinin bir bölümü cismin ve çevrenin ısıl enerjisine dönüşür. Cisim ve çevre birlikte ele alındığında toplam enerji korunur."
+      ],
+      "word_count": 59,
+      "legacy_return_ids": [
+        "FB723-V1-K00",
+        "FB723-V1-K01",
+        "FB723-V1-K02",
+        "FB723-V1-K03",
+        "FB723-V1-K04"
+      ],
+      "source_note": "Kaynak MEB 72–79, TYMM 429 L122–124. Formül ve dönüşüm bağıntısı yok.",
+      "visual_note": "Hızlı: teach-pendulum.svg K/L, harfsiz açıklama. Kapsamlı: onaylı U2 p14 A/B/C uyumlu gerçek şema; düşen top, yay-rampa çıkışı, U pist, fren farklı uygun görseller."
+    },
+    "FB.7.3.1": {
+      "title": "Sindirim sistemi",
+      "bullets": [
+        "Besin yolu: ağız → yutak → yemek borusu → mide → ince bağırsak → kalın bağırsak → anüs. Yutak ve yemek borusu besini iletir.",
+        "Fiziksel sindirim parçaları küçültür. Kimyasal sindirim enzimler ve su yardımıyla besinleri yapı taşlarına ayırır. Karbonhidratların kimyasal sindirimi ağızda, proteinlerin midede, yağların ince bağırsakta başlar. Üçünün kimyasal sindirimi ince bağırsakta tamamlanır.",
+        "Karaciğerin safrası yağların fiziksel sindirimine yardım eder; pankreas öz suyu ince bağırsakta kimyasal sindirime katkı sağlar.",
+        "Villuslar ince bağırsakta emilim yüzeyini artırır. Kalın bağırsakta su, bazı mineraller ve vitaminler emilir; sindirilemeyen artıklar anüsten uzaklaştırılır."
+      ],
+      "word_count": 88,
+      "legacy_return_ids": [
+        "FB731-V1-K00",
+        "FB731-V1-K01",
+        "FB731-V1-K02",
+        "FB731-V1-K03",
+        "FB731-V1-K04",
+        "FB731-V1-K05",
+        "FB731-V1-K06"
+      ],
+      "source_note": "Kaynak MEB 92–95; U3 2–5. Enzim adı/yapısı yok.",
+      "visual_note": "Görsel: study-digest.svg tek; kapsamlı teach-accessory ve teach-villus doğru başlıkta. Villus kalın bağırsak başlığından çıkar."
+    },
+    "FB.7.3.2": {
+      "title": "Sindirim sistemi sağlığı",
+      "bullets": [
+        "Yeterli ve dengeli beslen, su iç, besinleri iyi çiğne, düzenli hareket et. Teknoloji kullanımını dengede tut.",
+        "Sağlık önerilerini bilimsel kaynak, öğretmen veya uzmanla doğrula; güvendiğin bilgileri not et."
+      ],
+      "word_count": 28,
+      "legacy_return_ids": [
+        "FB732-V1-K00",
+        "FB732-V1-K01"
+      ],
+      "source_note": "Kaynak MEB 96–100, TYMM 430. Study-only; hastalık ayrıntısı yok.",
+      "visual_note": "Görsel: gerçek 732-01 yalnız kaliteli ise; yoksa metin."
+    },
+    "FB.7.3.3": {
+      "title": "Dolaşım sistemi",
+      "bullets": [
+        "Kalp kanı pompalar; atardamar kanı kalpten uzaklaştırır, toplardamar kalbe getirir, kılcal damar madde alışverişinde görev alır. Nabız, kalp atışının atardamar duvarında hissedilmesidir.",
+        "Küçük dolaşım: kalp → akciğer → kalp; akciğerlerde kanın oksijeni artar. Büyük dolaşım: kalp → vücut → kalp; dokulara oksijen verildiğinde azalır. İbnü’n Nefîs küçük dolaşımı açıklamıştır.",
+        "Kanın sıvı kısmı plazmadır. Alyuvarlar gaz taşınmasına, akyuvarlar savunmaya, kan pulcukları pıhtılaşmaya katkı sağlar."
+      ],
+      "word_count": 63,
+      "legacy_return_ids": [
+        "FB733-V1-K00",
+        "FB733-V1-K01",
+        "FB733-V1-K02",
+        "FB733-V1-K03",
+        "FB733-V1-K04"
+      ],
+      "source_note": "Kaynak MEB 102–107, U3 7–10; kalp odacığı/aort/özel damar/moleküler detay yok.",
+      "visual_note": "Görsel: study-circulation.svg; kapsamlı teach-capillary.svg ve kan bileşeni HTML."
+    },
+    "FB.7.3.4": {
+      "title": "Kan ve organ bağışı",
+      "bullets": [
+        "Kan bağışı sağlıklı, uygun kişilerden gönüllü olarak alınan kanla ihtiyaç sahiplerine yardım edilmesidir. Düzenli bağış acil ihtiyaçlara destek olur.",
+        "Türk Kızılay ve hastanelerin ilgili birimleri kan bağışı hakkında bilgi verir. Bağış koşulları güvenilir resmî kaynaktan öğrenilir.",
+        "Organ bağışı gönüllülük ve uygun tıbbi koşullarla yaşam kurtarabilir. Kan ve organ bağışı dayanışmayı güçlendirir; duyarlılık oluşturmak önemlidir."
+      ],
+      "word_count": 54,
+      "legacy_return_ids": [
+        "FB734-V1-K00",
+        "FB734-V1-K01",
+        "FB734-V1-K02",
+        "FB734-V1-K03"
+      ],
+      "source_note": "Kaynak MEB 109–113, TYMM L168–172. S111 organ bağışında hayattayken veya yaşam tıbben sona erdikten sonra uygun bağış mümkün; yalnız ölümle sınırlama yanlış. Klinik/kişiye uygunluk yönlendirmesi yok.",
+      "visual_note": "Görsel: 734-m01 uygun bağlam ise tek; detaylar metin."
+    },
+    "FB.7.3.5": {
+      "title": "Dolaşım sistemi sağlığı",
+      "bullets": [
+        "Uyku düzeni, dengeli beslenme, yaşa uygun spor ve sosyal etkinlikler dolaşım sağlığını destekler. Uzun süre hareketsiz kalmaktan ve dengesiz teknoloji kullanımından kaçın.",
+        "Bilgiyi güvenilir bir kaynaktan bul, doğrula ve kaydet."
+      ],
+      "word_count": 30,
+      "legacy_return_ids": [
+        "FB735-V1-K00"
+      ],
+      "source_note": "Kaynak MEB 114–117; study-only, hastalık ayrıntısı yok.",
+      "visual_note": "Görsel: 735-01 uygun ise tek veya metin."
+    },
+    "FB.7.3.6": {
+      "title": "Solunum sistemi",
+      "bullets": [
+        "Hava burun, yutak, gırtlak, soluk borusu, bronş ve bronşçuklardan akciğerdeki alveollere ulaşır. Burun havayı ısıtır, nemlendirir ve temizlemeye yardım eder.",
+        "Alveollerde oksijen havadan kana, karbondioksit kandan alveollere geçer.",
+        "Sakin soluk alırken diyafram kasılıp aşağı iner ve düzleşir, kaburgalar arasındaki kaslar kasılır. Akciğer hacmi artar ve hava girer. Dinlenmede soluk verirken diyafram ve bu kaslar gevşer, hacim azalır ve hava çıkar."
+      ],
+      "word_count": 60,
+      "legacy_return_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K01",
+        "FB736-V1-K02",
+        "FB736-V1-K03",
+        "FB736-V1-K04"
+      ],
+      "source_note": "Kaynak MEB 119–122, U3 12–14; bronş/bronşçuk/alveol basılı 121–122. Gaz değişimi basınç hesabı/histoloji yok.",
+      "visual_note": "Görsel: teach-resp.svg tek, kapsamlı teach-alveolus ve teach-diaphragm ayrı."
+    },
+    "FB.7.3.7": {
+      "title": "Solunum sistemi sağlığı",
+      "bullets": [
+        "Hava kirliliğinden korun, ortamı havalandır, dengeli beslen ve hareket et. Tütün ürünlerinden uzak dur.",
+        "Bağımlılıktan korunma ve destek için Yeşilay ile Sağlık Bakanlığının resmî kaynaklarından bilgi edin."
+      ],
+      "word_count": 27,
+      "legacy_return_ids": [
+        "FB737-V1-K00",
+        "FB737-V1-K01"
+      ],
+      "source_note": "Kaynak MEB 123–128, TYMM 430; study-only, hastalık ayrıntısı yok.",
+      "visual_note": "Görsel: 737-01 uygun ise; kapsamlı resmî Yeşilay logosu/işlevi doğru kaynak ile."
+    },
+    "FB.7.3.8": {
+      "title": "Boşaltım sistemi",
+      "bullets": [
+        "Böbrekler kanı süzer ve idrar oluşturur. İdrar borusu (üreter) idrarı mesaneye taşır; idrar torbası (mesane) depolar; idrar kanalı (üretra) idrarı dışarı iletir.",
+        "Deri terle su ve tuzun bir bölümünü, akciğerler karbondioksit ve su buharını uzaklaştırır. Karaciğer bazı zararlı maddeleri daha az zararlı hâle getirir. Kalın bağırsak sindirilemeyen artıkların dışarı atılmasına katkı sağlar."
+      ],
+      "word_count": 52,
+      "legacy_return_ids": [
+        "FB738-V1-K00",
+        "FB738-V1-K01",
+        "FB738-V1-K02"
+      ],
+      "source_note": "Kaynak MEB 132–134; study-only. Böbrek iç yapısı yok.",
+      "visual_note": "Görsel: 738-01 anatomik doğru ise; kapsamlı 738-03."
+    },
+    "FB.7.3.9": {
+      "title": "Boşaltım sistemi sağlığı",
+      "bullets": [
+        "Yeterli su içmek, dengeli beslenmek, aşırı tuzlu beslenmekten kaçınmak ve düzenli hareket etmek boşaltım sistemi sağlığını destekler.",
+        "Teknoloji kullanımını dengele ve sağlık önerisini güvenilir kaynaktan doğrula."
+      ],
+      "word_count": 26,
+      "legacy_return_ids": [
+        "FB739-V1-K00",
+        "FB739-V1-K01"
+      ],
+      "source_note": "Kaynak MEB 135–138, TYMM 430; study-only, hastalık ayrıntısı yok.",
+      "visual_note": "Görsel: 739-01 uygun ise veya metin."
+    }
+  },
+  "review_turn": "01a2b192-0b1e-7385-8064-dd2f6801450d"
+}

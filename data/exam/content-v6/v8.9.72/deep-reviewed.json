@@ -1,0 +1,382 @@
+{
+  "status": "academic_review_revisions_applied_visual_and_runtime_acceptance_pending",
+  "base": "actual-study.json (base plus A/B/C visual overrides; check actual runtime including S5 pilot/section_additional before merging)",
+  "mode": "preserve existing correct full explanation, source-first replace only targeted section paragraphs or append compact distinct additional information; do not duplicate section_additional",
+  "outcomes": {
+    "FB.7.2.3": {
+      "source": "U2 physical 13–17; MEB printed 72–79; TYMM 429",
+      "replace_sections": {
+        "fb723-bolum-1": {
+          "heading": "Enerjinin bir türden diğerine dönüşmesi",
+          "paragraphs": [
+            "Yerden yüksekte tutulan bir top, seçilen zemin düzeyine göre çekim potansiyel enerjisine sahiptir. Serbest bırakıldığında yüksekliği azalırken sürati artar: çekim potansiyel enerjisinden kinetik enerjiye dönüşüm olur. Hava direnci ihmal edilirse bu iki enerji toplamı değişmez.",
+            "Eğik düzlemde serbest bırakılan araba da alçaldıkça hızlanır. Sıkıştırılmış bir yay arabayı iterken yayın depoladığı esneklik potansiyel enerjisinin bir bölümü arabaya hareket enerjisi olarak aktarılır. Yay başlangıçta sıkışık, son durumda normal boyuna yakın olabilir. Yaydan ayrılan araba hareket etmeyi sürdürür. Yaylı düzenek rampada yukarı çıkan arabayı gösteriyorsa yayın enerjisi önce hareket, ardından konum enerjisine dönüşür.",
+            "Her deneyde önce cismin konumunu, hareketini ve yayın şeklini gözlemle; sonra hangi enerjinin artıp hangisinin azaldığını açıklayarak ortak örüntüyü bul."
+          ],
+          "visuals": [
+            "Düşen top modeli (723-retained-fall.svg).",
+            "Yay → yatay hareket → rampa çıkışı 723-m01.svg, yalnız bu mekanizmaya eşle; eğik düzlemden iniş anlatımı için ayrı uygun şema."
+          ]
+        },
+        "fb723-bolum-2": {
+          "heading": "Sarkaçta ve pistte enerjinin korunumu",
+          "paragraphs": [
+            "Sürtünme ve hava direnci ihmal edilen bir sarkaç A konumundan durgun bırakıldığında en alttaki B’ye doğru inerken çekim potansiyel enerjisi azalır ve kinetik enerjisi artar. B’de sürati en büyüktür. B’den C’ye yükselirken sürati azalır; çekim potansiyel enerjisi artar. C’de yön değiştirmeden önce anlık olarak durur. A ve C aynı yüksekliktedir. B seçilen sıfır yükseklik düzeyi ise B’de çekim potansiyel enerjisi sıfır kabul edilir.",
+            "Sürtünme, kaymayla oluşan enerji kayıpları ve hava direncinin ihmal edildiği U biçimli pistte de aynı örüntü görülür. Top başlangıçta durgun, en altta en hızlıdır; karşı tarafta başlangıç yüksekliğine çıkar. Enerji bir türden başka bir türe dönüşebilir veya cisimler arasında aktarılabilir. Enerji alışverişi olmayan sistemin toplam enerjisi korunur."
+          ],
+          "table": {
+            "headers": [
+              "Konum",
+              "Kinetik",
+              "Çekim potansiyel"
+            ],
+            "rows": [
+              [
+                "A – üst",
+                "0",
+                "En büyük"
+              ],
+              [
+                "B – en alt",
+                "En büyük",
+                "Seçilen düzeyde 0"
+              ],
+              [
+                "C – üst",
+                "0",
+                "En büyük"
+              ]
+            ]
+          },
+          "visuals": [
+            "Onaylı U2 s.14 A/B/C sarkaç ya da aynı harfler ve geometrinin eşleştiği şema. K/L teach-pendulum.svg A/B/C tabloyla kullanılmaz."
+          ]
+        },
+        "fb723-bolum-3": {
+          "heading": "Sürtünme olduğunda enerjiyi bütün sistemle düşün",
+          "paragraphs": [
+            "Özdeş toplar aynı yükseklikten serbest bırakılırsa sürtünmenin belirgin olduğu yolda top karşı tarafta daha alçak bir noktaya ulaşır. Topun hareket ve konumuyla ilgili enerjisinin bir bölümü cisim ve temas yüzeyinin ısınmasına dönüşür; bazı örneklerde ses de oluşabilir.",
+            "Fren yapan bisikletin sürati azalır, fren parçaları ısınabilir. Bu durum enerjinin yok olduğunu göstermez. Top, pist ve çevre birlikte ele alındığında toplam enerji korunur. Matematiksel enerji bağıntısı kullanmadan gözlemden çıkarım yap.",
+            "Farklı düzeneklerin başlangıç yüksekliği, hareket ve son konum gözlemlerini tabloda karşılaştır. Gözlemlerden hangi enerjinin artıp azaldığına ilişkin ortak örüntü çıkar."
+          ],
+          "visuals": [
+            "723-h01.svg iki rampa P/R yüzeyleri, yalnız kendi düzenek anlatımıyla.",
+            "U2 s.17 ayrı U pist ve frenli bisiklet örnekleri; temiz, etiket/zemin uyumlu görseller."
+          ]
+        }
+      }
+    },
+    "FB.7.3.1": {
+      "source": "U3 physical 2–5; MEB printed 92–95; TYMM 430",
+      "replace_sections": {
+        "fb731-bolum-1": {
+          "heading": "Sindirim kanalındaki yapıların görevleri",
+          "paragraphs": [
+            "Besinlerin kana geçebilecek kadar küçük yapı taşlarına ayrılmasına sindirim denir. Ağızda dişler besinleri parçalar; dil besini tükürükle karıştırmaya ve yutmaya yardımcı olur. Tükürük içindeki enzimler karbonhidratların kimyasal sindirimini başlatır.",
+            "Yutak besini yemek borusuna yönlendirir. Yutarken gırtlak kapağı besinin soluk borusuna kaçmasını önlemeye yardımcı olur. Yemek borusu kasılıp gevşeyerek besini mideye taşır; bu iki yapıda sindirim olmaz.",
+            "Midenin kasları besini çalkalayarak fiziksel sindirime katkı verir. Mide öz suyundaki enzimler proteinlerin kimyasal sindirimini başlatır. İnce bağırsakta sindirim tamamlanır ve emilim gerçekleşir. Kalın bağırsakta kalan suyun, bazı mineral ve vitaminlerin emilimi olur; sindirim olmaz. Anüs sindirilemeyen artıkların dışarı atılmasını sağlar."
+          ],
+          "visuals": [
+            "study-digest.svg, tam dikey, kesmeden, doğru HTML organ etiketi"
+          ]
+        },
+        "fb731-bolum-2": {
+          "heading": "Fiziksel ve kimyasal sindirim; yardımcı organlar",
+          "paragraphs": [
+            "Fiziksel sindirim, besinin kimyasal yapısını değiştirmeden parçalarını küçültür. Çiğneme ve mide kaslarının çalkalama hareketi örnektir. Parça yüzeyinin artması kimyasal sindirimi kolaylaştırır.",
+            "Kimyasal sindirimde enzimler ve su büyük besin yapılarını kana geçebilecek küçük yapı taşlarına ayırmaya yardımcı olur. Enzimler parçalanmayı hızlandırır. Enzimlerin özel adlarına veya yapısına girilmez.",
+            "Karaciğer safra üretir; safra kesesinde toplanan safra ince bağırsağa gider ve yağları küçük damlacıklara ayırarak fiziksel sindirime yardım eder. Pankreasın öz suyu da ince bağırsağa ulaşır; besinlerin kimyasal sindirimine yardım eder. Besin yardımcı organların içinden geçmez."
+          ],
+          "table": {
+            "headers": [
+              "Besin grubu",
+              "Kimyasal sindirimin başladığı yer",
+              "Tamamlandığı yer"
+            ],
+            "rows": [
+              [
+                "Karbonhidratlar",
+                "Ağız",
+                "İnce bağırsak"
+              ],
+              [
+                "Proteinler",
+                "Mide",
+                "İnce bağırsak"
+              ],
+              [
+                "Yağlar",
+                "İnce bağırsak",
+                "İnce bağırsak"
+              ]
+            ]
+          },
+          "visuals": [
+            "teach-accessory.svg, safra/pankreas kanalları ayrı gösterilir; gerçek fiziksel/kimyasal karşılaştırma görseli varsa ayrı ve uygun"
+          ]
+        },
+        "fb731-bolum-3": {
+          "heading": "Emilim ve bağırsakların farklı görevleri",
+          "paragraphs": [
+            "Sindirim ve emilim aynı süreç değildir. Sindirilmiş besinlerin ince bağırsaktan kana geçmesine emilim denir. İnce bağırsak iç yüzeyindeki villuslar parmaksı çıkıntılardır; yüzey alanını artırarak emilimi kolaylaştırır.",
+            "Kalın bağırsak ince bağırsaktan gelen artıkların içerdiği suyun bir kısmını, bazı mineral ve vitaminleri emer. Burada fiziksel veya kimyasal sindirim gerçekleşmez. Sindirilemeyen artıklar anüsten dışarı atılır.",
+            "Modelde besin yolunu, yardımcı salgıların ince bağırsağa ulaştığı yollardan ayır. Villusu yalnızca ince bağırsak yakın kesitinde göster."
+          ],
+          "visuals": [
+            "teach-villus.svg hem ince hem kalın bağırsak etiketli; karşılaştırma figürü olarak. Villus yakın kesiti yalnız ince bağırsak bağlantılı yeni/uygun şema."
+          ]
+        }
+      }
+    },
+    "FB.7.3.3": {
+      "source": "U3 physical 7–10; MEB printed 102–107; TYMM 430",
+      "replace_sections": {
+        "fb733-bolum-1": {
+          "heading": "Kalp, damarlar ve kanın temel görevleri",
+          "paragraphs": [
+            "Dolaşım sistemi besin ve oksijeni hücrelere ulaştırır; hücrelerde oluşan atıkların ilgili organlara taşınmasına yardım eder. Kalp göğüs kafesinde iki akciğer arasında bulunan kaslı bir organdır. Düzenli kasılıp gevşeyerek kanı damarlara pompalar. Kalp atışlarının atardamar duvarında hissedilmesi nabızdır; nabız sayısı atış sıklığı hakkında bilgi verir.",
+            "Atardamar kanı kalpten uzaklaştırır, toplardamar kalbe taşır. Kılcal damarlar bu iki damar türünü bağlayan ince ağlardır; kan ve hücre arasında oksijen, besin, karbondioksit ve atık maddelerin alışverişine yardımcı olurlar. Damarı yalnız taşıdığı kanın oksijenine bakarak sınıflandırma."
+          ],
+          "table": {
+            "headers": [
+              "Damar türü",
+              "Akış ve görev"
+            ],
+            "rows": [
+              [
+                "Atardamar",
+                "Kalpten uzaklaşan kanı taşır."
+              ],
+              [
+                "Toplardamar",
+                "Kalbe dönen kanı taşır."
+              ],
+              [
+                "Kılcal damar",
+                "Kan ile hücreler arasında madde alışverişi."
+              ]
+            ]
+          },
+          "visuals": [
+            "teach-capillary.svg; akış yönleri ve hücre-madde değişimi doğru HTML"
+          ]
+        },
+        "fb733-bolum-2": {
+          "heading": "Küçük ve büyük kan dolaşımı",
+          "paragraphs": [
+            "Küçük dolaşımda kan kalbin sağ tarafından atardamarla akciğerlere gider. Akciğerde oksijen oranı artar, karbondioksit oranı azalır. Kan toplardamarla kalbin sol tarafına döner.",
+            "Büyük dolaşımda kan kalbin sol tarafından atardamarla vücuda gider. Dokulara oksijen ve besin taşır. Oksijen oranı azalan kan toplardamarla kalbin sağ tarafına döner.",
+            "Akciğere giden damar atardamar olduğu hâlde oksijen oranı azdır; akciğerden kalbe dönen toplardamarın oksijen oranı daha fazladır. Damar türü kanın kalbe göre hareket yönüyle belirlenir. İbnü’n Nefîs, kanın kalpten akciğerlere gidip kalbe döndüğünü açıklamıştır."
+          ],
+          "visuals": [
+            "study-circulation.svg; iki döngünün doğru yönü; odacık, aort, özel damar adı yok",
+            "Güncel temsilî şema özgün tarihsel çizim değildir."
+          ]
+        },
+        "fb733-bolum-3": {
+          "heading": "Kanın bileşenleri ve görevleri",
+          "paragraphs": [
+            "Kan, plazma, alyuvarlar, akyuvarlar ve kan pulcuklarından oluşur. Plazma kanın sıvı kısmıdır; büyük bölümü sudur. Besin, hormon ve atıkların taşınmasına yardım eder. Kan vücut sıcaklığının düzenlenmesine de katkı sağlar.",
+            "Alyuvarlar kana kırmızı rengini verir, oksijen taşır ve karbondioksit taşınmasına katkı yapar. Akyuvarlar mikroplara karşı savunmada görevlidir. Kan pulcukları yaralanmada kanın pıhtılaşmasına yardım ederek kan kaybını azaltır. Kan hücrelerinin ayrıntılı yapısı veya moleküler taşıma mekanizması bu kapsamda değildir."
+          ],
+          "visuals": [
+            "Kanın bileşenleri öğretim görseli, yalnız işlevler; source alpha var ise, yoksa okunur HTML tablo"
+          ]
+        }
+      }
+    },
+    "FB.7.3.4": {
+      "source": "U3 physical 11; MEB printed 109–113; TYMM 430",
+      "replace_sections": {
+        "fb734-bolum-1": {
+          "heading": "Kan bağışı neden düzenli olmalıdır?",
+          "paragraphs": [
+            "Ameliyatlar, hastalıkların tedavisi ve acil durumlar gibi farklı durumlarda kana ihtiyaç duyulur. Sağlıklı ve uygun gönüllü kişilerin kan vermesi kan bağışıdır. Bağışçı yardım ettiği kişiyi tanımak zorunda değildir.",
+            "Kan ihtiyacı yalnız afet günlerinde olmaz; düzenli bağışlar toplumun gereksiniminin karşılanmasına katkı verir. Bir stok tablosunda bağış miktarı ve gereksinimi günlere göre karşılaştır; tek bir gözlemden bütün dönem için sonuç çıkarma. Örneğin “Yalnız afetlerde bağış yeterlidir” görüşünü olağan dönem kaydıyla değerlendir. Temsilî grafik klinik uygunluk veya koşul ezberi değildir."
+          ]
+        },
+        "fb734-bolum-2": {
+          "heading": "Resmî kurumlar, gönüllülük ve toplumsal sorumluluk",
+          "paragraphs": [
+            "Türk Kızılay kan bağışı konusunda çalışır ve bağışlanan kanın ihtiyaç sahiplerine ulaşmasını destekler. Kızılaydan veya hastanelerin ilgili birimlerinden bağışla ilgili bilgi alınabilir. Gerçek bağış uygunluğu yetkili sağlık birimleri tarafından belirlenir. Bağışlanan kan yetkili birimlerce test edilir, uygun koşullarda saklanır ve ihtiyaç için hastanelere ulaştırılır.",
+            "Gönüllü bağışlar toplumun ortak ihtiyacını karşılar. Yardımlaşma, dayanışma ve sorumluluk anlayışını geliştirir. Bilgilendirme yaparken doğrulanmış kurum bilgilerini kullan."
+          ]
+        },
+        "fb734-bolum-3": {
+          "heading": "Organ bağışının önemi ve kanıta dayalı tartışma",
+          "paragraphs": [
+            "Uygun kişi ve koşullarda hayattayken organ veya doku bağışı yapılabilir. Vefat sonrası bağışta ilgili onaylar ve tıbbi koşullar gözetilir. Organ nakli, görevini yapamayan bir organın yerine uygun sağlıklı organın aktarılmasıdır.",
+            "Resmî sağlık kurumları tarafından yürütülen bağışlar hastalara yaşam umudu verir ve toplumsal dayanışmayı güçlendirir. Organ ve kan bağışı hakkında görüş oluştururken ihtiyaç, gönüllülük ve güvenilir bilgiye dayan; farklı görüşlerdeki mantıksal çelişkileri değerlendir ve yanlış bilgileri resmî kaynaklardan doğrula."
+          ],
+          "visuals": [
+            "Mevcut uygun bağış verisi / onaylı kaynak temalı gönüllü bağış ve kurum süreci; tekrar etmez. Organ nakli cerrahi ayrıntı yok."
+          ]
+        }
+      }
+    },
+    "FB.7.3.6": {
+      "source": "U3 physical 12–14; MEB printed 119–122; TYMM 430",
+      "replace_sections": {
+        "fb736-bolum-1": {
+          "heading": "Solunum yolunu ve organların görevlerini tanı",
+          "paragraphs": [
+            "Solunum sistemi havadaki oksijenin kana geçmesi ve kandaki karbondioksitin vücut dışına uzaklaştırılması için birlikte çalışır. Hava burundan girer: burun kılları tozların tutulmasına, mukus nemlendirmeye, kılcal damarlar ısıtmaya katkı sağlar.",
+            "Yutak hem sindirim hem solunumun ortak geçiş yoludur; havayı gırtlağa yönlendirir. Gırtlaktaki ses telleri ses oluşumunda görev alır. Kıkırdak yapıdaki soluk borusu havayı akciğerlere taşır.",
+            "Soluk borusu iki bronşa ayrılır; bronşlar akciğerlerde daha küçük bronşçuklara dallanır. Bronşçuklar havayı uçlarındaki alveollere iletir. Alveoller kılcal damarlarla çevrili küçük hava keseleridir. Diyafram solunum hareketine yardımcı kastır."
+          ],
+          "visuals": [
+            "teach-resp.svg; 5 ana yapı ve gerekiyorsa akciğer dal yapısı ayrı görsel"
+          ]
+        },
+        "fb736-bolum-2": {
+          "heading": "Alveolde gaz alışverişi",
+          "paragraphs": [
+            "Alveol içindeki havadan oksijen çevredeki kılcal damarlardaki kana geçer. Kandaki karbondioksit ise alveol havasına geçer ve soluk verme ile uzaklaştırılır. Şemada iki gazın hareket okları ters yönlü olmalıdır.",
+            "Solunumla alınan oksijeni dolaşım sistemi hücrelere taşır; böylece sistemler birbirini tamamlar. Örneğin spor yaparken daha çok oksijene ihtiyaç duyduğundan soluk alıp verme sıklığı artabilir."
+          ],
+          "visuals": [
+            "teach-alveolus.svg; O2/CO2 doğru yön, no histoloji/denklem"
+          ]
+        },
+        "fb736-bolum-3": {
+          "heading": "Soluk alma ve soluk verme",
+          "paragraphs": [
+            "Diyafram ile kaburgalar arasındaki kaslar göğüs boşluğunun hacmini değiştirerek soluk alıp vermeye yardımcı olur. Soluk alırken diyafram kasılıp düzleşir ve aşağı iner; kaburga kasları kasılır, göğüs genişler ve akciğerlerin hacmi artar. Hava akciğerlere girer.",
+            "Dinlenmede soluk verirken diyafram gevşeyip kubbeleşir; kaburga kasları gevşer, göğüs boşluğu daralır ve akciğerlerin hacmi azalır. Hava dışarı çıkar. Burnundan sakin biçimde soluk aldığında burun havayı ısıtır, nemlendirir ve temizlemeye yardımcı olur. Karın bölgesi dışa hareket edebilir; alınan hava akciğerlere ulaşır."
+          ],
+          "table": {
+            "headers": [
+              "Özellik",
+              "Soluk alma",
+              "Dinlenmede soluk verme"
+            ],
+            "rows": [
+              [
+                "Diyafram",
+                "Kasılır, düzleşir, aşağı iner",
+                "Gevşer, kubbeleşir, yukarı çıkar"
+              ],
+              [
+                "Kaburgalar arası kaslar",
+                "Kasılır",
+                "Gevşer"
+              ],
+              [
+                "Göğüs boşluğu",
+                "Genişler",
+                "Daralır"
+              ],
+              [
+                "Karın boşluğu",
+                "Daralır",
+                "Genişler"
+              ],
+              [
+                "Akciğer hacmi",
+                "Artar",
+                "Azalır"
+              ],
+              [
+                "Hava",
+                "İçeri girer",
+                "Dışarı çıkar"
+              ]
+            ]
+          },
+          "visuals": [
+            "teach-diaphragm.svg; iki farklı faz ve aynı ölçek"
+          ]
+        },
+        "fb736-bolum-4": {
+          "heading": "Şişe maketinin neyi gösterdiğini düşün",
+          "paragraphs": [
+            "Şişe maketindeki alt zar diyaframın hareketini, balonlar akciğerlerdeki hacim değişimini temsil eder. Zarın hareketiyle balonların şişip sönmesini gözlemle. Model havanın girip çıkmasını gösterir, alveol ile kan arasındaki gaz alışverişini göstermez; onun için ayrı alveol modeli kullan."
+          ],
+          "visuals": [
+            "teach-bottle.svg veya .68 gerçek bottle modeli; farklı görsel, no duplicate"
+          ]
+        }
+      }
+    },
+    "FB.7.3.2": {
+      "source": "U3 p6; MEB 96–100",
+      "append_before_research": [
+        "Sindirim sağlığını korumak için yeterli su içmek, dengeli ve düzenli öğünler geçirmek, besinleri iyice çiğnemek önemlidir. Aşırı yağlı, çok baharatlı, paketli ve ayaküstü yiyecekleri sınırlamak yardımcı olur.",
+        "Düzenli hareket bağırsak hareketlerini destekler. Uzun süre ekran başında hareketsiz kalmak, öğün atlamak veya farkında olmadan hızlı yemek sağlıklı alışkanlıkları zorlaştırabilir. Bu örneklerden birini güvenilir kaynaktan araştır, öğretmenin ya da uzmanla doğrula ve kaynakla kaydet. Birlikte yürüyüş veya yaşa uygun spor gibi sosyal ve sportif etkinlikler, düzenli hareket alışkanlığını destekler. Bir öneriyi ikinci kaynak veya uzmanla doğrula ve kaydet."
+      ],
+      "visuals": [
+        "732-01 doğru alpha veya ayrı gerçek healthy plate/workout, 732-02 yalnız güvenilir kaynak süreci"
+      ]
+    },
+    "FB.7.3.5": {
+      "source": "U3 p11; MEB 114–117",
+      "append_before_research": [
+        "Düzenli uyku, yeterli ve dengeli beslenme, sosyal ve sportif faaliyetler dolaşım sağlığını destekler. Yaşına uygun hareketli bir yaşam sürmek ve uzun süre hareketsiz kalmamak için ekran zamanını dengelemek önemlidir.",
+        "Bir günlük alışkanlığın dolaşım sağlığıyla ilişkisini güvenilir bilimsel kaynak veya sağlık uzmanı aracılığıyla araştır; elde ettiğin öneriyi doğrula ve kaydet."
+      ],
+      "visuals": [
+        "735-01 uygun transparent yeniden düzenleme; anatomi kopyası yok"
+      ]
+    },
+    "FB.7.3.7": {
+      "source": "U3 p15; MEB 123–128",
+      "append_before_research": [
+        "Temiz havada yürüyüş ve egzersiz, temiz ve havalandırılmış ortamlar, yeterli dengeli beslenme solunum sistemi sağlığını destekler. Kirli ve tozlu ortamlardan uzak durmak önemlidir.",
+        "Yaşa uygun sosyal ve sportif etkinlikler sağlıklı alışkanlıkları destekler. Yeşilay, bağımlılığın önlenmesi ve toplumun bilinçlendirilmesi için çalışır. Destek hakkında Yeşilay’ın resmî danışmanlık kanallarından, aile hekiminden veya Sağlık Bakanlığının ilgili birimlerinden bilgi alınabilir. Bir öneriyi doğrulayıp kısa bir farkındalık mesajına dönüştür."
+      ],
+      "visuals": [
+        "737-01 sağlıklı yaşam (alpha) ve resmi Yeşilay logosu/kurum rolü (izin/doğrulanmış kaynak)"
+      ]
+    },
+    "FB.7.3.8": {
+      "source": "U3 p16–18; MEB 132–134",
+      "append_before_research": [
+        "Hücrelerin yaşamsal faaliyetleri sonucunda oluşan zararlı veya fazla atıkların vücuttan uzaklaştırılması boşaltımdır. Boşaltım su, tuz ve atık dengesini korumaya katkı sağlar. Böbrekler kanı süzer, yararlı maddelerin tekrar kana geçmesini sağlar; fazla su, tuz ve üre gibi atıklar idrarı oluşturur.",
+        "Her böbrekten çıkan üreter idrarı mesaneye (idrar kesesi) taşır. Mesane, idrarı vücut dışına atılmadan önce geçici olarak depolar. Üretra idrarın dışarı çıktığı kanaldır.",
+        "Karaciğer bazı zararlı maddeleri daha az zararlı maddelere dönüştürür. Deri su ve tuzun bir kısmını terle uzaklaştırır, bu olay vücut sıcaklığını dengelemeye de yardım eder. Akciğerler karbondioksit ve su buharını uzaklaştırır. Kalın bağırsak kalan suyun bir bölümünü emer; dışarı gönderilen sindirim artıkları, böbreğin kandan uzaklaştırdığı metabolik atıklardan farklıdır. Böbreğin ayrıntılı yapısı bu kapsamda değildir."
+      ],
+      "visuals": [
+        "738-01: iki üreter mesanede sonlanır; tek üretra mesaneden dışarı uzanır. Dört yapı doğru."
+      ]
+    },
+    "FB.7.3.9": {
+      "source": "U3 p19; MEB 135–138",
+      "append_before_research": [
+        "Yeterli miktarda su tüketmek, dengeli beslenmek ve tuz ağırlıklı beslenmekten kaçınmak böbrek sağlığını destekler. Sosyal ve sportif faaliyetlerden yararlanmak, kişisel temizliğe özen göstermek, teknoloji kullanımını dengelemek sağlıklı alışkanlıklardır.",
+        "Uzun süre ekran başında hareketsiz kalmak ve su içmeyi unutmak gibi durumlar sağlıklı alışkanlıkları zorlaştırabilir. Bir öneriyi bilimsel kaynaktan doğrula ve kendi günlük yaşamından uygulanabilir örnekle kaydet. Sağlık önerisini kaynağıyla birlikte kaydet ve uygulanabilir bir davranışla ilişkilendir."
+      ],
+      "visuals": [
+        "739-01 veya doğru alpha sağlıklı yaşam; 739-02 doğrulama ve teknoloji örneği"
+      ]
+    },
+    "FB.7.1.1": {
+      "source": "U1 p2–8; MEB 16–28",
+      "retain_and_check": "Mevcut 1A/1B, görev tamamlanan 1B–1C–2A, TUG/DAG, arma ve 13 deney zaten var; tekrar ekleme. Etkin uydu listesini MEB kaynak tarihine bağla. Astronom/astronot görev farkı ve kozmonot/taykonot adları aynı bölümde. Mutlak ışık kirliliğinden etkilenmez ifadesi yerine: Uzay teleskopları Dünya atmosferinin bulanıklık ve soğurma etkilerinden büyük ölçüde kaçınır. Güneş’e doğrudan bakmama ve aşağı yönlü aydınlatma korunur. Hubble ve Webb doğru fotoğrafları birer kez."
+    },
+    "FB.7.1.2": {
+      "source": "U1 p9; MEB 29",
+      "retain_and_check": "Mevcut 2 deep bölüm korunur: gözlem amacı, amaca uygun malzeme, temel parça işlevi, Güneş olmayan güvenli hedef, kayıt ve karşılaştırma, akran ve bilimsel kanıta göre tek değişkenle gelişim; model ve maket farkı. Ayrıntılı optik bağıntı yok."
+    },
+    "FB.7.1.3": {
+      "source": "U1 p10; MEB 30–33",
+      "retain_and_check": "Kaynak/tehlike/veri/önleme ve çözüm/çözüm değerlendirme ekseni korunur; kaçınmanın enkazı ortadan kaldırmadığı, yakalama işleminin yeni parçalar oluşturmaması, güvenlik-maliyet-uygulanabilirlik. Görev sonu başka yörüngeye taşınırsa 'enkaz yok olur' deme. Öğrenci veriye dayanarak iki çözümü güvenlik ve uygulanabilirlik açısından karşılaştırsın."
+    },
+    "FB.7.1.4": {
+      "source": "U1 p11–16; MEB 35–45",
+      "retain_and_check": "Gerçek-görünür büyüklük örnekleri, güneş örneği, ışık yılı ve Proxima, renk sırası, bulutsu ve önyıldız, yaklaşık 8 Güneş kütlesi (kitap p42), iki yol ve VEYA, yıldız kümesi/takımyıldız, Kutup yıldızı. Bu kitap düzeyinde kavramsal; detaylı sayısal astrofizik yok. Bütün yaşam yolu ve oluşum imgeleri farklı öğretim amacı, aynı varlık tekrar gösterme. Ders kitabı iki yaşam yolunu karşılaştırırken yaklaşık sekiz Güneş kütlesini başlangıç kütlesi için bir sınır olarak kullanır; bu nötron yıldızı/kara delik eşiği değildir. 1 ışık yılı yaklaşık 9,46 trilyon km ve Proxima Centauri yaklaşık 4,24 ışık yılı değerleri bir kez. Süpernovadan iki ayrı dal, beyaz cüce bulutsunun merkezinde kalan yıldız kalıntısı."
+    },
+    "FB.7.1.5": {
+      "source": "U1 p17; MEB 46–49; TYMM 416",
+      "retain_and_check": "Evren sonsuz iddiası yok; Hubble ve Samanyolu/Andromeda, Avcı kolu ve Dünya'nın kapsama sırası. Galaksi çeşitleri sınıflandırması yok. Kitapta iki örnek sarmal betimlemesi geçer, galaksi türü ünitesi gibi sunma. Andromeda yakın büyük komşudur; s17 onaylı öğrenci notuna sadık. Aynı kaynak görseli alt başlıklarda tekrarlama. Çap karşılaştırması kitaba ait yaklaşık örnek, fotoğraf ortak ölçek değil. Kapsama şemasında Güneş galaksi içindeki yıldız olarak görünür."
+    },
+    "FB.7.2.1": {
+      "source": "U2 p2–7; MEB 60–63",
+      "retain_and_check": "Mevcut kapsamlı kuvvetin kendi doğrultusunda iş, ders kitabı net kuvvet örnekleri, hangi kuvvetin işi, duvar/yatay taşıma/sabit halter/kaldırma, kontrollü kuvvet/yol, joule/newton/metre, iş-enerji bağı. Kısa metin ve örnekte bakılan kuvvet net kavramını karıştırma. Birim fiziksel iş J; formül gereksiz. Mevcut hangi kuvvet ve sabit hız açıklaması kalır. Ders kitabı net kuvvet ifadesi yalnız net kuvvetin işi değerlendirildiğinde. 721-m01.svg 1/2/3 ile K/L/M tablosu görsel, metin ve veri aynı düzeneğe eşleşmeli."
+    },
+    "FB.7.2.2": {
+      "source": "U2 p7–12; MEB 64–70",
+      "retain_and_check": "Enerji iş yapabilme, J, kinetik hız/kütle (nicel formül yok), seçilen referansa göre çekim potansiyel ağırlık/yükseklik ve aynı yerde kütle; esneklik sınırı, gerilme/sıkışma, normal boy, karşılaştırma örnekleri, havadaki cismin iki enerjisi. S7 kaynak görsel tam şekil ve gerçek labels, gereksiz tekrar yok. Her karşılaştırmada hangi koşul sabit belirtilmeli; I/II/III yay görseli ve açıklama eşleşmeli."
+    }
+  },
+  "review_turn": "01a2b192-0b1e-7385-8064-dd2f6801450d"
+}
