@@ -1,0 +1,1264 @@
+{
+  "version": "g7-mebi-v1",
+  "archive_ids": [
+    "FB723-B-V1-E01",
+    "FB722-V8-M01",
+    "FB736-A-V1-M01",
+    "FB736-V2-E03",
+    "FB736-A-V1-H01",
+    "FB713-V8-H02"
+  ],
+  "incompatible_pairs": [
+    [
+      "FB736-A-V2-M01",
+      "FB736-V3-E03"
+    ],
+    [
+      "FB736-A-V2-M01",
+      "FB736-A-V2-H01"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-B-P1-M03"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-V8-M01"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-B-V1-H01"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-V8-E05"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-B-P1-E02"
+    ],
+    [
+      "FB713-V9-H02",
+      "FB713-V8-H01"
+    ]
+  ],
+  "questions": [
+    {
+      "id": "FB723-B-V2-E01",
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Sarkaç K noktasından durgun hâlde bırakılıyor, en alt nokta L’den geçiyor. İpin uzunluğu değişmiyor. Hava direnci ve sürtünme ihmal ediliyor. K’den L’ye inerken ve L’den sonra yükselirken hangi enerji dönüşümleri olur? Sarkaç karşıda ilk kez durduğunda K’ye göre hangi yüksekliğe ulaşmasını beklersiniz? Neden?",
+      "sample_answer": "İnişte çekim potansiyel enerjisi kinetik enerjiye, çıkışta kinetik enerji çekim potansiyel enerjisine dönüşür. Sarkaç karşıda ilk kez durduğunda K ile aynı yüksekliğe ulaşır. İki uçta da bir an durur. Sürtünme ve hava direnci ihmal edildiğinde kinetik enerji ile çekim potansiyel enerjisinin toplamı değişmez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-B-V2-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 2,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R4",
+            "text": "Verilen ideal koşullarda kinetik ve çekim potansiyel enerjilerinin toplamının korunduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-B-V2-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 3,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R4",
+            "text": "Verilen ideal koşullarda kinetik ve çekim potansiyel enerjilerinin toplamının korunduğunu açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-B-V2-E01-R1",
+            "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R2",
+            "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R3",
+            "text": "K ile eşit yükseklik tahmini",
+            "points": 4,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ]
+          },
+          {
+            "id": "FB723-B-V2-E01-R4",
+            "text": "Verilen ideal koşullarda kinetik ve çekim potansiyel enerjilerinin toplamının korunduğunu açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB723-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız korunum belirtilir."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB723-B-V2-E01-R1",
+          "text": "İnişte çekim potansiyelden kinetiğe dönüşüm",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V2-E01-R2",
+          "text": "Çıkışta kinetikten çekim potansiyele dönüşüm",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V2-E01-R3",
+          "text": "K ile eşit yükseklik tahmini",
+          "points": 2,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ]
+        },
+        {
+          "id": "FB723-B-V2-E01-R4",
+          "text": "Verilen ideal koşullarda kinetik ve çekim potansiyel enerjilerinin toplamının korunduğunu açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB723-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız korunum belirtilir."
+        }
+      ],
+      "accepted_alternatives": "Aynı yüksekliğe ilişkin tahmin verilen ideal koşullarda değerlendirilir. Mekanik enerjinin korunumu ifadesi eşdeğer kabul edilir.",
+      "return_card_ids": [
+        "FB723-V1-K02"
+      ],
+      "incompatible_with": [],
+      "content_family": "723-B-E01",
+      "source": "FenUp X B-NIHAI · TYMM, MEB ve onaylı ünite özeti",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-e01.svg",
+        "alt": "Sabit ipin dönme noktası üstte. Sarkaç K’de yanda, L’de yayın en alt noktasında. Karşı taraf için bir duruş noktası gösterilmiyor.",
+        "fit": "contain"
+      },
+      "supersedes": "FB723-B-V1-E01"
+    },
+    {
+      "id": "FB722-V9-M01",
+      "supersedes": "FB722-V8-M01",
+      "outcome_id": "FB.7.2.2",
+      "difficulty": "medium",
+      "family_id": null,
+      "title": "Aynı pistte iki oyuncak araba",
+      "stem": "A ve B oyuncak arabaları aynı yatay pistte, ayrı denemelerde 4 m/s hızla ilerliyor. A’nın kütlesi 100 g, B’nin kütlesi 200 g’dır. Arabaların boyutları ve ön yüzleri aynıdır.\n\na) Arabaların kinetik enerjilerini karşılaştırınız ve gerekçenizi yazınız.\nb) Bu düzeneklerde değiştirilen büyüklüğü yazınız. Araçların hareketine ilişkin sabit tutulan büyüklüğü ve düzeneklerde aynı kalan başka bir özelliği belirtiniz.\nc) Bir öğrenci ikinci denemede kinetik enerjinin büyüklüğünü etkileyebilecek başka bir özelliği de değiştiriyor. Bu durumda ilk deneyde araştırılan özelliğin etkisi tek başına incelenebilir mi? Nedenini açıklayınız.",
+      "sample_answer": "B’nin kinetik enerjisi daha büyüktür. Hızın büyüklüğü eşitken kütlesi daha büyüktür. Değiştirilen büyüklük kütledir. Hızın büyüklüğü (sürat), pist ve araba biçimi gibi özellikler sabit tutulabilir. Hayır. İki değişken aynı anda değiştiğinden ilk deneyde araştırılan özelliğin etkisi tek başına ayrıştırılamaz.",
+      "allowed_points": [
+        15
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB722-V9-M01-R1",
+            "text": "a) B",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R2",
+            "text": "a) Eşit hız büyüklüğü (sürat kabul)",
+            "points": 1,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R3",
+            "text": "a) Kütle etkisi",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R4",
+            "text": "b) Kütle",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R5",
+            "text": "b) Hızın büyüklüğü (sürat kabul)",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R6",
+            "text": "b) İkinci uygun sabit özellik",
+            "points": 1,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R7",
+            "text": "c) Tek başına incelenemeyeceğini belirleme",
+            "points": 2,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          },
+          {
+            "id": "FB722-V9-M01-R8",
+            "text": "c) İki değişkenin aynı anda değiştiğini ve tek etkinin ayrıştırılamayacağını açıklama",
+            "points": 3,
+            "return_card_ids": [
+              "FB722-V7-K02",
+              "FB722-V7-K03"
+            ]
+          }
+        ]
+      },
+      "prefer_separate_from": [
+        "FB722-V8-E01",
+        "FB722-V8-H02"
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/g7-yazili-v8/fb722-m01.webp",
+        "alt": "Eşit boyutlu A ve B arabaları aynı yöne 4 m/s hızla ilerliyor. Kütleleri 100 g ve 200 g.",
+        "width": 1320,
+        "height": 444,
+        "sha256": "c89b172c4338ba589d89eac067e57725fd5dd698f71bcaa6389eb515e1d8c0b1",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "rubric": [
+        {
+          "id": "FB722-V9-M01-R1",
+          "text": "a) B",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R2",
+          "text": "a) Eşit hız büyüklüğü (sürat kabul)",
+          "points": 1,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R3",
+          "text": "a) Kütle etkisi",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R4",
+          "text": "b) Kütle",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R5",
+          "text": "b) Hızın büyüklüğü (sürat kabul)",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R6",
+          "text": "b) İkinci uygun sabit özellik",
+          "points": 1,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R7",
+          "text": "c) Tek başına incelenemeyeceğini belirleme",
+          "points": 2,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        },
+        {
+          "id": "FB722-V9-M01-R8",
+          "text": "c) İki değişkenin aynı anda değiştiğini ve tek etkinin ayrıştırılamayacağını açıklama",
+          "points": 3,
+          "return_card_ids": [
+            "FB722-V7-K02",
+            "FB722-V7-K03"
+          ]
+        }
+      ],
+      "content_revision": "g7-1d1y-v8-r3",
+      "type": "open_response",
+      "return_card_ids": [
+        "FB722-V7-K02",
+        "FB722-V7-K03"
+      ],
+      "visual_scope": "both",
+      "accepted_alternatives": "Hızın büyüklüğü yerine sürat ifadesi tam puan olarak kabul edilir."
+    },
+    {
+      "id": "FB736-A-V2-M01",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "medium",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Solunum modelini ve yakın kesiti inceleyiniz.\na) Havanın önce geçtiği iki ana kolun, ardından geçtiği daha ince kolların adlarını sırayla yazınız.\nb) Yakın kesitte gösterilen yapının adını yazınız. X ve Y okları boyunca hangi gazın geçtiğini ayrı ayrı belirtiniz.",
+      "sample_answer": "a) Hava önce bronşlardan, ardından bronşçuklardan geçer. b) Yakın kesitteki yapı alveol (akciğer hava kesesi); X oksijen, Y karbondioksit.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-A-V2-M01-R1",
+            "text": "Alveol (akciğer hava kesesi kabul)",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R4",
+            "text": "X oksijen",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-A-V2-M01-R1",
+            "text": "Alveol (akciğer hava kesesi kabul)",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R4",
+            "text": "X oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V2-M01-R1",
+            "text": "Alveol (akciğer hava kesesi kabul)",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R2",
+            "text": "Bronş, doğru sırada",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R3",
+            "text": "Bronşçuk, doğru sırada",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R4",
+            "text": "X oksijen",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-M01-R5",
+            "text": "Y karbondioksit",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V2-M01-R1",
+          "text": "Alveol (akciğer hava kesesi kabul)",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-M01-R2",
+          "text": "Bronş, doğru sırada",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-M01-R3",
+          "text": "Bronşçuk, doğru sırada",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-M01-R4",
+          "text": "X oksijen",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-M01-R5",
+          "text": "Y karbondioksit",
+          "points": 2,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Bronş ve bronşçuk doğru sıra konumlarında ayrı puanlanır. Alveol yerine akciğer hava kesesi; oksijen için O₂, karbondioksit için CO₂ kabul edilir.",
+      "return_card_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K02"
+      ],
+      "content_family": "736-A-M01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-m01.svg",
+        "alt": "Gövde modelinde iki ana dal ve daha ince dallar var. Yakın kesitte X kesecikten damara, Y damardan keseciğe yöneliyor."
+      },
+      "supersedes": "FB736-A-V1-M01",
+      "visual_scope": "second"
+    },
+    {
+      "id": "FB736-V3-E03",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "easy",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Akciğerden alınan yakın kesiti inceleyiniz.\na) Damarın yanında gösterilen yapıyı adlandırınız.\nb) X ve Y okları boyunca hangi gazın geçtiğini ayrı ayrı yazınız.",
+      "sample_answer": "a) Alveol (akciğer hava kesesi). b) X oksijen, Y karbondioksit.",
+      "allowed_points": [
+        10,
+        15
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-V3-E03-R1",
+            "text": "Alveol (akciğer hava kesesi kabul)",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V3-E03-R2",
+            "text": "X oksijen",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V3-E03-R3",
+            "text": "Y karbondioksit",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-V3-E03-R1",
+            "text": "Alveol (akciğer hava kesesi kabul)",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V3-E03-R2",
+            "text": "X oksijen",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          },
+          {
+            "id": "FB736-V3-E03-R3",
+            "text": "Y karbondioksit",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K02"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-V3-E03-R1",
+          "text": "Alveol (akciğer hava kesesi kabul)",
+          "points": 4,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-V3-E03-R2",
+          "text": "X oksijen",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        },
+        {
+          "id": "FB736-V3-E03-R3",
+          "text": "Y karbondioksit",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K02"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Alveol veya akciğer hava kesesi, O₂ ve CO₂ kabul edilir.",
+      "return_card_ids": [
+        "FB736-V1-K02"
+      ],
+      "incompatible_with": [],
+      "source": "FenUp X C-NIHAI, SAM-NOT, TYMM 416/430, U1 R8 ve MEB",
+      "visual_scope": "second",
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/736-alveol.svg",
+        "alt": "Yakın kesitte bir yapı ve yanında damar bulunuyor. X oku yapının içinden damara, Y oku damardan yapının içine yöneliyor.",
+        "fit": "contain"
+      },
+      "supersedes": "FB736-V2-E03"
+    },
+    {
+      "id": "FB736-A-V2-H01",
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "hard",
+      "title": "Soru",
+      "neutral_title": true,
+      "stem": "Şişe maketinde alttaki esnek zar aşağı çekildiğinde içerideki iki balon şişiyor. Zarı, balonları ve Y biçimli borunun gövdesiyle iki kolunu gerçek solunum yapılarıyla eşleştiriniz. Gözlemin hangi soluk evresini temsil ettiğini, hacim ve hava hareketiyle açıklayınız. Yalnız bu makete bakarak akciğer ile kan arasındaki gaz alışverişini gözleyebilir miyiz? Neden?",
+      "sample_answer": "Zar diyaframı, balonlar akciğerleri, Y’nin gövdesi soluk borusunu, iki kolu bronşları temsil eder. Zar aşağı inince şişe içindeki boşluk genişler, borudan balonlara hava girer; bu soluk almadır. Bu maket havanın balonlara girip çıkmasını gösterir. Akciğer ile kan arasında oksijen ve karbondioksit alışverişini gösterecek bir bölüm içermez.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB736-A-V2-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 1,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V2-H01-R6",
+            "text": "Bu maket havanın balonlara girip çıkmasını gösterir; akciğer ile kan arasında oksijen ve karbondioksit alışverişini gösterecek bir bölüm içermez.",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız gaz alışverişinin gözlenemediğini belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB736-A-V2-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V2-H01-R6",
+            "text": "Bu maket havanın balonlara girip çıkmasını gösterir; akciğer ile kan arasında oksijen ve karbondioksit alışverişini gösterecek bir bölüm içermez.",
+            "points": 4,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız gaz alışverişinin gözlenemediğini belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB736-A-V2-H01-R1",
+            "text": "Zar: diyafram",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R2",
+            "text": "Balonlar: akciğerler",
+            "points": 3,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R3",
+            "text": "Boru gövdesi: soluk borusu",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R4",
+            "text": "İki kol: bronşlar",
+            "points": 2,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ]
+          },
+          {
+            "id": "FB736-A-V2-H01-R5",
+            "text": "Evre, hacim ve hava açıklaması",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız doğru evre."
+          },
+          {
+            "id": "FB736-A-V2-H01-R6",
+            "text": "Bu maket havanın balonlara girip çıkmasını gösterir; akciğer ile kan arasında oksijen ve karbondioksit alışverişini gösterecek bir bölüm içermez.",
+            "points": 5,
+            "return_card_ids": [
+              "FB736-V1-K00",
+              "FB736-V1-K02",
+              "FB736-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız gaz alışverişinin gözlenemediğini belirtir."
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB736-A-V2-H01-R1",
+          "text": "Zar: diyafram",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-H01-R2",
+          "text": "Balonlar: akciğerler",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-H01-R3",
+          "text": "Boru gövdesi: soluk borusu",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-H01-R4",
+          "text": "İki kol: bronşlar",
+          "points": 1,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ]
+        },
+        {
+          "id": "FB736-A-V2-H01-R5",
+          "text": "Evre, hacim ve hava açıklaması",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız doğru evre."
+        },
+        {
+          "id": "FB736-A-V2-H01-R6",
+          "text": "Bu maket havanın balonlara girip çıkmasını gösterir; akciğer ile kan arasında oksijen ve karbondioksit alışverişini gösterecek bir bölüm içermez.",
+          "points": 3,
+          "return_card_ids": [
+            "FB736-V1-K00",
+            "FB736-V1-K02",
+            "FB736-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız gaz alışverişinin gözlenemediğini belirtir."
+        }
+      ],
+      "accepted_alternatives": "Y’nin gövdesi ve iki kolu ayrı eşleştirilir. Yalnız evreyi doğru yazmak veya maketin gaz alışverişini göstermediğini açıklamasız belirtmek kısmi puan alır.",
+      "return_card_ids": [
+        "FB736-V1-K00",
+        "FB736-V1-K02",
+        "FB736-V1-K03"
+      ],
+      "content_family": "736-A-H01",
+      "source": "FenUp X A-NIHAI, TYMM Ünite 3, U3 ve MEB 7. sınıf 1. kitap",
+      "incompatible_with": [],
+      "visual_required": true,
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-h01.svg",
+        "alt": "Şişenin dışına açılan Y borusunun her kolu bir balona bağlı. Alt tabandaki esnek zarın yanında aşağı yönlü bir ok var."
+      },
+      "supersedes": "FB736-A-V1-H01",
+      "visual_scope": "second"
+    },
+    {
+      "id": "FB713-V9-H02",
+      "supersedes": "FB713-V8-H02",
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "hard",
+      "family_id": "FB.7.1.3-evidence",
+      "title": "Enkaz toplama denemesi kayıtları",
+      "stem": "Bir ekip, aynı yörünge bölgesinde büyük enkazları toplamayı amaçlayan bir yöntem deniyor. Görselde deneme sırasında tutulan iki kayıt var.\na) Bu kayıtlar, yöntemin etkin uzay araçları için çarpışma tehlikesini kesin olarak azalttığını söylemeye yeterli mi? İki kaydı da kullanarak açıklayınız.\nb) Uygulamayı daha güvenli hâle getirmek için bir değişiklik öneriniz. Bu değişikliğin işe yarayıp yaramadığını görmek için sonraki denemede hangi gözlemi kaydederdiniz?",
+      "sample_answer": "Kesin olarak söyleyemeyiz. 12 büyük enkaz toplanmış, 300 küçük parça oluşmuş, etkin araçlara zarar verebilir. İki sayı tek başına toplam risk değişimini göstermez. Büyük parçaları parçalamadan yakalamaya uygun yöntem dener, benzer koşullarda oluşan yeni küçük parçaları yeniden sayardım.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-V9-H02-P10-R1",
+            "text": "Verilen iki kayıtla çarpışma tehlikesinin kesin olarak azaldığının kanıtlanamayacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P10-R2",
+            "text": "Toplanan 12 büyük enkaz kaydını değerlendirmede kullanır.",
+            "points": 1,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P10-R3",
+            "text": "İşlem sırasında oluşan 300 küçük parçanın etkin uzay araçları için risk oluşturduğunu açıklar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız yeni küçük parçaların oluştuğunu belirtir.",
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P10-R4",
+            "text": "Uygulamayı daha güvenli hâle getirmek için uygulanabilir bir değişiklik önerir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P10-R5",
+            "text": "Önerilen değişikliğin işe yarayıp yaramadığını görmek için sonraki denemede kaydedilecek somut bir gözlem belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-V9-H02-P15-R1",
+            "text": "Verilen iki kayıtla çarpışma tehlikesinin kesin olarak azaldığının kanıtlanamayacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P15-R2",
+            "text": "Toplanan 12 büyük enkaz kaydını değerlendirmede kullanır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P15-R3",
+            "text": "İşlem sırasında oluşan 300 küçük parçanın etkin uzay araçları için risk oluşturduğunu açıklar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız yeni küçük parçaların oluştuğunu belirtir.",
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P15-R4",
+            "text": "Uygulamayı daha güvenli hâle getirmek için uygulanabilir bir değişiklik önerir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P15-R5",
+            "text": "Önerilen değişikliğin işe yarayıp yaramadığını görmek için sonraki denemede kaydedilecek somut bir gözlem belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-V9-H02-P20-R1",
+            "text": "Verilen iki kayıtla çarpışma tehlikesinin kesin olarak azaldığının kanıtlanamayacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P20-R2",
+            "text": "Toplanan 12 büyük enkaz kaydını değerlendirmede kullanır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P20-R3",
+            "text": "İşlem sırasında oluşan 300 küçük parçanın etkin uzay araçları için risk oluşturduğunu açıklar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Yalnız yeni küçük parçaların oluştuğunu belirtir.",
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P20-R4",
+            "text": "Uygulamayı daha güvenli hâle getirmek için uygulanabilir bir değişiklik önerir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          },
+          {
+            "id": "FB713-V9-H02-P20-R5",
+            "text": "Önerilen değişikliğin işe yarayıp yaramadığını görmek için sonraki denemede kaydedilecek somut bir gözlem belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB713-V6-K02",
+              "FB713-V6-K03"
+            ]
+          }
+        ]
+      },
+      "rubric": [
+        {
+          "id": "FB713-V9-H02-P10-R1",
+          "text": "Verilen iki kayıtla çarpışma tehlikesinin kesin olarak azaldığının kanıtlanamayacağını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-V9-H02-P10-R2",
+          "text": "Toplanan 12 büyük enkaz kaydını değerlendirmede kullanır.",
+          "points": 1,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-V9-H02-P10-R3",
+          "text": "İşlem sırasında oluşan 300 küçük parçanın etkin uzay araçları için risk oluşturduğunu açıklar.",
+          "points": 3,
+          "partial_points": 1,
+          "partial_description": "Yalnız yeni küçük parçaların oluştuğunu belirtir.",
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-V9-H02-P10-R4",
+          "text": "Uygulamayı daha güvenli hâle getirmek için uygulanabilir bir değişiklik önerir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        },
+        {
+          "id": "FB713-V9-H02-P10-R5",
+          "text": "Önerilen değişikliğin işe yarayıp yaramadığını görmek için sonraki denemede kaydedilecek somut bir gözlem belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB713-V6-K02",
+            "FB713-V6-K03"
+          ]
+        }
+      ],
+      "accepted_alternatives": "Büyük parçaları parçalamadan yakalama dışında başka geçerli güvenlik değişikliği ve buna uygun somut sonraki gözlem ölçümü kabul edilir.",
+      "return_card_ids": [
+        "FB713-V6-K02",
+        "FB713-V6-K03"
+      ],
+      "incompatible_with": [
+        "FB713-B-P1-M03",
+        "FB713-V8-M01",
+        "FB713-B-V1-H01",
+        "FB713-V8-E05",
+        "FB713-B-P1-E02",
+        "FB713-V8-H01"
+      ],
+      "visual_scope": "both",
+      "visual_required": true,
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.74/713-v9-h02.svg",
+        "alt": "İki kayıt kartı: Toplanan büyük enkaz 12 parça; işlem sırasında oluşan küçük parça 300 parça.",
+        "fit": "contain",
+        "print_background": "white"
+      },
+      "source": "FenUp X MEBI-V9 · TYMM 416, MEB ve onaylı kapanış"
+    }
+  ]
+}
