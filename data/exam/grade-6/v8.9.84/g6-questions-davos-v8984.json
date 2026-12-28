@@ -1,0 +1,3310 @@
+{
+  "version": "8.9.84",
+  "grade": 6,
+  "base": "eb0118d4facffe5b41aa58bc4f0ff5342c1126eb",
+  "description": "G6 Davos hedefli kapanış: 5 P1 ailesi + dar P2 yansıma/ergenlik/sızıntı/alt-metin.",
+  "questions": [
+    {
+      "id": "FB633-V1-E01-D2",
+      "supersedes": "FB633-V1-E01",
+      "grade": 6,
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "easy",
+      "title": "Kuru tohum",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB633-V1-K01",
+        "FB633-V1-K02"
+      ],
+      "stem": "Kuru saklanan fasulye tohumları henüz çimlenmemiştir. Bir öğrenci aynı türden beşer fasulye tohumunu 22 °C’de hava alan iki kaba koyup birini nemli pamukta, diğerini kuru pamukta beş gün gözlemek istiyor. a) Bu deney için sınanabilir bir hipotez yazınız. b) Çimlenme için gerekli üç temel koşulu belirtiniz. c) İki kapta sabit tutulan iki koşulu yazınız.",
+      "sample_answer": "a) Eğer fasulye tohumları nemli pamukta tutulursa, kuru pamuktaki tohumlara göre beş gün sonunda daha fazla tohum çimlenir (veya su çimlenmeyi sağladığı için nemli kaptaki tohumlar çimlenir, kuru kaptakiler çimlenmez). b) Su (nem), oksijen (hava) ve uygun sıcaklık. c) Tohum türü/sayısı (5 fasulye), sıcaklık (22 °C), hava (oksijen) veya izleme süresi (5 gün) koşullardan herhangi ikisi.",
+      "rubric": [
+        {
+          "id": "FB633-V1-E01-D2-R1",
+          "text": "Su/nem ile çimlenme arasında gözlenebilir sonuç içeren sınanabilir bir hipotez kurar (bilimsel ve düzenekle uyumlu alternatif hipotezler kabul edilir).",
+          "points": 4,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız suyun etkili olduğunu söyler ancak sınanabilir öngörü kurmaz."
+        },
+        {
+          "id": "FB633-V1-E01-D2-R2",
+          "text": "Çimlenme için gerekli üç temel koşulu (su, oksijen/hava, uygun sıcaklık) eksiksiz yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Üç koşuldan ikisini yazar."
+        },
+        {
+          "id": "FB633-V1-E01-D2-R3",
+          "text": "İki kapta sabit tutulan iki geçerli koşulu (tohum türü/sayısı, sıcaklık, hava, süre) yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-V1-E01-D2-R1",
+            "text": "Su/nem ile çimlenme arasında gözlenebilir sonuç içeren sınanabilir bir hipotez kurar (bilimsel ve düzenekle uyumlu alternatif hipotezler kabul edilir).",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız suyun etkili olduğunu söyler ancak sınanabilir öngörü kurmaz."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R2",
+            "text": "Çimlenme için gerekli üç temel koşulu (su, oksijen/hava, uygun sıcaklık) eksiksiz yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Üç koşuldan ikisini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R3",
+            "text": "İki kapta sabit tutulan iki geçerli koşulu (tohum türü/sayısı, sıcaklık, hava, süre) yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-V1-E01-D2-R1",
+            "text": "Su/nem ile çimlenme arasında gözlenebilir sonuç içeren sınanabilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız suyun etkisini belirtir, sınanabilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R2",
+            "text": "Çimlenme için gerekli üç temel koşulu (su, oksijen/hava, uygun sıcaklık) eksiksiz yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç koşuldan ikisini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R3",
+            "text": "İki kapta sabit tutulan iki geçerli koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-V1-E01-D2-R1",
+            "text": "Su/nem ile çimlenme arasında gözlenebilir sonuç içeren sınanabilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 8,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız suyun etkisini belirtir, sınanabilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R2",
+            "text": "Çimlenme için gerekli üç temel koşulu (su, oksijen/hava, uygun sıcaklık) eksiksiz yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç koşuldan ikisini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D2-R3",
+            "text": "İki kapta sabit tutulan iki geçerli koşulu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.3: sınanabilir hipotez kurma + temel koşullar + sabit koşullar."
+    },
+    {
+      "id": "FB633-V1-E02-D2",
+      "supersedes": "FB633-V1-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "easy",
+      "title": "İki kap, tek değişiklik",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB633-V1-K03",
+        "FB633-V1-K04"
+      ],
+      "stem": "İki kaba onar mısır tohumu ve aynı ölçüde nemli kâğıt konuluyor. Kaplardan biri 24 °C’de, öteki 4 °C’de bekletiliyor. Kapların hava ve ışık koşulları aynı. Beşinci gün çimlenen tohumlar sayılıyor. a) Bu deney için sıcaklığın etkisini sınayan test edilebilir bir hipotez yazınız. b) Deneydeki bağımsız değişkeni, bağımlı değişkeni ve sabit tutulan iki farklı koşulu yazınız.",
+      "sample_answer": "a) Eğer mısır tohumları 24 °C’de bekletilirse, 4 °C’de bekletilenlere göre beşinci gün sonunda daha fazla tohum çimlenir. b) Bağımsız değişken: sıcaklık (24 °C ve 4 °C). Bağımlı değişken: beşinci gün çimlenen tohum sayısı. Sabit tutulan koşullar: tohum türü/sayısı (10 mısır), nemli kâğıt (su), hava, ışık veya süre koşullarından herhangi ikisi.",
+      "rubric": [
+        {
+          "id": "FB633-V1-E02-D2-R1",
+          "text": "Sıcaklık farkı ile çimlenen tohum sayısı arasında sınanabilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Sıcaklığın etkili olduğunu söyler ancak sınanabilir öngörü yazmaz."
+        },
+        {
+          "id": "FB633-V1-E02-D2-R2",
+          "text": "Bağımsız değişkenin sıcaklık olduğunu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ]
+        },
+        {
+          "id": "FB633-V1-E02-D2-R3",
+          "text": "Bağımlı değişkenin belirli sürede çimlenen tohum sayısı olduğunu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ]
+        },
+        {
+          "id": "FB633-V1-E02-D2-R4",
+          "text": "Sabit tutulan iki farklı koşulu (tohum türü/sayısı, nem, hava, ışık, süre) doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-V1-E02-D2-R1",
+            "text": "Sıcaklık farkı ile çimlenen tohum sayısı arasında sınanabilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Sıcaklığın etkili olduğunu söyler ancak sınanabilir öngörü yazmaz."
+          },
+          {
+            "id": "FB633-V1-E02-D2-R2",
+            "text": "Bağımsız değişkenin sıcaklık olduğunu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-E02-D2-R3",
+            "text": "Bağımlı değişkenin belirli sürede çimlenen tohum sayısı olduğunu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-E02-D2-R4",
+            "text": "Sabit tutulan iki farklı koşulu (tohum türü/sayısı, nem, hava, ışık, süre) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-V1-E02-D2-R1",
+            "text": "Sıcaklık farkı ile çimlenen tohum sayısı arasında sınanabilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Sıcaklığın etkili olduğunu söyler ancak sınanabilir öngörü yazmaz."
+          },
+          {
+            "id": "FB633-V1-E02-D2-R2",
+            "text": "Bağımsız değişkenin sıcaklık olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-E02-D2-R3",
+            "text": "Bağımlı değişkenin belirli sürede çimlenen tohum sayısı olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-E02-D2-R4",
+            "text": "Sabit tutulan iki farklı koşulu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.3: sıcaklık deneyinde sınanabilir hipotez + değişkenler."
+    },
+    {
+      "id": "FB633-V1-E04-D2",
+      "supersedes": "FB633-V1-E04",
+      "grade": 6,
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "easy",
+      "title": "Karanlık dolaptaki kayıt",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB633-V1-K02"
+      ],
+      "stem": "Bir öğrenci aynı türden onar buğday tohumunu nemli pamukta, 22 °C’de ve hava alan iki özdeş kapta gözleyecek; kaplardan birini karanlık dolaba, diğerini aydınlık masaya koyacaktır. a) Işığın buğday tohumlarının çimlenmesi için gerekli olup olmadığını sınayan test edilebilir bir hipotez yazınız. b) İki kapta sabit tutulan iki koşulu ve deneyin sonunda neyi sayacağını yazınız. c) Karanlıkta çimlenmeye başlayan tohumun başlangıçtaki besinini nereden karşıladığını belirtiniz.",
+      "sample_answer": "a) Eğer tohumlar yeterli su, oksijen ve uygun sıcaklıktaysa karanlık ve aydınlık kaplardaki tohumlar benzer biçimde çimlenir (ışık çimlenme için zorunlu değildir; düzenekle uyumlu başka bir sınanabilir öngörü de hipotez olarak kabul edilir). b) Sabit tutulan koşullar: tohum türü/sayısı, nem, sıcaklık (22 °C), hava koşullarından ikisi; deney sonunda her iki kapta çimlenen tohum sayısı sayılır. c) Tohumun kendi içinde depoladığı besinden karşılar.",
+      "rubric": [
+        {
+          "id": "FB633-V1-E04-D2-R1",
+          "text": "Işık koşulu ile çimlenme arasında gözlenebilir, test edilebilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+          "points": 4,
+          "return_card_ids": [
+            "FB633-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız ışığın gerekip gerekmediğini yazar, test edilebilir öngörü eksik."
+        },
+        {
+          "id": "FB633-V1-E04-D2-R2",
+          "text": "İki kapta sabit tutulan iki geçerli koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul yazar."
+        },
+        {
+          "id": "FB633-V1-E04-D2-R3",
+          "text": "Deneyin sonunda çimlenen tohum sayısının sayılacağını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K02"
+          ]
+        },
+        {
+          "id": "FB633-V1-E04-D2-R4",
+          "text": "Tohumun başlangıçta kendi içindeki depolanmış besini kullandığını yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-V1-E04-D2-R1",
+            "text": "Işık koşulu ile çimlenme arasında gözlenebilir, test edilebilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ışığın gerekip gerekmediğini yazar, test edilebilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-E04-D2-R2",
+            "text": "İki kapta sabit tutulan iki geçerli koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          },
+          {
+            "id": "FB633-V1-E04-D2-R3",
+            "text": "Deneyin sonunda çimlenen tohum sayısının sayılacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ]
+          },
+          {
+            "id": "FB633-V1-E04-D2-R4",
+            "text": "Tohumun başlangıçta kendi içindeki depolanmış besini kullandığını yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-V1-E04-D2-R1",
+            "text": "Işık koşulu ile çimlenme arasında gözlenebilir, test edilebilir bir hipotez kurar (düzenekle uyumlu bilimsel alternatif hipotezler kabul edilir).",
+            "points": 7,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ışığın gerekip gerekmediğini yazar, test edilebilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-E04-D2-R2",
+            "text": "İki kapta sabit tutulan iki geçerli koşulu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          },
+          {
+            "id": "FB633-V1-E04-D2-R3",
+            "text": "Deneyin sonunda çimlenen tohum sayısının sayılacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ]
+          },
+          {
+            "id": "FB633-V1-E04-D2-R4",
+            "text": "Tohumun başlangıçta kendi içindeki depolanmış besini kullandığını yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.3: ışık deneyinde sınanabilir hipotez + sabit koşullar + başlangıç besini."
+    },
+    {
+      "id": "FB633-V1-M01-D2",
+      "supersedes": "FB633-V1-M01",
+      "grade": 6,
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "medium",
+      "title": "Dört çimlenme düzeneği",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB633-V1-K03",
+        "FB633-V1-K04"
+      ],
+      "stem": "Aynı tür ve sayıda tohum kullanılan dört kapta koşullar şöyledir: 1 nemli–22 °C–aydınlık; 2 kuru–22 °C–aydınlık; 3 nemli–22 °C–karanlık; 4 kuru–4 °C–karanlık. Diğer koşullar aynıdır. a) Suyun etkisini incelemek için hangi iki kabı seçersiniz? Bu karşılaştırma için sınanabilir bir hipotez yazınız. b) Işığın etkisini incelemek için hangi iki kabı seçersiniz? c) 1 ve 4 numaralı kaplar yalnız sıcaklığın etkisini incelemek için neden uygun değildir?",
+      "sample_answer": "a) 1 ve 2 numaralı kaplar seçilir. Hipotez: Eğer 1. kaptaki tohumlar nemli ortamda tutulursa, 2. kaptaki kuru ortamda tutulanlara göre daha fazla tohum çimlenir. b) 1 ve 3 numaralı kaplar seçilir. c) 1 ve 4 arasında sıcaklık dışında nem (su) ve ışık koşulları da farklıdır; birden fazla değişken aynı anda değiştiği için sonucun yalnız sıcaklıktan kaynaklandığı söylenemez.",
+      "rubric": [
+        {
+          "id": "FB633-V1-M01-D2-R1",
+          "text": "Suyun etkisi için 1 ve 2 numaralı kapları doğru seçer.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ]
+        },
+        {
+          "id": "FB633-V1-M01-D2-R2",
+          "text": "1 ve 2 numaralı kap karşılaştırması için su ve çimlenme arasında sınanabilir bir hipotez kurar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Suyun etkili olduğunu söyler ancak sınanabilir öngörü eksik."
+        },
+        {
+          "id": "FB633-V1-M01-D2-R3",
+          "text": "Işığın etkisi için 1 ve 3 numaralı kapları doğru seçer.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ]
+        },
+        {
+          "id": "FB633-V1-M01-D2-R4",
+          "text": "1 ve 4 arasında sıcaklık dışında nem ve ışığın da değiştiğini belirterek kontrollü deney ilkesini açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K03",
+            "FB633-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Sadece birden fazla fark olduğunu yazar, hangi değişkenlerin değiştiğini belirtmez."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-V1-M01-D2-R1",
+            "text": "Suyun etkisi için 1 ve 2 numaralı kapları doğru seçer.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R2",
+            "text": "1 ve 2 numaralı kap karşılaştırması için su ve çimlenme arasında sınanabilir bir hipotez kurar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Suyun etkili olduğunu söyler ancak sınanabilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-M01-D2-R3",
+            "text": "Işığın etkisi için 1 ve 3 numaralı kapları doğru seçer.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R4",
+            "text": "1 ve 4 arasında sıcaklık dışında nem ve ışığın da değiştiğini belirterek kontrollü deney ilkesini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Sadece birden fazla fark olduğunu yazar, hangi değişkenlerin değiştiğini belirtmez."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-V1-M01-D2-R1",
+            "text": "Suyun etkisi için 1 ve 2 numaralı kapları doğru seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R2",
+            "text": "1 ve 2 numaralı kap karşılaştırması için su ve çimlenme arasında sınanabilir bir hipotez kurar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Suyun etkili olduğunu söyler ancak sınanabilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-M01-D2-R3",
+            "text": "Işığın etkisi için 1 ve 3 numaralı kapları doğru seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R4",
+            "text": "1 ve 4 arasında sıcaklık dışında nem ve ışığın da değiştiğini belirterek kontrollü deney ilkesini açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Sadece birden fazla fark olduğunu yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-V1-M01-D2-R1",
+            "text": "Suyun etkisi için 1 ve 2 numaralı kapları doğru seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R2",
+            "text": "1 ve 2 numaralı kap karşılaştırması için su ve çimlenme arasında sınanabilir bir hipotez kurar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Suyun etkili olduğunu söyler ancak sınanabilir öngörü eksik."
+          },
+          {
+            "id": "FB633-V1-M01-D2-R3",
+            "text": "Işığın etkisi için 1 ve 3 numaralı kapları doğru seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ]
+          },
+          {
+            "id": "FB633-V1-M01-D2-R4",
+            "text": "1 ve 4 arasında sıcaklık dışında nem ve ışığın da değiştiğini belirterek kontrollü deney ilkesini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K03",
+              "FB633-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Sadece birden fazla fark olduğunu yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.3: dörtlü kap düzeneklerinde kap seçimi + sınanabilir hipotez + tek değişken gerekçesi."
+    },
+    {
+      "id": "FB631-V2-E01-D2",
+      "supersedes": "FB631-V2-E01",
+      "grade": 6,
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "easy",
+      "title": "Üremenin amacı ve temel çeşitleri",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB631-V1-K01"
+      ],
+      "stem": "Bir bahçede çilek bitkisinin sürünücü gövdesinden yeni çilek fidesi, elma tohumundan ise yeni elma fidanı gelişiyor. a) Bu iki olayın hangi üreme çeşidine örnek olduğunu yazınız. b) İki üreme çeşidini üreme hücrelerinin birleşmesi ve oluşan yavru bitkilerin ana bitkiye kalıtsal benzerliği bakımından karşılaştırınız.",
+      "sample_answer": "a) Çileğin sürünücü gövdeden çoğalması eşeysiz (vejetatif) üreme; elmanın tohumdan yetişmesi eşeyli üremedir. b) Eşeysiz üremede üreme hücreleri birleşmez (döllenme olmaz) ve yeni bitki genellikle ana bitkiyle aynı kalıtsal özellikleri taşır. Eşeyli üremede erkek ve dişi üreme hücreleri birleşir (döllenme olur) ve kalıtsal çeşitlilik (farklı kalıtsal özellikler) görülür.",
+      "rubric": [
+        {
+          "id": "FB631-V2-E01-D2-R1",
+          "text": "Çilek sürünücü gövdesini eşeysiz üreme, elma tohumunu eşeyli üreme olarak doğru sınıflandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "İkisinden yalnız birini doğru sınıflandırır."
+        },
+        {
+          "id": "FB631-V2-E01-D2-R2",
+          "text": "Üreme hücrelerinin birleşmesini her iki üreme için ayrı karşılaştırır (eşeylide birleşir/döllenme olur, eşeysizde birleşmez).",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir üreme türü için hücre birleşmesini belirtir."
+        },
+        {
+          "id": "FB631-V2-E01-D2-R3",
+          "text": "Kalıtsal benzerliği her iki üreme için ayrı karşılaştırır (eşeysizde genellikle ana canlıya benzer, eşeylide kalıtsal çeşitlilik görülür).",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir üreme türü için kalıtsal özelliği belirtir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-V2-E01-D2-R1",
+            "text": "Çilek sürünücü gövdesini eşeysiz üreme, elma tohumunu eşeyli üreme olarak doğru sınıflandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "İkisinden yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini her iki üreme için ayrı karşılaştırır (eşeylide birleşir/döllenme olur, eşeysizde birleşmez).",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir üreme türü için hücre birleşmesini belirtir."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R3",
+            "text": "Kalıtsal benzerliği her iki üreme için ayrı karşılaştırır (eşeysizde genellikle ana canlıya benzer, eşeylide kalıtsal çeşitlilik görülür).",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir üreme türü için kalıtsal özelliği belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-V2-E01-D2-R1",
+            "text": "Çilek sürünücü gövdesini eşeysiz üreme, elma tohumunu eşeyli üreme olarak doğru sınıflandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "İkisinden yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini her iki üreme için ayrı karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir üreme türü için hücre birleşmesini belirtir."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R3",
+            "text": "Kalıtsal benzerliği her iki üreme için ayrı karşılaştırır (eşeysizde genellikle ana canlıya benzer, eşeylide kalıtsal çeşitlilik).",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir üreme türü için kalıtsal özelliği belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-V2-E01-D2-R1",
+            "text": "Çilek sürünücü gövdesini eşeysiz üreme, elma tohumunu eşeyli üreme olarak doğru sınıflandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "İkisinden yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini her iki üreme için ayrı karşılaştırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir üreme türü için hücre birleşmesini belirtir."
+          },
+          {
+            "id": "FB631-V2-E01-D2-R3",
+            "text": "Kalıtsal benzerliği her iki üreme için ayrı karşılaştırır (eşeysizde genellikle ana canlıya benzer, eşeylide kalıtsal çeşitlilik).",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir üreme türü için kalıtsal özelliği belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.1: iki farklı örnekte eşeyli/eşeysiz üreme, üreme hücresi birleşmesi ve kalıtsal benzerlik karşılaştırması."
+    },
+    {
+      "id": "FB631-V2-E02-D2",
+      "supersedes": "FB631-V2-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "easy",
+      "title": "Üreme hücreleri",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB631-V1-K01"
+      ],
+      "stem": "İnsanda yeni birey oluşumu ile maya mantarının tomurcuklanarak çoğalmasını karşılaştırınız. a) İnsanda birleşen iki üreme hücresinin adını ve bu birleşme olayını yazınız. b) Maya mantarında üreme hücrelerinin birleşip birleşmediğini ve bunun hangi üreme çeşidi olduğunu belirtiniz. c) İki örnekte oluşan yavruların ana canlıyla kalıtsal benzerlik ve çeşitlilik bakımından farkını açıklayınız.",
+      "sample_answer": "a) İnsanda sperm ve yumurta hücreleri birleşir; bu olaya döllenme denir (eşeyli üreme). b) Maya mantarında üreme hücreleri birleşmez (döllenme olmaz); bu eşeysiz üremedir. c) Eşeyli üremede iki üreme hücresinin birleşmesiyle kalıtsal çeşitlilik oluşurken, mayadaki eşeysiz üremede oluşan yeni bireyler genellikle ana canlıyla aynı kalıtsal özellikleri taşır.",
+      "rubric": [
+        {
+          "id": "FB631-V2-E02-D2-R1",
+          "text": "İnsanda sperm ve yumurta hücrelerinin birleştiğini ve bunun döllenme (eşeyli üreme) olduğunu yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Hücre adlarını veya döllenmeden yalnız birini yazar."
+        },
+        {
+          "id": "FB631-V2-E02-D2-R2",
+          "text": "Maya mantarında üreme hücrelerinin birleşmediğini ve bunun eşeysiz üreme olduğunu belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız eşeysiz üreme adını veya birleşmediğini yazar."
+        },
+        {
+          "id": "FB631-V2-E02-D2-R3",
+          "text": "Kalıtsal özelliği iki örnek için karşılaştırır (insanda kalıtsal çeşitlilik, mayada genellikle ana canlıya kalıtsal benzerlik).",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir örnek için kalıtsal özelliği yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-V2-E02-D2-R1",
+            "text": "İnsanda sperm ve yumurta hücrelerinin birleştiğini ve bunun döllenme (eşeyli üreme) olduğunu yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Hücre adlarını veya döllenmeden yalnız birini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R2",
+            "text": "Maya mantarında üreme hücrelerinin birleşmediğini ve bunun eşeysiz üreme olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız eşeysiz üreme adını veya birleşmediğini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R3",
+            "text": "Kalıtsal özelliği iki örnek için karşılaştırır (insanda kalıtsal çeşitlilik, mayada genellikle ana canlıya kalıtsal benzerlik).",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir örnek için kalıtsal özelliği yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-V2-E02-D2-R1",
+            "text": "İnsanda sperm ve yumurta hücrelerinin birleştiğini ve bunun döllenme (eşeyli üreme) olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Hücre adlarını veya döllenmeden yalnız birini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R2",
+            "text": "Maya mantarında üreme hücrelerinin birleşmediğini ve bunun eşeysiz üreme olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız eşeysiz üreme adını veya birleşmediğini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R3",
+            "text": "Kalıtsal özelliği iki örnek için karşılaştırır (insanda kalıtsal çeşitlilik, mayada genellikle ana canlıya kalıtsal benzerlik).",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir örnek için kalıtsal özelliği yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-V2-E02-D2-R1",
+            "text": "İnsanda sperm ve yumurta hücrelerinin birleştiğini ve bunun döllenme (eşeyli üreme) olduğunu yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Hücre adlarını veya döllenmeden yalnız birini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R2",
+            "text": "Maya mantarında üreme hücrelerinin birleşmediğini ve bunun eşeysiz üreme olduğunu belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız eşeysiz üreme adını veya birleşmediğini yazar."
+          },
+          {
+            "id": "FB631-V2-E02-D2-R3",
+            "text": "Kalıtsal özelliği iki örnek için karşılaştırır (insanda kalıtsal çeşitlilik, mayada genellikle ana canlıya kalıtsal benzerlik).",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir örnek için kalıtsal özelliği yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.1: insanda eşeyli üreme ile maya tomurcuklanmasının hücre birleşmesi ve kalıtsal benzerlik karşılaştırması."
+    },
+    {
+      "id": "FB631-V2-E05-D2",
+      "supersedes": "FB631-V2-E05",
+      "grade": 6,
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "easy",
+      "title": "Fasulye tohumu ve patates gözü",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB631-V1-K01",
+        "FB631-V1-K02"
+      ],
+      "stem": "Bir bahçede fasulye tohumundan yeni bir fasulye bitkisi yetişirken, patatesin yumrusundaki gözlerden yeni bir patates bitkisi gelişmektedir. a) Bu iki olayın hangi üreme çeşidine örnek olduğunu belirtiniz. b) İki olayı üreme hücrelerinin birleşmesi (döllenme) ve yeni bitkilerin ana bitkiyle kalıtsal benzerliği bakımından karşılaştırınız.",
+      "sample_answer": "a) Fasulye tohumundan yeni bitki yetişmesi eşeyli üreme, patates yumrusundan yeni bitki gelişmesi eşeysiz (vejetatif) üremedir. b) Fasulyede üreme hücreleri birleşir (döllenme gerçekleşir) ve oluşan bitkilerde kalıtsal çeşitlilik görülür. Patates yumrusunda üreme hücreleri birleşmez ve oluşan yeni bitki genellikle ana bitkiyle aynı kalıtsal özellikleri taşır.",
+      "rubric": [
+        {
+          "id": "FB631-V2-E05-D2-R1",
+          "text": "Fasulye tohumunu eşeyli üreme, patates yumrusunu eşeysiz üreme olarak doğru belirler.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız birini doğru belirler."
+        },
+        {
+          "id": "FB631-V2-E05-D2-R2",
+          "text": "Üreme hücrelerinin birleşmesini her iki örnek için ayrı karşılaştırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir örnek için hücre birleşmesini belirtir."
+        },
+        {
+          "id": "FB631-V2-E05-D2-R3",
+          "text": "Ana bitkiyle kalıtsal benzerlik/çeşitliliği her iki örnek için ayrı karşılaştırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir örnek için kalıtsal özelliği belirtir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-V2-E05-D2-R1",
+            "text": "Fasulye tohumunu eşeyli üreme, patates yumrusunu eşeysiz üreme olarak doğru belirler.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız birini doğru belirler."
+          },
+          {
+            "id": "FB631-V2-E05-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini her iki örnek için ayrı karşılaştırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir örnek için hücre birleşmesini belirtir."
+          },
+          {
+            "id": "FB631-V2-E05-D2-R3",
+            "text": "Ana bitkiyle kalıtsal benzerlik/çeşitliliği her iki örnek için ayrı karşılaştırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir örnek için kalıtsal özelliği belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-V2-E05-D2-R1",
+            "text": "Fasulye tohumunu eşeyli üreme, patates yumrusunu eşeysiz üreme olarak doğru belirler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru belirler."
+          },
+          {
+            "id": "FB631-V2-E05-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini her iki örnek için ayrı karşılaştırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir örnek için hücre birleşmesini belirtir."
+          },
+          {
+            "id": "FB631-V2-E05-D2-R3",
+            "text": "Ana bitkiyle kalıtsal benzerlik/çeşitliliği her iki örnek için ayrı karşılaştırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir örnek için kalıtsal özelliği belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.3.1: fasulye tohumu ve patates yumrusu eşeyli/eşeysiz karşılaştırması."
+    },
+    {
+      "id": "FB623-V2-E01-D2",
+      "supersedes": "FB623-V2-E01",
+      "grade": 6,
+      "outcome_id": "FB.6.2.3",
+      "difficulty": "easy",
+      "title": "Alınan yol ve yer değiştirme tanımı",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB623-V1-K01"
+      ],
+      "stem": "İki öğrenci aynı anda A noktasından çıkıp farklı rotalar izleyerek aynı anda B noktasına ulaşıyor: Birinci öğrenci kıvrımlı yoldan daha uzun bir güzergâh izliyor, ikinci öğrenci doğrusal yoldan gidiyor. a) İki öğrencinin aldıkları yolları ve yer değiştirmelerini karşılaştırınız. b) Yolculuğun tamamı için hangisinin ortalama sürati daha büyüktür? Ortalama hızları eşit midir? Nedenini açıklayınız.",
+      "sample_answer": "a) Birinci öğrencinin aldığı yol daha büyüktür; başlangıç (A) ve bitiş (B) noktaları aynı olduğu için ikisinin yer değiştirmeleri eşittir. b) Eşit sürede daha uzun yol aldığı için birinci öğrencinin ortalama sürati daha büyüktür. Eşit sürede aynı yönde eşit yer değiştirme yaptıkları için ortalama hızları eşittir.",
+      "rubric": [
+        {
+          "id": "FB623-V2-E01-D2-R1",
+          "text": "Birinci öğrencinin aldığı yolun daha büyük olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ]
+        },
+        {
+          "id": "FB623-V2-E01-D2-R2",
+          "text": "Başlangıç ve bitiş noktaları aynı olduğundan yer değiştirmelerin eşit olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ]
+        },
+        {
+          "id": "FB623-V2-E01-D2-R3",
+          "text": "Eşit sürede daha fazla yol aldığı için birinci öğrencinin ortalama süratinin daha büyük olduğunu gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız birinci öğrencinin süratinin büyük olduğunu yazar, gerekçe eksik."
+        },
+        {
+          "id": "FB623-V2-E01-D2-R4",
+          "text": "Eşit sürede aynı yönde eşit yer değiştirme yaptıkları için ortalama hızların eşit olduğunu gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortalama hızların eşit olduğunu yazar, gerekçe eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB623-V2-E01-D2-R1",
+            "text": "Birinci öğrencinin aldığı yolun daha büyük olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ]
+          },
+          {
+            "id": "FB623-V2-E01-D2-R2",
+            "text": "Başlangıç ve bitiş noktaları aynı olduğundan yer değiştirmelerin eşit olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ]
+          },
+          {
+            "id": "FB623-V2-E01-D2-R3",
+            "text": "Eşit sürede daha fazla yol aldığı için birinci öğrencinin ortalama süratinin daha büyük olduğunu gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız birinci öğrencinin süratinin büyük olduğunu yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB623-V2-E01-D2-R4",
+            "text": "Eşit sürede aynı yönde eşit yer değiştirme yaptıkları için ortalama hızların eşit olduğunu gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortalama hızların eşit olduğunu yazar, gerekçe eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB623-V2-E01-D2-R1",
+            "text": "Birinci öğrencinin aldığı yolun daha büyük olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ]
+          },
+          {
+            "id": "FB623-V2-E01-D2-R2",
+            "text": "Başlangıç ve bitiş noktaları aynı olduğundan yer değiştirmelerin eşit olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ]
+          },
+          {
+            "id": "FB623-V2-E01-D2-R3",
+            "text": "Eşit sürede daha fazla yol aldığı için birinci öğrencinin ortalama süratinin daha büyük olduğunu gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız süratin büyük olduğunu yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB623-V2-E01-D2-R4",
+            "text": "Eşit sürede aynı yönde eşit yer değiştirme yaptıkları için ortalama hızların eşit olduğunu gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortalama hızların eşit olduğunu yazar, gerekçe eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB623-C-M01"
+      ],
+      "revision_note": "Davos P1 FB.6.2.3: alınan yol/yer değiştirme ile birlikte nitel ortalama sürat ve ortalama hız karşılaştırması."
+    },
+    {
+      "id": "FB623-V2-E02-D2",
+      "supersedes": "FB623-V2-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.2.3",
+      "difficulty": "easy",
+      "title": "Sürat ve hız birimleri",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB623-V1-K02",
+        "FB623-V1-K03"
+      ],
+      "stem": "Düz bir yolda K aracı doğuya, L aracı batıya doğru hareket ediyor. İki araç her saniyede eşit uzunlukta yol alıyor. a) Sürat ve hız kavramlarını ifade etmek için kullanılan iki ortak birimi yazınız. b) K ve L araçlarının süratlerini ve hızlarını yön kavramını kullanarak karşılaştırınız.",
+      "sample_answer": "a) m/s (metre/saniye) ve km/h (veya km/sa; kilometre/saat). b) İki araç eşit sürede eşit yol aldığı için süratleri eşittir. Ancak K doğuya, L batıya (zıt yönlere) gittiği için yönleri farklıdır; bu nedenle hızları eşit değildir.",
+      "rubric": [
+        {
+          "id": "FB623-V2-E02-D2-R1",
+          "text": "Sürat ve hız için kullanılan iki ortak birimi (m/s ve km/h veya km/sa) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB623-V1-K02",
+            "FB623-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir ortak birim yazar."
+        },
+        {
+          "id": "FB623-V2-E02-D2-R2",
+          "text": "Eşit sürede eşit yol aldıkları için iki aracın süratlerinin eşit olduğunu gerekçesiyle belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB623-V1-K02",
+            "FB623-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız süratlerin eşit olduğunu yazar, gerekçe eksik."
+        },
+        {
+          "id": "FB623-V2-E02-D2-R3",
+          "text": "Hareket yönleri zıt/farklı olduğu için iki aracın hızlarının eşit olmadığını gerekçesiyle açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB623-V1-K02",
+            "FB623-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız hızların farklı olduğunu yazar, yön gerekçesi eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB623-V2-E02-D2-R1",
+            "text": "Sürat ve hız için kullanılan iki ortak birimi (m/s ve km/h veya km/sa) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir ortak birim yazar."
+          },
+          {
+            "id": "FB623-V2-E02-D2-R2",
+            "text": "Eşit sürede eşit yol aldıkları için iki aracın süratlerinin eşit olduğunu gerekçesiyle belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız süratlerin eşit olduğunu yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB623-V2-E02-D2-R3",
+            "text": "Hareket yönleri zıt/farklı olduğu için iki aracın hızlarının eşit olmadığını gerekçesiyle açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız hızların farklı olduğunu yazar, yön gerekçesi eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB623-V2-E02-D2-R1",
+            "text": "Sürat ve hız için kullanılan iki ortak birimi (m/s ve km/h veya km/sa) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir ortak birim yazar."
+          },
+          {
+            "id": "FB623-V2-E02-D2-R2",
+            "text": "Eşit sürede eşit yol aldıkları için iki aracın süratlerinin eşit olduğunu gerekçesiyle belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız süratlerin eşit olduğunu yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB623-V2-E02-D2-R3",
+            "text": "Hareket yönleri zıt/farklı olduğu için iki aracın hızlarının eşit olmadığını gerekçesiyle açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB623-V1-K02",
+              "FB623-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız hızların farklı olduğunu yazar, yön gerekçesi eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB623-C-E01"
+      ],
+      "revision_note": "Davos P1/P2 FB.6.2.3: ortak birimlerle birlikte zıt yönlü eşit sürat/farklı hız nitel karşılaştırması."
+    },
+    {
+      "id": "FB623-V2-E03-D2",
+      "supersedes": "FB623-V2-E03",
+      "grade": 6,
+      "outcome_id": "FB.6.2.3",
+      "difficulty": "easy",
+      "title": "Evden okula ve eve dönüş",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB623-V1-K01"
+      ],
+      "stem": "Ela evinden okulun kapısına yürüyüp aynı güzergâhtan evine dönüyor. a) Bütün gezi sonunda Ela’nın aldığı yol ve net yer değiştirmesi sıfır mıdır? Nedenini yazınız. b) Bu hareketin tamamı için Ela’nın ortalama sürati ile ortalama hızını karşılaştırınız; iki kavram arasındaki yön farkını açıklayınız.",
+      "sample_answer": "a) Aldığı yol sıfır değildir, çünkü ev ile okul arasında belirli bir güzergâh uzunluğu yürümüştür. Net yer değiştirmesi sıfırdır, çünkü başlangıç ve bitiş noktası aynı yerdir (ev). b) Yol aldığı için ortalama sürati sıfırdan büyüktür; net yer değiştirmesi sıfır olduğu için ortalama hızı sıfırdır. Sürat yönsüz, hız ise yönlü bir büyüklüktür.",
+      "rubric": [
+        {
+          "id": "FB623-V2-E03-D2-R1",
+          "text": "Aldığı yolun sıfır olmadığını (güzergâh boyunca hareket ettiğini) gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız sıfır olmadığını yazar."
+        },
+        {
+          "id": "FB623-V2-E03-D2-R2",
+          "text": "Net yer değiştirmesinin sıfır olduğunu (başlangıç ve bitiş noktası aynı) gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız sıfır olduğunu yazar."
+        },
+        {
+          "id": "FB623-V2-E03-D2-R3",
+          "text": "Ortalama süratin sıfırdan büyük, ortalama hızın sıfır olduğunu karşılaştırır ve hızın yönlü/yer değiştirmeye bağlı olduğunu açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB623-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Sürat ve hızdan yalnız birini doğru karşılaştırır."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB623-V2-E03-D2-R1",
+            "text": "Aldığı yolun sıfır olmadığını (güzergâh boyunca hareket ettiğini) gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sıfır olmadığını yazar."
+          },
+          {
+            "id": "FB623-V2-E03-D2-R2",
+            "text": "Net yer değiştirmesinin sıfır olduğunu (başlangıç ve bitiş noktası aynı) gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sıfır olduğunu yazar."
+          },
+          {
+            "id": "FB623-V2-E03-D2-R3",
+            "text": "Ortalama süratin sıfırdan büyük, ortalama hızın sıfır olduğunu karşılaştırır ve hızın yönlü/yer değiştirmeye bağlı olduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Sürat ve hızdan yalnız birini doğru karşılaştırır."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB623-V2-E03-D2-R1",
+            "text": "Aldığı yolun sıfır olmadığını gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız sıfır olmadığını yazar."
+          },
+          {
+            "id": "FB623-V2-E03-D2-R2",
+            "text": "Net yer değiştirmesinin sıfır olduğunu gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız sıfır olmadığını yazar."
+          },
+          {
+            "id": "FB623-V2-E03-D2-R3",
+            "text": "Ortalama süratin sıfırdan büyük, ortalama hızın sıfır olduğunu karşılaştırır ve hızın yönlü/yer değiştirmeye bağlı olduğunu açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB623-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Sürat ve hızdan yalnız birini doğru karşılaştırır."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.2.3: gidiş-dönüş hareketinde yol/yer değiştirme ile ortalama sürat ve ortalama hız karşılaştırması."
+    },
+    {
+      "id": "FB611-C-H01-D2",
+      "supersedes": "FB611-C-H01",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "Üç sergi notu",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01"
+      ],
+      "stem": "Bir sergide Güneş sistemindeki sekiz gezegen (Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün) ile şu iki not yer alıyor: I. “Halkası olan tek gezegen Satürn’dür.” II. “Dünya atmosferine giren her küçük kaya parçası yere ulaşır.” a) Sekiz gezegeni yapısal özelliklerine göre iki gruba ayırınız; kullandığınız ölçütü ve her grubun bir ortak özelliğini yazınız. b) I ve II numaralı notlardaki hataları bilimsel olarak düzeltiniz; yere ulaşabilen parçanın adını yazınız.",
+      "sample_answer": "a) Ölçüt: yapısal özellik (karasal/kayalık veya gazsal yapı). İç (karasal) gezegenler: Merkür, Venüs, Dünya, Mars (kayalık yüzeyli ve halkasızdırlar). Dış (gazsal) gezegenler: Jüpiter, Satürn, Uranüs, Neptün (gazsal yapılıdırlar ve hepsinin halkası vardır). b) I: Yalnız Satürn’ün değil, dört dış gezegenin tamamının (Jüpiter, Satürn, Uranüs, Neptün) halkası vardır (Satürn’ünkü belirgindir). II: Atmosfere giren her gök taşı yere ulaşmaz, çoğu atmosferde yanarak tükenir; yere ulaşabilen parçaya meteorit (gök taşı parçası) denir.",
+      "rubric": [
+        {
+          "id": "FB611-C-H01-D2-R1",
+          "text": "Sekiz gezegeni iç (karasal: Merkür, Venüs, Dünya, Mars) ve dış (gazsal: Jüpiter, Satürn, Uranüs, Neptün) olarak doğru gruplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "En az bir grubu tam doğru ayırır veya küçük tek yerleşim hatası yapar."
+        },
+        {
+          "id": "FB611-C-H01-D2-R2",
+          "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini (karasal/halkasız, gazsal/halkalı vb.) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+        },
+        {
+          "id": "FB611-C-H01-D2-R3",
+          "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H01-D2-R4",
+          "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal: Merkür, Venüs, Dünya, Mars) ve dış (gazsal: Jüpiter, Satürn, Uranüs, Neptün) olarak doğru gruplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "En az bir grubu tam doğru ayırır veya küçük tek yerleşim hatası yapar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini (karasal/halkasız, gazsal/halkalı vb.) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal) ve dış (gazsal) olarak doğru gruplar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "En az bir grubu tam doğru ayırır."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Satürn dışında başka halkalı gezegenler olduğunu belirtir ancak dördünü saymaz."
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal) ve dış (gazsal) olarak doğru gruplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "En az bir grubu tam doğru ayırır."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Başka halkalı gezegenler olduğunu söyler ama tamamını listelemez."
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-C-H02-D2",
+        "FB611-C-M01",
+        "FB611-V2-E04",
+        "FB611-V2-E06-D1"
+      ],
+      "revision_note": "Davos P1 FB.6.1.1: sekiz gezegeni yapısal ölçüte göre gruplama + halka ve meteorit yanlışlarını düzeltme.",
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>Not I</strong><p>Güneş'e en yakın gezegen aynı zamanda en sıcak gezegendir.</p></div><div class=\"neutral-card\"><strong>Not II</strong><p>Halkası olan tek gezegen Satürn'dür.</p></div><div class=\"neutral-card\"><strong>Not III</strong><p>Dünya atmosferine giren her küçük kaya parçası yere ulaşır.</p></div></div>",
+        "title": "Sergi Not Kartları",
+        "alt": "Güneş sistemi ve uzay taşları hakkında üç sergi notunu içeren nötr veri kartları.",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB611-C-H02-D2",
+      "supersedes": "FB611-C-H02-D1",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "Gök cismi ve olay kartları",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01"
+      ],
+      "stem": "Kartlarda dört gezegen (Merkür, Dünya, Satürn, Neptün) ve bir gök olayı (N: gece gökyüzünde kısa süreli parlak ışık izi) verilmiştir. a) Bu dört gezegeni yapısal özelliklerine göre iki gruba ayırınız; ölçütünüzü ve iki grup arasındaki bir temel farkı yazınız. b) N kartındaki olaya ve cisim yeryüzüne ulaşırsa kalan parçaya verilen bilimsel adları yazarak aralarındaki farkı açıklayınız.",
+      "sample_answer": "a) Ölçüt: gezegenin yapısal özelliği (karasal/gazsal). İç (karasal) gezegenler: Merkür ve Dünya. Dış (gazsal) gezegenler: Satürn ve Neptün. Temel fark: İç gezegenler kayalık yüzeyli ve halkasızdır; dış gezegenler gazsal yapılı ve halkalıdır. b) Atmosferdeki parlak ışık izi olayına meteor, yeryüzüne ulaşabilen parçaya meteorit (gök taşı parçası) denir; meteor atmosferde gerçekleşen olaydır, meteorit ise yere ulaşan katı parçadır.",
+      "rubric": [
+        {
+          "id": "FB611-C-H02-D2-R1",
+          "text": "Dört gezegeni iç/karasal (Merkür, Dünya) ve dış/gazsal (Satürn, Neptün) olarak doğru ayırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Dört gezegenden en az ikisini doğru gruba yerleştirir."
+        },
+        {
+          "id": "FB611-C-H02-D2-R2",
+          "text": "Yapısal ölçütü ve iki grup arasındaki bir temel farkı (kayalık/gazsal veya halkasız/halkalı) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ölçüt veya yalnız fark yazar."
+        },
+        {
+          "id": "FB611-C-H02-D2-R3",
+          "text": "N olayına meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "İki terimden yalnız birini doğru yazar."
+        },
+        {
+          "id": "FB611-C-H02-D2-R4",
+          "text": "Meteorun atmosferdeki ışık izi/olay, meteoritin ise yere ulaşan parça olduğunu belirterek farkı açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-C-H02-D2-R1",
+            "text": "Dört gezegeni iç/karasal (Merkür, Dünya) ve dış/gazsal (Satürn, Neptün) olarak doğru ayırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Dört gezegenden en az ikisini doğru gruba yerleştirir."
+          },
+          {
+            "id": "FB611-C-H02-D2-R2",
+            "text": "Yapısal ölçütü ve iki grup arasındaki bir temel farkı (kayalık/gazsal veya halkasız/halkalı) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ölçüt veya yalnız fark yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R3",
+            "text": "N olayına meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "İki terimden yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R4",
+            "text": "Meteorun atmosferdeki ışık izi/olay, meteoritin ise yere ulaşan parça olduğunu belirterek farkı açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-C-H02-D2-R1",
+            "text": "Dört gezegeni iç/karasal (Merkür, Dünya) ve dış/gazsal (Satürn, Neptün) olarak doğru ayırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "En az ikisini doğru gruba yerleştirir."
+          },
+          {
+            "id": "FB611-C-H02-D2-R2",
+            "text": "Yapısal ölçütü ve iki grup arasındaki bir temel farkı yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ölçüt veya yalnız fark yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R3",
+            "text": "N olayına meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "İki terimden yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R4",
+            "text": "Meteor ve meteorit arasındaki farkı doğru açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-C-H02-D2-R1",
+            "text": "Dört gezegeni iç/karasal (Merkür, Dünya) ve dış/gazsal (Satürn, Neptün) olarak doğru ayırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "En az ikisini doğru gruba yerleştirir."
+          },
+          {
+            "id": "FB611-C-H02-D2-R2",
+            "text": "Yapısal ölçütü ve iki grup arasındaki bir temel farkı yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ölçüt veya yalnız fark yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R3",
+            "text": "N olayına meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki terimden yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB611-C-H02-D2-R4",
+            "text": "Meteor ve meteorit arasındaki farkı doğru açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-C-H01-D2",
+        "FB611-V2-E06-D1"
+      ],
+      "revision_note": "Davos P1 FB.6.1.1: dört gezegenin yapısal ölçütlü gruplandırılması (ölçüt kökte verilmez) + meteor/meteorit ayrımı.",
+      "visual": {
+        "type": "html_card",
+        "title": "Gök Cisimleri ve Olay Kartları",
+        "alt": "Merkür, Dünya, Satürn, Neptün gezegenleri ve N (gece gökyüzünde kısa süreli parlak ışık izi) kartı.",
+        "rows": [
+          {
+            "label": "Gezegenler",
+            "value": "Merkür  •  Dünya  •  Satürn  •  Neptün"
+          },
+          {
+            "label": "N Kartı",
+            "value": "Gece gökyüzünde kısa süreli parlak ışık izi gözlemleniyor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB611-V2-M03-D2",
+      "supersedes": "FB611-V2-M03",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "medium",
+      "title": "Gece görülen ışık izi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "stem": "a) Merkür, Mars, Jüpiter ve Neptün gezegenlerini yapısal özelliklerine göre iki gruba ayırınız ve her grubun bir ortak özelliğini yazınız. b) Gece parlak bir ışık izi gören bir öğrenci “Bir yıldız yerinden kopup Dünya’ya düştü” diyor. Öğrencinin hatasını düzeltiniz; bu ışık izine ve cisim yere ulaşırsa kalan parçaya verilen bilimsel adları yazınız.",
+      "sample_answer": "a) İç (karasal) gezegenler: Merkür ve Mars (kayalık yüzeyli ve halkasızdırlar). Dış (gazsal) gezegenler: Jüpiter ve Neptün (gazsal yapılıdırlar ve halkaları vardır). b) Görülen olay bir yıldızın düşmesi değildir; Dünya atmosferine giren küçük gök taşlarının sürtünmeyle ısınarak parlamasıdır. Bu olaya meteor, yere ulaşabilen parçaya meteorit denir.",
+      "rubric": [
+        {
+          "id": "FB611-V2-M03-D2-R1",
+          "text": "Merkür ve Mars’ı iç/karasal, Jüpiter ve Neptün’ü dış/gazsal olarak doğru gruplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ],
+          "partial_points": 2,
+          "partial_description": "İki gruptan yalnız birini doğru ayırır."
+        },
+        {
+          "id": "FB611-V2-M03-D2-R2",
+          "text": "Her iki grup için birer ortak yapısal özellik yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir grup için ortak özellik yazar."
+        },
+        {
+          "id": "FB611-V2-M03-D2-R3",
+          "text": "Olayın yıldız düşmesi olmadığını, atmosfere giren gök taşının parlaması olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-M03-D2-R4",
+          "text": "Atmosferdeki olaya meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ],
+          "partial_points": 1,
+          "partial_description": "İki addan yalnız birini doğru yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-M03-D2-R1",
+            "text": "Merkür ve Mars’ı iç/karasal, Jüpiter ve Neptün’ü dış/gazsal olarak doğru gruplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki gruptan yalnız birini doğru ayırır."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R2",
+            "text": "Her iki grup için birer ortak yapısal özellik yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir grup için ortak özellik yazar."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R3",
+            "text": "Olayın yıldız düşmesi olmadığını, atmosfere giren gök taşının parlaması olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-D2-R4",
+            "text": "Atmosferdeki olaya meteor, yere ulaşan parçaya meteorit adını doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "İki addan yalnız birini doğru yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-V2-M03-D2-R1",
+            "text": "Merkür ve Mars’ı iç/karasal, Jüpiter ve Neptün’ü dış/gazsal olarak doğru gruplar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 3,
+            "partial_description": "İki gruptan yalnız birini doğru ayırır."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R2",
+            "text": "Her iki grup için birer ortak yapısal özellik yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir grup için ortak özellik yazar."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R3",
+            "text": "Olayın yıldız düşmesi olmadığını, atmosfere giren gök taşının parlaması olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-D2-R4",
+            "text": "Meteor ve meteorit adlarını doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "İki addan yalnız birini doğru yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-M03-D2-R1",
+            "text": "Merkür ve Mars’ı iç/karasal, Jüpiter ve Neptün’ü dış/gazsal olarak doğru gruplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 4,
+            "partial_description": "İki gruptan yalnız birini doğru ayırır."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R2",
+            "text": "Her iki grup için birer ortak yapısal özellik yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir grup için ortak özellik yazar."
+          },
+          {
+            "id": "FB611-V2-M03-D2-R3",
+            "text": "Olayın yıldız düşmesi olmadığını, atmosfere giren gök taşının parlaması olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-M03-D2-R4",
+            "text": "Meteor ve meteorit adlarını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki addan yalnız birini doğru yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1 FB.6.1.1: tek kotalı orta düzeyde gezegen sınıflaması + yıldız kayması/meteor düzeltmesi."
+    },
+    {
+      "id": "FB636-V1-E02-D2",
+      "supersedes": "FB636-V1-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.3.6",
+      "difficulty": "easy",
+      "title": "Uyku sırasındaki gözlem",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB636-V1-K02"
+      ],
+      "stem": "Merkezî sinir sistemi modelinde dört yapı 1, 2, 3 ve 4 ile numaralandırılmıştır. Bir kişi uyurken solunum ve kalp atışı kendiliğinden devam etmektedir. a) Modelde bu yaşamsal işlevlerin düzenlenmesine katılan yapının numarasını ve adını yazınız. b) Modeldeki 1 ve 2 numaralı yapıların adlarını ve birer temel görevini yazınız.",
+      "sample_answer": "a) 3 numara — Omurilik soğanı (solunum, dolaşım, sindirim, boşaltım gibi istemsiz iç organ işlevlerinin düzenlenmesine katılır). b) 1 numara: Beyin (öğrenme, hafıza, düşünme, istemli hareketler ve duyuların değerlendirilmesi). 2 numara: Beyincik (vücut dengesinin ve kas uyumunun sağlanması).",
+      "rubric": [
+        {
+          "id": "FB636-V1-E02-D2-R1",
+          "text": "Solunum ve kalp atışının düzenlenmesine katılan yapıyı 3 numara ve omurilik soğanı olarak doğru eşleştirir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB636-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız numarayı veya yalnız yapının adını doğru yazar."
+        },
+        {
+          "id": "FB636-V1-E02-D2-R2",
+          "text": "1 numaralı yapının beyin olduğunu ve bir temel görevini (öğrenme, hafıza, istemli hareket, duyu vb.) doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB636-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız adını veya yalnız görevini yazar."
+        },
+        {
+          "id": "FB636-V1-E02-D2-R3",
+          "text": "2 numaralı yapının beyincik olduğunu ve temel görevini (denge, kas uyumu) doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB636-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız adını veya yalnız görevini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB636-V1-E02-D2-R1",
+            "text": "Solunum ve kalp atışının düzenlenmesine katılan yapıyı 3 numara ve omurilik soğanı olarak doğru eşleştirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız numarayı veya yalnız yapının adını doğru yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R2",
+            "text": "1 numaralı yapının beyin olduğunu ve bir temel görevini (öğrenme, hafıza, istemli hareket, duyu vb.) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R3",
+            "text": "2 numaralı yapının beyincik olduğunu ve temel görevini (denge, kas uyumu) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB636-V1-E02-D2-R1",
+            "text": "Solunum ve kalp atışının düzenlenmesine katılan yapıyı 3 numara ve omurilik soğanı olarak doğru eşleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız numarayı veya yalnız adını doğru yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R2",
+            "text": "1 numaralı yapının beyin olduğunu ve bir temel görevini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R3",
+            "text": "2 numaralı yapının beyincik olduğunu ve temel görevini (denge/kas uyumu) doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB636-V1-E02-D2-R1",
+            "text": "Solunum ve kalp atışının düzenlenmesine katılan yapıyı 3 numara ve omurilik soğanı olarak doğru eşleştirir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız numarayı veya yalnız adını doğru yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R2",
+            "text": "1 numaralı yapının beyin olduğunu ve bir temel görevini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          },
+          {
+            "id": "FB636-V1-E02-D2-R3",
+            "text": "2 numaralı yapının beyincik olduğunu ve temel görevini (denge/kas uyumu) doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB636-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız adını veya yalnız görevini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB636-A-E01",
+        "FB636-A-H01",
+        "FB636-A-E02-D1"
+      ],
+      "revision_note": "Davos P1/P2 FB.6.3.6: model üzerinden çıkarım (numaralı yan beyin kesiti, etiketsiz/sızıntısız).",
+      "visual": {
+        "asset": "assets/v8984/g6-q-636-brain-numbered-alpha.png",
+        "print_asset": "assets/v8984/g6-q-636-brain-numbered-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Merkezî sinir sisteminin yan kesitinde 1, 2, 3 ve 4 ile numaralandırılmış dört yapı."
+      }
+    },
+    {
+      "id": "FB642-V1-E02-D2",
+      "supersedes": "FB642-V1-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.4.2",
+      "difficulty": "easy",
+      "title": "Verilen ölçüm",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB642-V1-K02",
+        "FB642-V1-K03"
+      ],
+      "stem": "Bir öğrenci düz aynaya iki farklı açıyla ışık gönderip açıları yüzey normaline göre ölçüyor: 1. denemede gelme açısı 25°, yansıma açısı 25°; 2. denemede gelme açısı 42°, yansıma açısı 42° kaydediliyor. a) İki ölçüm verisinden yola çıkarak gelme ve yansıma açıları arasındaki kuralı yazınız. b) Aynı aynada 3. denemede gelme açısı 58° yapılırsa beklenen yansıma açısı kaç derecedir? Tahmininizi bulduğunuz kurala dayanarak gerekçelendiriniz.",
+      "sample_answer": "a) Her iki gerçek ölçümde de gelme açısı yansıma açısına eşittir (25° = 25° ve 42° = 42°). b) 58°; yansıma kanununa göre gelme açısı yansıma açısına eşit olduğundan 58° ile gelen ışın 58° ile yansır.",
+      "rubric": [
+        {
+          "id": "FB642-V1-E02-D2-R1",
+          "text": "İki gerçek ölçüm verisine (25°/25° ve 42°/42°) dayanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Eşitliği söyler ancak iki ölçüm verisiyle ilişkilendirmez."
+        },
+        {
+          "id": "FB642-V1-E02-D2-R2",
+          "text": "3. denemede beklenen yansıma açısının 58° olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ]
+        },
+        {
+          "id": "FB642-V1-E02-D2-R3",
+          "text": "58° tahminini iki ölçümden çıkardığı eşitlik kuralıyla açıkça gerekçelendirir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB642-V1-E02-D2-R1",
+            "text": "İki gerçek ölçüm verisine (25°/25° ve 42°/42°) dayanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Eşitliği söyler ancak iki ölçüm verisiyle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E02-D2-R2",
+            "text": "3. denemede beklenen yansıma açısının 58° olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          },
+          {
+            "id": "FB642-V1-E02-D2-R3",
+            "text": "58° tahminini iki ölçümden çıkardığı eşitlik kuralıyla açıkça gerekçelendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB642-V1-E02-D2-R1",
+            "text": "İki gerçek ölçüm verisine (25°/25° ve 42°/42°) dayanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E02-D2-R2",
+            "text": "3. denemede beklenen yansıma açısının 58° olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          },
+          {
+            "id": "FB642-V1-E02-D2-R3",
+            "text": "58° tahminini iki ölçümden çıkardığı eşitlik kuralıyla açıkça gerekçelendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB642-V1-E02-D2-R1",
+            "text": "İki gerçek ölçüm verisine (25°/25° ve 42°/42°) dayanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E02-D2-R2",
+            "text": "3. denemede beklenen yansıma açısının 58° olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          },
+          {
+            "id": "FB642-V1-E02-D2-R3",
+            "text": "58° tahminini iki ölçümden çıkardığı eşitlik kuralıyla açıkça gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 + Astra G6: iki gerçek ölçüm çifti (25°/25° ve 42°/42°) üzerinden yansıma kuralı çıkarımı ve 3. açı tahmini (kökte verilen normal tekrar puanlanmaz)."
+    },
+    {
+      "id": "FB642-V1-E03-D2",
+      "supersedes": "FB642-V1-E03",
+      "grade": 6,
+      "outcome_id": "FB.6.4.2",
+      "difficulty": "easy",
+      "title": "Referans seçimi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB642-V1-K02",
+        "FB642-V1-K03"
+      ],
+      "stem": "Açıölçerle düz aynada üç deneme yapılıyor. 1. denemede gelen ışın yüzey normaliyle 35° açı yapıyor ve yansıyan ışın normalle 35° ölçülüyor. 2. denemede gelen ışın normalle 50° yapıyor ve yansıyan ışın normalle 50° ölçülüyor. 3. denemede aynı gelen ışın için iki hazır okuma var: ayna yüzeyiyle 28°, yüzey normaliyle 62°. a) İlk iki ölçüm verisine dayanarak gelme ve yansıma açısı arasındaki ilişkiyi yazınız. b) 3. denemede iki okumadan hangisini gelme açısı olarak seçersiniz? Nedenini açıklayınız ve beklenen yansıma açısını yazınız.",
+      "sample_answer": "a) İlk iki ölçümde de gelme açısı yansıma açısına eşittir (35° = 35° ve 50° = 50°). b) 62° seçilir; çünkü gelme açısı ayna yüzeyiyle değil yüzey normaliyle yapılan açıdır (28° yüzey açısıdır). Kural gereği beklenen yansıma açısı da 62°’dir.",
+      "rubric": [
+        {
+          "id": "FB642-V1-E03-D2-R1",
+          "text": "İlk iki gerçek ölçüm verisine (35°/35° ve 50°/50°) dayanarak gelme açısı ile yansıma açısının eşit olduğunu belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+        },
+        {
+          "id": "FB642-V1-E03-D2-R2",
+          "text": "3. denemede 28° yerine 62°’yi gelme açısı olarak seçer ve gelme açısının yüzeyle değil normalle ölçüldüğünü gerekçe olarak yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız 62° seçer, yüzey/normal gerekçesi eksik."
+        },
+        {
+          "id": "FB642-V1-E03-D2-R3",
+          "text": "3. denemede beklenen yansıma açısının 62° olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB642-V1-E03-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisine (35°/35° ve 50°/50°) dayanarak gelme açısı ile yansıma açısının eşit olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R2",
+            "text": "3. denemede 28° yerine 62°’yi gelme açısı olarak seçer ve gelme açısının yüzeyle değil normalle ölçüldüğünü gerekçe olarak yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız 62° seçer, yüzey/normal gerekçesi eksik."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R3",
+            "text": "3. denemede beklenen yansıma açısının 62° olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB642-V1-E03-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisine (35°/35° ve 50°/50°) dayanarak gelme açısı ile yansıma açısının eşit olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R2",
+            "text": "3. denemede 28° yerine 62°’yi gelme açısı olarak seçer ve yüzey açısı ile normal açısı farkını gerekçe olarak yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız 62° seçer, gerekçe eksik."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R3",
+            "text": "3. denemede beklenen yansıma açısının 62° olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB642-V1-E03-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisine (35°/35° ve 50°/50°) dayanarak gelme açısı ile yansıma açısının eşit olduğunu belirtir.",
+            "points": 7,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Eşitliği söyler ancak verilerle ilişkilendirmez."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R2",
+            "text": "3. denemede 28° yerine 62°’yi gelme açısı olarak seçer ve yüzey açısı ile normal açısı farkını gerekçe olarak yazar.",
+            "points": 7,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız 62° seçer, gerekçe eksik."
+          },
+          {
+            "id": "FB642-V1-E03-D2-R3",
+            "text": "3. denemede beklenen yansıma açısının 62° olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 + Astra G6: iki gerçek ölçüm çifti (35°/35° ve 50°/50°) + 3. denemede yüzey (28°) yerine normal (62°) seçimi gerekçesi ve tahmini."
+    },
+    {
+      "id": "FB642-V1-M02-D2",
+      "supersedes": "FB642-V1-M02",
+      "grade": 6,
+      "outcome_id": "FB.6.4.2",
+      "difficulty": "medium",
+      "title": "Kayıt hatası",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB642-V1-K02",
+        "FB642-V1-K03"
+      ],
+      "stem": "Bir öğrenci düz aynada iki deneme kaydediyor. 1. denemede gelen ışın yüzey normaliyle 24°, yansıyan ışın normalle 24° yapıyor. 2. denemede gelen ışın için “ayna yüzeyiyle 52°, yüzey normaliyle 38°”, yansıyan ışın için “normalle 38°” okuyor; ancak sonuç tablosuna 2. denemenin gelme açısını 52°, yansıma açısını 38° yazıyor. a) Tablodaki hatalı kaydı ve yerine yazılması gereken değeri gerekçesiyle belirtiniz. b) Düzeltilen 2. deneme ile 1. deneme verilerini birlikte değerlendirerek yansıma kanunuyla uyumunu açıklayınız.",
+      "sample_answer": "a) Hatalı kayıt 2. denemedeki gelme açısı (52°) değeridir; yerine 38° yazılmalıdır, çünkü gelme açısı ayna yüzeyiyle değil yüzey normaliyle yapılan açıdır. b) Düzeltme sonrası 1. deneme 24°/24° ve 2. deneme 38°/38° olur; her iki ölçüm çiftinde de gelme açısı yansıma açısına eşit olduğundan veriler yansıma kanunuyla uyumludur.",
+      "rubric": [
+        {
+          "id": "FB642-V1-M02-D2-R1",
+          "text": "Hatalı kaydın 52° olduğunu ve yerine 38° yazılması gerektiğini doğru belirler.",
+          "points": 4,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız hatalı değeri veya yalnız doğru değeri yazar."
+        },
+        {
+          "id": "FB642-V1-M02-D2-R2",
+          "text": "52°’nin ayna yüzeyiyle yapılan açı olduğunu, gelme açısının ise yüzey normaliyle ölçüldüğünü gerekçe olarak açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ]
+        },
+        {
+          "id": "FB642-V1-M02-D2-R3",
+          "text": "1. deneme (24°/24°) ve düzeltilmiş 2. denemeyi (38°/38°) birlikte kullanarak yansıma kanunuyla (gelme = yansıma) uyumlu olduğunu açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Uyumlu olduğunu yazar ancak iki ölçüm çiftini kullanmaz."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB642-V1-M02-D2-R1",
+            "text": "Hatalı kaydın 52° olduğunu ve yerine 38° yazılması gerektiğini doğru belirler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız hatalı değeri veya yalnız doğru değeri yazar."
+          },
+          {
+            "id": "FB642-V1-M02-D2-R2",
+            "text": "52°’nin ayna yüzeyiyle yapılan açı olduğunu, gelme açısının ise yüzey normaliyle ölçüldüğünü gerekçe olarak açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          },
+          {
+            "id": "FB642-V1-M02-D2-R3",
+            "text": "1. deneme (24°/24°) ve düzeltilmiş 2. denemeyi (38°/38°) birlikte kullanarak yansıma kanunuyla (gelme = yansıma) uyumlu olduğunu açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Uyumlu olduğunu yazar ancak iki ölçüm çiftini kullanmaz."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB642-V1-M02-D2-R1",
+            "text": "Hatalı kaydın 52° olduğunu ve yerine 38° yazılması gerektiğini doğru belirler.",
+            "points": 8,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız hatalı değeri veya yalnız doğru değeri yazar."
+          },
+          {
+            "id": "FB642-V1-M02-D2-R2",
+            "text": "52°’nin ayna yüzeyiyle yapılan açı olduğunu, gelme açısının ise yüzey normaliyle ölçüldüğünü gerekçe olarak açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ]
+          },
+          {
+            "id": "FB642-V1-M02-D2-R3",
+            "text": "1. deneme (24°/24°) ve düzeltilmiş 2. denemeyi (38°/38°) birlikte kullanarak yansıma kanunuyla (gelme = yansıma) uyumlu olduğunu açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Uyumlu olduğunu yazar ancak iki ölçüm çiftini kullanmaz."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra G6 P2 FB.6.4.2: tek ölçümlü M02 yerine iki gerçek ölçüm çifti üzerinden hatalı kayıt düzeltme ve kanun uyumu."
+    },
+    {
+      "id": "FB631-V2-M04-D2",
+      "supersedes": "FB631-V2-M04",
+      "grade": 6,
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "medium",
+      "title": "Üç üreme olayı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB631-V1-K01",
+        "FB631-V1-K03",
+        "FB631-V1-K04"
+      ],
+      "stem": "Üç olayı inceleyiniz. 1. Serçede erkek ve dişi üreme hücreleri birleşiyor ve bir yavru gelişiyor. 2. Hidranın gövdesindeki küçük bir çıkıntı büyüyüp ayrılıyor ve yeni bir hidra oluşuyor. 3. Gülden alınan bir dal köklenip yeni bir bitkiye dönüşüyor. a) Her olayı eşeyli veya eşeysiz üreme olarak sınıflandırınız; eşeysiz olanlarda üreme çeşidinin adını da yazınız. b) Bu örneklerden hareketle eşeyli ve eşeysiz üremeyi üreme hücrelerinin birleşmesi ve oluşan yavruların kalıtsal benzerliği bakımından karşılaştırınız.",
+      "sample_answer": "a) 1: Eşeyli üreme. 2: Eşeysiz üreme (tomurcuklanma). 3: Eşeysiz üreme (vejetatif üreme). b) Eşeyli üremede (serçe) erkek ve dişi üreme hücreleri birleşir ve yavrularda kalıtsal çeşitlilik görülür; eşeysiz üremede (hidra, gül dalı) üreme hücreleri birleşmez ve oluşan yeni bireyler genellikle ana canlıyla aynı kalıtsal özellikleri taşır.",
+      "rubric": [
+        {
+          "id": "FB631-V2-M04-D2-R1",
+          "text": "1’i eşeyli, 2’yi eşeysiz (tomurcuklanma), 3’ü eşeysiz (vejetatif) olarak doğru sınıflandırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Üç olaydan ikisini doğru sınıflandırır veya eşeysiz alt adlarından biri eksiktir."
+        },
+        {
+          "id": "FB631-V2-M04-D2-R2",
+          "text": "Üreme hücrelerinin birleşmesini eşeyli (birleşir/döllenme) ve eşeysiz (birleşmez) üreme için ayrı karşılaştırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir üreme türü için belirtir."
+        },
+        {
+          "id": "FB631-V2-M04-D2-R3",
+          "text": "Kalıtsal benzerliği eşeyli (kalıtsal çeşitlilik) ve eşeysiz (genellikle ana canlıya benzer) üreme için ayrı karşılaştırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir üreme türü için belirtir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-V2-M04-D2-R1",
+            "text": "1’i eşeyli, 2’yi eşeysiz (tomurcuklanma), 3’ü eşeysiz (vejetatif) olarak doğru sınıflandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç olaydan ikisini doğru sınıflandırır veya eşeysiz alt adlarından biri eksiktir."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini eşeyli (birleşir/döllenme) ve eşeysiz (birleşmez) üreme için ayrı karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R3",
+            "text": "Kalıtsal benzerliği eşeyli (kalıtsal çeşitlilik) ve eşeysiz (genellikle ana canlıya benzer) üreme için ayrı karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-V2-M04-D2-R1",
+            "text": "1’i eşeyli, 2’yi eşeysiz (tomurcuklanma), 3’ü eşeysiz (vejetatif) olarak doğru sınıflandırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç olaydan ikisini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini eşeyli ve eşeysiz üreme için ayrı karşılaştırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R3",
+            "text": "Kalıtsal benzerliği eşeyli (kalıtsal çeşitlilik) ve eşeysiz (genellikle ana canlıya benzer) üreme için ayrı karşılaştırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-V2-M04-D2-R1",
+            "text": "1’i eşeyli, 2’yi eşeysiz (tomurcuklanma), 3’ü eşeysiz (vejetatif) olarak doğru sınıflandırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Üç olaydan ikisini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R2",
+            "text": "Üreme hücrelerinin birleşmesini eşeyli ve eşeysiz üreme için ayrı karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          },
+          {
+            "id": "FB631-V2-M04-D2-R3",
+            "text": "Kalıtsal benzerliği eşeyli (kalıtsal çeşitlilik) ve eşeysiz (genellikle ana canlıya benzer) üreme için ayrı karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir üreme türü için belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra G6 FB.6.3.1: yalnız sınıflama yapan M04 köküne eşeyli/eşeysiz hücre birleşmesi ve kalıtsal benzerlik karşılaştırması eklendi."
+    },
+    {
+      "id": "FB642-V1-E04-D2",
+      "supersedes": "FB642-V1-E04",
+      "grade": 6,
+      "outcome_id": "FB.6.4.2",
+      "difficulty": "easy",
+      "title": "Dik geliş",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB642-V1-K02",
+        "FB642-V1-K03",
+        "FB642-V1-K04"
+      ],
+      "stem": "Düz aynada açılar yüzey normaline göre ölçülerek iki deneme kaydediliyor: 1. denemede ışın normalle 30° açı yaparak gelip 30° açı ile, 2. denemede normalle 55° açı yaparak gelip 55° açı ile yansıyor. 3. denemede ise dar bir ışık demeti ayna yüzeyine dik (normal üzerinden) gönderiliyor. a) İlk iki denemeyi birlikte değerlendirerek yansıma kanununu açıklayınız. b) 3. denemede gelme ve yansıma açıları kaç derecedir ve yansıyan demet nasıl bir yol izler?",
+      "sample_answer": "a) İlk iki gerçek ölçümde de normalle yapılan gelme açısı yansıma açısına eşittir (30° = 30° ve 55° = 55°). b) 3. denemede gelme açısı 0° ve yansıma açısı 0°’dir; yansıyan demet kendi üzerinden (geldiği doğrultudan) geri döner.",
+      "rubric": [
+        {
+          "id": "FB642-V1-E04-D2-R1",
+          "text": "İlk iki gerçek ölçüm verisini (30°/30° ve 55°/55°) birlikte kullanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03",
+            "FB642-V1-K04"
+          ]
+        },
+        {
+          "id": "FB642-V1-E04-D2-R2",
+          "text": "3. denemede gelme ve yansıma açılarının 0° olduğunu doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03",
+            "FB642-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız gelme veya yalnız yansıma açısını 0° yazar."
+        },
+        {
+          "id": "FB642-V1-E04-D2-R3",
+          "text": "Yansıyan ışık demetinin kendi üzerinden (geldiği yoldan) geri döndüğünü belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB642-V1-K02",
+            "FB642-V1-K03",
+            "FB642-V1-K04"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB642-V1-E04-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisini (30°/30° ve 55°/55°) birlikte kullanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          },
+          {
+            "id": "FB642-V1-E04-D2-R2",
+            "text": "3. denemede gelme ve yansıma açılarının 0° olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız gelme veya yalnız yansıma açısını 0° yazar."
+          },
+          {
+            "id": "FB642-V1-E04-D2-R3",
+            "text": "Yansıyan ışık demetinin kendi üzerinden (geldiği yoldan) geri döndüğünü belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB642-V1-E04-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisini (30°/30° ve 55°/55°) birlikte kullanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          },
+          {
+            "id": "FB642-V1-E04-D2-R2",
+            "text": "3. denemede gelme ve yansıma açılarının 0° olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini 0° yazar."
+          },
+          {
+            "id": "FB642-V1-E04-D2-R3",
+            "text": "Yansıyan ışık demetinin kendi üzerinden geri döndüğünü belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB642-V1-E04-D2-R1",
+            "text": "İlk iki gerçek ölçüm verisini (30°/30° ve 55°/55°) birlikte kullanarak gelme açısının yansıma açısına eşit olduğunu açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          },
+          {
+            "id": "FB642-V1-E04-D2-R2",
+            "text": "3. denemede gelme ve yansıma açılarının 0° olduğunu doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini 0° yazar."
+          },
+          {
+            "id": "FB642-V1-E04-D2-R3",
+            "text": "Yansıyan ışık demetinin kendi üzerinden geri döndüğünü belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB642-V1-K02",
+              "FB642-V1-K03",
+              "FB642-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 FB.6.4.2: iki gerçek ölçüm çifti (30°/30° ve 55°/55°) üzerinden yansıma kuralı + 3. denemede dik gelme (0°/0°)."
+    },
+    {
+      "id": "FB638-V1-E02-D2",
+      "supersedes": "FB638-V1-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.3.8",
+      "difficulty": "easy",
+      "title": "Ortak değişimler",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB638-V1-K01",
+        "FB638-V1-K02"
+      ],
+      "stem": "a) Ergenlikte farklı bireylerde ortak olarak görülebilen iki bedensel değişim ve bir ruhsal/duygusal değişim örneği yazınız. b) Aynı yaştaki iki kişinin bu değişimleri farklı zamanlarda ve hızlarda yaşaması hakkında ne söylersiniz? Bu gözlem tek başına bir sağlık sorunu olduğunu gösterir mi?",
+      "sample_answer": "a) Ortak bedensel değişimler: boy ve kütle artışı, terleme artışı, sivilce çıkması, koltuk altı/genital bölgede kıllanma gibi örneklerden ikisi. Ruhsal/duygusal değişim: duyguların hızlı değişmesi, kendi kararlarını verme isteğinin artması, arkadaş grubuna daha çok önem verme gibi örneklerden biri. b) Ergenlik değişimleri kişiden kişiye farklı yaşlarda ve hızlarda gerçekleşebilir; bu normal bir bireysel farklılıktır ve tek başına bir sağlık sorunu göstermez.",
+      "rubric": [
+        {
+          "id": "FB638-V1-E02-D2-R1",
+          "text": "Her iki grupta ortak görülebilen iki geçerli bedensel değişim yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB638-V1-K01",
+            "FB638-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir bedensel değişim yazar."
+        },
+        {
+          "id": "FB638-V1-E02-D2-R2",
+          "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB638-V1-K01",
+            "FB638-V1-K02"
+          ]
+        },
+        {
+          "id": "FB638-V1-E02-D2-R3",
+          "text": "Değişimlerin bireyden bireye farklı zaman ve hızda yaşanabileceğini, bunun tek başına sağlık sorunu olmadığını açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB638-V1-K01",
+            "FB638-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Zaman farkı veya sağlık sorunu olmamasından yalnız birini belirtir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB638-V1-E02-D2-R1",
+            "text": "Her iki grupta ortak görülebilen iki geçerli bedensel değişim yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir bedensel değişim yazar."
+          },
+          {
+            "id": "FB638-V1-E02-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E02-D2-R3",
+            "text": "Değişimlerin bireyden bireye farklı zaman ve hızda yaşanabileceğini, bunun tek başına sağlık sorunu olmadığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Zaman farkı veya sağlık sorunu olmamasından yalnız birini belirtir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB638-V1-E02-D2-R1",
+            "text": "Her iki grupta ortak görülebilen iki geçerli bedensel değişim yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir bedensel değişim yazar."
+          },
+          {
+            "id": "FB638-V1-E02-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E02-D2-R3",
+            "text": "Değişimlerin bireyden bireye farklı zaman ve hızda yaşanabileceğini, bunun tek başına sağlık sorunu olmadığını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Zaman farkı veya sağlık sorunu olmamasından yalnız birini belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB638-V1-E02-D2-R1",
+            "text": "Her iki grupta ortak görülebilen iki geçerli bedensel değişim yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir bedensel değişim yazar."
+          },
+          {
+            "id": "FB638-V1-E02-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E02-D2-R3",
+            "text": "Değişimlerin bireyden bireye farklı zaman ve hızda yaşanabileceğini, bunun tek başına sağlık sorunu olmadığını açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB638-V1-K01",
+              "FB638-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Zaman farkı veya sağlık sorunu olmamasından yalnız birini belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 FB.6.3.8: bedensel değişimlerin yanına ruhsal/duygusal değişim örneği ve bireysel zaman farkı."
+    },
+    {
+      "id": "FB638-V1-E03-D2",
+      "supersedes": "FB638-V1-E03",
+      "grade": 6,
+      "outcome_id": "FB.6.3.8",
+      "difficulty": "easy",
+      "title": "Ortak ve gruba özgü örnekler",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB638-V1-K02"
+      ],
+      "stem": "a) Ergenlikte kızlarda tipik görülen bir, erkeklerde tipik görülen bir ve her iki grupta da görülebilen bir bedensel değişim yazınız. b) Ergenlikte görülebilecek bir ruhsal/duygusal değişime örnek veriniz. c) Bu değişimlerin aynı yaştaki tüm bireylerde aynı anda ve aynı hızda başlayıp başlamadığını açıklayınız.",
+      "sample_answer": "a) Kızlarda: âdet döngüsünün başlaması veya göğüslerin belirginleşmesi/kalçaların genişlemesi; erkeklerde: sakal-bıyık çıkması veya sesin kalınlaşması/omuzların genişlemesi; ortak: boy-kütle artışı, sivilce veya terleme artışı. b) Duygularda ani değişimler, bağımsız karar verme isteği veya arkadaş çevresine daha çok önem verme. c) Hayır; ergenlikteki bedensel ve ruhsal değişimlerin başlama zamanı ve hızı kişiden kişiye farklılık gösterebilir.",
+      "rubric": [
+        {
+          "id": "FB638-V1-E03-D2-R1",
+          "text": "Kızlarda tipik, erkeklerde tipik ve ortak birer bedensel değişimi doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB638-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Üç kategoriden ikisini doğru yazar."
+        },
+        {
+          "id": "FB638-V1-E03-D2-R2",
+          "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB638-V1-K02"
+          ]
+        },
+        {
+          "id": "FB638-V1-E03-D2-R3",
+          "text": "Değişimlerin herkeste aynı anda/hızda başlamadığını, kişiden kişiye farklılık gösterebileceğini açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB638-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB638-V1-E03-D2-R1",
+            "text": "Kızlarda tipik, erkeklerde tipik ve ortak birer bedensel değişimi doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç kategoriden ikisini doğru yazar."
+          },
+          {
+            "id": "FB638-V1-E03-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E03-D2-R3",
+            "text": "Değişimlerin herkeste aynı anda/hızda başlamadığını, kişiden kişiye farklılık gösterebileceğini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB638-V1-E03-D2-R1",
+            "text": "Kızlarda tipik, erkeklerde tipik ve ortak birer bedensel değişimi doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç kategoriden ikisini doğru yazar."
+          },
+          {
+            "id": "FB638-V1-E03-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E03-D2-R3",
+            "text": "Değişimlerin herkeste aynı anda/hızda başlamadığını, kişiden kişiye farklılık gösterebileceğini açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB638-V1-E03-D2-R1",
+            "text": "Kızlarda tipik, erkeklerde tipik ve ortak birer bedensel değişimi doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Üç kategoriden ikisini doğru yazar."
+          },
+          {
+            "id": "FB638-V1-E03-D2-R2",
+            "text": "Ergenlikte görülebilecek bir geçerli ruhsal/duygusal değişim örneği yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          },
+          {
+            "id": "FB638-V1-E03-D2-R3",
+            "text": "Değişimlerin herkeste aynı anda/hızda başlamadığını, kişiden kişiye farklılık gösterebileceğini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB638-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 FB.6.3.8: bedensel değişimlerin yanına ruhsal değişim ve bireysel zaman/hız farkı."
+    }
+  ],
+  "retained_exclusions": {
+    "FB613-V2-M04": [
+      "FB613-C-E01",
+      "FB613-V2-E02"
+    ],
+    "FB613-C-E01": [
+      "FB613-V2-M04",
+      "FB613-V2-M02"
+    ],
+    "FB613-V2-E02": [
+      "FB613-V2-M04",
+      "FB613-V2-M02",
+      "FB613-C-M01"
+    ],
+    "FB613-V2-M02": [
+      "FB613-C-E01",
+      "FB613-V2-E02"
+    ],
+    "FB613-C-M01": [
+      "FB613-V2-E02"
+    ],
+    "FB613-C-H01": [
+      "FB613-V2-M03"
+    ],
+    "FB613-V2-M03": [
+      "FB613-C-H01"
+    ]
+  },
+  "alt_patches": {
+    "FB641-B-E01": "K ve L yüzeylerine paralel gelen üçer ışının yansıma yollarını gösteren şema; K’de yansıyan ışınlar birbirine paralel, L’de farklı yönlere dağılmış.",
+    "FB641-B-H01": "Kuru yolda ışınların P ve Q yönlerine yayılması ile ince su tabakalı ıslak yolda ışınların P yönünde yoğunlaşması.",
+    "FB631-C-M01-D1": "1. Gözlem (üst) ve 2. Gözlem (alt) için iki planaryanın başlangıç ve son durumlarını gösteren çizim."
+  }
+}

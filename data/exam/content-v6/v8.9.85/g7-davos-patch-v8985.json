@@ -1,0 +1,498 @@
+{
+  "version": "g7-davos-v8.9.85",
+  "date": "2026-12-28",
+  "base": "eb0118d4facffe5b41aa58bc4f0ff5342c1126eb",
+  "description": "G7 Davos hedefli kapanış: 2 P1 (FB713-B-V1-E01-D2, FB714-V9-E06-D2) + 3 P2 sole-kota FB.7.1.4 güçlendirmesi.",
+  "archive_ids": [
+    "FB713-B-V1-E01",
+    "FB714-V9-E06",
+    "FB714-V8-M02",
+    "FB714-V8-E05",
+    "FB713-V8-E04",
+    "FB714-V8-E02",
+    "FB714-V8-M03"
+  ],
+  "superseding_questions": [
+    {
+      "id": "FB713-B-V1-E01-D2",
+      "supersedes": "FB713-B-V1-E01",
+      "title": "Uzay kirliliğine çözüm önerisi ve risk azaltımı",
+      "drop_visual": true,
+      "stem": "Dünya yörüngesinde görevini tamamlamış uydular ve roket parçaları uzay kirliliğine yol açmaktadır. Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm öneriniz. Çözümün uzay çalışmalarındaki hangi riski nasıl azalttığını açıklayınız.",
+      "sample_answer": "Görevini tamamlayan uyduların kontrollü biçimde yörüngeden çıkarılması (veya mevcut enkazın yakalanıp riskli bölgeden uzaklaştırılması / yeni enkaz oluşumunun önlenmesi). Bu çözüm, yörüngede risk oluşturan parça sayısını azalttığı için etkin uzay araçları ve uydularla çarpışma ve hasar riskini azaltır.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-B-V1-E01-D2-P10-R1",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir (görev sonu kontrollü yörüngeden çıkarma, enkazı yakalayıp uzaklaştırma, güvenli yeniden kullanım veya önleme).",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Genel geçerli bir temizleme/önleme fikri yazar ancak uygulanabilir yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P10-R2",
+            "text": "Uzay çalışmalarındaki ilgili riski (etkin uydu veya uzay araçlarıyla çarpışma/hasar riski) doğru belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P10-R3",
+            "text": "Önerilen çözümün bu riski nasıl azalttığını (yörüngedeki enkaz/parça sayısının azalmasıyla çarpışma olasılığının düşmesi) nedensel olarak açıklar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Riskin azaldığını belirtir ancak nedensel bağlantıyı kurmaz."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-B-V1-E01-D2-P15-R1",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir (görev sonu kontrollü yörüngeden çıkarma, enkazı yakalayıp uzaklaştırma, güvenli yeniden kullanım veya önleme).",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Genel geçerli bir temizleme/önleme fikri yazar ancak uygulanabilir yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P15-R2",
+            "text": "Uzay çalışmalarındaki ilgili riski (etkin uydu veya uzay araçlarıyla çarpışma/hasar riski) doğru belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P15-R3",
+            "text": "Önerilen çözümün bu riski nasıl azalttığını (yörüngedeki parça sayısının azalmasıyla çarpışma olasılığının düşmesi) nedensel olarak açıklar.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Riskin azaldığını belirtir ancak nedensel bağlantıyı eksik bırakır."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-B-V1-E01-D2-P20-R1",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir (görev sonu kontrollü yörüngeden çıkarma, enkazı yakalayıp uzaklaştırma, güvenli yeniden kullanım veya önleme).",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "Genel geçerli bir temizleme/önleme fikri yazar ancak uygulanabilir yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P20-R2",
+            "text": "Uzay çalışmalarındaki ilgili riski (etkin uydu veya uzay araçlarıyla çarpışma/hasar riski) doğru belirtir.",
+            "points": 6
+          },
+          {
+            "id": "FB713-B-V1-E01-D2-P20-R3",
+            "text": "Önerilen çözümün bu riski nasıl azalttığını (yörüngedeki parça sayısının azalmasıyla çarpışma olasılığının düşmesi) nedensel olarak açıklar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Riskin azaldığını belirtir ancak nedensel bağlantıyı eksik bırakır."
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB714-V9-E06-D2",
+      "supersedes": "FB714-V9-E06",
+      "title": "Başlangıç kütlesine göre iki yıldızın yaşam yolu",
+      "stem": "Başlangıç kütleleri farklı iki yıldızdan X Güneş’e benzer, Y ise çok daha büyük kütlelidir. Her ikisinin oluştuğu yapıyı yazınız. X ve Y’nin yaşamlarının son bölümünde izleyeceği evreleri ve son durumda oluşabilecek yapıları karşılaştırınız.",
+      "sample_answer": "Her iki yıldız da bulutsudan (nebula) oluşur. Güneş benzeri küçük kütleli X yıldızı yaşamının son bölümünde kırmızı dev ve gezegenimsi bulutsu evrelerinden geçerek beyaz cüceye dönüşür. Çok büyük kütleli Y yıldızı ise kırmızı süperdev ve süpernova evrelerinden geçerek nötron yıldızına veya kara deliğe dönüşebilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-V9-E06-D2-P10-R1",
+            "text": "Her iki yıldızın da bulutsudan (nebula) oluştuğunu doğru yazar.",
+            "points": 2
+          },
+          {
+            "id": "FB714-V9-E06-D2-P10-R2",
+            "text": "X yıldızı (küçük kütleli) için kırmızı dev → gezegenimsi bulutsu → beyaz cüce yolunu doğru yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız beyaz cüce sonucunu veya iki ara evreden birini doğru yazar."
+          },
+          {
+            "id": "FB714-V9-E06-D2-P10-R3",
+            "text": "Y yıldızı (büyük kütleli) için kırmızı süperdev → süpernova → nötron yıldızı veya kara delik yolunu doğru yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız olası son yapıyı veya ara evrelerden birini doğru yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB714-V9-E06-D2-P15-R1",
+            "text": "Her iki yıldızın da bulutsudan (nebula) oluştuğunu doğru yazar.",
+            "points": 3
+          },
+          {
+            "id": "FB714-V9-E06-D2-P15-R2",
+            "text": "X yıldızı (küçük kütleli) için kırmızı dev → gezegenimsi bulutsu → beyaz cüce yolunu doğru yazar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Yalnız beyaz cüce sonucunu veya ara evreleri kısmen doğru yazar."
+          },
+          {
+            "id": "FB714-V9-E06-D2-P15-R3",
+            "text": "Y yıldızı (büyük kütleli) için kırmızı süperdev → süpernova → nötron yıldızı veya kara delik yolunu doğru yazar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Yalnız son yapıyı veya ara evreleri kısmen doğru yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-V9-E06-D2-P20-R1",
+            "text": "Her iki yıldızın da bulutsudan (nebula) oluştuğunu doğru yazar.",
+            "points": 4
+          },
+          {
+            "id": "FB714-V9-E06-D2-P20-R2",
+            "text": "X yıldızı (küçük kütleli) için kırmızı dev → gezegenimsi bulutsu → beyaz cüce yolunu doğru yazar.",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "Yalnız beyaz cüce sonucunu doğru yazar (iki ara evrenin her biri için 2 puanlık kısmi karşılık geçerlidir)."
+          },
+          {
+            "id": "FB714-V9-E06-D2-P20-R3",
+            "text": "Y yıldızı (büyük kütleli) için kırmızı süperdev → süpernova → nötron yıldızı veya kara delik yolunu doğru yazar.",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "Yalnız nötron yıldızı/kara delik sonucunu doğru yazar (iki ara evrenin her biri için 2 puanlık kısmi karşılık geçerlidir)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB714-V8-M02-D2",
+      "supersedes": "FB714-V8-M02",
+      "title": "Başlangıç kütlesi, yaşam süresi ve son evreler",
+      "stem": "Güneş benzeri küçük kütleli X ve çok büyük başlangıç kütleli Y yıldızları veriliyor. a) Yıldızların yaşam sürelerini başlangıç kütlelerine göre karşılaştırınız ve nedenini açıklayınız. b) X ve Y’nin yaşamlarının sonunda oluşabilecek yapıları, birer ara evre ile ilişkilendirerek yazınız.",
+      "sample_answer": "a) Başlangıç kütlesi çok büyük olan Y yıldızı yakıtını daha hızlı tükettiği için X yıldızından daha kısa yaşar (küçük kütleli X daha uzun yaşar). b) X yıldızı kırmızı dev veya gezegenimsi bulutsu ara evresinden geçerek beyaz cüceye; Y yıldızı kırmızı süperdev veya süpernova ara evresinden geçerek nötron yıldızına veya kara deliğe dönüşebilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-V8-M02-D2-P10-R1",
+            "text": "Başlangıç kütlesi büyük olan Y’nin yakıtını daha hızlı tükettiği için daha kısa yaşadığını (X’in daha uzun yaşadığını) belirtir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız Y’nin kısa/X’in uzun yaşadığını yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P10-R2",
+            "text": "X yıldızı için kırmızı dev veya gezegenimsi bulutsu ara evresini beyaz cüce sonucuyla doğru ilişkilendirir.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız beyaz cüce sonucunu doğru yazar."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P10-R3",
+            "text": "Y yıldızı için kırmızı süperdev veya süpernova ara evresini nötron yıldızı/kara delik sonucuyla doğru ilişkilendirir.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız nötron yıldızı/kara delik sonucunu doğru yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB714-V8-M02-D2-P15-R1",
+            "text": "Başlangıç kütlesi büyük olan Y’nin yakıtını daha hızlı tükettiği için daha kısa yaşadığını (X’in daha uzun yaşadığını) belirtir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Yalnız yaşam süresi sıralamasını yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P15-R2",
+            "text": "X yıldızı için kırmızı dev veya gezegenimsi bulutsu ara evresini beyaz cüce sonucuyla doğru ilişkilendirir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Yalnız beyaz cüce sonucunu doğru yazar."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P15-R3",
+            "text": "Y yıldızı için kırmızı süperdev veya süpernova ara evresini nötron yıldızı/kara delik sonucuyla doğru ilişkilendirir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Yalnız nötron yıldızı/kara delik sonucunu doğru yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-V8-M02-D2-P20-R1",
+            "text": "Başlangıç kütlesi büyük olan Y’nin yakıtını daha hızlı tükettiği için daha kısa yaşadığını (X’in daha uzun yaşadığını) belirtir.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Yalnız yaşam süresi sıralamasını yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P20-R2",
+            "text": "X yıldızı için kırmızı dev veya gezegenimsi bulutsu ara evresini beyaz cüce sonucuyla doğru ilişkilendirir.",
+            "points": 7,
+            "partial_points": 3,
+            "partial_description": "Yalnız beyaz cüce sonucunu doğru yazar."
+          },
+          {
+            "id": "FB714-V8-M02-D2-P20-R3",
+            "text": "Y yıldızı için kırmızı süperdev veya süpernova ara evresini nötron yıldızı/kara delik sonucuyla doğru ilişkilendirir.",
+            "points": 7,
+            "partial_points": 3,
+            "partial_description": "Yalnız nötron yıldızı/kara delik sonucunu doğru yazar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB714-V8-E05-D2",
+      "supersedes": "FB714-V8-E05",
+      "title": "Yıldız rengi, sıcaklık ve yaşam sonu ilişkisi",
+      "stem": "X mavi, Y sarı ve Z kırmızı bir yıldızdır. a) Bu yıldızları yüzey sıcaklığı en yüksekten en düşüğe doğru sıralayınız. b) Başlangıç kütlesi küçük (Güneş benzeri) ve çok büyük olan yıldızların yaşamlarının sonunda oluşabilecek yapıları ayrı ayrı yazınız.",
+      "sample_answer": "a) Yüzey sıcaklığı en yüksekten en düşüğe: X (mavi) > Y (sarı) > Z (kırmızı). b) Küçük kütleli (Güneş benzeri) yıldızların yaşamının sonunda beyaz cüce; çok büyük kütleli yıldızların yaşamının sonunda ise nötron yıldızı veya kara delik oluşabilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-V8-E05-D2-P10-R1",
+            "text": "Yıldızları yüzey sıcaklığı en yüksekten en düşüğe X (mavi) > Y (sarı) > Z (kırmızı) olarak doğru sıralar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "En sıcak veya en soğuk yıldızdan yalnız birini doğru belirler."
+          },
+          {
+            "id": "FB714-V8-E05-D2-P10-R2",
+            "text": "Küçük kütleli (Güneş benzeri) yıldızın yaşamının sonunda beyaz cüce oluşabileceğini doğru yazar.",
+            "points": 3
+          },
+          {
+            "id": "FB714-V8-E05-D2-P10-R3",
+            "text": "Çok büyük kütleli yıldızın yaşamının sonunda nötron yıldızı veya kara delik oluşabileceğini doğru yazar.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-V8-E05-D2-P20-R1",
+            "text": "Yıldızları yüzey sıcaklığı en yüksekten en düşüğe X (mavi) > Y (sarı) > Z (kırmızı) olarak doğru sıralar.",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "En sıcak veya en soğuk yıldızdan yalnız birini doğru belirler."
+          },
+          {
+            "id": "FB714-V8-E05-D2-P20-R2",
+            "text": "Küçük kütleli (Güneş benzeri) yıldızın yaşamının sonunda beyaz cüce oluşabileceğini doğru yazar.",
+            "points": 6
+          },
+          {
+            "id": "FB714-V8-E05-D2-P20-R3",
+            "text": "Çok büyük kütleli yıldızın yaşamının sonunda nötron yıldızı veya kara delik oluşabileceğini doğru yazar.",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB713-V8-E04-D2",
+      "supersedes": "FB713-V8-E04",
+      "title": "Haberleşme uydusu aksaması ve uzay kirliliğine çözüm",
+      "stem": "Bir haberleşme uydusu uzay enkazı nedeniyle hizmet dışı kalıyor. a) Günlük yaşamda etkilenebilecek bir hizmeti ve enkaz ile bu aksama arasındaki bağlantıyı açıklayınız. b) Bu tür riskleri azaltmaya yönelik uygulanabilir bir çözüm öneriniz ve riski nasıl azalttığını açıklayınız.",
+      "sample_answer": "a) Televizyon yayını, telefon/internet iletişimi veya veri aktarımı gibi haberleşme hizmetleri aksayabilir; çünkü enkaz parçası uyduya çarpıp hasar vererek uydunun sinyal iletimini durdurabilir. b) Görevini tamamlayan uyduların kontrollü biçimde yörüngeden çıkarılması veya mevcut enkazın yakalanıp uzaklaştırılması; yörüngedeki enkaz sayısını azalttığı için etkin uydularla çarpışma riskini düşürür.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-V8-E04-D2-P10-R1",
+            "text": "Günlük yaşamda etkilenebilecek bir haberleşme hizmetini yazar ve enkazın uyduya hasar vermesiyle aksama arasındaki bağlantıyı açıklar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız hizmeti yazar veya yalnız çarpışma/hasar bağlantısını belirtir."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P10-R2",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir (görev sonu kontrollü uzaklaştırma, enkaz toplama veya yeni enkazı önleme).",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Genel geçerli bir önlem fikri yazar ancak yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P10-R3",
+            "text": "Önerilen çözümün yörüngedeki parça sayısını azaltarak çarpışma riskini düşürdüğünü gerekçesiyle açıklar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Riskin azaldığını belirtir ancak gerekçesi eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-V8-E04-D2-P15-R1",
+            "text": "Günlük yaşamda etkilenebilecek bir haberleşme hizmetini yazar ve enkazın uyduya hasar vermesiyle aksama arasındaki bağlantıyı açıklar.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Yalnız hizmeti veya yalnız hasar bağlantısını belirtir."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P15-R2",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Genel geçerli bir önlem fikri yazar ancak yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P15-R3",
+            "text": "Önerilen çözümün yörüngedeki parça sayısını azaltarak çarpışma riskini düşürdüğünü gerekçesiyle açıklar.",
+            "points": 5,
+            "partial_points": 2,
+            "partial_description": "Riskin azaldığını belirtir ancak gerekçesi eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-V8-E04-D2-P20-R1",
+            "text": "Günlük yaşamda etkilenebilecek bir haberleşme hizmetini yazar ve enkazın uyduya hasar vermesiyle aksama arasındaki bağlantıyı açıklar.",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "Yalnız hizmeti veya yalnız hasar bağlantısını belirtir."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P20-R2",
+            "text": "Uzay kirliliğini azaltmaya yönelik uygulanabilir bir çözüm önerir.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Genel geçerli bir önlem fikri yazar ancak yöntemi netleştirmez."
+          },
+          {
+            "id": "FB713-V8-E04-D2-P20-R3",
+            "text": "Önerilen çözümün yörüngedeki parça sayısını azaltarak çarpışma riskini düşürdüğünü gerekçesiyle açıklar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Riskin azaldığını belirtir ancak gerekçesi eksik."
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB714-V8-E02-D2",
+      "supersedes": "FB714-V8-E02",
+      "title": "Yıldız yaşam yolunu belirleyen özellik ve Güneş’in evreleri",
+      "stem": "a) Bir yıldızın küçük kütleli ya da büyük kütleli yıldız yolundan hangisini izleyeceğini belirleyen temel özelliği yazınız. b) Güneş bu iki yoldan hangisini izler? Bu yolun son bölümünde görülen bir ara evreyi ve son durumda oluşabilecek yapıyı yazınız.",
+      "sample_answer": "a) Yıldızın başlangıç kütlesidir. b) Güneş küçük kütleli yıldız yolunu izler; yaşamının son bölümünde kırmızı dev veya gezegenimsi bulutsu ara evresinden geçerek beyaz cüceye dönüşür.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-V8-E02-D2-P10-R1",
+            "text": "Yıldızın izleyeceği yaşam yolunu belirleyen temel özelliğin başlangıç kütlesi olduğunu yazar.",
+            "points": 3
+          },
+          {
+            "id": "FB714-V8-E02-D2-P10-R2",
+            "text": "Güneş’in küçük kütleli yıldız yolunu izlediğini belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB714-V8-E02-D2-P10-R3",
+            "text": "Bu yolun son bölümündeki geçerli bir ara evreyi (kırmızı dev veya gezegenimsi bulutsu) yazar.",
+            "points": 2
+          },
+          {
+            "id": "FB714-V8-E02-D2-P10-R4",
+            "text": "Son durumda oluşabilecek yapının beyaz cüce olduğunu doğru yazar.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-V8-E02-D2-P20-R1",
+            "text": "Yıldızın izleyeceği yaşam yolunu belirleyen temel özelliğin başlangıç kütlesi olduğunu yazar.",
+            "points": 6
+          },
+          {
+            "id": "FB714-V8-E02-D2-P20-R2",
+            "text": "Güneş’in küçük kütleli yıldız yolunu izlediğini belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB714-V8-E02-D2-P20-R3",
+            "text": "Bu yolun son bölümündeki geçerli bir ara evreyi (kırmızı dev veya gezegenimsi bulutsu) yazar.",
+            "points": 4
+          },
+          {
+            "id": "FB714-V8-E02-D2-P20-R4",
+            "text": "Son durumda oluşabilecek yapının beyaz cüce olduğunu doğru yazar.",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB714-V8-M03-D2",
+      "supersedes": "FB714-V8-M03",
+      "title": "Işık yılı ve yıldızların yaşam sonları",
+      "stem": "a) Bir öğrenci “Proxima Centauri Dünya’dan yaklaşık 4,2 ışık yılı uzaktadır. Öyleyse ışık yılı bir zaman birimidir.” diyor. Yanılgıyı düzeltiniz ve ışık yılını tanımlayınız. b) Güneş benzeri küçük kütleli bir yıldız ile çok büyük başlangıç kütleli bir yıldızın yaşamlarının sonunda oluşabilecek birer yapıyı ayrı ayrı yazınız.",
+      "sample_answer": "a) Işık yılı bir zaman birimi değil, uzaklık (mesafe) birimidir; ışığın boşlukta bir yılda aldığı yolu ifade eder. b) Güneş benzeri küçük kütleli yıldızın yaşamının sonunda beyaz cüce; çok büyük kütleli yıldızın yaşamının sonunda ise nötron yıldızı veya kara delik oluşabilir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB714-V8-M03-D2-P10-R1",
+            "text": "Işık yılının zaman değil uzaklık birimi olduğunu belirterek ışığın bir yılda aldığı yol olarak tanımlar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız uzaklık birimi olduğunu yazar, tanım eksik."
+          },
+          {
+            "id": "FB714-V8-M03-D2-P10-R2",
+            "text": "Güneş benzeri küçük kütleli yıldızın sonunda beyaz cüce oluşabileceğini yazar.",
+            "points": 3
+          },
+          {
+            "id": "FB714-V8-M03-D2-P10-R3",
+            "text": "Çok büyük kütleli yıldızın sonunda nötron yıldızı veya kara delik oluşabileceğini yazar.",
+            "points": 3
+          }
+        ],
+        "15": [
+          {
+            "id": "FB714-V8-M03-D2-P15-R1",
+            "text": "Işık yılının zaman değil uzaklık birimi olduğunu belirterek ışığın bir yılda aldığı yol olarak tanımlar.",
+            "points": 6,
+            "partial_points": 3,
+            "partial_description": "Yalnız uzaklık birimi olduğunu yazar, tanım eksik."
+          },
+          {
+            "id": "FB714-V8-M03-D2-P15-R2",
+            "text": "Güneş benzeri küçük kütleli yıldızın sonunda beyaz cüce oluşabileceğini yazar.",
+            "points": 5
+          },
+          {
+            "id": "FB714-V8-M03-D2-P15-R3",
+            "text": "Çok büyük kütleli yıldızın sonunda nötron yıldızı veya kara delik oluşabileceğini yazar.",
+            "points": 4
+          }
+        ],
+        "20": [
+          {
+            "id": "FB714-V8-M03-D2-P20-R1",
+            "text": "Işık yılının zaman değil uzaklık birimi olduğunu belirterek ışığın bir yılda aldığı yol olarak tanımlar.",
+            "points": 8,
+            "partial_points": 4,
+            "partial_description": "Yalnız uzaklık birimi olduğunu yazar, tanım eksik."
+          },
+          {
+            "id": "FB714-V8-M03-D2-P20-R2",
+            "text": "Güneş benzeri küçük kütleli yıldızın sonunda beyaz cüce oluşabileceğini yazar.",
+            "points": 6
+          },
+          {
+            "id": "FB714-V8-M03-D2-P20-R3",
+            "text": "Çok büyük kütleli yıldızın sonunda nötron yıldızı veya kara delik oluşabileceğini yazar.",
+            "points": 6
+          }
+        ]
+      }
+    }
+  ],
+  "extra_exclusions": [
+    [
+      "FB714-V9-E06-D2",
+      "FB714-V8-M02-D2"
+    ],
+    [
+      "FB714-V9-E06-D2",
+      "FB714-V8-M03-D2"
+    ],
+    [
+      "FB714-V8-M02-D2",
+      "FB714-V8-M03-D2"
+    ]
+  ]
+}
