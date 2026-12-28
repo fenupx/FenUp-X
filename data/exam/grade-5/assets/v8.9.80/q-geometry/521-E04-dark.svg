@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+  
+  
+      <!-- Askı halkası -->
+      <circle cx="160" cy="24" r="12" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+      <!-- Gövde -->
+      <rect x="122" y="38" width="106" height="258" rx="14" fill="#1e293b" stroke="#cbd5e1" stroke-width="2.2"/>
+      <!-- Ölçek çizgisi -->
+      <line x1="150" y1="58" x2="150" y2="278" stroke="#cbd5e1" stroke-width="2"/>
+      <line x1="150" y1="58" x2="176" y2="58" stroke="#e2e8f0" stroke-width="2.4"/>
+<text x="184" y="63" font-size="13" font-weight="700" fill="#e2e8f0">0 N</text>
+<line x1="150" y1="80" x2="166" y2="80" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="102" x2="166" y2="102" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="124" x2="166" y2="124" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="146" x2="166" y2="146" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="168" x2="176" y2="168" stroke="#e2e8f0" stroke-width="2.4"/>
+<line x1="150" y1="190" x2="166" y2="190" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="212" x2="166" y2="212" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="234" x2="166" y2="234" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="256" x2="166" y2="256" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="278" x2="176" y2="278" stroke="#e2e8f0" stroke-width="2.4"/>
+<text x="184" y="283" font-size="13" font-weight="700" fill="#e2e8f0">20 N</text>
+      <!-- Kırmızı gösterge tam 6. çizgide -->
+      <polygon points="146,190 130,183 130,197" fill="#f87171"/>
+      <line x1="146" y1="190" x2="176" y2="190" stroke="#f87171" stroke-width="3"/>
+      <text x="80" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#f87171">Gösterge</text>
+      <!-- Alt kanca -->
+      <path d="M 175 296 L 175 314 A 11 11 0 1 1 164 325" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

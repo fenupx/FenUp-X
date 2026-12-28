@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+  
+  
+      
+        <circle cx="190" cy="160" r="142" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <text x="190" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0">5</text>
+      
+        <circle cx="190" cy="160" r="114" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <text x="190" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0">4</text>
+      
+        <circle cx="190" cy="160" r="86" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <text x="190" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0">3</text>
+      
+        <circle cx="190" cy="160" r="58" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <text x="190" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0">2</text>
+      
+        <circle cx="190" cy="160" r="30" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+        <text x="190" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#e2e8f0">1</text>
+      
+      <text x="190" y="312" text-anchor="middle" font-size="11" fill="#94a3b8">İçten dışa 5 boş halka (1: en iç, 5: en dış)</text>
+    
+</svg>

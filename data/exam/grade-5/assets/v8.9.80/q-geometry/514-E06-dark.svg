@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" role="img">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+  
+  
+      <defs>
+        <marker id="arr514e6-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+        </marker>
+      </defs>
+      <text x="290" y="22" text-anchor="middle" font-size="12" fill="#94a3b8">Kuzeyden üstten görünüm (ölçekli değildir)</text>
+      <!-- Dünya yörüngesi (Güneş merkezli, cx=150, cy=170, r=210) -->
+      <path d="M 150 40 A 210 130 0 1 0 150 300 A 210 130 0 1 0 150 40" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6 5"/>
+      <!-- 1: Dünya yörünge CCW oku (üst yayda sağdan sola) -->
+      <path d="M 275 68 A 210 130 0 0 0 185 43" fill="none" stroke="#38bdf8" stroke-width="2.6" marker-end="url(#arr514e6-dark)"/>
+      <circle cx="235" cy="40" r="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="235" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0">1</text>
+      <!-- Güneş -->
+      <circle cx="150" cy="170" r="42" fill="#fbbf24" stroke="#f59e0b" stroke-width="2.4"/>
+      <text x="150" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Güneş</text>
+      <!-- Dünya (sağda: 360, 170) -->
+      <circle cx="360" cy="170" r="26" fill="#3b82f6" stroke="#93c5fd" stroke-width="2"/>
+      <text x="360" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Dünya</text>
+      <!-- 2: Dünya eksen CCW oku (üstten sola doğru) -->
+      <path d="M 380 144 A 34 34 0 0 0 338 146" fill="none" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arr514e6-dark)"/>
+      <circle cx="358" cy="122" r="11" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="358" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#e2e8f0">2</text>
+      <!-- Ay yörüngesi (Dünya merkezli, r=86) -->
+      <circle cx="360" cy="170" r="86" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4 4"/>
+      <!-- 3: Ay yörünge CCW oku (altta soldan sağa) -->
+      <path d="M 326 249 A 86 86 0 0 0 398 247" fill="none" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arr514e6-dark)"/>
+      <circle cx="362" cy="276" r="11" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="362" y="280" text-anchor="middle" font-size="11" font-weight="700" fill="#e2e8f0">3</text>
+      <!-- Ay (sağda: 446, 170) -->
+      <circle cx="446" cy="170" r="15" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+      <text x="446" y="174" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Ay</text>
+      <!-- 4: Ay eksen CCW oku (üstten sola doğru) -->
+      <path d="M 460 152 A 22 22 0 0 0 432 152" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arr514e6-dark)"/>
+      <circle cx="446" cy="130" r="11" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+      <text x="446" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#e2e8f0">4</text>
+    
+</svg>
