@@ -1,0 +1,246 @@
+{
+  "version": "g7-davos-v8.9.78",
+  "date": "2026-12-28",
+  "archive_ids": [
+    "FB714-V8-E06",
+    "FB722-B-V1-H01",
+    "FB723-B-V1-H01",
+    "FB722-V8-E01",
+    "FB722-V8-E06",
+    "FB722-B-V1-M01"
+  ],
+  "superseding_questions": [
+    {
+      "id": "FB714-V9-E06",
+      "supersedes": "FB714-V8-E06",
+      "title": "İki yıldız ve ışık yılı",
+      "stem": "Dünya’ya en yakın yıldızlardan Proxima Centauri yaklaşık 4,2 ışık yılı, Kutup Yıldızı ise yaklaşık 430 ışık yılı uzaklıktadır. Bu iki yıldızdan aynı anda yola çıkan ışıklardan hangisi Dünya’ya daha geç ulaşır? Neden?",
+      "sample_answer": "Kutup Yıldızı’nın ışığı daha geç ulaşır. Çünkü Kutup Yıldızı Dünya’ya daha uzaktır (430 ışık yılı > 4,2 ışık yılı) ve ışığın daha uzun mesafeyi katetmesi daha uzun sürer.",
+      "rubric_texts": {
+        "P10-R1": "Kutup Yıldızı’nın ışığının daha geç ulaşacağını doğru belirtir.",
+        "P10-R2": "Kutup Yıldızı’nın Dünya’ya daha uzak olduğunu (430 ışık yılı > 4,2 ışık yılı) gerekçe olarak açıklar.",
+        "P20-R1": "Kutup Yıldızı’nın ışığının daha geç ulaşacağını doğru belirtir.",
+        "P20-R2": "Kutup Yıldızı’nın Dünya’ya daha uzak olduğunu (430 ışık yılı > 4,2 ışık yılı) gerekçe olarak açıklar."
+      }
+    },
+    {
+      "id": "FB722-B-V2-H01",
+      "supersedes": "FB722-B-V1-H01",
+      "stem": "Arabalar aynı yerde, yatay raylarda ilerliyor. Yükseklikler ortak zemin düzeyinden ölçülüyor. Üç arabanın verileri tabloda verilmiştir. K ve L’nin kinetik ve çekim potansiyel enerjilerini ayrı ayrı karşılaştırıp gerekçelendiriniz. Bir öğrenci “M’nin kütlesi daha büyük olduğundan kinetik enerjisi kesinlikle K’den büyüktür” diyor. K ve M’nin kütle ve süratleri birlikte değerlendirildiğinde yalnız kütleye dayanarak M’nin kinetik enerjisinin K’den büyük olduğu kesin olarak söylenebilir mi? Neden? Yalnız kütle etkisini incelemek için hareket koşulunda neyi eşitlersiniz?"
+    },
+    {
+      "id": "FB723-B-V2-H01",
+      "supersedes": "FB723-B-V1-H01",
+      "sample_answer": "İddia desteklenmez. R’nin kinetik enerjisi azalırken sürtünme nedeniyle enerjinin bir bölümü ısıl enerjiye dönüşmüştür. Tekerlek ve yüzeydeki ısınma bunu destekler. Araba, yüzey ve yakın çevre birlikte düşünüldüğünde enerji yok olmaz. Özdeş arabalar, başlangıç yüksekliği, aynı rampa veya bırakma biçimi sabit tutulmuştur; bunlardan biri yeterlidir."
+    },
+    {
+      "id": "FB722-V8-E01-D1",
+      "supersedes": "FB722-V8-E01",
+      "title": "Kinetik ve çekim potansiyel enerjisini karşılaştırma",
+      "stem": "Eşit kütleli K ve L arabaları aynı yerde, tabloda verilen koşullarda yatay ilerliyor. a) Kinetik enerjilerini karşılaştırıp gerekçelendiriniz. b) Ortak zemine göre çekim potansiyel enerjilerini karşılaştırıp gerekçelendiriniz.",
+      "sample_answer": "a) L; kütleler eşitken daha süratlidir. b) L; aynı yerde ağırlıkları eşittir ve L daha yüksektedir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-V8-E01-D1-P10-R1",
+            "text": "Kinetik enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-V8-E01-D1-P10-R2",
+            "text": "Kütlelerin eşit olduğunu ve L’nin süratinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-V8-E01-D1-P10-R3",
+            "text": "Çekim potansiyel enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-V8-E01-D1-P10-R4",
+            "text": "Aynı yerde ağırlıkların eşit olduğunu ve seçtiği aracın daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-V8-E01-D1-P20-R1",
+            "text": "Kinetik enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-V8-E01-D1-P20-R2",
+            "text": "Kütlelerin eşit olduğunu ve L’nin süratinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 6
+          },
+          {
+            "id": "FB722-V8-E01-D1-P20-R3",
+            "text": "Çekim potansiyel enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-V8-E01-D1-P20-R4",
+            "text": "Aynı yerde ağırlıkların eşit olduğunu ve seçtiği aracın daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 6
+          }
+        ]
+      },
+      "visual": {
+        "kind": "html_card",
+        "pedagogical_visual": true,
+        "alt": "K: 2 m/s ve 1 m. L: 4 m/s ve 3 m.",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th scope=\"col\">Araba</th><th scope=\"col\">Sürat</th><th scope=\"col\">Yükseklik</th></tr></thead><tbody><tr><th scope=\"row\">K</th><td>2 m/s</td><td>1 m</td></tr><tr><th scope=\"row\">L</th><td>4 m/s</td><td>3 m</td></tr></tbody></table>"
+      }
+    },
+    {
+      "id": "FB722-V8-E06-D1",
+      "supersedes": "FB722-V8-E06",
+      "title": "Kinetik ve çekim potansiyel enerjisini karşılaştırma",
+      "stem": "Eşit kütleli K ve L arabaları aynı yerde, tabloda verilen koşullarda yatay ilerliyor. a) Kinetik enerjilerini karşılaştırıp gerekçelendiriniz. b) Ortak zemine göre çekim potansiyel enerjilerini karşılaştırıp gerekçelendiriniz.",
+      "sample_answer": "a) L; eşit kütlede daha süratlidir. b) K; aynı yerde ağırlıklar eşittir ve K daha yüksektedir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-V8-E06-D1-P10-R1",
+            "text": "Kinetik enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-V8-E06-D1-P10-R2",
+            "text": "Kütlelerin eşit olduğunu ve L’nin süratinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-V8-E06-D1-P10-R3",
+            "text": "Çekim potansiyel enerjisi daha büyük olan aracın K olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-V8-E06-D1-P10-R4",
+            "text": "Aynı yerde ağırlıkların eşit olduğunu ve seçtiği aracın daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-V8-E06-D1-P20-R1",
+            "text": "Kinetik enerjisi daha büyük olan aracın L olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-V8-E06-D1-P20-R2",
+            "text": "Kütlelerin eşit olduğunu ve L’nin süratinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 6
+          },
+          {
+            "id": "FB722-V8-E06-D1-P20-R3",
+            "text": "Çekim potansiyel enerjisi daha büyük olan aracın K olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-V8-E06-D1-P20-R4",
+            "text": "Aynı yerde ağırlıkların eşit olduğunu ve seçtiği aracın daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 6
+          }
+        ]
+      },
+      "visual": {
+        "kind": "html_card",
+        "pedagogical_visual": true,
+        "alt": "K: 2 m/s ve 3 m. L: 4 m/s ve 1 m.",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th scope=\"col\">Araba</th><th scope=\"col\">Sürat</th><th scope=\"col\">Yükseklik</th></tr></thead><tbody><tr><th scope=\"row\">K</th><td>2 m/s</td><td>3 m</td></tr><tr><th scope=\"row\">L</th><td>4 m/s</td><td>1 m</td></tr></tbody></table>"
+      }
+    },
+    {
+      "id": "FB722-B-V1-M01-D1",
+      "supersedes": "FB722-B-V1-M01",
+      "title": "Kinetik ve çekim potansiyel enerjisini karşılaştırma",
+      "stem": "Görseldeki özdeş boyutlu kutuların bulunduğu raflar aynı zeminden ölçülmektedir. X ile Y aynı yüksekliktedir. Y’nin kütlesi daha büyüktür. Z, X ile eşit kütlede ve daha yüksek raftadır. Üçü de kendi rafının üzerinde aynı süratle yatay hareket ediyor. a) Y ile X’in kinetik enerjilerini karşılaştırıp gerekçelendiriniz. b) Z ile X’in çekim potansiyel enerjilerini karşılaştırıp gerekçelendiriniz. c) Z ile X’in kinetik enerjilerini karşılaştırınız.",
+      "sample_answer": "a) Y’nin kinetik enerjisi daha büyüktür; süratler eşitken Y’nin kütlesi daha büyüktür. b) Z daha yüksektedir, aynı yerde ağırlıklar eşit olduğundan Z’nin çekim potansiyel enerjisi daha büyüktür. c) Süratleri ve kütleleri eşit olduğu için kinetik enerjileri eşittir.",
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB722-B-V1-M01-D1-P10-R1",
+            "text": "Y’nin kinetik enerjisinin daha büyük olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P10-R2",
+            "text": "Eşit süratte Y’nin kütlesinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P10-R3",
+            "text": "Z’nin çekim potansiyel enerjisinin daha büyük olduğunu belirtir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P10-R4",
+            "text": "Aynı yerde ağırlıkların eşit ve Z’nin daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 2
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P10-R5",
+            "text": "X ile Z’nin kinetik enerjilerinin eşit olduğunu belirtir.",
+            "points": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "FB722-B-V1-M01-D1-P15-R1",
+            "text": "Y’nin kinetik enerjisinin daha büyük olduğunu belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P15-R2",
+            "text": "Eşit süratte Y’nin kütlesinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P15-R3",
+            "text": "Z’nin çekim potansiyel enerjisinin daha büyük olduğunu belirtir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P15-R4",
+            "text": "Aynı yerde ağırlıkların eşit ve Z’nin daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 3
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P15-R5",
+            "text": "X ile Z’nin kinetik enerjilerinin eşit olduğunu belirtir.",
+            "points": 3
+          }
+        ],
+        "20": [
+          {
+            "id": "FB722-B-V1-M01-D1-P20-R1",
+            "text": "Y’nin kinetik enerjisinin daha büyük olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P20-R2",
+            "text": "Eşit süratte Y’nin kütlesinin daha büyük olduğunu gerekçe gösterir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P20-R3",
+            "text": "Z’nin çekim potansiyel enerjisinin daha büyük olduğunu belirtir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P20-R4",
+            "text": "Aynı yerde ağırlıkların eşit ve Z’nin daha yüksekte olduğunu gerekçe gösterir.",
+            "points": 4
+          },
+          {
+            "id": "FB722-B-V1-M01-D1-P20-R5",
+            "text": "X ile Z’nin kinetik enerjilerinin eşit olduğunu belirtir.",
+            "points": 4
+          }
+        ]
+      },
+      "visual": null
+    }
+  ]
+}

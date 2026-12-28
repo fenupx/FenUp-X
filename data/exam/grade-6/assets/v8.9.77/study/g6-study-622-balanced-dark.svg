@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="system-ui,-apple-system,sans-serif">
+  
+  <defs>
+    <marker id="bW" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#f87171"/></marker>
+    <marker id="bE" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#38bdf8"/></marker>
+    <marker id="bG" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#4ade80"/></marker>
+  </defs>
+  <text x="410" y="26" text-anchor="middle" fill="#e2e8f0" font-size="15" font-weight="700">Dengelenmiş ve Dengelenmemiş Kuvvetler (Başlangıçta Durgun Cisim)</text>
+  <!-- Left: Balanced -->
+  <rect x="20" y="44" width="380" height="208" rx="10" fill="rgba(15,23,42,0.72)" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="210" y="70" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">Durum 1: Dengelenmiş Kuvvetler</text>
+  <rect x="172" y="106" width="76" height="46" rx="8" fill="#1e293b" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="210" y="134" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Cisim</text>
+  <line x1="172" y1="129" x2="92" y2="129" stroke="#f87171" stroke-width="4" marker-end="url(#bW)"/>
+  <text x="132" y="118" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">4 N (Batı)</text>
+  <line x1="248" y1="129" x2="328" y2="129" stroke="#38bdf8" stroke-width="4" marker-end="url(#bE)"/>
+  <text x="288" y="118" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">4 N (Doğu)</text>
+  <text x="210" y="186" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Bileşke Kuvvet: R = 0 N</text>
+  <text x="210" y="210" text-anchor="middle" fill="#94a3b8" font-size="12">Durgun cisim durmaya devam eder.</text>
+  <text x="210" y="232" text-anchor="middle" fill="#94a3b8" font-size="11">(Hareket hâlindeyse sabit süratle yoluna devam eder.)</text>
+
+  <!-- Right: Unbalanced -->
+  <rect x="420" y="44" width="380" height="208" rx="10" fill="rgba(15,23,42,0.72)" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="610" y="70" text-anchor="middle" fill="#fb923c" font-size="14" font-weight="700">Durum 2: Dengelenmemiş Kuvvetler</text>
+  <rect x="556" y="106" width="76" height="46" rx="8" fill="#1e293b" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="594" y="134" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Cisim</text>
+  <line x1="556" y1="129" x2="476" y2="129" stroke="#f87171" stroke-width="4" marker-end="url(#bW)"/>
+  <text x="516" y="118" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">4 N (Batı)</text>
+  <line x1="632" y1="129" x2="762" y2="129" stroke="#38bdf8" stroke-width="4" marker-end="url(#bE)"/>
+  <text x="698" y="118" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">7 N (Doğu)</text>
+  <text x="610" y="186" text-anchor="middle" fill="#fb923c" font-size="13" font-weight="700">Bileşke Kuvvet: R = 3 N (Doğu)</text>
+  <text x="610" y="210" text-anchor="middle" fill="#94a3b8" font-size="12">Durgun cisim doğu yönünde harekete geçer</text>
+  <text x="610" y="232" text-anchor="middle" fill="#94a3b8" font-size="11">ve hareket durumu değişir (hızlanır / yön değiştirir).</text>
+</svg>

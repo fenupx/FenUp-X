@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="820" height="270" fill="#ffffff" rx="10"/>
+  <defs>
+    <marker id="rIn" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#a16207"/></marker>
+    <marker id="rOut" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,1 L7,4 L0,7 Z" fill="#0284c7"/></marker>
+  </defs>
+  <text x="410" y="26" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">Düzgün Yansıma ve Dağınık Yansıma Karşılaştırması</text>
+  <!-- Left: Regular -->
+  <rect x="20" y="44" width="380" height="210" rx="10" fill="#f8fafc" stroke="#0284c7"/>
+  <text x="210" y="68" text-anchor="middle" fill="#0284c7" font-size="14" font-weight="700">Düzgün Yansıma (Pürüzsüz Yüzey)</text>
+  <line x1="60" y1="196" x2="360" y2="196" stroke="#0f172a" stroke-width="4"/>
+  
+    <line x1="65" y1="96" x2="120" y2="194" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+    <line x1="120" y1="194" x2="175" y2="96" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  
+    <line x1="120" y1="96" x2="175" y2="194" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+    <line x1="175" y1="194" x2="230" y2="96" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  
+    <line x1="175" y1="96" x2="230" y2="194" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+    <line x1="230" y1="194" x2="285" y2="96" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  
+  <text x="115" y="90" text-anchor="middle" fill="#a16207" font-size="11" font-weight="700">Paralel gelen ışınlar</text>
+  <text x="305" y="90" text-anchor="middle" fill="#0284c7" font-size="11" font-weight="700">Paralel yansıyan ışınlar</text>
+  <text x="210" y="224" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Düz ayna, durgun su, düz alüminyum folyo</text>
+  <text x="210" y="242" text-anchor="middle" fill="#475569" font-size="11">Net ve parlak görüntü oluşur.</text>
+
+  <!-- Right: Diffuse -->
+  <rect x="420" y="44" width="380" height="210" rx="10" fill="#f8fafc" stroke="#c2410c"/>
+  <text x="610" y="68" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">Dağınık Yansıma (Pürüzlü Yüzey)</text>
+  <path d="M460,196 L485,186 L510,200 L540,184 L570,198 L605,185 L635,200 L670,186 L700,198 L735,188 L760,196" fill="none" stroke="#0f172a" stroke-width="3.5"/>
+  <!-- 3 parallel incoming, scattered outgoing -->
+  <line x1="470" y1="96" x2="525" y2="190" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+  <line x1="525" y1="190" x2="508" y2="94" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  <line x1="530" y1="96" x2="585" y2="190" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+  <line x1="585" y1="190" x2="660" y2="108" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  <line x1="590" y1="96" x2="645" y2="190" stroke="#a16207" stroke-width="2.5" marker-end="url(#rIn)"/>
+  <line x1="645" y1="190" x2="740" y2="128" stroke="#0284c7" stroke-width="2.5" marker-end="url(#rOut)"/>
+  <text x="610" y="224" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Buruşuk folyo, dalgalı su, kâğıt, duvar</text>
+  <text x="610" y="242" text-anchor="middle" fill="#475569" font-size="11">Işınlar farklı yönlere dağılır; net görüntü oluşmaz.</text>
+</svg>

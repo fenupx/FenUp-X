@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="system-ui,-apple-system,sans-serif">
+  
+  <defs>
+    <marker id="vArr" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,1 L8,4.5 L0,8 Z" fill="#4ade80"/></marker>
+  </defs>
+  <text x="410" y="26" text-anchor="middle" fill="#e2e8f0" font-size="15" font-weight="700">Sürat ve Hız Kavramlarının Nitel Karşılaştırması</text>
+  <rect x="24" y="46" width="772" height="142" rx="10" fill="rgba(15,23,42,0.72)" stroke="#334155"/>
+  <!-- Curved path (Alınan Yol) arcing cleanly ABOVE the displacement line -->
+  <path d="M120,136 C200,52 310,95 410,60 C520,28 620,86 700,136" fill="none" stroke="#fb923c" stroke-width="3.5" stroke-dasharray="9 6"/>
+  <!-- Straight directed displacement (Yer Değiştirme) -->
+  <line x1="128" y1="136" x2="684" y2="136" stroke="#4ade80" stroke-width="4" marker-end="url(#vArr)"/>
+  <!-- Start A & End B -->
+  <circle cx="120" cy="136" r="14" fill="#38bdf8"/>
+  <text x="120" y="141" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">A</text>
+  <text x="120" y="168" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">Başlangıç</text>
+  <circle cx="700" cy="136" r="14" fill="#c084fc"/>
+  <text x="700" y="141" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">B</text>
+  <text x="700" y="168" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">Bitiş</text>
+  <!-- Labels -->
+  <text x="270" y="64" text-anchor="middle" fill="#fb923c" font-size="13" font-weight="700">Alınan Yol (İzlenen Parkur / Rota)</text>
+  <text x="410" y="162" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700">Yer Değiştirme (A'dan B'ye En Kısa Yönlü Uzaklık →)</text>
+
+  <!-- Summary cards -->
+  <rect x="24" y="200" width="376" height="58" rx="8" fill="rgba(15,23,42,0.72)" stroke="#fb923c"/>
+  <text x="212" y="222" text-anchor="middle" fill="#fb923c" font-size="13" font-weight="700">Sürat = Birim Zamanda Alınan Yol</text>
+  <text x="212" y="244" text-anchor="middle" fill="#94a3b8" font-size="11.5">Yön belirtilmez (yönsüz büyüklük).</text>
+
+  <rect x="420" y="200" width="376" height="58" rx="8" fill="rgba(15,23,42,0.72)" stroke="#4ade80"/>
+  <text x="608" y="222" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700">Hız = Birim Zamandaki Yer Değiştirme</text>
+  <text x="608" y="244" text-anchor="middle" fill="#94a3b8" font-size="11.5">Yön belirtilir (yönlü büyüklük; yön değişirse hız değişir).</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" width="900" height="292" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="900" height="292" fill="#ffffff" rx="10"/>
+  <text x="450" y="26" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">Güneş Sistemi Modeli: İç ve Dış Gezegenler</text>
+  <circle cx="62" cy="135" r="46" fill="#f59e0b"/>
+  <text x="62" y="140" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">Güneş</text>
+  <g transform="translate(70,0)">
+  <rect x="356" y="66" width="38" height="138" rx="8" fill="#f1f5f9" stroke="#475569" stroke-dasharray="4 3"/>
+  <circle cx="370" cy="95" r="2.2" fill="#475569"/><circle cx="381" cy="116" r="2.5" fill="#475569"/>
+  <circle cx="368" cy="138" r="2" fill="#475569"/><circle cx="383" cy="158" r="2.3" fill="#475569"/><circle cx="372" cy="180" r="2" fill="#475569"/>
+  <text x="375" y="56" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">Asteroit</text>
+  <text x="375" y="220" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">Kuşağı</text>
+  <path d="M100,236 L100,244 L338,244 L338,236" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <text x="219" y="260" text-anchor="middle" fill="#0284c7" font-size="12" font-weight="700">İç (Karasal) Gezegenler</text>
+  <path d="M408,236 L408,244 L772,244 L772,236" fill="none" stroke="#c2410c" stroke-width="2"/>
+  <text x="590" y="260" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">Dış (Gazsal) Gezegenler — Dördünde de halka var</text>
+  
+    
+    
+    
+    <circle cx="118" cy="135" r="9" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+    <text x="118" y="164" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Merkür</text>
+  
+    
+    
+    
+    <circle cx="182" cy="135" r="14" fill="#eab308" stroke="#334155" stroke-width="1.2"/>
+    <text x="182" y="169" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Venüs</text>
+  
+    
+    
+    
+    <circle cx="252" cy="135" r="15" fill="#3b82f6" stroke="#334155" stroke-width="1.2"/>
+    <text x="252" y="170" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Dünya</text>
+  
+    
+    
+    
+    <circle cx="318" cy="135" r="11" fill="#ef4444" stroke="#334155" stroke-width="1.2"/>
+    <text x="318" y="166" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Mars</text>
+  
+    <ellipse cx="446" cy="135" rx="46.4" ry="8.96" fill="none" stroke="#475569" stroke-width="1" stroke-opacity="0.48" transform="rotate(-12 446 135)"/>
+    
+    
+    <circle cx="446" cy="135" r="32" fill="#d97706" stroke="#334155" stroke-width="1.2"/>
+    <text x="446" y="187" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Jüpiter</text>
+  
+    
+    <ellipse cx="560" cy="135" rx="48.1" ry="11.44" fill="none" stroke="#c2410c" stroke-width="3.2" transform="rotate(-14 560 135)"/>
+    
+    <circle cx="560" cy="135" r="26" fill="#f59e0b" stroke="#334155" stroke-width="1.2"/>
+    <text x="560" y="181" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Satürn</text>
+  
+    
+    
+    <ellipse cx="662" cy="135" rx="6.12" ry="27" fill="none" stroke="#475569" stroke-width="1.3" stroke-opacity="0.65"/>
+    <circle cx="662" cy="135" r="18" fill="#38bdf8" stroke="#334155" stroke-width="1.2"/>
+    <text x="662" y="173" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Uranüs</text>
+  
+    <ellipse cx="742" cy="135" rx="24.65" ry="4.760000000000001" fill="none" stroke="#475569" stroke-width="1" stroke-opacity="0.48" transform="rotate(-12 742 135)"/>
+    
+    
+    <circle cx="742" cy="135" r="17" fill="#2563eb" stroke="#334155" stroke-width="1.2"/>
+    <text x="742" y="172" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Neptün</text>
+  
+  </g>
+  <text x="450" y="284" text-anchor="middle" fill="#475569" font-size="11">Şematik gösterim: boyutlar ve uzaklıklar ölçekli değildir; Jüpiter ve Neptün’ün halkaları incedir, Satürn’ünki belirgindir.</text>
+</svg>

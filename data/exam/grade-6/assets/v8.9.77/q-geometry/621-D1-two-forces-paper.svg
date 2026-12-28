@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 150" width="576" height="150" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="576" height="150" fill="#ffffff"/>
+  <defs>
+    <marker id="e" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,1 L8,4.5 L0,8 Z" fill="#0369a1"/></marker>
+    <marker id="w" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,1 L8,4.5 L0,8 Z" fill="#b91c1c"/></marker>
+  </defs>
+  <line x1="0" y1="30" x2="0" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="36" y1="30" x2="36" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="72" y1="30" x2="72" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="108" y1="30" x2="108" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="144" y1="30" x2="144" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="180" y1="30" x2="180" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="216" y1="30" x2="216" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="252" y1="30" x2="252" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="288" y1="30" x2="288" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="324" y1="30" x2="324" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="360" y1="30" x2="360" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="396" y1="30" x2="396" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="432" y1="30" x2="432" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="468" y1="30" x2="468" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="504" y1="30" x2="504" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="540" y1="30" x2="540" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="576" y1="30" x2="576" y2="138" stroke="#94a3b8" stroke-width="1"/><line x1="0" y1="30" x2="576" y2="30" stroke="#94a3b8" stroke-width="1"/><line x1="0" y1="66" x2="576" y2="66" stroke="#94a3b8" stroke-width="1"/><line x1="0" y1="102" x2="576" y2="102" stroke="#94a3b8" stroke-width="1"/><line x1="0" y1="138" x2="576" y2="138" stroke="#94a3b8" stroke-width="1"/>
+  <text x="6" y="20" fill="#0f172a" font-size="12" font-weight="700">← Batı</text>
+  <text x="570" y="20" text-anchor="end" fill="#0f172a" font-size="12" font-weight="700">Doğu →</text>
+  <text x="288" y="20" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">1 kare = 2 N</text>
+  <rect x="182" y="70" width="32" height="28" rx="4" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="198" y="89" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="800">K</text>
+  <line x1="180" y1="84" x2="6" y2="84" stroke="#b91c1c" stroke-width="4" marker-end="url(#w)"/>
+  <line x1="216" y1="84" x2="536" y2="84" stroke="#0369a1" stroke-width="4" marker-end="url(#e)"/>
+  <text x="288" y="144" text-anchor="middle" fill="#0f172a" font-size="11">K cismine etki eden iki kuvvet (şematik; kare sayısından okuyunuz)</text>
+</svg>

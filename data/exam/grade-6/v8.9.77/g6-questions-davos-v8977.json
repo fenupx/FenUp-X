@@ -1,0 +1,3127 @@
+{
+  "version": "g6-davos-v8.9.77",
+  "grade": 6,
+  "note": "Davos ikinci denetim: yeni sürümlü ID’ler. Eski sorular tarihsel arşivde değişmeden korunur.",
+  "superseded_ids": [
+    "FB611-C-H02",
+    "FB611-V2-E05",
+    "FB611-V2-E06",
+    "FB621-C-E01",
+    "FB621-V2-E04",
+    "FB621-V2-E06",
+    "FB622-V2-E04",
+    "FB622-V2-E05",
+    "FB622-C-H01",
+    "FB631-C-E01",
+    "FB631-C-M01",
+    "FB633-A-E01",
+    "FB633-A-M01",
+    "FB633-A-H01-R2",
+    "FB635-A-H02",
+    "FB636-A-E02",
+    "FB637-B-E01",
+    "FB642-B-E01"
+  ],
+  "questions": [
+    {
+      "id": "FB611-C-H02-D1",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "Gök cismi ve olay kartları",
+      "stem": "Dört kartta farklı gök cisimleri ve bir gök olayı tanıtılmıştır. a) Bu dört karttan, kendi belirlediğiniz bir ölçüte göre iki grup oluşturunuz; ölçütünüzü ve her kartın hangi grupta olduğunu gerekçesiyle yazınız. b) N kartındaki olaya ve cisim yeryüzüne ulaşırsa kalan parçaya verilen bilimsel adları yazarak aralarındaki farkı açıklayınız.",
+      "sample_answer": "a) Ölçüt: Güneş çevresinde yörüngede dolanan, küre biçimli büyük cisimler gezegendir. K (kızıl kayalık yüzeyli: Mars) ve L (halkalı gazsal cisim: Satürn) gezegen grubunda; M (Mars–Jüpiter arasındaki küçük kaya parçası: asteroit) ve N (atmosferde görülen ışık izi olayı: gök cismi değil olay) gezegen olmayan gruptadır. (Güneş çevresinde dolanan gök cismi / atmosfer olayı gibi başka geçerli ölçütler de kabul edilir.) b) N olayı meteordur: atmosfere giren küçük gök taşı sürtünmeyle ısınıp ışık izi bırakır. Yeryüzüne ulaşan parça meteorittir; meteor ışıklı olaydır, meteorit yere ulaşan parçadır.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB611-C-H02-D1-R1",
+          "text": "Kartları kendi ölçütüne göre tutarlı iki gruba ayırır (ör. K ve L bir grupta; M ve N diğer grupta).",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H02-D1-R2",
+          "text": "Seçtiği ölçütü bilimsel gerekçeyle yazar (ör. Güneş çevresinde dolanan büyük küresel cisim olup olmaması).",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H02-D1-R3",
+          "text": "M kartının küçük bir kaya parçası, N kartının ise bir gök cismi değil atmosferdeki bir olay olduğunu belirtir.",
+          "points": 1,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H02-D1-R4",
+          "text": "N kartındaki olayın meteor olduğunu ve atmosfere giren gök taşının sürtünmeyle ışık izi bıraktığını açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H02-D1-R5",
+          "text": "Yeryüzüne ulaşan parçanın meteorit olduğunu yazar ve meteor ile meteorit farkını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-C-H02-D1-R1",
+            "text": "Kartları kendi ölçütüne göre tutarlı iki gruba ayırır (ör. K ve L bir grupta; M ve N diğer grupta).",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R2",
+            "text": "Seçtiği ölçütü bilimsel gerekçeyle yazar (ör. Güneş çevresinde dolanan büyük küresel cisim olup olmaması).",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R3",
+            "text": "M kartının küçük bir kaya parçası, N kartının ise bir gök cismi değil atmosferdeki bir olay olduğunu belirtir.",
+            "points": 1,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R4",
+            "text": "N kartındaki olayın meteor olduğunu ve atmosfere giren gök taşının sürtünmeyle ışık izi bıraktığını açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R5",
+            "text": "Yeryüzüne ulaşan parçanın meteorit olduğunu yazar ve meteor ile meteorit farkını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-C-H02-D1-R1",
+            "text": "Kartları kendi ölçütüne göre tutarlı iki gruba ayırır (ör. K ve L bir grupta; M ve N diğer grupta).",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R2",
+            "text": "Seçtiği ölçütü bilimsel gerekçeyle yazar (ör. Güneş çevresinde dolanan büyük küresel cisim olup olmaması).",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R3",
+            "text": "M kartının küçük bir kaya parçası, N kartının ise bir gök cismi değil atmosferdeki bir olay olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R4",
+            "text": "N kartındaki olayın meteor olduğunu ve atmosfere giren gök taşının sürtünmeyle ışık izi bıraktığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R5",
+            "text": "Yeryüzüne ulaşan parçanın meteorit olduğunu yazar ve meteor ile meteorit farkını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-C-H02-D1-R1",
+            "text": "Kartları kendi ölçütüne göre tutarlı iki gruba ayırır (ör. K ve L bir grupta; M ve N diğer grupta).",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R2",
+            "text": "Seçtiği ölçütü bilimsel gerekçeyle yazar (ör. Güneş çevresinde dolanan büyük küresel cisim olup olmaması).",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R3",
+            "text": "M kartının küçük bir kaya parçası, N kartının ise bir gök cismi değil atmosferdeki bir olay olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R4",
+            "text": "N kartındaki olayın meteor olduğunu ve atmosfere giren gök taşının sürtünmeyle ışık izi bıraktığını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H02-D1-R5",
+            "text": "Yeryüzüne ulaşan parçanın meteorit olduğunu yazar ve meteor ile meteorit farkını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01"
+      ],
+      "supersedes": "FB611-C-H02",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>K Kartı</strong><p>Güneş çevresinde dolanır; yüzeyi kayalık ve kızıl renklidir.</p></div><div class=\"neutral-card\"><strong>L Kartı</strong><p>Güneş çevresinde dolanır; gazsal yapılıdır ve çevresinde belirgin halkalar bulunur.</p></div><div class=\"neutral-card\"><strong>M Kartı</strong><p>Mars ile Jüpiter arasındaki bölgede Güneş çevresinde dolanan küçük kayalık parçalardan biridir.</p></div><div class=\"neutral-card\"><strong>N Kartı</strong><p>Gece gökyüzünde çok kısa süre görülen parlak bir ışık izidir.</p></div></div>",
+        "title": "Dört Gök Cismi / Olay Kartı",
+        "alt": "K: Güneş çevresinde dolanan kızıl renkli kayalık yüzeyli cisim. L: Güneş çevresinde dolanan halkalı gazsal cisim. M: Mars ile Jüpiter arasında Güneş çevresinde dolanan küçük kaya parçası. N: Gece gökyüzünde kısa süreli parlak ışık izi.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB611-V2-E05-D1",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Gezegen olan ve olmayan gök cisimleri",
+      "stem": "Venüs, Ay, Güneş ve Neptün’ü inceleyiniz. a) Bunlardan hangileri gezegendir? b) Gezegen olmayan cisimlerden birini seçerek gezegen olmama nedenini yazınız.",
+      "sample_answer": "a) Venüs ve Neptün. b) Güneş bir yıldızdır, kendi ışığını üretir; Ay ise Dünya’nın doğal uydusudur, Güneş yerine Dünya çevresinde dolanır. (Biri yeterlidir.)",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB611-V2-E05-D1-R1",
+          "text": "Venüs ve Neptün’ü gezegen olarak belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-E05-D1-R2",
+          "text": "Güneş veya Ay için bilimsel bir gerekçe yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E05-D1-R1",
+            "text": "Venüs ve Neptün’ü gezegen olarak belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-D1-R2",
+            "text": "Güneş veya Ay için bilimsel bir gerekçe yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E05-D1-R1",
+            "text": "Venüs ve Neptün’ü gezegen olarak belirtir.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-D1-R2",
+            "text": "Güneş veya Ay için bilimsel bir gerekçe yazar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "supersedes": "FB611-V2-E05",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB611-V2-E06-D1",
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Gezegenlerin iç ve dış gruplara sınıflandırılması",
+      "stem": "Merkür, Dünya, Satürn ve Neptün gezegenlerini inceleyiniz. a) Bu dört gezegeni iç (karasal) ve dış (gazsal) gezegenler olarak iki gruba ayırınız. b) Oluşturduğunuz iki grup arasındaki temel yapısal farkı bir gerekçeyle açıklayınız.",
+      "sample_answer": "a) İç (karasal) gezegenler: Merkür ve Dünya. Dış (gazsal) gezegenler: Satürn ve Neptün. b) İç gezegenler kayalık yapılı ve halkasızdır; dış gezegenler gazsal yapılı, daha büyük ve halkalıdır.",
+      "allowed_points": [
+        15
+      ],
+      "rubric": [
+        {
+          "id": "FB611-V2-E06-D1-R1",
+          "text": "Merkür ve Dünya’yı iç (karasal) gezegen grubuna yerleştirir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E06-D1-R2",
+          "text": "Satürn ve Neptün’ü dış (gazsal) gezegen grubuna yerleştirir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        },
+        {
+          "id": "FB611-V2-E06-D1-R3",
+          "text": "İki grup arasındaki yapısal farkı (kayalık–gazsal veya halkasız–halkalı) gerekçesiyle açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB611-V1-K04",
+            "FB611-V1-K05"
+          ]
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB611-V2-E06-D1-R1",
+            "text": "Merkür ve Dünya’yı iç (karasal) gezegen grubuna yerleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E06-D1-R2",
+            "text": "Satürn ve Neptün’ü dış (gazsal) gezegen grubuna yerleştirir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          },
+          {
+            "id": "FB611-V2-E06-D1-R3",
+            "text": "İki grup arasındaki yapısal farkı (kayalık–gazsal veya halkasız–halkalı) gerekçesiyle açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB611-V1-K04",
+              "FB611-V1-K05"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB611-V1-K04",
+        "FB611-V1-K05"
+      ],
+      "supersedes": "FB611-V2-E06",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB621-C-E01-D1",
+      "outcome_id": "FB.6.2.1",
+      "difficulty": "easy",
+      "title": "Kareli zeminde iki kuvvet",
+      "stem": "Birim kareli zeminde K cismine aynı doğrultuda etki eden iki kuvvet okla gösterilmiştir. Her bir kare 2 N’yi temsil eder. a) Bileşke kuvvetin büyüklüğünü ve yönünü yazınız. b) K cismini dengede tutmak için eklenmesi gereken dengeleyici kuvvetin büyüklüğünü ve yönünü yazarak bu kuvvetin net kuvveti nasıl sıfırladığını açıklayınız.",
+      "sample_answer": "a) Doğuya 9 kare = 18 N, batıya 5 kare = 10 N; zıt yönlü kuvvetlerde büyükten küçük çıkarılır: 18 − 10 = 8 N, yönü doğu. b) Dengeleyici kuvvet bileşkeyle eşit büyüklükte ve zıt yönlüdür: 8 N batı.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB621-C-E01-D1-R1",
+          "text": "Doğu ve batı kuvvetlerini kare sayısından 18 N ve 10 N olarak okur ve zıt yönlü olduklarından çıkarır; bileşkenin büyüklüğünü 8 N bulur.",
+          "points": 2,
+          "return_card_ids": [
+            "FB621-V1-K00",
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-C-E01-D1-R2",
+          "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB621-V1-K00",
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-C-E01-D1-R3",
+          "text": "Dengeleyici kuvvetin büyüklüğünü 8 N olarak yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB621-V1-K00",
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-C-E01-D1-R4",
+          "text": "Dengeleyici kuvvetin yönünü batı (bileşkeye zıt) olarak yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB621-V1-K00",
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-C-E01-D1-R5",
+          "text": "Dengeleyici kuvvetin bileşkeyle eşit büyüklükte ve zıt yönlü olduğunu, böylece net kuvvetin sıfır olacağını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB621-V1-K00",
+            "FB621-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB621-C-E01-D1-R1",
+            "text": "Doğu ve batı kuvvetlerini kare sayısından 18 N ve 10 N olarak okur ve zıt yönlü olduklarından çıkarır; bileşkenin büyüklüğünü 8 N bulur.",
+            "points": 2,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R2",
+            "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R3",
+            "text": "Dengeleyici kuvvetin büyüklüğünü 8 N olarak yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R4",
+            "text": "Dengeleyici kuvvetin yönünü batı (bileşkeye zıt) olarak yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R5",
+            "text": "Dengeleyici kuvvetin bileşkeyle eşit büyüklükte ve zıt yönlü olduğunu, böylece net kuvvetin sıfır olacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB621-C-E01-D1-R1",
+            "text": "Doğu ve batı kuvvetlerini kare sayısından 18 N ve 10 N olarak okur ve zıt yönlü olduklarından çıkarır; bileşkenin büyüklüğünü 8 N bulur.",
+            "points": 3,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R2",
+            "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R3",
+            "text": "Dengeleyici kuvvetin büyüklüğünü 8 N olarak yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R4",
+            "text": "Dengeleyici kuvvetin yönünü batı (bileşkeye zıt) olarak yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R5",
+            "text": "Dengeleyici kuvvetin bileşkeyle eşit büyüklükte ve zıt yönlü olduğunu, böylece net kuvvetin sıfır olacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB621-C-E01-D1-R1",
+            "text": "Doğu ve batı kuvvetlerini kare sayısından 18 N ve 10 N olarak okur ve zıt yönlü olduklarından çıkarır; bileşkenin büyüklüğünü 8 N bulur.",
+            "points": 4,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R2",
+            "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R3",
+            "text": "Dengeleyici kuvvetin büyüklüğünü 8 N olarak yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R4",
+            "text": "Dengeleyici kuvvetin yönünü batı (bileşkeye zıt) olarak yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-C-E01-D1-R5",
+            "text": "Dengeleyici kuvvetin bileşkeyle eşit büyüklükte ve zıt yönlü olduğunu, böylece net kuvvetin sıfır olacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB621-V1-K00",
+              "FB621-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB621-V1-K00",
+        "FB621-V1-K01"
+      ],
+      "supersedes": "FB621-C-E01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.77/q-geometry/621-D1-two-forces-dark.svg",
+        "print_asset": "assets/v8.9.77/q-geometry/621-D1-two-forces-paper.svg",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Kareli zeminde K cisminin solunda 5 kare, sağında 9 kare uzunluğunda iki yatay kuvvet oku; her kare 2 N.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB621-V2-E04-D1",
+      "outcome_id": "FB.6.2.1",
+      "difficulty": "easy",
+      "title": "İki kuvvetin bileşkesi ve dengeleyici kuvvet",
+      "stem": "Bir cisme aynı doğrultuda batıya 6 N ve doğuya 9 N büyüklüğünde iki kuvvet etki ediyor. a) Bileşke kuvvetin büyüklüğünü ve yönünü yazınız. b) Cismi dengede tutacak üçüncü kuvvetin büyüklüğünü ve yönünü yazınız.",
+      "sample_answer": "a) 9 − 6 = 3 N, yönü doğu. b) Dengeleyici kuvvet 3 N ve batı yönündedir.",
+      "allowed_points": [
+        15
+      ],
+      "rubric": [
+        {
+          "id": "FB621-V2-E04-D1-R1",
+          "text": "Bileşke kuvvetin büyüklüğünü 3 N bulur.",
+          "points": 5,
+          "return_card_ids": [
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-V2-E04-D1-R2",
+          "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-V2-E04-D1-R3",
+          "text": "Dengeleyici kuvveti 3 N ve batı yönünde yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB621-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB621-V2-E04-D1-R1",
+            "text": "Bileşke kuvvetin büyüklüğünü 3 N bulur.",
+            "points": 5,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-V2-E04-D1-R2",
+            "text": "Bileşke kuvvetin yönünü doğu olarak yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-V2-E04-D1-R3",
+            "text": "Dengeleyici kuvveti 3 N ve batı yönünde yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB621-V1-K01"
+      ],
+      "supersedes": "FB621-V2-E04",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB621-V2-E06-D1",
+      "outcome_id": "FB.6.2.1",
+      "difficulty": "easy",
+      "title": "Doğrultu ve yön farkı",
+      "stem": "Bir cisme doğu yönünde 12 N ve 5 N büyüklüğünde iki kuvvet aynı anda etki ediyor. a) Bileşke kuvvetin büyüklüğünü ve yönünü yazınız. b) Bu bileşkeyi dengeleyen kuvveti yazınız.",
+      "sample_answer": "a) Aynı yönlü kuvvetler toplanır: 12 + 5 = 17 N, yönü doğu. b) Dengeleyici kuvvet 17 N, batı yönündedir.",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB621-V2-E06-D1-R1",
+          "text": "Bileşkeyi 17 N ve doğu yönünde yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB621-V1-K01"
+          ]
+        },
+        {
+          "id": "FB621-V2-E06-D1-R2",
+          "text": "Dengeleyici kuvveti 17 N ve batı yönünde yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB621-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB621-V2-E06-D1-R1",
+            "text": "Bileşkeyi 17 N ve doğu yönünde yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-V2-E06-D1-R2",
+            "text": "Dengeleyici kuvveti 17 N ve batı yönünde yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB621-V2-E06-D1-R1",
+            "text": "Bileşkeyi 17 N ve doğu yönünde yazar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          },
+          {
+            "id": "FB621-V2-E06-D1-R2",
+            "text": "Dengeleyici kuvveti 17 N ve batı yönünde yazar.",
+            "points": 10,
+            "return_card_ids": [
+              "FB621-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB621-V1-K01"
+      ],
+      "supersedes": "FB621-V2-E06",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB622-V2-E04-D1",
+      "outcome_id": "FB.6.2.2",
+      "difficulty": "easy",
+      "title": "Dengelenmiş ve dengelenmemiş kuvvetlerin karşılaştırılması",
+      "stem": "Doğuya doğru sabit süratle giden bir oyuncak arabaya iki ayrı durumda yatay kuvvetler uygulanıyor. Durum 1: Doğuya 4 N, batıya 4 N. Durum 2: Doğuya 4 N, batıya 7 N. Her iki durumda kuvvetlerin dengelenmiş mi dengelenmemiş mi olduğunu ve arabanın hareketinin nasıl etkileneceğini karşılaştırınız.",
+      "sample_answer": "Durum 1’de bileşke kuvvet 0 N olduğundan kuvvetler dengelenmiştir; araba doğuya doğru aynı sabit süratle hareketine devam eder. Durum 2’de bileşke kuvvet 3 N batıya (hareket yönüne zıt) olduğundan kuvvetler dengelenmemiştir; arabanın sürati ilk anda azalır.",
+      "allowed_points": [
+        10
+      ],
+      "rubric": [
+        {
+          "id": "FB622-V2-E04-D1-R1",
+          "text": "Durum 1’de kuvvetlerin dengelenmiş (R = 0 N) olduğunu ve arabanın aynı sabit süratle devam edeceğini belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB622-V1-K02"
+          ]
+        },
+        {
+          "id": "FB622-V2-E04-D1-R2",
+          "text": "Durum 2’de kuvvetlerin dengelenmemiş (3 N batı) olduğunu ve arabanın süratinin azalacağını belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB622-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB622-V2-E04-D1-R1",
+            "text": "Durum 1’de kuvvetlerin dengelenmiş (R = 0 N) olduğunu ve arabanın aynı sabit süratle devam edeceğini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K02"
+            ]
+          },
+          {
+            "id": "FB622-V2-E04-D1-R2",
+            "text": "Durum 2’de kuvvetlerin dengelenmemiş (3 N batı) olduğunu ve arabanın süratinin azalacağını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K02"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB622-V1-K02"
+      ],
+      "supersedes": "FB622-V2-E04",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB622-V2-E05-D1",
+      "outcome_id": "FB.6.2.2",
+      "difficulty": "easy",
+      "title": "Hareket yönüne zıt bileşke",
+      "stem": "Durgun bir cisme iki farklı durumda yatay kuvvetler uygulanıyor. Durum 1: Doğuya 5 N, batıya 5 N. Durum 2: Doğuya 5 N, batıya 2 N. Her durumda bileşke kuvveti belirleyerek cismin hareketini karşılaştırınız.",
+      "sample_answer": "Durum 1’de kuvvetler dengelidir, bileşke 0 N’dir; cisim durgun kalır. Durum 2’de bileşke 3 N doğuyadır; cisim doğuya doğru harekete geçer.",
+      "allowed_points": [
+        10
+      ],
+      "rubric": [
+        {
+          "id": "FB622-V2-E05-D1-R1",
+          "text": "Durum 1’de bileşkenin sıfır olduğunu ve cismin durgun kaldığını belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB622-V1-K02"
+          ]
+        },
+        {
+          "id": "FB622-V2-E05-D1-R2",
+          "text": "Durum 2’de bileşkenin 3 N doğuya olduğunu ve cismin doğuya harekete geçtiğini belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB622-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB622-V2-E05-D1-R1",
+            "text": "Durum 1’de bileşkenin sıfır olduğunu ve cismin durgun kaldığını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K02"
+            ]
+          },
+          {
+            "id": "FB622-V2-E05-D1-R2",
+            "text": "Durum 2’de bileşkenin 3 N doğuya olduğunu ve cismin doğuya harekete geçtiğini belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K02"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB622-V1-K02"
+      ],
+      "supersedes": "FB622-V2-E05",
+      "incompatible_with": [],
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB622-C-H01-D1",
+      "outcome_id": "FB.6.2.2",
+      "difficulty": "hard",
+      "title": "Hareketli arabaya kuvvet",
+      "stem": "Bir oyuncak araba doğuya doğru sabit süratle gidiyor. Sürtünmeyi ihmal ediniz. Kartta iki farklı durumda arabaya etki eden yatay kuvvetler verilmiştir. a) Durum 1’de “araba hemen durur” görüşünü değerlendirip hareketini açıklayınız. b) Durum 2’de bileşkenin yönü ne olur ve arabanın sürati ilk anda nasıl değişir? Neden?",
+      "sample_answer": "a) Görüş yanlıştır; Durum 1’de doğuya ve batıya 6’şar N etki eder, bileşke sıfırdır, araba aynı sabit süratle doğuya gitmeye devam eder. b) Durum 2’de doğuya 6 N, batıya 9 N; bileşke 3 N batıdır. Bileşke hareket yönüne zıt olduğundan sürat ilk anda azalır.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB622-C-H01-D1-R1",
+          "text": "“Araba hemen durur” görüşünün yanlış olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB622-V1-K00",
+            "FB622-V1-K01"
+          ]
+        },
+        {
+          "id": "FB622-C-H01-D1-R2",
+          "text": "Bileşke sıfır olduğu için doğuya aynı süratle devam edeceğini açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB622-V1-K00",
+            "FB622-V1-K01"
+          ]
+        },
+        {
+          "id": "FB622-C-H01-D1-R3",
+          "text": "Durum 2’de bileşkenin yönünün batı olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB622-V1-K00",
+            "FB622-V1-K01"
+          ]
+        },
+        {
+          "id": "FB622-C-H01-D1-R4",
+          "text": "Bileşke hareket yönüne zıt olduğu için süratin ilk anda azaldığını açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB622-V1-K00",
+            "FB622-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB622-C-H01-D1-R1",
+            "text": "“Araba hemen durur” görüşünün yanlış olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R2",
+            "text": "Bileşke sıfır olduğu için doğuya aynı süratle devam edeceğini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R3",
+            "text": "Durum 2’de bileşkenin yönünün batı olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R4",
+            "text": "Bileşke hareket yönüne zıt olduğu için süratin ilk anda azaldığını açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB622-C-H01-D1-R1",
+            "text": "“Araba hemen durur” görüşünün yanlış olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R2",
+            "text": "Bileşke sıfır olduğu için doğuya aynı süratle devam edeceğini açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R3",
+            "text": "Durum 2’de bileşkenin yönünün batı olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R4",
+            "text": "Bileşke hareket yönüne zıt olduğu için süratin ilk anda azaldığını açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB622-C-H01-D1-R1",
+            "text": "“Araba hemen durur” görüşünün yanlış olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R2",
+            "text": "Bileşke sıfır olduğu için doğuya aynı süratle devam edeceğini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R3",
+            "text": "Durum 2’de bileşkenin yönünün batı olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          },
+          {
+            "id": "FB622-C-H01-D1-R4",
+            "text": "Bileşke hareket yönüne zıt olduğu için süratin ilk anda azaldığını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB622-V1-K00",
+              "FB622-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB622-V1-K00",
+        "FB622-V1-K01"
+      ],
+      "supersedes": "FB622-C-H01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Durum</th><th>Doğu yönündeki kuvvet</th><th>Batı yönündeki kuvvet</th></tr></thead><tbody><tr><td><strong>Durum 1</strong></td><td>6 N</td><td>6 N</td></tr><tr><td><strong>Durum 2</strong></td><td>6 N</td><td>9 N</td></tr></tbody></table>",
+        "title": "İki Durumda Kuvvetler",
+        "alt": "Durum 1: doğuya 6 N ve batıya 6 N. Durum 2: doğuya 6 N ve batıya 9 N.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB631-C-E01-D1",
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "easy",
+      "title": "Üç eşeysiz üreme örneği",
+      "stem": "Üç şekil, amip, maya ve patateste görülen çoğalmayı gösteriyor. a) 1, 2 ve 3’teki üreme biçimlerini yazınız. b) Patates yumrusundan gelişen yeni bitki ile patatesin tohumundan gelişen yeni bitkiden hangisi eşeyli üremeye örnektir? İkisinde yeni bitkinin kalıtsal özelliklerini ana bitkiyle karşılaştırınız.",
+      "sample_answer": "a) 1 bölünme ile üreme, 2 tomurcuklanma ile üreme, 3 vejetatif üreme. b) Tohumdan gelişen bitki eşeyli üremedir (döllenme vardır). Yumrudan gelişen yeni bitki ana bitkinin kalıtsal özelliklerini genellikle aynen taşır; tohumdan gelişen bitki ise ana bitkiden farklı kalıtsal özellikler gösterebilir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB631-C-E01-D1-R1",
+          "text": "1 numaralı şekli bölünme ile üreme olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-E01-D1-R2",
+          "text": "2 numaralı şekli tomurcuklanma ile üreme olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-E01-D1-R3",
+          "text": "3 numaralı şekli vejetatif üreme olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-E01-D1-R4",
+          "text": "Tohumdan gelişen bitkinin eşeyli üremeye örnek olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-E01-D1-R5",
+          "text": "Yumrudan gelen bitkinin ana bitkiye genellikle aynen benzediğini, tohumdan gelen bitkide ise farklılık olabileceğini yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-C-E01-D1-R1",
+            "text": "1 numaralı şekli bölünme ile üreme olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R2",
+            "text": "2 numaralı şekli tomurcuklanma ile üreme olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R3",
+            "text": "3 numaralı şekli vejetatif üreme olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R4",
+            "text": "Tohumdan gelişen bitkinin eşeyli üremeye örnek olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R5",
+            "text": "Yumrudan gelen bitkinin ana bitkiye genellikle aynen benzediğini, tohumdan gelen bitkide ise farklılık olabileceğini yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-C-E01-D1-R1",
+            "text": "1 numaralı şekli bölünme ile üreme olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R2",
+            "text": "2 numaralı şekli tomurcuklanma ile üreme olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R3",
+            "text": "3 numaralı şekli vejetatif üreme olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R4",
+            "text": "Tohumdan gelişen bitkinin eşeyli üremeye örnek olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R5",
+            "text": "Yumrudan gelen bitkinin ana bitkiye genellikle aynen benzediğini, tohumdan gelen bitkide ise farklılık olabileceğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-C-E01-D1-R1",
+            "text": "1 numaralı şekli bölünme ile üreme olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R2",
+            "text": "2 numaralı şekli tomurcuklanma ile üreme olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R3",
+            "text": "3 numaralı şekli vejetatif üreme olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R4",
+            "text": "Tohumdan gelişen bitkinin eşeyli üremeye örnek olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-E01-D1-R5",
+            "text": "Yumrudan gelen bitkinin ana bitkiye genellikle aynen benzediğini, tohumdan gelen bitkide ise farklılık olabileceğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB631-V1-K00",
+        "FB631-V1-K01"
+      ],
+      "supersedes": "FB631-C-E01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.75/q-labeled/g6-q-631-c-e01-alpha.png",
+        "print_asset": "assets/v8.9.75/q-labeled/g6-q-631-c-e01-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "1 (amip), 2 (maya) ve 3 (patates) numaralı üç çoğalma örneği.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB631-C-M01-D1",
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "medium",
+      "title": "İki planarya gözlemi",
+      "stem": "Görselde iki planaryanın başlangıç ve son durumları, 1 (üst) ve 2 (alt) numaralı gözlemlerle gösterilmiştir. a) Hangi gözlemde yenilenme yoluyla üreme vardır? Hangi gözlem yalnız onarımı gösterir? b) Her iki kararınızı da gözlenen birey sayısıyla açıklayınız. c) Çilek bitkisinin sürünücü gövdesinden gelişen yeni bitki ile çilek tohumundan gelişen yeni bitki arasında, ana bitkiyle kalıtsal benzerlik bakımından nasıl bir fark beklenir?",
+      "sample_answer": "a) 1. gözlemde yenilenme yoluyla üreme, 2. gözlemde yalnız onarım vardır. b) 1. gözlemde iki ayrı tam birey oluşmuş, birey sayısı artmıştır; 2. gözlemde tek birey eksik kısmını tamamlamış, birey sayısı artmamıştır. c) Sürünücü gövdeden gelişen bitki (eşeysiz) ana bitkinin özelliklerini genellikle aynen taşır; tohumdan gelişen bitki (eşeyli) ana bitkiden farklı özellikler gösterebilir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB631-C-M01-D1-R1",
+          "text": "1. gözlemin yenilenme yoluyla üreme olduğunu belirler.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-M01-D1-R2",
+          "text": "2. gözlemin yalnız onarım olduğunu belirler.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-M01-D1-R3",
+          "text": "1. gözlemde iki ayrı tam birey oluşmasını, 2. gözlemde ise birey sayısının artmadığını gerekçe olarak sunar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-M01-D1-R4",
+          "text": "Sürünücü gövdeden gelişen bitkinin ana bitkiye genellikle aynen benzediğini yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        },
+        {
+          "id": "FB631-C-M01-D1-R5",
+          "text": "Tohumdan (eşeyli) gelişen bitkide ana bitkiden farklılık olabileceğini yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB631-V1-K00",
+            "FB631-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-C-M01-D1-R1",
+            "text": "1. gözlemin yenilenme yoluyla üreme olduğunu belirler.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R2",
+            "text": "2. gözlemin yalnız onarım olduğunu belirler.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R3",
+            "text": "1. gözlemde iki ayrı tam birey oluşmasını, 2. gözlemde ise birey sayısının artmadığını gerekçe olarak sunar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R4",
+            "text": "Sürünücü gövdeden gelişen bitkinin ana bitkiye genellikle aynen benzediğini yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R5",
+            "text": "Tohumdan (eşeyli) gelişen bitkide ana bitkiden farklılık olabileceğini yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-C-M01-D1-R1",
+            "text": "1. gözlemin yenilenme yoluyla üreme olduğunu belirler.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R2",
+            "text": "2. gözlemin yalnız onarım olduğunu belirler.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R3",
+            "text": "1. gözlemde iki ayrı tam birey oluşmasını, 2. gözlemde ise birey sayısının artmadığını gerekçe olarak sunar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R4",
+            "text": "Sürünücü gövdeden gelişen bitkinin ana bitkiye genellikle aynen benzediğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R5",
+            "text": "Tohumdan (eşeyli) gelişen bitkide ana bitkiden farklılık olabileceğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-C-M01-D1-R1",
+            "text": "1. gözlemin yenilenme yoluyla üreme olduğunu belirler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R2",
+            "text": "2. gözlemin yalnız onarım olduğunu belirler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R3",
+            "text": "1. gözlemde iki ayrı tam birey oluşmasını, 2. gözlemde ise birey sayısının artmadığını gerekçe olarak sunar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R4",
+            "text": "Sürünücü gövdeden gelişen bitkinin ana bitkiye genellikle aynen benzediğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          },
+          {
+            "id": "FB631-C-M01-D1-R5",
+            "text": "Tohumdan (eşeyli) gelişen bitkide ana bitkiden farklılık olabileceğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K00",
+              "FB631-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB631-V1-K00",
+        "FB631-V1-K01"
+      ],
+      "supersedes": "FB631-C-M01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.75/q-labeled/g6-q-631-c-m01-alpha.png",
+        "print_asset": "assets/v8.9.75/q-labeled/g6-q-631-c-m01-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "1. Gözlem (üst): ortadan ayrılan planaryadan iki tam birey oluşumu. 2. Gözlem (alt): kuyruk ucu kopan planaryanın tek tam birey olarak tamamlanması.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB633-A-E01-D1",
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "easy",
+      "title": "Su ve çimlenme hipotezi",
+      "stem": "Bir öğrenci, suyun tohumların çimlenmesini etkileyip etkilemediğini araştırmak istiyor. Tabloda iki kabın başlangıç koşulları verilmiştir. a) Bu deney için test edilebilir bir hipotez yazınız. b) Deneydeki bağımsız değişkeni ve bağımlı değişkeni yazınız. c) İki kapta aynı tutulan iki koşulu yazınız.",
+      "sample_answer": "a) Örnek: Eğer tohumlar nemli ortamda tutulursa, kuru ortamdakilere göre daha fazla tohum çimlenir. b) Bağımsız değişken: pamuğun nemli veya kuru olması (su). Bağımlı değişken: çimlenen tohum sayısı. c) Tohum türü ve sayısı (5 fasulye), sıcaklık (22 °C), hava, ışık veya gözlem süresinden herhangi ikisi.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB633-A-E01-D1-R1",
+          "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-E01-D1-R2",
+          "text": "Bağımsız değişkeni su (nem) olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-E01-D1-R3",
+          "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-E01-D1-R4",
+          "text": "Aynı tutulan birinci koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-E01-D1-R5",
+          "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-A-E01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R2",
+            "text": "Bağımsız değişkeni su (nem) olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-A-E01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R2",
+            "text": "Bağımsız değişkeni su (nem) olarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-A-E01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R2",
+            "text": "Bağımsız değişkeni su (nem) olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-E01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB633-V1-K00",
+        "FB633-V1-K01"
+      ],
+      "supersedes": "FB633-A-E01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kap</th><th>Tohum</th><th>Pamuk</th><th>Sıcaklık</th><th>Hava</th><th>Işık</th><th>Süre</th></tr></thead><tbody><tr><td><strong>K</strong></td><td>5 fasulye</td><td>Nemli pamuk</td><td>22 °C</td><td>Hava alan</td><td>Aynı</td><td>5 gün</td></tr><tr><td><strong>L</strong></td><td>5 fasulye</td><td>Kuru pamuk</td><td>22 °C</td><td>Hava alan</td><td>Aynı</td><td>5 gün</td></tr></tbody></table>",
+        "title": "Kapların Başlangıç Koşulları",
+        "alt": "K kabı: 5 fasulye, nemli pamuk, 22 °C, hava alan, aynı ışık, 5 gün. L kabı: 5 fasulye, kuru pamuk, 22 °C, hava alan, aynı ışık, 5 gün.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB633-A-M01-D1",
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "medium",
+      "title": "Sıcaklık ve çimlenme hipotezi",
+      "stem": "Bir öğrenci, sıcaklığın tohumların çimlenmesini etkileyip etkilemediğini araştırmak istiyor. Tabloda iki kabın başlangıç koşulları verilmiştir. a) Bu deney için test edilebilir bir hipotez yazınız. b) Deneydeki bağımsız değişkeni ve bağımlı değişkeni yazınız. c) İki kapta aynı tutulan iki koşulu yazınız.",
+      "sample_answer": "a) Örnek: Eğer sıcaklık 24 °C yerine 4 °C olursa, tohumların çimlenmesi azalır. b) Bağımsız değişken: sıcaklık. Bağımlı değişken: çimlenen tohum sayısı. c) Tohum türü ve sayısı (5 bezelye), pamuğun nemi, hava, ışık veya gözlem süresinden herhangi ikisi.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB633-A-M01-D1-R1",
+          "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-M01-D1-R2",
+          "text": "Bağımsız değişkeni sıcaklık olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-M01-D1-R3",
+          "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-M01-D1-R4",
+          "text": "Aynı tutulan birinci koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-M01-D1-R5",
+          "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-A-M01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R2",
+            "text": "Bağımsız değişkeni sıcaklık olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-A-M01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R2",
+            "text": "Bağımsız değişkeni sıcaklık olarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-A-M01-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R2",
+            "text": "Bağımsız değişkeni sıcaklık olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R3",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R4",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-M01-D1-R5",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB633-V1-K00",
+        "FB633-V1-K01"
+      ],
+      "supersedes": "FB633-A-M01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kap</th><th>Tohum</th><th>Pamuk</th><th>Sıcaklık</th><th>Hava</th><th>Işık</th><th>Süre</th></tr></thead><tbody><tr><td><strong>M</strong></td><td>5 bezelye</td><td>Nemli pamuk</td><td>24 °C</td><td>Hava alan</td><td>Aynı</td><td>5 gün</td></tr><tr><td><strong>N</strong></td><td>5 bezelye</td><td>Nemli pamuk</td><td>4 °C</td><td>Hava alan</td><td>Aynı</td><td>5 gün</td></tr></tbody></table>",
+        "title": "Kapların Başlangıç Koşulları",
+        "alt": "M kabı: 5 bezelye, nemli pamuk, 24 °C, hava alan, aynı ışık, 5 gün. N kabı: 5 bezelye, nemli pamuk, 4 °C, hava alan, aynı ışık, 5 gün.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB633-A-H01-R2-D1",
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "hard",
+      "title": "Oksijen ve çimlenme hipotezi",
+      "stem": "Bir öğrenci, oksijenin tohumların çimlenmesini etkileyip etkilemediğini araştırmak istiyor. Kaplardaki oksijen durumu ölçülerek doğrulanmıştır; diğer başlangıç koşulları tabloda verilmiştir. a) Bu deney için test edilebilir bir hipotez yazınız. b) Deneydeki bağımsız değişkeni ve bağımlı değişkeni yazınız. c) Aynı tutulan iki koşulu yazınız. d) Deneyde aynı anda yalnız bir koşulun değiştirilmesinin nedenini açıklayınız.",
+      "sample_answer": "a) Örnek: Eğer ortamda oksijen bulunursa, oksijensiz ortama göre daha fazla tohum çimlenir. b) Bağımsız değişken: oksijenin bulunması. Bağımlı değişken: çimlenen tohum sayısı. c) Su (nemli pamuk), sıcaklık (22 °C) veya tohum türü ve sayısından herhangi ikisi. d) Birden fazla koşul değişirse sonucun hangi koşuldan kaynaklandığı anlaşılamaz.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB633-A-H01-R2-D1-R1",
+          "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-H01-R2-D1-R2",
+          "text": "Bağımsız değişkeni oksijen olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-H01-R2-D1-R3",
+          "text": "Yalnız bir koşulun değiştirilme nedenini (sonucun hangi koşuldan kaynaklandığının anlaşılması) açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-H01-R2-D1-R4",
+          "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        },
+        {
+          "id": "FB633-A-H01-R2-D1-R5",
+          "text": "Aynı tutulan iki farklı koşulu doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB633-V1-K00",
+            "FB633-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-A-H01-R2-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R2",
+            "text": "Bağımsız değişkeni oksijen olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R3",
+            "text": "Yalnız bir koşulun değiştirilme nedenini (sonucun hangi koşuldan kaynaklandığının anlaşılması) açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R4",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R5",
+            "text": "Aynı tutulan iki farklı koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-A-H01-R2-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R2",
+            "text": "Bağımsız değişkeni oksijen olarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R3",
+            "text": "Yalnız bir koşulun değiştirilme nedenini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R4",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R5",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R6",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-A-H01-R2-D1-R1",
+            "text": "Bağımsız ve bağımlı değişkeni içeren test edilebilir bir hipotez yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R2",
+            "text": "Bağımsız değişkeni oksijen olarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R3",
+            "text": "Yalnız bir koşulun değiştirilme nedenini açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R4",
+            "text": "Bağımlı değişkeni çimlenen tohum sayısı olarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R5",
+            "text": "Aynı tutulan birinci koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          },
+          {
+            "id": "FB633-A-H01-R2-D1-R6",
+            "text": "Aynı tutulan ikinci farklı koşulu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K00",
+              "FB633-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB633-V1-K00",
+        "FB633-V1-K01"
+      ],
+      "supersedes": "FB633-A-H01-R2",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kap</th><th>Ortam (ölçülerek doğrulandı)</th><th>Tohum</th><th>Pamuk</th><th>Sıcaklık</th></tr></thead><tbody><tr><td><strong>P</strong></td><td>Oksijenli</td><td>5 fasulye</td><td>Nemli pamuk</td><td>22 °C</td></tr><tr><td><strong>R</strong></td><td>Oksijensiz</td><td>5 fasulye</td><td>Nemli pamuk</td><td>22 °C</td></tr></tbody></table>",
+        "title": "Kapların Başlangıç Koşulları",
+        "alt": "P kabı: oksijeni ölçülerek doğrulanmış oksijenli ortam, 5 fasulye, nemli pamuk, 22 derece. R kabı: oksijeni ölçülerek doğrulanmış oksijensiz ortam, 5 fasulye, nemli pamuk, 22 derece.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB635-A-H02-D1",
+      "outcome_id": "FB.6.3.5",
+      "difficulty": "hard",
+      "title": "İki sistem karşılaştırması",
+      "stem": "Dişi ve erkek üreme sistemi modellerinde harflerle gösterilen yapıları karşılaştırınız. a) Üreme hücrelerinin üretildiği yapıları her iki modeldeki harfleri ve adlarıyla yazınız. b) Her iki modelde üreme hücrelerinin taşınmasını sağlayan kanalları ve dış ortamla bağlantı/iletim sağlayan yapıları harfleri ve adlarıyla yazınız. c) M harfiyle gösterilen yapının adını ve üremedeki görevini yazınız.",
+      "sample_answer": "a) K – yumurtalık, P – testis. b) Taşıma kanalları: L – yumurta kanalı, R – sperm kanalı; dış ortamla bağlantı/iletim: N – vajina, T – penis. c) Döl yatağı (rahim): döllenmiş yumurtadan oluşan embriyo bu yapıya yerleşir ve fetüs olarak gelişimini burada sürdürür.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB635-A-H02-D1-R1",
+          "text": "Dişi üreme hücresinin üretildiği yapıyı K – yumurtalık olarak yazar.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+          "return_card_ids": [
+            "FB635-V1-K00",
+            "FB635-V1-K01"
+          ]
+        },
+        {
+          "id": "FB635-A-H02-D1-R2",
+          "text": "Erkek üreme hücresinin üretildiği yapıyı P – testis olarak yazar.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+          "return_card_ids": [
+            "FB635-V1-K00",
+            "FB635-V1-K01"
+          ]
+        },
+        {
+          "id": "FB635-A-H02-D1-R3",
+          "text": "İki taşıma kanalını L – yumurta kanalı ve R – sperm kanalı olarak yazar.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "İki taşıma kanalından yalnız biri doğru yazılırsa 1 puan verilir.",
+          "return_card_ids": [
+            "FB635-V1-K00",
+            "FB635-V1-K01"
+          ]
+        },
+        {
+          "id": "FB635-A-H02-D1-R4",
+          "text": "Dış ortamla bağlantı/iletim yapılarını N – vajina ve T – penis olarak yazar.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "İki dış bağlantı yapısından yalnız biri doğru yazılırsa 1 puan verilir.",
+          "return_card_ids": [
+            "FB635-V1-K00",
+            "FB635-V1-K01"
+          ]
+        },
+        {
+          "id": "FB635-A-H02-D1-R5",
+          "text": "M ile gösterilen yapının adını döl yatağı (rahim) olarak yazar ve üremedeki görevini (embriyonun yerleşip gelişmesi) açıklar.",
+          "points": 2,
+          "partial_points": 1,
+          "partial_description": "Yapı adı (döl yatağı/rahim) 1 puan; üremedeki görevi (embriyo/fetüsün yerleşip gelişmesi) 1 puan.",
+          "return_card_ids": [
+            "FB635-V1-K00",
+            "FB635-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB635-A-H02-D1-R1",
+            "text": "Dişi üreme hücresinin üretildiği yapıyı K – yumurtalık olarak yazar.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R2",
+            "text": "Erkek üreme hücresinin üretildiği yapıyı P – testis olarak yazar.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R3",
+            "text": "İki taşıma kanalını L – yumurta kanalı ve R – sperm kanalı olarak yazar.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "İki taşıma kanalından yalnız biri doğru yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R4",
+            "text": "Dış ortamla bağlantı/iletim yapılarını N – vajina ve T – penis olarak yazar.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "İki dış bağlantı yapısından yalnız biri doğru yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R5",
+            "text": "M ile gösterilen yapının adını döl yatağı (rahim) olarak yazar ve üremedeki görevini (embriyonun yerleşip gelişmesi) açıklar.",
+            "points": 2,
+            "partial_points": 1,
+            "partial_description": "Yapı adı (döl yatağı/rahim) 1 puan; üremedeki görevi (embriyo/fetüsün yerleşip gelişmesi) 1 puan.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB635-A-H02-D1-R1",
+            "text": "Dişi üreme hücresinin üretildiği yapıyı K – yumurtalık olarak yazar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R2",
+            "text": "Erkek üreme hücresinin üretildiği yapıyı P – testis olarak yazar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R3",
+            "text": "İki taşıma kanalını L – yumurta kanalı ve R – sperm kanalı olarak yazar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "İki taşıma kanalından yalnız biri doğru yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R4",
+            "text": "Dış ortamla bağlantı/iletim yapılarını N – vajina ve T – penis olarak yazar.",
+            "points": 3,
+            "partial_points": 1,
+            "partial_description": "İki dış bağlantı yapısından yalnız biri doğru yazılırsa 1 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R5",
+            "text": "M ile gösterilen yapının adını döl yatağı (rahim) olarak yazar ve üremedeki görevini (embriyonun yerleşip gelişmesi) açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ],
+            "partial_levels": [
+              {
+                "points": 1,
+                "description": "Yalnız yapının adını doğru yazar."
+              },
+              {
+                "points": 2,
+                "description": "Yalnız üremedeki görevini doğru açıklar."
+              }
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB635-A-H02-D1-R1",
+            "text": "Dişi üreme hücresinin üretildiği yapıyı K – yumurtalık olarak yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 2 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R2",
+            "text": "Erkek üreme hücresinin üretildiği yapıyı P – testis olarak yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yalnız harf veya yalnız yapı adı yazılırsa 2 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R3",
+            "text": "İki taşıma kanalını L – yumurta kanalı ve R – sperm kanalı olarak yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "İki taşıma kanalından yalnız biri doğru yazılırsa 2 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R4",
+            "text": "Dış ortamla bağlantı/iletim yapılarını N – vajina ve T – penis olarak yazar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "İki dış bağlantı yapısından yalnız biri doğru yazılırsa 2 puan verilir.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          },
+          {
+            "id": "FB635-A-H02-D1-R5",
+            "text": "M ile gösterilen yapının adını döl yatağı (rahim) olarak yazar ve üremedeki görevini (embriyonun yerleşip gelişmesi) açıklar.",
+            "points": 4,
+            "partial_points": 2,
+            "partial_description": "Yapı adı (döl yatağı/rahim) 2 puan; üremedeki görevi (embriyo/fetüsün yerleşip gelişmesi) 2 puan.",
+            "return_card_ids": [
+              "FB635-V1-K00",
+              "FB635-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB635-V1-K00",
+        "FB635-V1-K01"
+      ],
+      "incompatible_with": [
+        "FB635-A-E01",
+        "FB635-A-M01",
+        "FB635-V1-E01",
+        "FB635-V1-E02",
+        "FB635-V1-M01",
+        "FB635-V1-M02"
+      ],
+      "supersedes": "FB635-A-H02",
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.75/q-labeled/g6-q-635-a-h02-alpha.png",
+        "print_asset": "assets/v8.9.75/q-labeled/g6-q-635-a-h02-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Sol tarafta K, L, M, N ile işaretlenmiş dişi üreme sistemi, sağ tarafta P, R, T ile işaretlenmiş erkek üreme sistemi kompozit modeli.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB636-A-E02-D1",
+      "outcome_id": "FB.6.3.6",
+      "difficulty": "easy",
+      "title": "Merkezî sinir sistemi modeli",
+      "stem": "Merkezî sinir sistemi modelinde 1, 2 ve 3 ile numaralandırılan yapıları inceleyiniz. a) 1, 2 ve 3 numaralı yapıların adlarını yazınız. b) Doktor diz kapağına hafifçe vurduğunda bacak istemsiz olarak hareket ediyor. Bu refleksi hangi numaralı yapı yönetir? Nedenini açıklayınız.",
+      "sample_answer": "a) 1 beyin, 2 omurilik soğanı, 3 omurilik. b) Diz kapağı refleksini 3 numaralı yapı (omurilik) yönetir; uyarı omuriliğe ulaşır ve cevap beyinden geçmeden omurilikten çıkar, bu yüzden hızlı ve istemsizdir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB636-A-E02-D1-R1",
+          "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R2",
+          "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R3",
+          "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R4",
+          "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R5",
+          "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB636-V1-K00",
+        "FB636-V1-K01"
+      ],
+      "supersedes": "FB636-A-E02",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.77/q-labeled/g6-q-636-a-e02-v2-alpha.png",
+        "print_asset": "assets/v8.9.77/q-labeled/g6-q-636-a-e02-v2-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Merkezî sinir sisteminin yan görünümü; üç yapı 1, 2 ve 3 ile numaralandırılmıştır.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    },
+    {
+      "id": "FB637-B-E01-D1",
+      "outcome_id": "FB.6.3.7",
+      "difficulty": "easy",
+      "title": "Dört iç salgı bezi",
+      "stem": "İnsan vücudu modelinde dört iç salgı bezi 1, 2, 3 ve 4 ile işaretlenmiştir. a) 1, 2 ve 3 numaralı bezlerin adlarını yazınız. b) 1 ve 2 numaralı bezlerin salgıladığı birer hormonu yazınız.",
+      "sample_answer": "a) 1 hipofiz bezi, 2 tiroit bezi, 3 böbrek üstü bezi. b) 1 numaralı bez: büyüme hormonu; 2 numaralı bez: tiroksin (ilgili bezin salgıladığı bilimsel olarak doğru başka bir hormon da kabul edilir).",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB637-B-E01-D1-R1",
+          "text": "1 numaralı bezi hipofiz olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB637-V1-K00",
+            "FB637-V1-K01"
+          ]
+        },
+        {
+          "id": "FB637-B-E01-D1-R2",
+          "text": "2 numaralı bezi tiroit olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB637-V1-K00",
+            "FB637-V1-K01"
+          ]
+        },
+        {
+          "id": "FB637-B-E01-D1-R3",
+          "text": "3 numaralı bezi böbrek üstü bezi olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB637-V1-K00",
+            "FB637-V1-K01"
+          ]
+        },
+        {
+          "id": "FB637-B-E01-D1-R4",
+          "text": "1 numaralı bezin (hipofiz) salgıladığı bir hormonu (ör. büyüme hormonu) doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB637-V1-K00",
+            "FB637-V1-K01"
+          ]
+        },
+        {
+          "id": "FB637-B-E01-D1-R5",
+          "text": "2 numaralı bezin (tiroit) salgıladığı bir hormonu (ör. tiroksin) doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB637-V1-K00",
+            "FB637-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB637-B-E01-D1-R1",
+            "text": "1 numaralı bezi hipofiz olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R2",
+            "text": "2 numaralı bezi tiroit olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R3",
+            "text": "3 numaralı bezi böbrek üstü bezi olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R4",
+            "text": "1 numaralı bezin (hipofiz) salgıladığı bir hormonu (ör. büyüme hormonu) doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R5",
+            "text": "2 numaralı bezin (tiroit) salgıladığı bir hormonu (ör. tiroksin) doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB637-B-E01-D1-R1",
+            "text": "1 numaralı bezi hipofiz olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R2",
+            "text": "2 numaralı bezi tiroit olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R3",
+            "text": "3 numaralı bezi böbrek üstü bezi olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R4",
+            "text": "1 numaralı bezin (hipofiz) salgıladığı bir hormonu (ör. büyüme hormonu) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R5",
+            "text": "2 numaralı bezin (tiroit) salgıladığı bir hormonu (ör. tiroksin) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB637-B-E01-D1-R1",
+            "text": "1 numaralı bezi hipofiz olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R2",
+            "text": "2 numaralı bezi tiroit olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R3",
+            "text": "3 numaralı bezi böbrek üstü bezi olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R4",
+            "text": "1 numaralı bezin (hipofiz) salgıladığı bir hormonu (ör. büyüme hormonu) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          },
+          {
+            "id": "FB637-B-E01-D1-R5",
+            "text": "2 numaralı bezin (tiroit) salgıladığı bir hormonu (ör. tiroksin) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB637-V1-K00",
+              "FB637-V1-K01"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB637-V1-K00",
+        "FB637-V1-K01"
+      ],
+      "incompatible_with": [
+        "FB637-V1-E02",
+        "FB637-V1-H01",
+        "FB637-V1-M02"
+      ],
+      "visual": {
+        "kind": "image",
+        "asset": "assets/v8.9.75/q-labeled/g6-q-637-b-e01-alpha.png",
+        "print_asset": "assets/v8.9.75/q-labeled/g6-q-637-b-e01-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "İnsan vücudunda 1, 2, 3 ve 4 ile işaretlenmiş dört iç salgı bezinin konumları.",
+        "caption": "",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)",
+      "supersedes": "FB637-B-E01"
+    },
+    {
+      "id": "FB642-B-E01-D1",
+      "outcome_id": "FB.6.4.2",
+      "difficulty": "easy",
+      "title": "İki ölçümden yansıma yasası",
+      "stem": "Bir öğrenci düz aynaya gönderdiği ışınlar için iki deneme yapıp açıları tabloya yazıyor. Deneme 1’de gelen ışının yüzeyle yaptığı açı 75°, yansıyan ışının yüzeyle yaptığı açı da 75°’dir. Deneme 2’de gelen ışının yüzey normaliyle yaptığı açı 25°, yansıyan ışının normalle yaptığı açı 25°’dir. a) Deneme 1’de gelme açısı kaç derecedir? b) İki denemeden hareketle yansıma ile ilgili hangi sonuca ulaşılır? Verilerle açıklayınız.",
+      "sample_answer": "a) Gelme açısı yüzey normaliyle ölçülür: 90° − 75° = 15°. b) Deneme 1’de gelme açısı 15°, yansıma açısı 15°; Deneme 2’de 25° ve 25°. Her iki denemede de gelme açısı yansıma açısına eşittir; yansımada gelme açısı yansıma açısına eşittir.",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "rubric": [
+        {
+          "id": "FB642-B-E01-D1-R1",
+          "text": "Yüzeyle yapılan açıyı normale göre değerlendirir (90° − 75°).",
+          "points": 2,
+          "return_card_ids": [
+            "FB642-V1-K01",
+            "FB642-V1-K02"
+          ]
+        },
+        {
+          "id": "FB642-B-E01-D1-R2",
+          "text": "Deneme 1’de gelme açısını 15° olarak bulur.",
+          "points": 2,
+          "return_card_ids": [
+            "FB642-V1-K01",
+            "FB642-V1-K02"
+          ]
+        },
+        {
+          "id": "FB642-B-E01-D1-R3",
+          "text": "Deneme 1’de yansıma açısının da 15° olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB642-V1-K01",
+            "FB642-V1-K02"
+          ]
+        },
+        {
+          "id": "FB642-B-E01-D1-R4",
+          "text": "Deneme 2’de gelme ve yansıma açısının her ikisinin de 25° olduğunu veriye dayanarak belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB642-V1-K01",
+            "FB642-V1-K02"
+          ]
+        },
+        {
+          "id": "FB642-B-E01-D1-R5",
+          "text": "Genel sonucu “gelme açısı yansıma açısına eşittir” biçiminde yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB642-V1-K01",
+            "FB642-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB642-B-E01-D1-R1",
+            "text": "Yüzeyle yapılan açıyı normale göre değerlendirir (90° − 75°).",
+            "points": 2,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R2",
+            "text": "Deneme 1’de gelme açısını 15° olarak bulur.",
+            "points": 2,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R3",
+            "text": "Deneme 1’de yansıma açısının da 15° olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R4",
+            "text": "Deneme 2’de gelme ve yansıma açısının her ikisinin de 25° olduğunu veriye dayanarak belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R5",
+            "text": "Genel sonucu “gelme açısı yansıma açısına eşittir” biçiminde yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB642-B-E01-D1-R1",
+            "text": "Yüzeyle yapılan açıyı normale göre değerlendirir (90° − 75°).",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R2",
+            "text": "Deneme 1’de gelme açısını 15° olarak bulur.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R3",
+            "text": "Deneme 1’de yansıma açısının da 15° olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R4",
+            "text": "Deneme 2’de gelme ve yansıma açısının her ikisinin de 25° olduğunu veriye dayanarak belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R5",
+            "text": "Genel sonucu “gelme açısı yansıma açısına eşittir” biçiminde yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB642-B-E01-D1-R1",
+            "text": "Yüzeyle yapılan açıyı normale göre değerlendirir (90° − 75°).",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R2",
+            "text": "Deneme 1’de gelme açısını 15° olarak bulur.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R3",
+            "text": "Deneme 1’de yansıma açısının da 15° olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R4",
+            "text": "Deneme 2’de gelme ve yansıma açısının her ikisinin de 25° olduğunu veriye dayanarak belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          },
+          {
+            "id": "FB642-B-E01-D1-R5",
+            "text": "Genel sonucu “gelme açısı yansıma açısına eşittir” biçiminde yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB642-V1-K01",
+              "FB642-V1-K02"
+            ]
+          }
+        ]
+      },
+      "return_card_ids": [
+        "FB642-V1-K01",
+        "FB642-V1-K02"
+      ],
+      "supersedes": "FB642-B-E01",
+      "incompatible_with": [],
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Deneme</th><th>Gelen ışın</th><th>Yansıyan ışın</th></tr></thead><tbody><tr><td><strong>Deneme 1</strong></td><td>Yüzeyle 75°</td><td>Yüzeyle 75°</td></tr><tr><td><strong>Deneme 2</strong></td><td>Normalle 25°</td><td>Normalle 25°</td></tr></tbody></table>",
+        "title": "İki Deneme Ölçüm Tablosu",
+        "alt": "Deneme 1: gelen ışın yüzeyle 75, yansıyan ışın yüzeyle 75 derece. Deneme 2: gelen ışın normalle 25, yansıyan ışın normalle 25 derece.",
+        "pedagogical_visual": true
+      },
+      "assetBase": "data/exam/grade-6/",
+      "grade": 6,
+      "source": "FenUp X · 6. Sınıf Davos ikinci denetim düzeltmesi (v8.9.77)"
+    }
+  ]
+}
