@@ -1,0 +1,34 @@
+{
+  "version": "g7-davos-v8.9.76-b3",
+  "date": "2026-12-28",
+  "archive_ids": [
+    "FB714-V8-E06",
+    "FB722-B-V1-H01",
+    "FB723-B-V1-H01"
+  ],
+  "superseding_questions": [
+    {
+      "id": "FB714-V9-E06",
+      "supersedes": "FB714-V8-E06",
+      "title": "İki yıldız ve ışık yılı",
+      "stem": "Dünya’ya en yakın yıldızlardan Proxima Centauri yaklaşık 4,2 ışık yılı, Kutup Yıldızı ise yaklaşık 430 ışık yılı uzaklıktadır. Bu iki yıldızdan aynı anda yola çıkan ışıklardan hangisi Dünya’ya daha geç ulaşır? Neden?",
+      "sample_answer": "Kutup Yıldızı’nın ışığı daha geç ulaşır. Çünkü Kutup Yıldızı Dünya’ya daha uzaktır (430 ışık yılı > 4,2 ışık yılı) ve ışığın daha uzun mesafeyi katetmesi daha uzun sürer.",
+      "rubric_texts": {
+        "P10-R1": "Kutup Yıldızı’nın ışığının daha geç ulaşacağını doğru belirtir.",
+        "P10-R2": "Kutup Yıldızı’nın Dünya’ya daha uzak olduğunu (430 ışık yılı > 4,2 ışık yılı) gerekçe olarak açıklar.",
+        "P20-R1": "Kutup Yıldızı’nın ışığının daha geç ulaşacağını doğru belirtir.",
+        "P20-R2": "Kutup Yıldızı’nın Dünya’ya daha uzak olduğunu (430 ışık yılı > 4,2 ışık yılı) gerekçe olarak açıklar."
+      }
+    },
+    {
+      "id": "FB722-B-V2-H01",
+      "supersedes": "FB722-B-V1-H01",
+      "stem": "Arabalar aynı yerde, yatay raylarda ilerliyor. Yükseklikler ortak zemin düzeyinden ölçülüyor. Üç arabanın verileri tabloda verilmiştir. K ve L’nin kinetik ve çekim potansiyel enerjilerini ayrı ayrı karşılaştırıp gerekçelendiriniz. Bir öğrenci “M’nin kütlesi daha büyük olduğundan kinetik enerjisi kesinlikle K’den büyüktür” diyor. K ve M’nin kütle ve süratleri birlikte değerlendirildiğinde yalnız kütleye dayanarak M’nin kinetik enerjisinin K’den büyük olduğu kesin olarak söylenebilir mi? Neden? Yalnız kütle etkisini incelemek için hareket koşulunda neyi eşitlersiniz?"
+    },
+    {
+      "id": "FB723-B-V2-H01",
+      "supersedes": "FB723-B-V1-H01",
+      "sample_answer": "İddia desteklenmez. R’nin kinetik enerjisi azalırken sürtünme nedeniyle enerjinin bir bölümü ısıl enerjiye dönüşmüştür. Tekerlek ve yüzeydeki ısınma bunu destekler. Araba, yüzey ve yakın çevre birlikte düşünüldüğünde enerji yok olmaz. Özdeş arabalar, başlangıç yüksekliği, aynı rampa veya bırakma biçimi sabit tutulmuştur; bunlardan biri yeterlidir."
+    }
+  ]
+}
