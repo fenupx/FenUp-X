@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 410" width="660" height="410">
+<title>İdrarın izlediği yol</title>
+<defs><linearGradient id="k" x2="1" y2="1"><stop stop-color="#d97776"/><stop offset="1" stop-color="#96394d"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#eda895"/><stop offset="1" stop-color="#b85b6e"/></linearGradient></defs>
+<g fill="url(#k)" stroke="#823a49" stroke-width="3"><path d="M177 67 C137 35 101 60 94 98 C84 143 102 180 138 181 C165 182 184 167 185 145 C184 126 164 129 162 119 C160 107 190 101 191 87 C192 80 186 72 177 67Z"/><path d="M177 67 C137 35 101 60 94 98 C84 143 102 180 138 181 C165 182 184 167 185 145 C184 126 164 129 162 119 C160 107 190 101 191 87 C192 80 186 72 177 67Z" transform="translate(405 0) scale(-1 1)"/></g>
+<g fill="none" stroke="#ba802b" stroke-width="10" stroke-linecap="round"><path d="M166 116 C207 155 158 215 179 282"/><path d="M239 116 C198 155 247 215 226 282"/><path d="M203 332 V369"/></g>
+<path d="M161 289 C161 258 244 258 244 289 C246 317 231 335 203 339 C175 335 159 317 161 289Z" fill="url(#b)" stroke="#9c4c56" stroke-width="3"/>
+<g fill="none" stroke="#257184" stroke-width="2"><path d="M284 83 H390"/><path d="M232 212 H390"/><path d="M232 303 H390"/><path d="M211 363 H390"/></g>
+<g fill="#183348" font-family="Arial,sans-serif" font-size="30" font-weight="700"><text x="406" y="93">Böbrekler</text><text x="406" y="222">Üreterler</text><text x="406" y="313">Mesane</text><text x="406" y="373">Üretra</text></g></svg>

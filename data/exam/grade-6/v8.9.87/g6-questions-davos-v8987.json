@@ -1,0 +1,2285 @@
+{
+  "version": "g6-davos-v8.9.87",
+  "grade": 6,
+  "date": "2026-12-28",
+  "base": "02aecd8e3cccba0427091b64317af8f1add1eab9",
+  "description": "G6 Davos+Astra+Sam 23:10 birleşik kapanış: 14 -D3 revizyonu, tam return_card_ids, medulla v3 görseli ve simetrik dışlamalar.",
+  "archive_ids": [
+    "FB611-C-H01-D2",
+    "FB611-V2-E02",
+    "FB611-V2-E05-D1",
+    "FB613-V2-E04",
+    "FB613-V2-E05",
+    "FB613-V2-E02",
+    "FB613-V2-E06",
+    "FB613-V2-M03",
+    "FB631-V2-M04-D2",
+    "FB633-V1-E01-D2",
+    "FB636-A-E01",
+    "FB636-A-E02-D1",
+    "FB641-V1-M01",
+    "FB643-V1-E04"
+  ],
+  "retained_exclusions": {
+    "FB613-C-H01": [
+      "FB613-V2-M04",
+      "FB613-V2-E04-D3"
+    ]
+  },
+  "questions": [
+    {
+      "id": "FB611-C-H01-D3",
+      "supersedes": "FB611-C-H01-D2",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "hard",
+      "title": "İki sergi notu ve gezegen sınıflandırması",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01"
+      ],
+      "stem": "Bir sergide Güneş sistemindeki sekiz gezegen (Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün) ile şu iki not yer alıyor: I. “Halkası olan tek gezegen Satürn’dür.” II. “Dünya atmosferine giren her küçük kaya parçası yere ulaşır.” a) Sekiz gezegeni yapısal özelliklerine göre iki gruba ayırınız; kullandığınız ölçütü ve her grubun bir ortak özelliğini yazınız. b) I ve II numaralı notlardaki hataları bilimsel olarak düzeltiniz; yere ulaşabilen parçanın adını yazınız.",
+      "sample_answer": "a) Ölçüt: yapısal özellik (karasal/kayalık veya gazsal yapı). İç (karasal) gezegenler: Merkür, Venüs, Dünya, Mars (kayalık yüzeyli ve halkasızdırlar). Dış (gazsal) gezegenler: Jüpiter, Satürn, Uranüs, Neptün (gazsal yapılıdırlar ve hepsinin halkası vardır). b) I: Yalnız Satürn’ün değil, dört dış gezegenin tamamının (Jüpiter, Satürn, Uranüs, Neptün) halkası vardır (Satürn’ünkü belirgindir). II: Atmosfere giren her gök taşı yere ulaşmaz, çoğu atmosferde yanarak tükenir; yere ulaşabilen parçaya meteorit (gök taşı parçası) denir.",
+      "rubric": [
+        {
+          "id": "FB611-C-H01-D2-R1",
+          "text": "Sekiz gezegeni iç (karasal: Merkür, Venüs, Dünya, Mars) ve dış (gazsal: Jüpiter, Satürn, Uranüs, Neptün) olarak doğru gruplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "En az bir grubu tam doğru ayırır veya küçük tek yerleşim hatası yapar."
+        },
+        {
+          "id": "FB611-C-H01-D2-R2",
+          "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini (karasal/halkasız, gazsal/halkalı vb.) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+        },
+        {
+          "id": "FB611-C-H01-D2-R3",
+          "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-C-H01-D2-R4",
+          "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal: Merkür, Venüs, Dünya, Mars) ve dış (gazsal: Jüpiter, Satürn, Uranüs, Neptün) olarak doğru gruplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "En az bir grubu tam doğru ayırır veya küçük tek yerleşim hatası yapar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini (karasal/halkasız, gazsal/halkalı vb.) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal) ve dış (gazsal) olarak doğru gruplar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "En az bir grubu tam doğru ayırır."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Satürn dışında başka halkalı gezegenler olduğunu belirtir ancak dördünü saymaz."
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-C-H01-D2-R1",
+            "text": "Sekiz gezegeni iç (karasal) ve dış (gazsal) olarak doğru gruplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "En az bir grubu tam doğru ayırır."
+          },
+          {
+            "id": "FB611-C-H01-D2-R2",
+            "text": "Kullandığı yapısal ölçütü ve her grubun bir ortak özelliğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Ölçüt veya ortak özellikten yalnız birini yazar."
+          },
+          {
+            "id": "FB611-C-H01-D2-R3",
+            "text": "I. notu dört dış gezegenin (Jüpiter, Satürn, Uranüs, Neptün) hepsinin halkalı olduğunu belirterek düzeltir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Başka halkalı gezegenler olduğunu söyler ama tamamını listelemez."
+          },
+          {
+            "id": "FB611-C-H01-D2-R4",
+            "text": "II. notu her parçanın yere ulaşmadığını belirterek düzeltir ve yere ulaşan parçanın adını (meteorit) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız düzeltme veya yalnız meteorit adını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-C-H02-D2",
+        "FB611-C-M01",
+        "FB611-V2-E04",
+        "FB611-V2-E06-D1"
+      ],
+      "revision_note": "Davos 28.12 P1 G6 FB611-C-H01: görsel html_card, PDF satırları, başlık ve alt metin kökteki iki nota (I halka, II atmosfer) birebir hizalandı.",
+      "visual": {
+        "kind": "html_card",
+        "type": "html_card",
+        "title": "Sergi Not Kartları",
+        "html_card": "<div class=\"neutral-card-grid\" style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;\"><div class=\"neutral-card\" style=\"background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;color:#f1f5f9;\"><strong style=\"color:#38bdf8;display:block;margin-bottom:4px;\">Not I</strong><p style=\"margin:0;color:#e2e8f0;\">Halkası olan tek gezegen Satürn’dür.</p></div><div class=\"neutral-card\" style=\"background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;color:#f1f5f9;\"><strong style=\"color:#38bdf8;display:block;margin-bottom:4px;\">Not II</strong><p style=\"margin:0;color:#e2e8f0;\">Dünya atmosferine giren her küçük kaya parçası yere ulaşır.</p></div></div>",
+        "rows": [
+          {
+            "label": "Not I",
+            "value": "Halkası olan tek gezegen Satürn’dür."
+          },
+          {
+            "label": "Not II",
+            "value": "Dünya atmosferine giren her küçük kaya parçası yere ulaşır."
+          }
+        ],
+        "alt": "Güneş sistemi ve uzay taşları hakkında iki sergi notunu içeren nötr veri kartları.",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB611-V2-E02-D3",
+      "supersedes": "FB611-V2-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Asteroit kuşağı ve gezegen grupları ayrımı",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01"
+      ],
+      "stem": "Şemada Güneş’e yakınlık sırasına göre dizilen gezegenler arasında yer alan X Kuşağı’nı inceleyiniz. a) X Kuşağı’nın bilimsel adını ve hangi iki gezegen arasında bulunduğunu yazınız. b) X Kuşağı’nın Güneş tarafında kalan gezegenler ile dış tarafında kalan gezegenler yapısal özelliklerine göre hangi iki gruba ayrılır? Her grup için bir temel ortak özellik yazınız.",
+      "sample_answer": "a) X Kuşağı, Mars ile Jüpiter arasındaki Asteroit Kuşağı’dır. b) İç taraftakiler karasal (iç) gezegenlerdir (kayalık yüzeyli ve halkasızdırlar); dış taraftakiler gazsal (dış) gezegenlerdir (gazsal yapılı ve halkalıdırlar).",
+      "rubric": [
+        {
+          "id": "FB611-V2-E02-D3-P10-R1",
+          "text": "X Kuşağı’nın Mars ile Jüpiter arasındaki Asteroit Kuşağı olduğunu doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız adını veya yalnız iki gezegeni yazar."
+        },
+        {
+          "id": "FB611-V2-E02-D3-P10-R2",
+          "text": "İç (karasal) ve dış (gazsal) gezegen gruplarını doğru ayırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ]
+        },
+        {
+          "id": "FB611-V2-E02-D3-P10-R3",
+          "text": "Her iki grup için birer geçerli ortak özellik (kayalık/gazsal yapı, halka durumu vb.) yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K00",
+            "FB611-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir grubun özelliğini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E02-D3-P10-R1",
+            "text": "X Kuşağı’nın Mars ile Jüpiter arasındaki Asteroit Kuşağı olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız adını veya yalnız iki gezegeni yazar."
+          },
+          {
+            "id": "FB611-V2-E02-D3-P10-R2",
+            "text": "İç (karasal) ve dış (gazsal) gezegen gruplarını doğru ayırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-V2-E02-D3-P10-R3",
+            "text": "Her iki grup için birer geçerli ortak özellik (kayalık/gazsal yapı, halka durumu vb.) yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir grubun özelliğini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E02-D3-P20-R1",
+            "text": "X Kuşağı’nın Mars ile Jüpiter arasındaki Asteroit Kuşağı olduğunu doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız adını veya yalnız iki gezegeni yazar."
+          },
+          {
+            "id": "FB611-V2-E02-D3-P20-R2",
+            "text": "İç (karasal) ve dış (gazsal) gezegen gruplarını doğru ayırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ]
+          },
+          {
+            "id": "FB611-V2-E02-D3-P20-R3",
+            "text": "Her iki grup için birer geçerli ortak özellik yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K00",
+              "FB611-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir grubun özelliğini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-C-E01"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.1.1: E02 tek kota için asteroit kuşağına ek olarak iç (karasal) ve dış (gazsal) gezegen ayrımı ölçütü eklendi.",
+      "visual": {
+        "asset": "1d1y/assets/u1-v2/gezegenler-kusak.svg",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Güneş’e yakınlık sırasına göre dizilmiş gezegenler ve X ile gösterilen kuşak."
+      }
+    },
+    {
+      "id": "FB611-V2-E05-D3",
+      "supersedes": "FB611-V2-E05-D1",
+      "grade": 6,
+      "outcome_id": "FB.6.1.1",
+      "difficulty": "easy",
+      "title": "Gezegen–gezegen olmayan ayrımı ve yapısal sınıflandırma",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB611-V1-K06"
+      ],
+      "stem": "Venüs, Ay, Güneş ve Neptün’ü inceleyiniz. a) Bunlardan hangileri gezegendir? Gezegen olmayan cisimlerden birini seçerek gezegen olmama nedenini yazınız. b) Seçtiğiniz iki gezegeni yapısal özelliklerine göre (iç/karasal – dış/gazsal) sınıflandırıp iki grup arasındaki bir temel farkı yazınız.",
+      "sample_answer": "a) Gezegenler: Venüs ve Neptün. Güneş kendi ışığını üreten bir yıldızdır; Ay ise Dünya çevresinde dolanan doğal uydudur. b) Venüs iç (karasal/kayalık), Neptün dış (gazsal) gezegendir; Venüs kayalık yüzeyli ve halkasızken Neptün gazsal yapılı ve halkalıdır.",
+      "rubric": [
+        {
+          "id": "FB611-V2-E05-D3-P10-R1",
+          "text": "Venüs ve Neptün’ü gezegen olarak doğru seçer.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız birini doğru yazar."
+        },
+        {
+          "id": "FB611-V2-E05-D3-P10-R2",
+          "text": "Güneş (yıldız) veya Ay’ın (doğal uydu) gezegen olmama nedenini doğru açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ]
+        },
+        {
+          "id": "FB611-V2-E05-D3-P10-R3",
+          "text": "Venüs’ü iç (karasal), Neptün’ü dış (gazsal) olarak sınıflandırıp aralarındaki bir yapısal farkı yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB611-V1-K06"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız sınıflandırır, fark eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB611-V2-E05-D3-P10-R1",
+            "text": "Venüs ve Neptün’ü gezegen olarak doğru seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB611-V2-E05-D3-P10-R2",
+            "text": "Güneş (yıldız) veya Ay’ın (doğal uydu) gezegen olmama nedenini doğru açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-D3-P10-R3",
+            "text": "Venüs’ü iç (karasal), Neptün’ü dış (gazsal) olarak sınıflandırıp aralarındaki bir yapısal farkı yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız sınıflandırır, fark eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB611-V2-E05-D3-P20-R1",
+            "text": "Venüs ve Neptün’ü gezegen olarak doğru seçer.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB611-V2-E05-D3-P20-R2",
+            "text": "Güneş veya Ay’ın gezegen olmama nedenini doğru açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ]
+          },
+          {
+            "id": "FB611-V2-E05-D3-P20-R3",
+            "text": "Venüs’ü iç (karasal), Neptün’ü dış (gazsal) olarak sınıflandırıp aralarındaki bir yapısal farkı yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB611-V1-K06"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız sınıflandırır, fark eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB611-V2-M03",
+        "FB611-C-H01",
+        "FB611-C-H02-D1",
+        "FB611-C-H01-D2",
+        "FB611-C-H02-D2",
+        "FB611-V2-M03-D2"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.1.1: E05-D1 tek kota için Venüs ve Neptün’ün yapısal sınıflandırma ölçütü eklendi."
+    },
+    {
+      "id": "FB613-V2-E04-D3",
+      "supersedes": "FB613-V2-E04",
+      "grade": 6,
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulma gözlem kayıtlarından gölge ve hizalanma çıkarımı",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "stem": "İki gözlem kaydı inceleniyor: I. kayıt gündüz saatlerinde dar bir bölgede Güneş’in kısa süreli kararmasını, II. kayıt gece gökyüzündeki Dolunay’ın giderek kararmasını göstermektedir. a) I ve II numaralı kayıtlardaki tutulmaları adlandırınız. b) Her iki kayıtta hangi gök cisminin diğer ikisinin arasında bulunduğunu ve gölgesinin hangi gök cisminin üzerine düştüğünü gözlemden çıkararak yazınız.",
+      "sample_answer": "a) I: Güneş tutulması, II: Ay tutulması. b) I’de Ay ortadadır (Güneş–Ay–Dünya) ve Ay’ın gölgesi Dünya’ya düşer; II’de Dünya ortadadır (Güneş–Dünya–Ay) ve Dünya’nın gölgesi Ay’a düşer.",
+      "rubric": [
+        {
+          "id": "FB613-V2-E04-D3-P10-R1",
+          "text": "I. kaydı Güneş tutulması, II. kaydı Ay tutulması olarak doğru çıkarır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir kaydı doğru adlandırır."
+        },
+        {
+          "id": "FB613-V2-E04-D3-P10-R2",
+          "text": "I. kayıtta Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortadaki cismi yazar."
+        },
+        {
+          "id": "FB613-V2-E04-D3-P10-R3",
+          "text": "II. kayıtta Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortadaki cismi yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E04-D3-P10-R1",
+            "text": "I. kaydı Güneş tutulması, II. kaydı Ay tutulması olarak doğru çıkarır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kaydı doğru adlandırır."
+          },
+          {
+            "id": "FB613-V2-E04-D3-P10-R2",
+            "text": "I. kayıtta Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          },
+          {
+            "id": "FB613-V2-E04-D3-P10-R3",
+            "text": "II. kayıtta Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E04-D3-P20-R1",
+            "text": "I. kaydı Güneş tutulması, II. kaydı Ay tutulması olarak doğru çıkarır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir kaydı doğru adlandırır."
+          },
+          {
+            "id": "FB613-V2-E04-D3-P20-R2",
+            "text": "I. kayıtta Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          },
+          {
+            "id": "FB613-V2-E04-D3-P20-R3",
+            "text": "II. kayıtta Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-H02",
+        "FB613-C-M01"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.1.3: E04-D3 hatırlama düzeyinden gerçek gözlem kaydı -> gölge ve gök cismi hizalanması çıkarımına yükseltildi; return_card_ids korundu."
+    },
+    {
+      "id": "FB613-V2-E05-D3",
+      "supersedes": "FB613-V2-E05",
+      "grade": 6,
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulmalarda ışığın yayılması ve gölge modeli",
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "stem": "a) Güneş ve Ay tutulmalarında bir gök cisminin arkasında gölge oluşur. Bunu mümkün kılan ışığın yayılma özelliği nedir? b) Bir tutulmada Dünya, Güneş ile Ay’ın arasına girip aynı doğrultuya geldiğinde hangi tutulma gözlenir ve gölge hangi gök cisminin üzerine düşer?",
+      "sample_answer": "a) Işığın doğrusal (doğrular boyunca) yayılması. b) Ay tutulması gözlenir; Dünya’nın gölgesi Ay’ın üzerine düşer.",
+      "rubric": [
+        {
+          "id": "FB613-V2-E05-D3-P10-R1",
+          "text": "Gölge oluşumunu mümkün kılan özelliğin ışığın doğrusal yayılması olduğunu doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-E05-D3-P10-R2",
+          "text": "Dünya’nın Güneş ile Ay arasına girdiği dizilimde Ay tutulmasının gözlendiğini doğru belirler.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-E05-D3-P10-R3",
+          "text": "Bu tutulmada Dünya’nın gölgesinin Ay’ın üzerine düştüğünü doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E05-D3-P10-R1",
+            "text": "Gölge oluşumunu mümkün kılan özelliğin ışığın doğrusal yayılması olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E05-D3-P10-R2",
+            "text": "Dünya’nın Güneş ile Ay arasına girdiği dizilimde Ay tutulmasının gözlendiğini doğru belirler.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E05-D3-P10-R3",
+            "text": "Bu tutulmada Dünya’nın gölgesinin Ay’ın üzerine düştüğünü doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-M01",
+        "FB613-C-M01"
+      ],
+      "revision_note": "Davos/Sam G6 FB.6.1.3: E05 ışığın doğrusal yayılması + Dünya-Güneş-Ay hizalanması ve gölge çıkarımı; return_card_ids korundu."
+    },
+    {
+      "id": "FB613-V2-E02-D3",
+      "supersedes": "FB613-V2-E02",
+      "grade": 6,
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Tutulma evreleri ve gök cismi hizalanması",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "stem": "a) Güneş tutulması ve Ay tutulması gerçekleşirken Ay’ın hangi ana evrelerde bulunduğunu ayrı ayrı yazınız. b) Bu iki tutulmanın her birinde Güneş, Dünya ve Ay’ın dizilim sırasını (hangi cismin ortada bulunduğunu ve gölgenin kimin üzerine düştüğünü) yazınız.",
+      "sample_answer": "a) Güneş tutulması Yeni Ay, Ay tutulması Dolunay evresinde gerçekleşir. b) Güneş tutulmasında Ay ortadadır (Güneş–Ay–Dünya) ve Ay’ın gölgesi Dünya’ya düşer; Ay tutulmasında Dünya ortadadır (Güneş–Dünya–Ay) ve Dünya’nın gölgesi Ay’a düşer.",
+      "rubric": [
+        {
+          "id": "FB613-V2-E02-D3-P10-R1",
+          "text": "Güneş tutulması için Yeni Ay, Ay tutulması için Dolunay evresini doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir tutulmanın evresini doğru yazar."
+        },
+        {
+          "id": "FB613-V2-E02-D3-P10-R2",
+          "text": "Güneş tutulmasında Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü doğru belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortadaki cismi yazar."
+        },
+        {
+          "id": "FB613-V2-E02-D3-P10-R3",
+          "text": "Ay tutulmasında Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü doğru belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız ortadaki cismi yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E02-D3-P10-R1",
+            "text": "Güneş tutulması için Yeni Ay, Ay tutulması için Dolunay evresini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir tutulmanın evresini doğru yazar."
+          },
+          {
+            "id": "FB613-V2-E02-D3-P10-R2",
+            "text": "Güneş tutulmasında Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü doğru belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          },
+          {
+            "id": "FB613-V2-E02-D3-P10-R3",
+            "text": "Ay tutulmasında Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü doğru belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E02-D3-P20-R1",
+            "text": "Güneş tutulması için Yeni Ay, Ay tutulması için Dolunay evresini doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir tutulmanın evresini doğru yazar."
+          },
+          {
+            "id": "FB613-V2-E02-D3-P20-R2",
+            "text": "Güneş tutulmasında Ay’ın ortada olduğunu ve gölgesinin Dünya’ya düştüğünü doğru belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          },
+          {
+            "id": "FB613-V2-E02-D3-P20-R3",
+            "text": "Ay tutulmasında Dünya’nın ortada olduğunu ve gölgesinin Ay’a düştüğünü doğru belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortadaki cismi yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-V2-H02",
+        "FB613-V2-M04",
+        "FB613-C-E01",
+        "FB613-V2-M02",
+        "FB613-C-M01"
+      ],
+      "revision_note": "Astra/Sam G6 FB.6.1.3: E02 evreler + hizalanma/gölge çıkarımı; return_card_ids korundu."
+    },
+    {
+      "id": "FB613-V2-E06-D3",
+      "supersedes": "FB613-V2-E06",
+      "grade": 6,
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "easy",
+      "title": "Güneş tutulması modeli ve güvenli gözlem",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "stem": "Bir öğrenci Güneş tutulmasını çıplak gözle izlemek istiyor. a) Bu tutulma sırasında Güneş, Dünya ve Ay hangi dizilimdedir ve hangi gök cisminin gölgesi diğerinin üzerine düşer? b) Güneş tutulmasına çıplak gözle bakmak neden tehlikelidir? Okuldaki güvenli gözlem için kullanılacak aracın özelliğini ve gözlemin kimin gözetiminde yapılacağını yazınız.",
+      "sample_answer": "a) Güneş–Ay–Dünya dizilimindedir; Ay ortadadır ve Ay’ın gölgesi Dünya üzerindeki dar bir alana düşer. b) Güneş ışınları göz sağlığına ciddi zarar verebilir; sertifikalı özel Güneş tutulması gözlüğü/filtresi ile öğretmen veya yetişkin gözetiminde izlenmelidir.",
+      "rubric": [
+        {
+          "id": "FB613-V2-E06-D3-P10-R1",
+          "text": "Güneş–Ay–Dünya dizilimini ve Ay’ın gölgesinin Dünya’ya düştüğünü doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız dizilimi veya yalnız gölgeyi yazar."
+        },
+        {
+          "id": "FB613-V2-E06-D3-P10-R2",
+          "text": "Çıplak gözle bakmanın göze zarar vereceğini belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ]
+        },
+        {
+          "id": "FB613-V2-E06-D3-P10-R3",
+          "text": "Özel filtreli/tutulma gözlüğü ve öğretmen/yetişkin gözetimini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız aracı veya yalnız gözetimi yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB613-V2-E06-D3-P10-R1",
+            "text": "Güneş–Ay–Dünya dizilimini ve Ay’ın gölgesinin Dünya’ya düştüğünü doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız dizilimi veya yalnız gölgeyi yazar."
+          },
+          {
+            "id": "FB613-V2-E06-D3-P10-R2",
+            "text": "Çıplak gözle bakmanın göze zarar vereceğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-D3-P10-R3",
+            "text": "Özel filtreli/tutulma gözlüğü ve öğretmen/yetişkin gözetimini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız aracı veya yalnız gözetimi yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB613-V2-E06-D3-P15-R1",
+            "text": "Güneş–Ay–Dünya dizilimini ve Ay’ın gölgesinin Dünya’ya düştüğünü doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız dizilimi veya yalnız gölgeyi yazar."
+          },
+          {
+            "id": "FB613-V2-E06-D3-P15-R2",
+            "text": "Çıplak gözle bakmanın göze zarar vereceğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-D3-P15-R3",
+            "text": "Özel filtreli/tutulma gözlüğü ve öğretmen/yetişkin gözetimini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız aracı veya yalnız gözetimi yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB613-V2-E06-D3-P20-R1",
+            "text": "Güneş–Ay–Dünya dizilimini ve Ay’ın gölgesinin Dünya’ya düştüğünü doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız dizilimi veya yalnız gölgeyi yazar."
+          },
+          {
+            "id": "FB613-V2-E06-D3-P20-R2",
+            "text": "Çıplak gözle bakmanın göze zarar vereceğini belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ]
+          },
+          {
+            "id": "FB613-V2-E06-D3-P20-R3",
+            "text": "Özel filtreli/tutulma gözlüğü ve öğretmen/yetişkin gözetimini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız aracı veya yalnız gözetimi yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-C-H01"
+      ],
+      "revision_note": "Astra/Sam G6 FB.6.1.3: E06 güvenli gözlem + Güneş tutulması dizilim/gölge çıkarımı; return_card_ids korundu."
+    },
+    {
+      "id": "FB613-V2-M03-D3",
+      "supersedes": "FB613-V2-M03",
+      "grade": 6,
+      "outcome_id": "FB.6.1.3",
+      "difficulty": "medium",
+      "title": "Güneş ve Ay tutulmalarının model üzerinden karşılaştırılması",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03"
+      ],
+      "stem": "a) Güneş tutulması ile Ay tutulmasını karşılaştırarak bir ortak özelliğini ve iki farklı özelliğini yazınız. b) İki tutulmanın gök cismi dizilimini (ortadaki cismi) belirterek Güneş tutulmasının Dünya’da neden Ay tutulmasına göre daha dar bir bölgeden izlendiğini model üzerinden açıklayınız.",
+      "sample_answer": "a) Ortak: Her ikisi de ışığın doğrusal yayılması ve Güneş–Dünya–Ay’ın aynı doğrultuda dizilmesiyle oluşan gölge olaylarıdır. Farklı: Güneş tutulması gündüz/Yeni Ay’da/kısa süreli/dar alandan; Ay tutulması gece/Dolunay’da/daha uzun süreli/geniş alandan izlenir. b) Güneş tutulmasında Ay, Ay tutulmasında Dünya ortadadır; Ay Dünya’dan çok küçük olduğu için Dünya üzerine düşen gölgesi dar bir alanı kaplar.",
+      "rubric": [
+        {
+          "id": "FB613-V2-M03-D3-P15-R1",
+          "text": "Geçerli bir ortak özellik ve iki farklı özelliği doğru yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız ortak özelliği veya yalnız bir farkı yazar."
+        },
+        {
+          "id": "FB613-V2-M03-D3-P15-R2",
+          "text": "Güneş tutulmasında Ay’ın, Ay tutulmasında Dünya’nın ortada olduğunu doğru belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir tutulmanın dizilimini yazar."
+        },
+        {
+          "id": "FB613-V2-M03-D3-P15-R3",
+          "text": "Ay’ın küçük olması nedeniyle Dünya’ya düşen gölgesinin dar bir alanı kapladığını çıkarımla açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB613-V1-K01",
+            "FB613-V1-K02",
+            "FB613-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız dar alandan izlendiğini tekrarlar, gerekçe eksik."
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB613-V2-M03-D3-P15-R1",
+            "text": "Geçerli bir ortak özellik ve iki farklı özelliği doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ortak özelliği veya yalnız bir farkı yazar."
+          },
+          {
+            "id": "FB613-V2-M03-D3-P15-R2",
+            "text": "Güneş tutulmasında Ay’ın, Ay tutulmasında Dünya’nın ortada olduğunu doğru belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir tutulmanın dizilimini yazar."
+          },
+          {
+            "id": "FB613-V2-M03-D3-P15-R3",
+            "text": "Ay’ın küçük olması nedeniyle Dünya’ya düşen gölgesinin dar bir alanı kapladığını çıkarımla açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB613-V1-K01",
+              "FB613-V1-K02",
+              "FB613-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız dar alandan izlendiğini tekrarlar, gerekçe eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB613-C-H01"
+      ],
+      "revision_note": "Astra/Sam G6 FB.6.1.3: M03 karşılaştırma + model/gölge genişliği çıkarımı; return_card_ids korundu."
+    },
+    {
+      "id": "FB631-V2-M04-D3",
+      "supersedes": "FB631-V2-M04-D2",
+      "grade": 6,
+      "outcome_id": "FB.6.3.1",
+      "difficulty": "medium",
+      "title": "Eşeyli ve eşeysiz üreme sınıflandırma ve karşılaştırma",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB631-V1-K01",
+        "FB631-V1-K03",
+        "FB631-V1-K04"
+      ],
+      "stem": "Üç olayı inceleyiniz: 1. Dişi serçenin kuluçkaya yattığı yumurtadan yeni bir yavru serçe çıkıyor. 2. Hidranın gövdesindeki küçük bir çıkıntı büyüyüp ayrılıyor ve yeni bir hidra oluşuyor. 3. Gülden alınan bir dal köklenip yeni bir bitkiye dönüşüyor. a) Her olayı eşeyli veya eşeysiz üreme olarak sınıflandırınız; eşeysiz olanlarda üreme çeşidinin adını da yazınız. b) Bu örneklerden hareketle eşeyli ve eşeysiz üremeyi üreme hücrelerinin birleşmesi ve oluşan yavruların kalıtsal benzerliği bakımından karşılaştırınız.",
+      "sample_answer": "a) 1: Eşeyli üreme. 2: Eşeysiz üreme (tomurcuklanma). 3: Eşeysiz üreme (vejetatif üreme). b) Eşeyli üremede (serçe) erkek ve dişi üreme hücreleri birleşir ve yavrularda kalıtsal çeşitlilik görülür; eşeysiz üremede (hidra, gül) üreme hücresi birleşmesi olmadan tek ata canlıdan genellikle ana canlıyla aynı kalıtsal özellikte yeni bireyler oluşur.",
+      "rubric": [
+        {
+          "id": "FB631-V2-M04-D3-P10-R1",
+          "text": "Üç olayı eşeyli/eşeysiz ve eşeysiz çeşitleriyle (tomurcuklanma, vejetatif) doğru sınıflandırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Üçünden ikisini doğru sınıflandırır."
+        },
+        {
+          "id": "FB631-V2-M04-D3-P10-R2",
+          "text": "Eşeyli üremede üreme hücrelerinin birleştiğini, eşeysizde birleşme olmadığını belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ]
+        },
+        {
+          "id": "FB631-V2-M04-D3-P10-R3",
+          "text": "Eşeyli üremede kalıtsal çeşitlilik, eşeysizde genellikle ana canlıyla aynı kalıtsal özellik farkını açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB631-V1-K01",
+            "FB631-V1-K03",
+            "FB631-V1-K04"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB631-V2-M04-D3-P10-R1",
+            "text": "Üç olayı eşeyli/eşeysiz ve eşeysiz çeşitleriyle (tomurcuklanma, vejetatif) doğru sınıflandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üçünden ikisini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-M04-D3-P10-R2",
+            "text": "Eşeyli üremede üreme hücrelerinin birleştiğini, eşeysizde birleşme olmadığını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          },
+          {
+            "id": "FB631-V2-M04-D3-P10-R3",
+            "text": "Eşeyli üremede kalıtsal çeşitlilik, eşeysizde genellikle ana canlıyla aynı kalıtsal özellik farkını açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB631-V2-M04-D3-P15-R1",
+            "text": "Üç olayı eşeyli/eşeysiz ve eşeysiz çeşitleriyle doğru sınıflandırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üçünden ikisini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-M04-D3-P15-R2",
+            "text": "Eşeyli üremede üreme hücrelerinin birleştiğini, eşeysizde birleşme olmadığını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          },
+          {
+            "id": "FB631-V2-M04-D3-P15-R3",
+            "text": "Eşeyli üremede kalıtsal çeşitlilik, eşeysizde genellikle ana canlıyla aynı kalıtsal özellik farkını açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB631-V2-M04-D3-P20-R1",
+            "text": "Üç olayı eşeyli/eşeysiz ve eşeysiz çeşitleriyle doğru sınıflandırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Üçünden ikisini doğru sınıflandırır."
+          },
+          {
+            "id": "FB631-V2-M04-D3-P20-R2",
+            "text": "Eşeyli üremede üreme hücrelerinin birleştiğini, eşeysizde birleşme olmadığını belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          },
+          {
+            "id": "FB631-V2-M04-D3-P20-R3",
+            "text": "Eşeyli üremede kalıtsal çeşitlilik, eşeysizde genellikle ana canlıyla aynı kalıtsal özellik farkını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB631-V1-K01",
+              "FB631-V1-K03",
+              "FB631-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB631-V2-E02-D2",
+        "FB631-C-H01-R2",
+        "FB631-C-E01-D1"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.3.1: serçede eşey hücre birleşmesi sızıntısı kökten kaldırılıp nötr yumurta/yavru gözlemi yazıldı."
+    },
+    {
+      "id": "FB633-V1-E01-D3",
+      "supersedes": "FB633-V1-E01-D2",
+      "grade": 6,
+      "outcome_id": "FB.6.3.3",
+      "difficulty": "easy",
+      "title": "Çimlenme hipotezi, değişken kontrolü ve tahmin",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB633-V1-K01",
+        "FB633-V1-K02"
+      ],
+      "stem": "Kuru saklanan fasulye tohumları henüz çimlenmemiştir. Bir öğrenci aynı türden beşer fasulye tohumunu 22 °C’de hava alan iki kaba koyup birini nemli pamukta, diğerini kuru pamukta beş gün gözlemek istiyor. a) Bu deney için sınanabilir bir hipotez yazınız. b) Bu düzenekte hangi çimlenme koşulunun etkisi sınanmaktadır ve beş gün sonunda iki kapta ne gözlenmesi beklenir? c) Deneyin adil olması için iki kapta sabit tutulan iki koşulu yazınız.",
+      "sample_answer": "a) Eğer fasulye tohumları nemli pamukta tutulursa, kuru pamuktaki tohumlara göre beş gün sonunda çimlenir (veya daha fazla tohum çimlenir). b) Su/nem koşulunun etkisi sınanmaktadır; nemli pamuktaki tohumların çimlenmesi, kuru pamuktakilerin çimlenmemesi beklenir. c) Sıcaklık (22 °C), hava/oksijen, tohum türü/sayısı ve gözlem süresi (beş gün) sabit tutulmuştur (ikisi yeterlidir).",
+      "rubric": [
+        {
+          "id": "FB633-V1-E01-D3-P10-R1",
+          "text": "Nem/su ile çimlenme arasında gözlenebilir/sınanabilir bir hipotez kurar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız su gereklidir yazar, sınanabilir karşılaştırma eksik."
+        },
+        {
+          "id": "FB633-V1-E01-D3-P10-R2",
+          "text": "Su/nemin sınandığını ve nemli kapta çimlenme, kuru kapta çimlenme olmaması tahminini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız değişkeni veya yalnız tahmini yazar."
+        },
+        {
+          "id": "FB633-V1-E01-D3-P10-R3",
+          "text": "İki kapta sabit tutulan iki koşulu (sıcaklık, hava, tohum sayısı/türü, süre) doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB633-V1-K01",
+            "FB633-V1-K02"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir sabit koşul yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB633-V1-E01-D3-P10-R1",
+            "text": "Nem/su ile çimlenme arasında gözlenebilir/sınanabilir bir hipotez kurar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız su gereklidir yazar, sınanabilir karşılaştırma eksik."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P10-R2",
+            "text": "Su/nemin sınandığını ve nemli kapta çimlenme, kuru kapta çimlenme olmaması tahminini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız değişkeni veya yalnız tahmini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P10-R3",
+            "text": "İki kapta sabit tutulan iki koşulu (sıcaklık, hava, tohum sayısı/türü, süre) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir sabit koşul yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB633-V1-E01-D3-P15-R1",
+            "text": "Nem/su ile çimlenme arasında gözlenebilir/sınanabilir bir hipotez kurar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Sınanabilir karşılaştırma eksik."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P15-R2",
+            "text": "Su/nemin sınandığını ve iki kap için beklenen gözlem tahminini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P15-R3",
+            "text": "İki kapta sabit tutulan iki koşulu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB633-V1-E01-D3-P20-R1",
+            "text": "Nem/su ile çimlenme arasında gözlenebilir/sınanabilir bir hipotez kurar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Sınanabilir karşılaştırma eksik."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P20-R2",
+            "text": "Su/nemin sınandığını ve iki kap için beklenen gözlem tahminini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB633-V1-E01-D3-P20-R3",
+            "text": "İki kapta sabit tutulan iki koşulu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB633-V1-K01",
+              "FB633-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB633-V1-E04-D2",
+        "FB633-A-M01-D1"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.3.3: b bendinde kökte zaten verilen 3 koşulun tekrarı kaldırılıp nemin neden sınandığı ve beklenen gözlem tahmini soruldu."
+    },
+    {
+      "id": "FB636-A-E01-D3",
+      "supersedes": "FB636-A-E01",
+      "grade": 6,
+      "outcome_id": "FB.6.3.6",
+      "difficulty": "easy",
+      "title": "Merkezî sinir sistemi işlev eşleştirme ve iletim",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB636-V1-K00",
+        "FB636-V1-K01"
+      ],
+      "stem": "Merkezî sinir sistemi modelinde dört yapı numaralandırılmıştır. a) Bisiklet sürerken dengeyi koruma ve uyurken solunum ile kalp atışını kendiliğinden düzenleme görevlerini modeldeki uygun numaralarla eşleştiriniz. b) Bir öğrenci zil çaldığında defterini kapatmaya karar veriyor; bu kararın merkezden el kaslarına ulaşmasında sinir sisteminin hangi bölümü görev yapar ve bu bağlantı kesilirse ne gözlenir?",
+      "sample_answer": "a) Dengeyi koruma: 2 (beyincik); uyurken solunum ve kalp atışını düzenleme: 3 (omurilik soğanı). b) Çevresel sinir sistemi (sinirler) görev yapar; bu bağlantı kesilirse merkezden gelen komut el kaslarına iletilemez ve öğrenci defterini kapatamaz.",
+      "rubric": [
+        {
+          "id": "FB636-A-E01-D3-P10-R1",
+          "text": "Dengeyi 2 (beyincik), solunum/kalp atışını 3 (omurilik soğanı) ile doğru eşleştirir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "İki eşleştirmeden yalnız birini doğru yapar."
+        },
+        {
+          "id": "FB636-A-E01-D3-P10-R2",
+          "text": "Komutun el kaslarına taşınmasında çevresel sinir sisteminin (sinirlerin) görev aldığını yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E01-D3-P10-R3",
+          "text": "Bağlantı kesilirse komutun kaslara ulaşamayacağını ve hareketin gerçekleşemeyeceğini açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB636-A-E01-D3-P10-R1",
+            "text": "Dengeyi 2 (beyincik), solunum/kalp atışını 3 (omurilik soğanı) ile doğru eşleştirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki eşleştirmeden yalnız birini doğru yapar."
+          },
+          {
+            "id": "FB636-A-E01-D3-P10-R2",
+            "text": "Komutun el kaslarına taşınmasında çevresel sinir sisteminin (sinirlerin) görev aldığını yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E01-D3-P10-R3",
+            "text": "Bağlantı kesilirse komutun kaslara ulaşamayacağını ve hareketin gerçekleşemeyeceğini açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB636-A-E01-D3-P15-R1",
+            "text": "Dengeyi 2 (beyincik), solunum/kalp atışını 3 (omurilik soğanı) ile doğru eşleştirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "İki eşleştirmeden yalnız birini doğru yapar."
+          },
+          {
+            "id": "FB636-A-E01-D3-P15-R2",
+            "text": "Komutun el kaslarına taşınmasında çevresel sinir sisteminin (sinirlerin) görev aldığını yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E01-D3-P15-R3",
+            "text": "Bağlantı kesilirse komutun kaslara ulaşamayacağını ve hareketin gerçekleşemeyeceğini açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB636-A-E01-D3-P20-R1",
+            "text": "Dengeyi 2 (beyincik), solunum/kalp atışını 3 (omurilik soğanı) ile doğru eşleştirir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "İki eşleştirmeden yalnız birini doğru yapar."
+          },
+          {
+            "id": "FB636-A-E01-D3-P20-R2",
+            "text": "Komutun el kaslarına taşınmasında çevresel sinir sisteminin (sinirlerin) görev aldığını yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E01-D3-P20-R3",
+            "text": "Bağlantı kesilirse komutun kaslara ulaşamayacağını ve hareketin gerçekleşemeyeceğini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB636-A-H01",
+        "FB636-A-M01",
+        "FB636-V1-E01",
+        "FB636-V1-H01",
+        "FB636-V1-E02-D2"
+      ],
+      "revision_note": "Davos/Sam G6 FB.6.3.6: A-E01 işlev eşleştirme ve çevresel sinir iletimi çıkarımı; return_card_ids korundu.",
+      "visual": {
+        "asset": "assets/v8.9.75/q-labeled/g6-q-636-a-e01-alpha.png",
+        "assetBase": "data/exam/grade-6/"
+      }
+    },
+    {
+      "id": "FB636-A-E02-D3",
+      "supersedes": "FB636-A-E02-D1",
+      "grade": 6,
+      "outcome_id": "FB.6.3.6",
+      "difficulty": "easy",
+      "title": "Merkezî sinir sistemi modeli ve diz kapağı refleksi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB636-V1-K00",
+        "FB636-V1-K01"
+      ],
+      "stem": "Merkezî sinir sistemi modelinde 1, 2 ve 3 ile numaralandırılan yapıları inceleyiniz. a) 1, 2 ve 3 numaralı yapıların adlarını yazınız. b) Doktor diz kapağına hafifçe vurduğunda bacak istemsiz olarak hareket ediyor. Bu refleksi hangi numaralı yapı yönetir? Nedenini açıklayınız.",
+      "sample_answer": "a) 1 beyin, 2 omurilik soğanı, 3 omurilik. b) Diz kapağı refleksini 3 numaralı yapı (omurilik) yönetir; uyarı omuriliğe ulaşır ve cevap beyinden geçmeden omurilikten çıkar, bu yüzden hızlı ve istemsizdir.",
+      "rubric": [
+        {
+          "id": "FB636-A-E02-D1-R1",
+          "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R2",
+          "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R3",
+          "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R4",
+          "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        },
+        {
+          "id": "FB636-A-E02-D1-R5",
+          "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB636-V1-K00",
+            "FB636-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB636-A-E02-D1-R1",
+            "text": "1 numaralı yapıyı beyin olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R2",
+            "text": "2 numaralı yapıyı omurilik soğanı olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R3",
+            "text": "3 numaralı yapıyı omurilik olarak adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R4",
+            "text": "Diz kapağı refleksini 3 numaralı yapının (omuriliğin) yönettiğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          },
+          {
+            "id": "FB636-A-E02-D1-R5",
+            "text": "Refleksin hızlı ve istemsiz olmasını omurilikten verilen cevapla (beyin devreye girmeden) ilişkilendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB636-V1-K00",
+              "FB636-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB636-V1-M02",
+        "FB636-V1-E02-D2"
+      ],
+      "revision_note": "Sam 23:10 G6 FB.6.3.6: E02-D1 için omurilik soğanı oku (417,390) merkezine düzeltilmiş v3 görseli bağlandı; refleks ve sinir iletimi görevi korundu.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "diagram",
+        "asset": "assets/v8987/g6-q-636-a-e02-v3-alpha.png",
+        "print_asset": "assets/v8987/g6-q-636-a-e02-v3-print.png",
+        "assetBase": "data/exam/grade-6/",
+        "alt": "Merkezî sinir sistemi modelinde 1, 2 ve 3 ile numaralandırılmış yapılar.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB641-V1-M01-D3",
+      "supersedes": "FB641-V1-M01",
+      "grade": 6,
+      "outcome_id": "FB.6.4.1",
+      "difficulty": "medium",
+      "title": "Düzgün ve dağınık yansıma yüzey seçimi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB641-V1-K02",
+        "FB641-V1-K03",
+        "FB641-V1-K04"
+      ],
+      "stem": "Aynı aydınlatmada X yüzeyinde belirgin bir görüntü görülüyor. Y yüzeyinde belirgin görüntü görülmüyor. Y’den dönen ışık, farklı yönlerdeki beyaz kâğıtlarda seçilebiliyor. X ve Y’de baskın yansıma türünü birer gözlemle açıklayınız. Keskin parlak ışık lekelerinin azaltılması istenen bir okuma panosunda hangi örneği seçersiniz? Neden? Panoda kullanılabilecek, aynı özelliğe sahip başka bir yüzey öneriniz.",
+      "sample_answer": "X düzgün yansıma (kanıt: belirgin görüntü oluşması); Y dağınık yansıma (kanıt: geri dönen ışığın farklı yönlerde görülmesi). Okuma panosu için Y seçilir; çünkü ışık tek yönde keskin parlak leke oluşturmaz, farklı yönlere dağılarak gözü yormaz. Aynı özelliğe sahip başka bir yüzey örneği: mat karton, mat kâğıt, ham ahşap veya pürüzlü kumaş.",
+      "rubric": [
+        {
+          "id": "FB641-V1-M01-R1",
+          "text": "X’in düzgün yansımasını belirgin görüntüyle açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB641-V1-K02",
+            "FB641-V1-K03",
+            "FB641-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız sınıflandırma doğru."
+        },
+        {
+          "id": "FB641-V1-M01-R2",
+          "text": "Y’nin dağınık yansımasını farklı yönlerdeki ışıkla açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB641-V1-K02",
+            "FB641-V1-K03",
+            "FB641-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız sınıflandırma doğru."
+        },
+        {
+          "id": "FB641-V1-M01-R3",
+          "text": "Okuma panosu için Y’yi seçer.",
+          "points": 2,
+          "return_card_ids": [
+            "FB641-V1-K02",
+            "FB641-V1-K03",
+            "FB641-V1-K04"
+          ]
+        },
+        {
+          "id": "FB641-V1-M01-R4",
+          "text": "Keskin parlak lekenin azalmasını farklı yönlere yansımayla açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB641-V1-K02",
+            "FB641-V1-K03",
+            "FB641-V1-K04"
+          ]
+        },
+        {
+          "id": "FB641-V1-M01-R5",
+          "text": "Mat karton, mat kâğıt veya başka geçerli bir yüzey önerir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB641-V1-K02",
+            "FB641-V1-K03",
+            "FB641-V1-K04"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB641-V1-M01-R1",
+            "text": "X’in düzgün yansımasını belirgin görüntüyle açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R2",
+            "text": "Y’nin dağınık yansımasını farklı yönlerdeki ışıkla açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R3",
+            "text": "Okuma panosu için Y’yi seçer.",
+            "points": 2,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R4",
+            "text": "Keskin parlak lekenin azalmasını farklı yönlere yansımayla açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R5",
+            "text": "Mat karton, mat kâğıt veya başka geçerli bir yüzey önerir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB641-V1-M01-R1",
+            "text": "X’in düzgün yansımasını belirgin görüntüyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R2",
+            "text": "Y’nin dağınık yansımasını farklı yönlerdeki ışıkla açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R3",
+            "text": "Okuma panosu için Y’yi seçer.",
+            "points": 3,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R4",
+            "text": "Keskin parlak lekenin azalmasını farklı yönlere yansımayla açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R5",
+            "text": "Mat karton, mat kâğıt veya başka geçerli bir yüzey önerir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB641-V1-M01-R1",
+            "text": "X’in düzgün yansımasını belirgin görüntüyle açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R2",
+            "text": "Y’nin dağınık yansımasını farklı yönlerdeki ışıkla açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız sınıflandırma doğru."
+          },
+          {
+            "id": "FB641-V1-M01-R3",
+            "text": "Okuma panosu için Y’yi seçer.",
+            "points": 4,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R4",
+            "text": "Keskin parlak lekenin azalmasını farklı yönlere yansımayla açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          },
+          {
+            "id": "FB641-V1-M01-R5",
+            "text": "Mat karton, mat kâğıt veya başka geçerli bir yüzey önerir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB641-V1-K02",
+              "FB641-V1-K03",
+              "FB641-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G6 FB.6.4.1: M01 örnek cevabına rubrikte yer alan mat karton / mat kâğıt alternatifi eklendi."
+    },
+    {
+      "id": "FB643-V1-E04-D3",
+      "supersedes": "FB643-V1-E04",
+      "grade": 6,
+      "outcome_id": "FB.6.4.3",
+      "difficulty": "easy",
+      "title": "İbnülheysem ayna deneyi ve günlük kullanım ilişkisi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB643-V1-K01",
+        "FB643-V1-K02",
+        "FB643-V1-K03",
+        "FB643-V1-K04"
+      ],
+      "stem": "İbnülheysem düz ve küresel aynalarda ışığın davranışını deneyle incelemiştir. İki ekip benzer bir çalışmayı planlıyor: A ekibi aynaya bakmadan sonuçlarını yazıyor; B ekibi aynı koşullarda gözlemini tekrarlayıp gördüklerini kaydediyor. a) Hangi ekibin yöntemi deneysel bir sonuca daha güçlü dayanak sağlar ve neden? Bu ekip ayna denemelerini karşılaştırabilmek için kaydına hangi tek bilgiyi ekleyebilir? b) Bu ekibin incelediği düz, çukur ve tümsek aynalardan birini seçip günlük yaşamda kullanıldığı bir alanı görüntünün özelliğiyle ilişkilendirerek yazınız.",
+      "sample_answer": "a) B ekibinin yöntemi daha güçlüdür; çünkü aynı koşullarda tekrarlanan doğrudan gözleme ve kayda dayanır. Karşılaştırma için cismin aynaya uzaklığı (veya kullanılan ayna türü) eklenebilir. b) Örnek: Tümsek ayna virajlarda/mağazalarda kullanılır; dik ve küçük görüntü oluşturarak geniş görüş alanı sağlar (veya düz ayna boy aynasında aynı boyda/dik görüntü; çukur ayna dişçi/makyaj aynasında yakında dik ve büyük görüntü).",
+      "rubric": [
+        {
+          "id": "FB643-V1-E04-D3-P10-R1",
+          "text": "B ekibini seçip doğrudan gözlem ve tekrarlanabilirlik gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB643-V1-K01",
+            "FB643-V1-K02",
+            "FB643-V1-K03",
+            "FB643-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız B ekibini yazar, gerekçe eksik."
+        },
+        {
+          "id": "FB643-V1-E04-D3-P10-R2",
+          "text": "Denemeleri karşılaştırmak için eklenebilecek geçerli bir kayıt bilgisi (cismin aynaya uzaklığı / ayna türü / görüntü boyu-yönü) yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB643-V1-K01",
+            "FB643-V1-K02",
+            "FB643-V1-K03",
+            "FB643-V1-K04"
+          ]
+        },
+        {
+          "id": "FB643-V1-E04-D3-P10-R3",
+          "text": "Düz, çukur veya tümsek aynadan biri için doğru günlük kullanım alanı ve bunu destekleyen görüntü özelliğini yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB643-V1-K01",
+            "FB643-V1-K02",
+            "FB643-V1-K03",
+            "FB643-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız kullanım alanını veya yalnız görüntü özelliğini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB643-V1-E04-D3-P10-R1",
+            "text": "B ekibini seçip doğrudan gözlem ve tekrarlanabilirlik gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız B ekibini yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB643-V1-E04-D3-P10-R2",
+            "text": "Denemeleri karşılaştırmak için eklenebilecek geçerli bir kayıt bilgisi (cismin aynaya uzaklığı / ayna türü / görüntü boyu-yönü) yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ]
+          },
+          {
+            "id": "FB643-V1-E04-D3-P10-R3",
+            "text": "Düz, çukur veya tümsek aynadan biri için doğru günlük kullanım alanı ve bunu destekleyen görüntü özelliğini yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız kullanım alanını veya yalnız görüntü özelliğini yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB643-V1-E04-D3-P15-R1",
+            "text": "B ekibini seçip doğrudan gözlem ve tekrarlanabilirlik gerekçesiyle açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız B ekibini yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB643-V1-E04-D3-P15-R2",
+            "text": "Denemeleri karşılaştırmak için eklenebilecek geçerli bir kayıt bilgisi (cismin aynaya uzaklığı / ayna türü / görüntü boyu-yönü) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ]
+          },
+          {
+            "id": "FB643-V1-E04-D3-P15-R3",
+            "text": "Düz, çukur veya tümsek aynadan biri için doğru günlük kullanım alanı ve bunu destekleyen görüntü özelliğini yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız kullanım alanını veya yalnız görüntü özelliğini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB643-V1-E04-D3-P20-R1",
+            "text": "B ekibini seçip doğrudan gözlem ve tekrarlanabilirlik gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız B ekibini yazar, gerekçe eksik."
+          },
+          {
+            "id": "FB643-V1-E04-D3-P20-R2",
+            "text": "Denemeleri karşılaştırmak için eklenebilecek geçerli bir kayıt bilgisi (cismin aynaya uzaklığı / ayna türü / görüntü boyu-yönü) yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ]
+          },
+          {
+            "id": "FB643-V1-E04-D3-P20-R3",
+            "text": "Düz, çukur veya tümsek aynadan biri için doğru günlük kullanım alanı ve bunu destekleyen görüntü özelliğini yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB643-V1-K01",
+              "FB643-V1-K02",
+              "FB643-V1-K03",
+              "FB643-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız kullanım alanını veya yalnız görüntü özelliğini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos/Sam G6 FB.6.4.3: İbnülheysem deneysel yöntem + ayna türü–görüntü özelliği–günlük kullanım ilişkisi; return_card_ids korundu."
+    }
+  ]
+}

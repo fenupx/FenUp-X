@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 310" width="580" height="310" role="img">
+  <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;}</style>
+  
+  <text x="290" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#f8fafc">Büyük Ayı ile Kutup Yıldızı’nı (Kuzey) Bulma — Yaklaşık 5× Kuralı</text>
+  <!-- Büyük Ayı (Ursa Major) -->
+  <polyline points="54,242 94,224 128,220 156,204 176,206 212,180 182,158 156,204" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+  <g fill="#f8fafc">
+    <circle cx="54" cy="242" r="3.5"/><circle cx="94" cy="224" r="3.5"/><circle cx="128" cy="220" r="3.5"/>
+    <circle cx="156" cy="204" r="3.5"/><circle cx="182" cy="158" r="3.5"/>
+    <circle cx="176" cy="206" r="4.8" fill="#38bdf8"/><circle cx="212" cy="180" r="4.8" fill="#38bdf8"/>
+  </g>
+  <text x="128" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#38bdf8">Büyük Ayı Takımyıldızı</text>
+  <text x="196" y="226" text-anchor="middle" font-size="10.5" fill="#cbd5e1">Ön kenar (1×)</text>
+  <!-- Exact 5x dashed extension: Merak(176,206) -> Dubhe(212,180) -> +5*(36,-26) = (392,50) -->
+  <line x1="176" y1="206" x2="212" y2="180" stroke="#fbbf24" stroke-width="2.6"/>
+  <line x1="212" y1="180" x2="392" y2="50" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <!-- 5 tick marks along exact 1x..5x steps -->
+  <g fill="#fbbf24">
+    <circle cx="248" cy="154" r="2.3"/><circle cx="284" cy="128" r="2.3"/>
+    <circle cx="320" cy="102" r="2.3"/><circle cx="356" cy="76" r="2.3"/>
+  </g>
+  <text x="292" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fbbf24" transform="rotate(-35.8 292 106)">Ön kenarın 5 katı (5×)</text>
+  <!-- Küçük Ayı (Ursa Minor) with Polaris at (392, 50) -->
+  <polyline points="392,50 426,70 456,94 476,120 518,128 508,162 466,154 476,120" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+  <g fill="#f8fafc">
+    <circle cx="426" cy="70" r="3"/><circle cx="456" cy="94" r="3"/><circle cx="476" cy="120" r="3.2"/>
+    <circle cx="518" cy="128" r="3.2"/><circle cx="508" cy="162" r="3.2"/><circle cx="466" cy="154" r="3.2"/>
+  </g>
+  <circle cx="392" cy="50" r="7" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.5"/>
+  <text x="392" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">Kutup Yıldızı (Kuzey)</text>
+  <text x="488" y="186" text-anchor="middle" font-size="12" font-weight="700" fill="#38bdf8">Küçük Ayı</text>
+  <text x="290" y="294" text-anchor="middle" font-size="9.1" fill="#cbd5e1">Takımyıldızlar Dünya’dan bir şekil oluşturur gibi görünen yıldız gruplarıdır; Kutup Yıldızı kuzey yönünü bulmaya yardımcı olur.</text>
+</svg>

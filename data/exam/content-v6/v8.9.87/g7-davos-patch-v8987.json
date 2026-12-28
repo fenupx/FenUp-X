@@ -1,0 +1,2614 @@
+{
+  "version": "g7-davos-v8.9.87",
+  "grade": 7,
+  "date": "2026-12-28",
+  "base": "02aecd8e3cccba0427091b64317af8f1add1eab9",
+  "description": "G7 Davos+Astra+Sam 23:10 birleşik kapanış: 25 -D3 revizyonu (711, 713, 714, 715×7, 721×3, 723, 731×5, 733×5, 736) + 731-E02-D3 <-> 731-M01-D3 dışlama.",
+  "archive_ids": [
+    "FB713-V6-M04",
+    "FB714-C-V1-M01",
+    "FB721-B-V1-E01",
+    "FB721-V8-E05",
+    "FB721-C-P2-H01",
+    "FB731-V1-E02",
+    "FB731-V1-M01",
+    "FB731-V1-H01",
+    "FB731-V1-H02",
+    "FB731-A-V1-M02",
+    "FB733-V1-E01",
+    "FB733-V1-E03",
+    "FB733-V1-M03",
+    "FB733-A-V1-M02",
+    "FB733-PILOT-V2-6",
+    "FB736-V1-E02",
+    "FB711-C-V1-M01",
+    "FB715-V8-E05",
+    "FB715-C-P2-E01",
+    "FB715-C-P2-M02",
+    "FB715-V8-M04",
+    "FB715-V8-E06",
+    "FB715-V8-E04",
+    "FB715-C-V1-M01",
+    "FB723-B-V1-M01"
+  ],
+  "extra_exclusions": [
+    [
+      "FB731-V1-E02-D3",
+      "FB731-V1-M01-D3"
+    ]
+  ],
+  "questions": [
+    {
+      "id": "FB713-V6-M04-D3",
+      "supersedes": "FB713-V6-M04",
+      "grade": 7,
+      "outcome_id": "FB.7.1.3",
+      "difficulty": "medium",
+      "title": "Yörünge enkaz riski ve uygulanabilir çözüm",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Bir raporda A yörüngesinde 20, B yörüngesinde 60 insan yapımı parça sayılmıştır. Bir öğrenci yalnızca bu sayılara bakarak “A’daki etkin araçlar için hiç tehlike yoktur.” diyor. a) Bu iddiayı değerlendiriniz ve risk incelemesi için gereken bir ek bilgi yazınız. b) Bu yörüngelerde çarpışma riskini azaltmak için uygulanabilir bir çözüm/önlem öneriniz ve hangi riski azalttığını açıklayınız.",
+      "sample_answer": "a) İddia yanlıştır; 20 parça bile yüksek hızla çarpışarak etkin uydulara ciddi hasar verebilir. Parçaların hızı, boyutu veya yörünge yakınlığı ek bilgi olarak gerekir. b) Görevini tamamlayan uyduların kontrollü biçimde atmosferde yakılması veya güvenli mezarlık yörüngesine alınması (ya da büyük enkazların bütün olarak toplanması) yeni çarpışma ve parçalanma riskini azaltır.",
+      "rubric": [
+        {
+          "id": "FB713-V6-M04-D3-P10-R1",
+          "text": "A’da tehlike olmadığı iddiasının yanlış olduğunu 20 parçanın bile çarpışma hasarı verebileceği gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız yanlış der, gerekçe eksik."
+        },
+        {
+          "id": "FB713-V6-M04-D3-P10-R2",
+          "text": "Risk analizi için geçerli bir ek bilgi (hız, boyut, yörünge yakınlığı vb.) yazar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB713-V6-M04-D3-P10-R3",
+          "text": "Uygulanabilir bir çözüm/önlem önerip çarpışma veya yeni parça oluşma riskini nasıl azalttığını açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız önlem adını yazar, risk bağlantısı eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB713-V6-M04-D3-P10-R1",
+            "text": "A’da tehlike olmadığı iddiasının yanlış olduğunu 20 parçanın bile çarpışma hasarı verebileceği gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız yanlış der, gerekçe eksik."
+          },
+          {
+            "id": "FB713-V6-M04-D3-P10-R2",
+            "text": "Risk analizi için geçerli bir ek bilgi (hız, boyut, yörünge yakınlığı vb.) yazar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB713-V6-M04-D3-P10-R3",
+            "text": "Uygulanabilir bir çözüm/önlem önerip çarpışma veya yeni parça oluşma riskini nasıl azalttığını açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız önlem adını yazar, risk bağlantısı eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB713-V6-M04-D3-P15-R1",
+            "text": "A’da tehlike olmadığı iddiasının yanlış olduğunu 20 parçanın bile çarpışma hasarı verebileceği gerekçesiyle açıklar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız yanlış der."
+          },
+          {
+            "id": "FB713-V6-M04-D3-P15-R2",
+            "text": "Risk analizi için geçerli bir ek bilgi (hız, boyut, yörünge yakınlığı vb.) yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB713-V6-M04-D3-P15-R3",
+            "text": "Uygulanabilir bir çözüm/önlem önerip çarpışma veya yeni parça oluşma riskini nasıl azalttığını açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız önlem adını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB713-V6-M04-D3-P20-R1",
+            "text": "A’da tehlike olmadığı iddiasının yanlış olduğunu 20 parçanın bile çarpışma hasarı verebileceği gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız yanlış der."
+          },
+          {
+            "id": "FB713-V6-M04-D3-P20-R2",
+            "text": "Risk analizi için geçerli bir ek bilgi (hız, boyut, yörünge yakınlığı vb.) yazar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB713-V6-M04-D3-P20-R3",
+            "text": "Uygulanabilir bir çözüm/önlem önerip çarpışma veya yeni parça oluşma riskini nasıl azalttığını açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız önlem adını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.1.3: V6-M04 köküne uygulanabilir koruyucu/temizleyici çözüm ve azalttığı risk gerekçesi eklendi."
+    },
+    {
+      "id": "FB714-C-V1-M01-D3",
+      "supersedes": "FB714-C-V1-M01",
+      "grade": 7,
+      "outcome_id": "FB.7.1.4",
+      "difficulty": "medium",
+      "title": "Yıldız sıcaklığı, başlangıç kütlesi ve yaşam yolu",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [],
+      "stem": "A yıldızı mavi-beyaz, B sarı, C kırmızı görünmektedir. a) Bu yıldızları yüzey sıcaklığı en yüksekten en düşüğe sıralayınız. b) Bir öğrenci “C kırmızı olduğuna göre kesinlikle en uzun yaşayan yıldız odur” diyor. Bu iddiayı değerlendirip yıldızın yaşam yolunu belirleyen temel özelliği yazınız. c) Güneş’in yaşam yolunda geçtiği bir ara evreyi ve ulaşacağı son yapıyı yazınız.",
+      "sample_answer": "a) A > B > C (mavi-beyaz > sarı > kırmızı). b) İddia kesin değildir; kırmızı görünüm hem düşük kütleli bir yıldızda hem de yaşamının sonlarına yaklaşmış kırmızı dev/süperdev evresinde görülebilir. Yaşam yolunu belirleyen temel özellik başlangıç kütlesidir. c) Ara evre: kırmızı dev (veya gezegenimsi bulutsu); son yapı: beyaz cüce.",
+      "rubric": [
+        {
+          "id": "FB714-C-V1-M01-D3-P15-R1",
+          "text": "Yüzey sıcaklığı sıralamasını A > B > C olarak doğru yazar.",
+          "points": 4,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB714-C-V1-M01-D3-P15-R2",
+          "text": "İddianın kesin olmadığını belirtip yıldızın yaşam yolunu belirleyen temel özelliğin başlangıç kütlesi olduğunu yazar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız yanlış der veya yalnız başlangıç kütlesini yazar."
+        },
+        {
+          "id": "FB714-C-V1-M01-D3-P15-R3",
+          "text": "Güneş benzeri yıldız için doğru bir ara evre (kırmızı dev / gezegenimsi bulutsu) ve son yapıyı (beyaz cüce) yazar.",
+          "points": 6,
+          "return_card_ids": [],
+          "partial_points": 3,
+          "partial_description": "Yalnız ara evreyi veya yalnız son yapıyı doğru yazar."
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB714-C-V1-M01-D3-P15-R1",
+            "text": "Yüzey sıcaklığı sıralamasını A > B > C olarak doğru yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB714-C-V1-M01-D3-P15-R2",
+            "text": "İddianın kesin olmadığını belirtip yıldızın yaşam yolunu belirleyen temel özelliğin başlangıç kütlesi olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız yanlış der veya yalnız başlangıç kütlesini yazar."
+          },
+          {
+            "id": "FB714-C-V1-M01-D3-P15-R3",
+            "text": "Güneş benzeri yıldız için doğru bir ara evre (kırmızı dev / gezegenimsi bulutsu) ve son yapıyı (beyaz cüce) yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız ara evreyi veya yalnız son yapıyı doğru yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.1.4: C-V1-M01 köküne başlangıç kütlesine bağlı yaşam yolu ara evresi ve son yapı eklendi.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/714-stellar.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB721-B-V1-E01-D3",
+      "supersedes": "FB721-B-V1-E01",
+      "grade": 7,
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "easy",
+      "title": "Fiziksel iş koşulu, kuvvet ve yer değiştirme karşılaştırması",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Aynı kişi aynı kutuyu üç durumda elleriyle yukarı yönde destekliyor: I kutuyu yerden yukarı kaldırıyor, II kutuyu hareketsiz tutuyor, III kutuyu aynı yükseklikte yatay taşıyor. a) Ellerin yukarı yönlü kuvveti hangi durumda fiziksel iş yapar? Üç durumu yer değiştirmeye dayanarak açıklayınız. b) I. durumda kutu aynı yüksekliğe daha büyük bir yukarı kuvvetle kaldırılsa veya aynı kuvvetle daha fazla yükseltilse yapılan iş nasıl değişir? İki durumu ayrı ayrı belirtiniz.",
+      "sample_answer": "a) Yalnız I. durumda iş yapılır; çünkü kutu uygulanan kuvvet yönünde yukarı yer değiştirir. II’de yer değiştirme yoktur; III’te hareket yatay olup yukarı yönlü kuvvete diktir. b) Aynı yer değiştirmede kuvvet artarsa yapılan iş artar; aynı kuvvette yer değiştirme (yükseklik) artarsa yapılan iş yine artar.",
+      "rubric": [
+        {
+          "id": "FB721-B-V1-E01-D3-P10-R1",
+          "text": "Yalnız I. durumda iş yapıldığını belirtip II (yer değiştirme yok) ve III’ü (kuvvet ile hareket dik) doğru açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız I’i seçer, II–III gerekçesi eksik."
+        },
+        {
+          "id": "FB721-B-V1-E01-D3-P10-R2",
+          "text": "Aynı yer değiştirmede kuvvet arttığında yapılan işin artacağını doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB721-B-V1-E01-D3-P10-R3",
+          "text": "Aynı kuvvette yer değiştirme arttığında yapılan işin artacağını doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-B-V1-E01-D3-P10-R1",
+            "text": "Yalnız I. durumda iş yapıldığını belirtip II (yer değiştirme yok) ve III’ü (kuvvet ile hareket dik) doğru açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız I’i seçer, II–III gerekçesi eksik."
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P10-R2",
+            "text": "Aynı yer değiştirmede kuvvet arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P10-R3",
+            "text": "Aynı kuvvette yer değiştirme arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "15": [
+          {
+            "id": "FB721-B-V1-E01-D3-P15-R1",
+            "text": "Yalnız I. durumda iş yapıldığını belirtip II ve III’ü yer değiştirme yönüne dayanarak doğru açıklar.",
+            "points": 7,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız I’i seçer."
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P15-R2",
+            "text": "Aynı yer değiştirmede kuvvet arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P15-R3",
+            "text": "Aynı kuvvette yer değiştirme arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 4,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-B-V1-E01-D3-P20-R1",
+            "text": "Yalnız I. durumda iş yapıldığını belirtip II ve III’ü yer değiştirme yönüne dayanarak doğru açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız I’i seçer."
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P20-R2",
+            "text": "Aynı yer değiştirmede kuvvet arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-B-V1-E01-D3-P20-R3",
+            "text": "Aynı kuvvette yer değiştirme arttığında yapılan işin artacağını doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.2.1: B-V1-E01 köküne iş koşulu yanında iki kontrollü karşılaştırma (aynı yer değiştirme–farklı kuvvet ve aynı kuvvet–farklı yer değiştirme, formülsüz) eklendi.",
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/721-e01.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB721-V8-E05-D3",
+      "supersedes": "FB721-V8-E05",
+      "grade": 7,
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "easy",
+      "title": "Oyuncak arabada yer değiştirme ve kuvvet büyüklüğü karşılaştırması",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Bir oyuncak araba yatay zeminde, yere paralel gergin bir iple sağa doğru çekiliyor. İpin uyguladığı kuvvet sabit ve hareket yönündedir. a) Araba 3 m ilerlediğinde ipin uyguladığı kuvvetin iş yapıp yapmadığını gerekçesiyle açıklayınız. b) Aynı kuvvetle araba 6 m ilerletilirse yapılan iş nasıl değişir? c) Araba ilk durumdaki gibi 3 m ilerletilirken uygulanan çekme kuvveti büyütülürse yapılan iş nasıl değişir? Gerekçesini yazınız.",
+      "sample_answer": "a) Evet, iş yapılır; çünkü kuvvet hareket doğrultusunda ve yönünde yer değiştirme sağlamıştır. b) Kuvvet sabitken yer değiştirme arttığı için yapılan iş artar. c) Yer değiştirme aynı (3 m) kalırken kuvvet büyüdüğü için yapılan iş artar.",
+      "rubric": [
+        {
+          "id": "FB721-V8-E05-D3-P10-R1",
+          "text": "Kuvvetin hareket yönünde yer değiştirme sağladığı için iş yaptığını doğru açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız evet der, gerekçe eksik."
+        },
+        {
+          "id": "FB721-V8-E05-D3-P10-R2",
+          "text": "Aynı kuvvette yol 6 m’ye çıkınca yapılan işin artacağını doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB721-V8-E05-D3-P10-R3",
+          "text": "Aynı 3 m yolda kuvvet büyütülünce yapılan işin artacağını doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-V8-E05-D3-P10-R1",
+            "text": "Kuvvetin hareket yönünde yer değiştirme sağladığı için iş yaptığını doğru açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız evet der, gerekçe eksik."
+          },
+          {
+            "id": "FB721-V8-E05-D3-P10-R2",
+            "text": "Aynı kuvvette yol 6 m’ye çıkınca yapılan işin artacağını doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-V8-E05-D3-P10-R3",
+            "text": "Aynı 3 m yolda kuvvet büyütülünce yapılan işin artacağını doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-V8-E05-D3-P20-R1",
+            "text": "Kuvvetin hareket yönünde yer değiştirme sağladığı için iş yaptığını doğru açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız evet der."
+          },
+          {
+            "id": "FB721-V8-E05-D3-P20-R2",
+            "text": "Aynı kuvvette yol 6 m’ye çıkınca yapılan işin artacağını doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-V8-E05-D3-P20-R3",
+            "text": "Aynı 3 m yolda kuvvet büyütülünce yapılan işin artacağını doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB721-V8-E04"
+      ],
+      "revision_note": "Astra 22:57 G7 FB.7.2.1: V8-E05 köküne yer değiştirme karşılaştırması yanında aynı 3 m yolda daha büyük kuvvet karşılaştırması (formülsüz) eklendi.",
+      "visual": {
+        "asset": "assets/g7-yazili-v8/fb721-e05.webp",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB721-C-P2-H01-D3",
+      "supersedes": "FB721-C-P2-H01",
+      "grade": 7,
+      "outcome_id": "FB.7.2.1",
+      "difficulty": "hard",
+      "title": "Kontrollü iş deneyi: kuvvet ve yer değiştirme ayrımı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "A’da aynı kutuya küçük kuvvet uygulanıp kısa bir yer değiştirme sağlanıyor. B’de daha büyük kuvvet uygulanıp daha uzun bir yer değiştirme sağlanıyor. İki kuvvet de hareket yönündedir. Bir öğrenci “B’nin sonucu, yapılan işin yalnızca kuvvete bağlı olduğunu kanıtlıyor” diyor. a) Karşılaştırmanın kusurunu açıklayınız. b) Yalnız kuvvet büyüklüğünün işe etkisini sınamak için B’de neyi değiştirip neyi sabit tutarsınız? c) Bu kez yalnız yer değiştirmenin işe etkisini sınamak için A ve B’de hangi değişkeni sabit tutup hangisini farklı seçersiniz? Hangi durumda daha fazla iş yapılır?",
+      "sample_answer": "a) Aynı anda hem kuvvet hem yer değiştirme değiştiği için sonuç tek bir değişkene bağlanamaz. b) Yer değiştirme A ile eşit (sabit) tutulur, yalnızca kuvvet farklı seçilir. c) Uygulanan kuvvet aynı (sabit) tutulur, yer değiştirme farklı seçilir; aynı kuvvette daha uzun yer değiştirme sağlanan durumda daha fazla iş yapılır.",
+      "rubric": [
+        {
+          "id": "FB721-C-P2-H01-D3-P10-R1",
+          "text": "İki değişkenin (kuvvet ve yer değiştirme) aynı anda değiştiğini kusur olarak açıklar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB721-C-P2-H01-D3-P10-R2",
+          "text": "Kuvvetin etkisini sınamak için yer değiştirmenin sabit, kuvvetin farklı tutulacağını yazar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB721-C-P2-H01-D3-P10-R3",
+          "text": "Yer değiştirmenin etkisini sınamak için kuvvetin sabit, yer değiştirmenin farklı tutulacağını ve daha uzun yer değiştirmede daha fazla iş yapıldığını belirtir.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız sabit/değişen değişkeni yazar, iş karşılaştırması eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB721-C-P2-H01-D3-P10-R1",
+            "text": "İki değişkenin (kuvvet ve yer değiştirme) aynı anda değiştiğini kusur olarak açıklar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P10-R2",
+            "text": "Kuvvetin etkisini sınamak için yer değiştirmenin sabit, kuvvetin farklı tutulacağını yazar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P10-R3",
+            "text": "Yer değiştirmenin etkisini sınamak için kuvvetin sabit, yer değiştirmenin farklı tutulacağını ve daha uzun yer değiştirmede daha fazla iş yapıldığını belirtir.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız sabit/değişen değişkeni yazar, iş karşılaştırması eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB721-C-P2-H01-D3-P15-R1",
+            "text": "İki değişkenin (kuvvet ve yer değiştirme) aynı anda değiştiğini kusur olarak açıklar.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P15-R2",
+            "text": "Kuvvetin etkisini sınamak için yer değiştirmenin sabit, kuvvetin farklı tutulacağını yazar.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P15-R3",
+            "text": "Yer değiştirmenin etkisini sınamak için kuvvetin sabit, yer değiştirmenin farklı tutulacağını ve daha uzun yer değiştirmede daha fazla iş yapıldığını belirtir.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız değişkenleri yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB721-C-P2-H01-D3-P20-R1",
+            "text": "İki değişkenin (kuvvet ve yer değiştirme) aynı anda değiştiğini kusur olarak açıklar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P20-R2",
+            "text": "Kuvvetin etkisini sınamak için yer değiştirmenin sabit, kuvvetin farklı tutulacağını yazar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB721-C-P2-H01-D3-P20-R3",
+            "text": "Yer değiştirmenin etkisini sınamak için kuvvetin sabit, yer değiştirmenin farklı tutulacağını ve daha uzun yer değiştirmede daha fazla iş yapıldığını belirtir.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız değişkenleri yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.2.1: C-P2-H01 köküne kuvvet kontrolü yanında yer değiştirmenin işe etkisini sınayan kontrollü karşılaştırma (formülsüz) eklendi.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/721-h01-kosullar.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB731-V1-E02-D3",
+      "supersedes": "FB731-V1-E02",
+      "grade": 7,
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "easy",
+      "title": "Sindirim modeli ve ağızda mekanik–kimyasal sindirim",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı sindirim sistemi modelini inceleyiniz. Bir öğrenci ekmeği önce çiğniyor; ağızda tükürükle karışan ekmeğin karbonhidratları da parçalanmaya başlıyor. a) Bu olayların gerçekleştiği organ modelde kaç numara ile gösterilmiştir? b) Çiğneme ile tükürükteki enzimlerin etkisini fiziksel (mekanik) ve kimyasal sindirim açısından sınıflandırınız; ikisi arasındaki farkı yazınız.",
+      "sample_answer": "a) 1 numaralı yapı (ağız). b) Çiğneme fiziksel (mekanik) sindirimdir (besini küçük parçalara ayırır, yapısını değiştirmez); tükürükteki enzimlerin karbonhidratı parçalaması kimyasal sindirimdir (enzimlerle besinin kimyasal yapısı değişir).",
+      "rubric": [
+        {
+          "id": "FB731-V1-E02-D3-P10-R1",
+          "text": "Modelde olayın gerçekleştiği organı 1 (ağız) olarak doğru belirler.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB731-V1-E02-D3-P10-R2",
+          "text": "Çiğnemeyi fiziksel (mekanik), tükürük enzimlerini kimyasal sindirim olarak doğru sınıflandırır.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız birini doğru sınıflandırır."
+        },
+        {
+          "id": "FB731-V1-E02-D3-P10-R3",
+          "text": "Fiziksel sindirimde yüzey/parçalanma, kimyasal sindirimde enzimle yapı değişimi farkını açıklar.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-V1-E02-D3-P10-R1",
+            "text": "Modelde olayın gerçekleştiği organı 1 (ağız) olarak doğru belirler.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-E02-D3-P10-R2",
+            "text": "Çiğnemeyi fiziksel (mekanik), tükürük enzimlerini kimyasal sindirim olarak doğru sınıflandırır.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB731-V1-E02-D3-P10-R3",
+            "text": "Fiziksel sindirimde yüzey/parçalanma, kimyasal sindirimde enzimle yapı değişimi farkını açıklar.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-V1-E02-D3-P15-R1",
+            "text": "Modelde olayın gerçekleştiği organı 1 (ağız) olarak doğru belirler.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-E02-D3-P15-R2",
+            "text": "Çiğnemeyi fiziksel (mekanik), tükürük enzimlerini kimyasal sindirim olarak doğru sınıflandırır.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB731-V1-E02-D3-P15-R3",
+            "text": "Fiziksel ve kimyasal sindirim arasındaki farkı doğru açıklar.",
+            "points": 5,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-V1-E02-D3-P20-R1",
+            "text": "Modelde olayın gerçekleştiği organı 1 (ağız) olarak doğru belirler.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-E02-D3-P20-R2",
+            "text": "Çiğnemeyi fiziksel (mekanik), tükürük enzimlerini kimyasal sindirim olarak doğru sınıflandırır.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini doğru sınıflandırır."
+          },
+          {
+            "id": "FB731-V1-E02-D3-P20-R3",
+            "text": "Fiziksel ve kimyasal sindirim arasındaki farkı doğru açıklar.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.1: V1-E02 köküne numaralı sindirim organ modeli (731-e01.svg) ve model üzerinde organ eşleştirmesi eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-731-digestive-model.svg",
+        "print_asset": "assets/v8987/g7-731-digestive-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "İnsan gövdesinde sindirim sistemi yapılarının 1’den 6’ya kadar numaralandırıldığı model."
+      }
+    },
+    {
+      "id": "FB731-V1-M01-D3",
+      "supersedes": "FB731-V1-M01",
+      "grade": 7,
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "medium",
+      "title": "Sindirim modeli üzerinde kimyasal sindirimin başladığı ve bittiği organlar",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı sindirim sistemi modelini inceleyiniz. a) Karbonhidratların, proteinlerin ve yağların kimyasal sindiriminin başladığı organları adlarıyla ve modeldeki numaralarıyla eşleştirerek yazınız. b) Bu üç besin grubunun kimyasal sindiriminin tamamlandığı ve emilimin yoğun gerçekleştiği organın adını yazınız.",
+      "sample_answer": "a) Karbonhidrat: ağız (1), protein: mide (3), yağ: ince bağırsak (4). b) İnce bağırsak (kimyasal sindirimin tamamlandığı ve besinlerin emildiği ana organdır).",
+      "rubric": [
+        {
+          "id": "FB731-V1-M01-D3-P10-R1",
+          "text": "Karbonhidrat (ağız/1), protein (mide/3) ve yağ (ince bağırsak) başlangıç organlarını doğru yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Üçünden ikisini doğru yazar."
+        },
+        {
+          "id": "FB731-V1-M01-D3-P10-R2",
+          "text": "Modeldeki numaraları (1 ağız, 3 mide, 4 ince bağırsak) doğru eşleştirir.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Numaraların yalnız bir kısmını doğru eşleştirir."
+        },
+        {
+          "id": "FB731-V1-M01-D3-P10-R3",
+          "text": "Üç besin grubunun kimyasal sindiriminin tamamlandığı organın ince bağırsak olduğunu yazar.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-V1-M01-D3-P10-R1",
+            "text": "Karbonhidrat (ağız/1), protein (mide/3) ve yağ (ince bağırsak) başlangıç organlarını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P10-R2",
+            "text": "Modeldeki numaraları (1 ağız, 3 mide, 4 ince bağırsak) doğru eşleştirir.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Numaraların yalnız bir kısmını doğru eşleştirir."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P10-R3",
+            "text": "Üç besin grubunun kimyasal sindiriminin tamamlandığı organın ince bağırsak olduğunu yazar.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-V1-M01-D3-P15-R1",
+            "text": "Karbonhidrat (ağız/1), protein (mide/3) ve yağ (ince bağırsak) başlangıç organlarını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P15-R2",
+            "text": "Modeldeki numaraları (1 ağız, 3 mide, 4 ince bağırsak) doğru eşleştirir.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Numaraların yalnız bir kısmını doğru eşleştirir."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P15-R3",
+            "text": "Üç besin grubunun kimyasal sindiriminin tamamlandığı organın ince bağırsak olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-V1-M01-D3-P20-R1",
+            "text": "Karbonhidrat (ağız/1), protein (mide/3) ve yağ (ince bağırsak) başlangıç organlarını doğru yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P20-R2",
+            "text": "Modeldeki numaraları (1 ağız, 3 mide, 4 ince bağırsak) doğru eşleştirir.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Numaraların yalnız bir kısmını doğru eşleştirir."
+          },
+          {
+            "id": "FB731-V1-M01-D3-P20-R3",
+            "text": "Üç besin grubunun kimyasal sindiriminin tamamlandığı organın ince bağırsak olduğunu yazar.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB731-V1-H02"
+      ],
+      "revision_note": "Astra 22:57 G7 FB.7.3.1: V1-M01 köküne numaralı sindirim modeli (731-e01.svg) ve model üzerinden organ eşleştirmesi eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-731-digestive-model.svg",
+        "print_asset": "assets/v8987/g7-731-digestive-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "İnsan gövdesinde sindirim sistemi yapılarının 1’den 6’ya kadar numaralandırıldığı model."
+      }
+    },
+    {
+      "id": "FB731-V1-H01-D3",
+      "supersedes": "FB731-V1-H01",
+      "grade": 7,
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "hard",
+      "title": "Sindirim modeli ve yardımcı organ kavram yanılgıları",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı sindirim sistemi modelini inceleyiniz. Bir öğrenci posteri için şu üç notu yazıyor: 1. “Safra yağları kimyasal olarak sindirir.” 2. “Yutulan besinler 5 numaralı yardımcı organın ve pankreasın içinden geçer.” 3. “Protein ve yağların kimyasal sindirimi ağızda başlar.” a) Her üç nottaki bilimsel hatayı ayrı ayrı düzeltiniz. b) Modeldeki 5 numaralı organın sindirime nasıl katkı sağladığını besin kanalına bağlanma biçimiyle açıklayınız.",
+      "sample_answer": "a) 1: Safra yağları fiziksel (mekanik) olarak parçalar, kimyasal sindirim yapmaz. 2: Besinler karaciğer ve pankreasın içinden geçmez; bu organlar salgılarını kanallarla ince bağırsağa gönderir. 3: Ağızda karbonhidratların kimyasal sindirimi başlar; protein midede, yağ ince bağırsakta başlar. b) 5 numaralı organ (karaciğer) ürettiği safra salgısını kanalla ince bağırsağa ileterek yağların mekanik sindirimine yardımcı olur.",
+      "rubric": [
+        {
+          "id": "FB731-V1-H01-D3-P10-R1",
+          "text": "1. notu safranın fiziksel/mekanik sindirim yaptığı biçiminde düzeltir.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB731-V1-H01-D3-P10-R2",
+          "text": "2. ve 3. notlardaki hataları doğru düzeltir.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız birini doğru düzeltir."
+        },
+        {
+          "id": "FB731-V1-H01-D3-P10-R3",
+          "text": "Modeldeki 5 numaralı organın (karaciğer) besin yolunun dışında olup salgı kanalıyla ince bağırsağa safra gönderdiğini açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız karaciğer adını yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-V1-H01-D3-P10-R1",
+            "text": "1. notu safranın fiziksel/mekanik sindirim yaptığı biçiminde düzeltir.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H01-D3-P10-R2",
+            "text": "2. ve 3. notlardaki hataları doğru düzeltir.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız birini doğru düzeltir."
+          },
+          {
+            "id": "FB731-V1-H01-D3-P10-R3",
+            "text": "Modeldeki 5 numaralı organın (karaciğer) besin yolunun dışında olup salgı kanalıyla ince bağırsağa safra gönderdiğini açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız karaciğer adını yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-V1-H01-D3-P15-R1",
+            "text": "1. notu safranın fiziksel/mekanik sindirim yaptığı biçiminde düzeltir.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H01-D3-P15-R2",
+            "text": "2. ve 3. notlardaki hataları doğru düzeltir.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru düzeltir."
+          },
+          {
+            "id": "FB731-V1-H01-D3-P15-R3",
+            "text": "Modeldeki 5 numaralı organın (karaciğer) salgı kanalıyla ince bağırsağa safra gönderdiğini açıklar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız adını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-V1-H01-D3-P20-R1",
+            "text": "1. notu safranın fiziksel/mekanik sindirim yaptığı biçiminde düzeltir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H01-D3-P20-R2",
+            "text": "2. ve 3. notlardaki hataları doğru düzeltir.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini doğru düzeltir."
+          },
+          {
+            "id": "FB731-V1-H01-D3-P20-R3",
+            "text": "Modeldeki 5 numaralı organın (karaciğer) salgı kanalıyla ince bağırsağa safra gönderdiğini açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız adını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB731-V1-E03"
+      ],
+      "revision_note": "Astra 22:57 G7 FB.7.3.1: V1-H01 köküne numaralı sindirim modeli (731-e01.svg) ve 5 numaralı yardımcı organ gözlemi eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-731-digestive-model.svg",
+        "print_asset": "assets/v8987/g7-731-digestive-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "İnsan gövdesinde sindirim sistemi yapılarının 1’den 6’ya kadar numaralandırıldığı model."
+      }
+    },
+    {
+      "id": "FB731-V1-H02-D3",
+      "supersedes": "FB731-V1-H02",
+      "grade": 7,
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "hard",
+      "title": "Sindirim modeli, parçalanma ve kana emilim ayrımı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı sindirim sistemi modelini inceleyiniz. Bir laboratuvar etkinliğinde besinlerin geçtiği bölüm X, kanı temsil eden bölüm Y ile gösterilmiştir: 1. kayıtta büyük besin molekülleri X içinde küçük moleküllere ayrılıyor; 2. kayıtta bu küçük moleküller X’ten Y’ye geçiyor. a) 1. ve 2. kaydın temsil ettiği süreçleri adlandırıp gerekçelendiriniz. b) 2. kayıttaki geçişin en yoğun gerçekleştiği sindirim organını ve bu geçişin gerçekleştiği yüzeyi genişleten yapının adını yazınız.",
+      "sample_answer": "a) 1. kayıt: kimyasal sindirim (büyük moleküller küçük yapı taşlarına ayrılıyor); 2. kayıt: emilim (küçük besin molekülleri sindirim kanalından kana geçiyor). b) İnce bağırsak; emilim yüzeyini artıran parmaksı çıkıntılar villuslardır.",
+      "rubric": [
+        {
+          "id": "FB731-V1-H02-D3-P10-R1",
+          "text": "1. kaydı sindirim (kimyasal sindirim) olarak adlandırıp büyükten küçüğe parçalanma gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB731-V1-H02-D3-P10-R2",
+          "text": "2. kaydı emilim olarak adlandırıp kana geçiş gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB731-V1-H02-D3-P10-R3",
+          "text": "Emilimin yoğun gerçekleştiği organın ince bağırsak, yüzeyi artıran yapıların villus olduğunu yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız organı veya yalnız villusu yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-V1-H02-D3-P10-R1",
+            "text": "1. kaydı sindirim (kimyasal sindirim) olarak adlandırıp büyükten küçüğe parçalanma gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P10-R2",
+            "text": "2. kaydı emilim olarak adlandırıp kana geçiş gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P10-R3",
+            "text": "Emilimin yoğun gerçekleştiği organın ince bağırsak, yüzeyi artıran yapıların villus olduğunu yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız organı veya yalnız villusu yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-V1-H02-D3-P15-R1",
+            "text": "1. kaydı sindirim olarak adlandırıp gerekçelendirir.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P15-R2",
+            "text": "2. kaydı emilim olarak adlandırıp gerekçelendirir.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P15-R3",
+            "text": "İnce bağırsak ve villus yapılarını doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-V1-H02-D3-P20-R1",
+            "text": "1. kaydı sindirim olarak adlandırıp gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P20-R2",
+            "text": "2. kaydı emilim olarak adlandırıp gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-V1-H02-D3-P20-R3",
+            "text": "İnce bağırsak ve villus yapılarını doğru yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB731-V1-M01"
+      ],
+      "revision_note": "Astra 22:57 G7 FB.7.3.1: V1-H02 köküne numaralı sindirim modeli (731-e01.svg) ve emilim organı eşleştirmesi eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-731-digestive-model.svg",
+        "print_asset": "assets/v8987/g7-731-digestive-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "İnsan gövdesinde sindirim sistemi yapılarının 1’den 6’ya kadar numaralandırıldığı model."
+      }
+    },
+    {
+      "id": "FB731-A-V1-M02-D3",
+      "supersedes": "FB731-A-V1-M02",
+      "grade": 7,
+      "outcome_id": "FB.7.3.1",
+      "difficulty": "medium",
+      "title": "Sindirim organ modeli ve besin grupları tablosu",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı sindirim sistemi modelini inceleyiniz. Besin gruplarının kimyasal sindiriminin başladığı organlar şöyledir: K grubu modeldeki 1 numaralı organda, L grubu 3 numaralı organda, M grubu ince bağırsakta başlar; N grubu ise kimyasal sindirim gerektirmeden doğrudan kana emilir. a) Modeldeki 1 ve 3 numaralı organların adlarını yazınız. b) K, L ve M’ye karşılık gelen besin gruplarını yazınız. c) N grubuna iki örnek verip neden kimyasal sindirim gerektirmediğini açıklayınız.",
+      "sample_answer": "a) 1: ağız, 3: mide. b) K: karbonhidrat, L: protein, M: yağ. c) Su, mineral, vitamin (herhangi ikisi); çok küçük yapılı olduklarından sindirilmeden doğrudan hücre zarından geçip kana emilebilirler.",
+      "rubric": [
+        {
+          "id": "FB731-A-V1-M02-D3-P10-R1",
+          "text": "Modeldeki 1 (ağız) ve 3 (mide) numaralı organları doğru adlandırır.",
+          "points": 2,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB731-A-V1-M02-D3-P10-R2",
+          "text": "K (karbonhidrat), L (protein) ve M (yağ) besin gruplarını doğru yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Üçünden ikisini doğru yazar."
+        },
+        {
+          "id": "FB731-A-V1-M02-D3-P10-R3",
+          "text": "N grubuna iki doğru örnek (su, mineral, vitamin) verip küçük yapılı oldukları için sindirilmeden emildiklerini açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız örnekleri yazar, gerekçe eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB731-A-V1-M02-D3-P10-R1",
+            "text": "Modeldeki 1 (ağız) ve 3 (mide) numaralı organları doğru adlandırır.",
+            "points": 2,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P10-R2",
+            "text": "K (karbonhidrat), L (protein) ve M (yağ) besin gruplarını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P10-R3",
+            "text": "N grubuna iki doğru örnek (su, mineral, vitamin) verip küçük yapılı oldukları için sindirilmeden emildiklerini açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız örnekleri yazar, gerekçe eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB731-A-V1-M02-D3-P15-R1",
+            "text": "Modeldeki 1 (ağız) ve 3 (mide) numaralı organları doğru adlandırır.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P15-R2",
+            "text": "K (karbonhidrat), L (protein) ve M (yağ) besin gruplarını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P15-R3",
+            "text": "N grubuna iki doğru örnek verip küçük yapılı oldukları için sindirilmeden emildiklerini açıklar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız örnekleri yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB731-A-V1-M02-D3-P20-R1",
+            "text": "Modeldeki 1 (ağız) ve 3 (mide) numaralı organları doğru adlandırır.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P20-R2",
+            "text": "K (karbonhidrat), L (protein) ve M (yağ) besin gruplarını doğru yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB731-A-V1-M02-D3-P20-R3",
+            "text": "N grubuna iki doğru örnek verip küçük yapılı oldukları için sindirilmeden emildiklerini açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız örnekleri yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.1: A-V1-M02 köküne numaralı sindirim organ modeli (731-e01.svg) ve model üzerinden organ eşleştirmesi eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-731-digestive-model.svg",
+        "print_asset": "assets/v8987/g7-731-digestive-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "İnsan gövdesinde sindirim sistemi yapılarının 1’den 6’ya kadar numaralandırıldığı model."
+      }
+    },
+    {
+      "id": "FB733-V1-E01-D3",
+      "supersedes": "FB733-V1-E01",
+      "grade": 7,
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "Dolaşım modeli, nabız ve kalbin görevi",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Dolaşım sistemi modelini inceleyiniz. Bir öğrenci koşudan sonra bileğinde düzenli vuruşlar hissediyor. a) Bu vuruşların adını ve bir dakikadaki sayısının kalple ilgili neyi gösterdiğini yazınız. b) Modelde kalbin kasılıp gevşeyerek kanı I ve II yollarına pompalamasının dolaşımdaki temel görevi nedir?",
+      "sample_answer": "a) Nabız; bir dakikadaki nabız sayısı kalbin bir dakikada kaç kez attığını (kalp atış hızını) gösterir. b) Kalp kanı damarlar aracılığıyla hem akciğerlere (küçük dolaşım) hem de tüm vücut dokularına (büyük dolaşım) pompalayarak oksijen ve besin taşınmasını sağlar.",
+      "rubric": [
+        {
+          "id": "FB733-V1-E01-D3-P10-R1",
+          "text": "Vuruşların adının nabız olduğunu ve 1 dakikadaki sayısının kalp atış sayısını gösterdiğini yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız nabız adını yazar."
+        },
+        {
+          "id": "FB733-V1-E01-D3-P10-R2",
+          "text": "Modeldeki I ve II yolları üzerinden kalbin kanı akciğerlere ve vücuda pompalama görevini açıklar.",
+          "points": 6,
+          "return_card_ids": [],
+          "partial_points": 3,
+          "partial_description": "Yalnız kan pompalar yazar, model yolları eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-V1-E01-D3-P10-R1",
+            "text": "Vuruşların adının nabız olduğunu ve 1 dakikadaki sayısının kalp atış sayısını gösterdiğini yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız nabız adını yazar."
+          },
+          {
+            "id": "FB733-V1-E01-D3-P10-R2",
+            "text": "Modeldeki I ve II yolları üzerinden kalbin kanı akciğerlere ve vücuda pompalama görevini açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız kan pompalar yazar, model yolları eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-V1-E01-D3-P20-R1",
+            "text": "Vuruşların adının nabız olduğunu ve 1 dakikadaki sayısının kalp atış sayısını gösterdiğini yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız nabız adını yazar."
+          },
+          {
+            "id": "FB733-V1-E01-D3-P20-R2",
+            "text": "Modeldeki I ve II yolları üzerinden kalbin kanı akciğerlere ve vücuda pompalama görevini açıklar.",
+            "points": 12,
+            "return_card_ids": [],
+            "partial_points": 6,
+            "partial_description": "Yalnız kan pompalar yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.3: V1-E01 köküne dolaşım modeli (733-m01.svg) ve kalp–dolaşım yolu çıkarımı eklendi.",
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/733-m01.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Kalpten başlayıp kalbe dönen I ve II numaralı iki dolaşım yolunu gösteren model."
+      }
+    },
+    {
+      "id": "FB733-V1-E03-D3",
+      "supersedes": "FB733-V1-E03",
+      "grade": 7,
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "Kan bileşenleri modeli: pıhtılaşma ve savunma",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı kan bileşenleri modelini inceleyiniz. Bir öğrencinin dizi sıyrılıyor; bir süre sonra kanama azalıyor ve vücudu yaradan girebilecek mikroplara karşı savunma yapıyor. a) Modelde pıhtılaşmaya yardımcı olan küçük parçacıkların numarasını ve adını yazınız. b) Mikroplara karşı savunmada görev alan iri çekirdekli hücrenin numarasını ve adını yazınız.",
+      "sample_answer": "a) 3 numara — kan pulcukları (trombositler). b) 2 numara — akyuvarlar.",
+      "rubric": [
+        {
+          "id": "FB733-V1-E03-D3-P10-R1",
+          "text": "Modelde 3 numaranın kan pulcukları olduğunu doğru yazar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+        },
+        {
+          "id": "FB733-V1-E03-D3-P10-R2",
+          "text": "Modelde 2 numaranın akyuvarlar olduğunu doğru yazar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-V1-E03-D3-P10-R1",
+            "text": "Modelde 3 numaranın kan pulcukları olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+          },
+          {
+            "id": "FB733-V1-E03-D3-P10-R2",
+            "text": "Modelde 2 numaranın akyuvarlar olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-V1-E03-D3-P20-R1",
+            "text": "Modelde 3 numaranın kan pulcukları olduğunu doğru yazar.",
+            "points": 10,
+            "return_card_ids": [],
+            "partial_points": 5,
+            "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+          },
+          {
+            "id": "FB733-V1-E03-D3-P20-R2",
+            "text": "Modelde 2 numaranın akyuvarlar olduğunu doğru yazar.",
+            "points": 10,
+            "return_card_ids": [],
+            "partial_points": 5,
+            "partial_description": "Yalnız numarayı veya yalnız adını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB733-V1-M02"
+      ],
+      "revision_note": "Astra 22:57 G7 FB.7.3.3: V1-E03 köküne numaralı 4 bileşenli kan modeli (g7-733-blood-model.svg) eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-733-blood-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Kan modelinde 1, 2, 3 ve 4 ile numaralandırılmış bileşenler."
+      }
+    },
+    {
+      "id": "FB733-V1-M03-D3",
+      "supersedes": "FB733-V1-M03",
+      "grade": 7,
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "Dolaşım modeli ve egzersizde nabız artışı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Dolaşım sistemi modelini inceleyiniz. Deniz’in nabzı dinlenirken dakikada 72, tempolu yürüyüşün hemen sonrasında dakikada 114 olarak ölçülüyor. a) Bu iki ölçüm Deniz’in kalp atış sıklığı hakkında ne gösterir? b) Modeldeki I ve II yollarını dikkate alarak, hareket hâlindeki kasların artan oksijen ve besin ihtiyacının bu artışla nasıl karşılandığını açıklayınız.",
+      "sample_answer": "a) Tempolu yürüyüş sırasında kalp daha sık (hızlı) atmaya başlamıştır. b) Kalp daha hızlı atınca kan akciğerlerden (küçük dolaşım) daha sık oksijenlenip tüm vücuda (büyük dolaşım) daha hızlı pompalanır; böylece çalışan kaslara daha çok oksijen ve besin taşınır.",
+      "rubric": [
+        {
+          "id": "FB733-V1-M03-D3-P10-R1",
+          "text": "Ölçümlerin yürüyüş sırasında kalbin daha hızlı/sık attığını gösterdiğini yazar.",
+          "points": 4,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB733-V1-M03-D3-P10-R2",
+          "text": "Modeldeki dolaşım yollarıyla ilişkilendirerek kaslara daha hızlı oksijen ve besin taşındığını açıklar.",
+          "points": 6,
+          "return_card_ids": [],
+          "partial_points": 3,
+          "partial_description": "Yalnız oksijen/besin ihtiyacından söz eder, dolaşım yolu bağlantısı eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-V1-M03-D3-P10-R1",
+            "text": "Ölçümlerin yürüyüş sırasında kalbin daha hızlı/sık attığını gösterdiğini yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB733-V1-M03-D3-P10-R2",
+            "text": "Modeldeki dolaşım yollarıyla ilişkilendirerek kaslara daha hızlı oksijen ve besin taşındığını açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız oksijen/besin ihtiyacından söz eder, dolaşım yolu bağlantısı eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-V1-M03-D3-P15-R1",
+            "text": "Ölçümlerin yürüyüş sırasında kalbin daha hızlı/sık attığını gösterdiğini yazar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB733-V1-M03-D3-P15-R2",
+            "text": "Modeldeki dolaşım yollarıyla ilişkilendirerek kaslara daha hızlı oksijen ve besin taşındığını açıklar.",
+            "points": 9,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Dolaşım yolu bağlantısı eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-V1-M03-D3-P20-R1",
+            "text": "Ölçümlerin yürüyüş sırasında kalbin daha hızlı/sık attığını gösterdiğini yazar.",
+            "points": 8,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB733-V1-M03-D3-P20-R2",
+            "text": "Modeldeki dolaşım yollarıyla ilişkilendirerek kaslara daha hızlı oksijen ve besin taşındığını açıklar.",
+            "points": 12,
+            "return_card_ids": [],
+            "partial_points": 6,
+            "partial_description": "Dolaşım yolu bağlantısı eksik."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.3: V1-M03 köküne dolaşım modeli (733-m01.svg) ve egzersizde I–II dolaşım hızlanması çıkarımı eklendi.",
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/733-m01.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Kalpten başlayıp kalbe dönen I ve II numaralı iki dolaşım yolunu gösteren model."
+      }
+    },
+    {
+      "id": "FB733-A-V1-M02-D3",
+      "supersedes": "FB733-A-V1-M02",
+      "grade": 7,
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "medium",
+      "title": "Kan bileşenleri modeli ve taşınma görevleri",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı kan bileşenleri modelini inceleyiniz. a) 1, 2, 3 ve 4 numaralı kan bileşenlerinin adlarını sırayla yazınız. b) Bir öğrenci “Modelde oksijenin ve sindirilmiş besinlerin taşınmasına aynı numaralı bileşen katkı sağlar” diyor. Bu iddiayı modeldeki numaralar üzerinden değerlendirip düzeltiniz.",
+      "sample_answer": "a) 1: alyuvar, 2: akyuvar, 3: kan pulcukları, 4: kan plazması. b) İddia yanlıştır; oksijeni başlıca 1 numaralı bileşen (alyuvarlar), sindirilmiş besinleri ve atıkları ise başlıca 4 numaralı sıvı ortam (kan plazması) taşır.",
+      "rubric": [
+        {
+          "id": "FB733-A-V1-M02-D3-P10-R1",
+          "text": "1 (alyuvar), 2 (akyuvar), 3 (kan pulcukları) ve 4 (kan plazması) adlarını doğru yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Dört bileşenden en az ikisini doğru yazar."
+        },
+        {
+          "id": "FB733-A-V1-M02-D3-P10-R2",
+          "text": "İddianın yanlış olduğunu belirtip oksijeni 1’in (alyuvar), besinleri 4’ün (plazma) taşıdığını doğru açıklar.",
+          "points": 6,
+          "return_card_ids": [],
+          "partial_points": 3,
+          "partial_description": "Yalnız yanlış der veya yalnız bir bileşenin görevini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-A-V1-M02-D3-P10-R1",
+            "text": "1 (alyuvar), 2 (akyuvar), 3 (kan pulcukları) ve 4 (kan plazması) adlarını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Dört bileşenden en az ikisini doğru yazar."
+          },
+          {
+            "id": "FB733-A-V1-M02-D3-P10-R2",
+            "text": "İddianın yanlış olduğunu belirtip oksijeni 1’in (alyuvar), besinleri 4’ün (plazma) taşıdığını doğru açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız yanlış der veya yalnız bir bileşenin görevini yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-A-V1-M02-D3-P15-R1",
+            "text": "1 (alyuvar), 2 (akyuvar), 3 (kan pulcukları) ve 4 (kan plazması) adlarını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "En az ikisini doğru yazar."
+          },
+          {
+            "id": "FB733-A-V1-M02-D3-P15-R2",
+            "text": "İddianın yanlış olduğunu belirtip oksijeni 1’in (alyuvar), besinleri 4’ün (plazma) taşıdığını doğru açıklar.",
+            "points": 9,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız yanlış der veya yalnız birini açıklar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-A-V1-M02-D3-P20-R1",
+            "text": "1 (alyuvar), 2 (akyuvar), 3 (kan pulcukları) ve 4 (kan plazması) adlarını doğru yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "En az ikisini doğru yazar."
+          },
+          {
+            "id": "FB733-A-V1-M02-D3-P20-R2",
+            "text": "İddianın yanlış olduğunu belirtip oksijeni 1’in (alyuvar), besinleri 4’ün (plazma) taşıdığını doğru açıklar.",
+            "points": 12,
+            "return_card_ids": [],
+            "partial_points": 6,
+            "partial_description": "Yalnız yanlış der veya yalnız birini açıklar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.3: A-V1-M02 köküne numaralı 4 bileşenli kan modeli (g7-733-blood-model.svg) eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-733-blood-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Kan modelinde 1, 2, 3 ve 4 ile numaralandırılmış bileşenler."
+      }
+    },
+    {
+      "id": "FB733-PILOT-V2-6-D3",
+      "supersedes": "FB733-PILOT-V2-6",
+      "grade": 7,
+      "outcome_id": "FB.7.3.3",
+      "difficulty": "easy",
+      "title": "Kan bileşenleri modelinde yapı–görev eşleştirmesi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Numaralı kan bileşenleri modelini inceleyiniz. Aşağıdaki görevleri yerine getiren bileşenlerin modeldeki numaralarını ve adlarını sırayla yazınız: I. Yaralanmada pıhtılaşmaya yardım eder. II. Mikroplara karşı savunmada görev alır. III. Oksijen ve karbondioksit taşınmasında görev alır. IV. Kan hücrelerini ve besin maddelerini taşıyan sıvı kısımdır.",
+      "sample_answer": "I: 3 — kan pulcukları; II: 2 — akyuvar; III: 1 — alyuvar; IV: 4 — kan plazması.",
+      "rubric": [
+        {
+          "id": "FB733-PILOT-V2-6-D3-P10-R1",
+          "text": "I için 3 (kan pulcukları) eşleştirmesini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız numara veya yalnız ad."
+        },
+        {
+          "id": "FB733-PILOT-V2-6-D3-P10-R2",
+          "text": "II için 2 (akyuvar) eşleştirmesini doğru yazar.",
+          "points": 2,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB733-PILOT-V2-6-D3-P10-R3",
+          "text": "III için 1 (alyuvar) eşleştirmesini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız numara veya yalnız ad."
+        },
+        {
+          "id": "FB733-PILOT-V2-6-D3-P10-R4",
+          "text": "IV için 4 (kan plazması) eşleştirmesini doğru yazar.",
+          "points": 2,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB733-PILOT-V2-6-D3-P10-R1",
+            "text": "I için 3 (kan pulcukları) eşleştirmesini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P10-R2",
+            "text": "II için 2 (akyuvar) eşleştirmesini doğru yazar.",
+            "points": 2,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P10-R3",
+            "text": "III için 1 (alyuvar) eşleştirmesini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P10-R4",
+            "text": "IV için 4 (kan plazması) eşleştirmesini doğru yazar.",
+            "points": 2,
+            "return_card_ids": []
+          }
+        ],
+        "15": [
+          {
+            "id": "FB733-PILOT-V2-6-D3-P15-R1",
+            "text": "I için 3 (kan pulcukları) eşleştirmesini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P15-R2",
+            "text": "II için 2 (akyuvar) eşleştirmesini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P15-R3",
+            "text": "III için 1 (alyuvar) eşleştirmesini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P15-R4",
+            "text": "IV için 4 (kan plazması) eşleştirmesini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB733-PILOT-V2-6-D3-P20-R1",
+            "text": "I için 3 (kan pulcukları) eşleştirmesini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P20-R2",
+            "text": "II için 2 (akyuvar) eşleştirmesini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P20-R3",
+            "text": "III için 1 (alyuvar) eşleştirmesini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          },
+          {
+            "id": "FB733-PILOT-V2-6-D3-P20-R4",
+            "text": "IV için 4 (kan plazması) eşleştirmesini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız numara veya yalnız ad."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.3: PILOT-V2-6 köküne numaralı 4 bileşenli kan modeli (g7-733-blood-model.svg) eklendi.",
+      "visual": {
+        "asset": "assets/v8987/g7-733-blood-model.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Kan modelinde 1, 2, 3 ve 4 ile numaralandırılmış bileşenler."
+      }
+    },
+    {
+      "id": "FB736-V1-E02-D3",
+      "supersedes": "FB736-V1-E02",
+      "grade": 7,
+      "outcome_id": "FB.7.3.6",
+      "difficulty": "easy",
+      "title": "Solunum modelinde burun yapısının havaya katkısı",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [],
+      "stem": "Baş ve göğüs solunum modelini inceleyiniz. Solukla alınan soğuk, kuru ve tozlu hava ilk olarak modeldeki 1 numaralı yapıdan geçmektedir. a) 1 numaralı yapının adını yazınız. b) Bu yapıdaki kılların, nemli salgının (mukus) ve kılcal damarların solukla alınan havaya katkılarını ayrı ayrı yazınız.",
+      "sample_answer": "a) Burun. b) Burun kılları toz ve yabancı parçacıkları tutar (temizler); mukus havayı nemlendirir ve tozları yakalar; kılcal damarlar soğuk havayı ısıtır.",
+      "rubric": [
+        {
+          "id": "FB736-V1-E02-D3-P15-R1",
+          "text": "Modeldeki 1 numaralı yapının burun olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB736-V1-E02-D3-P15-R2",
+          "text": "Burun kıllarının havadaki toz/parçacıkları tutma (temizleme) görevini doğru yazar.",
+          "points": 4,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB736-V1-E02-D3-P15-R3",
+          "text": "Mukusun (nemli salgının) havayı nemlendirme ve tozları tutma görevini doğru yazar.",
+          "points": 4,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB736-V1-E02-D3-P15-R4",
+          "text": "Kılcal damarların soğuk havayı ısıtma görevini doğru yazar.",
+          "points": 4,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB736-V1-E02-D3-P15-R1",
+            "text": "Modeldeki 1 numaralı yapının burun olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB736-V1-E02-D3-P15-R2",
+            "text": "Burun kıllarının havadaki toz/parçacıkları tutma (temizleme) görevini doğru yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB736-V1-E02-D3-P15-R3",
+            "text": "Mukusun (nemli salgının) havayı nemlendirme ve tozları tutma görevini doğru yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB736-V1-E02-D3-P15-R4",
+            "text": "Kılcal damarların soğuk havayı ısıtma görevini doğru yazar.",
+            "points": 4,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 22:57 G7 FB.7.3.6: V1-E02 köküne baş/solunum modeli (736-e01.svg) eklenerek 1 numaralı burun yapısının görev gözlemi bağlandı.",
+      "visual": {
+        "asset": "assets/g7-2y-a-v1/736-e01.svg",
+        "assetBase": "data/exam/content-v6/",
+        "alt": "Baş ve göğüs solunum modelinde 1, 2 ve 3 ile numaralandırılmış yapılar."
+      }
+    },
+    {
+      "id": "FB711-C-V1-M01-D3",
+      "supersedes": "FB711-C-V1-M01",
+      "grade": 7,
+      "outcome_id": "FB.7.1.1",
+      "difficulty": "medium",
+      "title": "Yapay uydu sınıflandırması ve ortak özellikleri",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Üç yapay uydudan gelen kayıtlar şöyledir: U1: tarım arazilerinin görüntüleri. U2: şehirler arasındaki yayın ve haberleşme sinyalleri. U3: bulut ve yağış alanlarının gözlemleri. a) Her uyduyu temel kullanım amacına göre sınıflandırınız. b) Bu üç aracı yapay uydu yapan, görevlerinden bağımsız iki temel ortak özelliği (kökeni ve uzaydaki hareketi) yazınız. c) İMECE ile TÜRKSAT 6A’yı uygun kaydın yanına yerleştiriniz.",
+      "sample_answer": "a) U1 yer gözlem, U2 haberleşme, U3 meteoroloji. b) İnsan yapımı olmaları ve bir gök cisminin (Dünya’nın) yörüngesinde dolanmaları. c) İMECE → U1, TÜRKSAT 6A → U2.",
+      "rubric": [
+        {
+          "id": "FB711-C-V1-M01-D3-P10-R1",
+          "text": "U1 yer gözlem, U2 haberleşme, U3 meteoroloji sınıflandırmasını doğru yazar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Üçünden ikisini doğru yazar."
+        },
+        {
+          "id": "FB711-C-V1-M01-D3-P10-R2",
+          "text": "Yapay uydu ortak özelliği olarak hem insan yapımı olmasını hem yörüngede dolanmasını birlikte yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız insan yapımı olmasını veya yalnız yörüngede dolanmasını yazar."
+        },
+        {
+          "id": "FB711-C-V1-M01-D3-P10-R3",
+          "text": "İMECE’yi U1, TÜRKSAT 6A’yı U2 ile doğru eşleştirir.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız birini doğru eşleştirir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB711-C-V1-M01-D3-P10-R1",
+            "text": "U1 yer gözlem, U2 haberleşme, U3 meteoroloji sınıflandırmasını doğru yazar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P10-R2",
+            "text": "Yapay uydu ortak özelliği olarak hem insan yapımı olmasını hem yörüngede dolanmasını birlikte yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız insan yapımı olmasını veya yalnız yörüngede dolanmasını yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P10-R3",
+            "text": "İMECE’yi U1, TÜRKSAT 6A’yı U2 ile doğru eşleştirir.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız birini doğru eşleştirir."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB711-C-V1-M01-D3-P15-R1",
+            "text": "U1, U2, U3 sınıflandırmasını doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P15-R2",
+            "text": "Hem insan yapımı olmasını hem yörüngede dolanmasını birlikte yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P15-R3",
+            "text": "İMECE → U1 ve TÜRKSAT 6A → U2 eşleştirmesini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini eşleştirir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB711-C-V1-M01-D3-P20-R1",
+            "text": "U1, U2, U3 sınıflandırmasını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Üçünden ikisini doğru yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P20-R2",
+            "text": "Hem insan yapımı olmasını hem yörüngede dolanmasını birlikte yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB711-C-V1-M01-D3-P20-R3",
+            "text": "İMECE → U1 ve TÜRKSAT 6A → U2 eşleştirmesini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini eşleştirir."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.1: yapay uydu ortak özelliği rubriğinde hem insan yapımı hem yörünge birlikte tam puan, biri kısmi puan."
+    },
+    {
+      "id": "FB715-V8-E05-D3",
+      "supersedes": "FB715-V8-E05",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Güneş, Dünya, yıldız–galaksi–evren ilişkisi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "a) Güneş ile Dünya’yı gök cismi türleri bakımından karşılaştırıp Güneş Sistemi içindeki ilişkisini açıklayınız. b) Güneş Sistemi’nin içinde yer aldığı galaksinin adını yazınız ve yıldız–galaksi–evren arasındaki kapsama ilişkisini kısaca açıklayınız.",
+      "sample_answer": "a) Güneş kendi ışığını üreten bir yıldız, Dünya onun çevresinde dolanan bir gezegendir. b) Samanyolu Galaksisi; çok sayıda yıldız, gaz ve toz bir araya gelerek galaksileri oluşturur, evren ise tüm galaksileri ve diğer gök cisimlerini kapsar.",
+      "rubric": [
+        {
+          "id": "FB715-V8-E05-D3-P10-R1",
+          "text": "Güneş’in yıldız, Dünya’nın gezegen olduğunu ve Dünya’nın Güneş çevresinde dolandığını yazar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız türlerini yazar."
+        },
+        {
+          "id": "FB715-V8-E05-D3-P10-R2",
+          "text": "Güneş Sistemi’nin Samanyolu Galaksisi içinde yer aldığını doğru yazar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB715-V8-E05-D3-P10-R3",
+          "text": "Yıldızların galaksileri oluşturduğunu, evrenin ise tüm galaksileri kapsadığını doğru açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir ilişkiyi yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-E05-D3-P10-R1",
+            "text": "Güneş’in yıldız, Dünya’nın gezegen olduğunu ve Dünya’nın Güneş çevresinde dolandığını yazar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız türlerini yazar."
+          },
+          {
+            "id": "FB715-V8-E05-D3-P10-R2",
+            "text": "Güneş Sistemi’nin Samanyolu Galaksisi içinde yer aldığını doğru yazar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E05-D3-P10-R3",
+            "text": "Yıldızların galaksileri oluşturduğunu, evrenin ise tüm galaksileri kapsadığını doğru açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir ilişkiyi yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB715-V8-E05-D3-P15-R1",
+            "text": "Güneş’in yıldız, Dünya’nın gezegen olduğunu ve Dünya’nın Güneş çevresinde dolandığını yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız türlerini yazar."
+          },
+          {
+            "id": "FB715-V8-E05-D3-P15-R2",
+            "text": "Güneş Sistemi’nin Samanyolu Galaksisi içinde yer aldığını doğru yazar.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E05-D3-P15-R3",
+            "text": "Yıldızların galaksileri oluşturduğunu, evrenin ise tüm galaksileri kapsadığını doğru açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir ilişkiyi yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-E05-D3-P20-R1",
+            "text": "Güneş’in yıldız, Dünya’nın gezegen olduğunu ve Güneş Sistemi ilişkisini yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız türlerini yazar."
+          },
+          {
+            "id": "FB715-V8-E05-D3-P20-R2",
+            "text": "Samanyolu Galaksisi’ni doğru yazar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E05-D3-P20-R3",
+            "text": "Yıldız–galaksi–evren kapsama ilişkisini doğru açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir ilişkiyi yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: V8-E05 köküne Güneş–Dünya yanında yıldız–galaksi–evren bağlantısı eklendi (MEB s.44–48)."
+    },
+    {
+      "id": "FB715-C-P2-E01-D3",
+      "supersedes": "FB715-C-P2-E01",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Yıldız, galaksi ve evren ilişkisi",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [],
+      "stem": "P ve Q fotoğraflarında iki farklı gök yapısı görülüyor. a) Her birinin türünü yazınız ve “İkisi de ışıklı göründüğüne göre içeriği aynıdır” sonucunu içerik açısından değerlendiriniz. b) Q yapısının evrenle olan kapsama ilişkisini bir cümleyle belirtiniz.",
+      "sample_answer": "a) P tek bir yıldız, Q çok sayıda yıldız, gaz ve toz içeren bir galaksidir; ikisinin ışıklı görünmesi aynı tür olduklarını göstermez. b) Evren, Q gibi çok sayıda galaksiyi ve tüm gök cisimlerini kapsayan en geniş yapıdır.",
+      "rubric": [
+        {
+          "id": "FB715-C-P2-E01-D3-P15-R1",
+          "text": "P’nin yıldız, Q’nun galaksi olduğunu doğru yazar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız birini doğru yazar."
+        },
+        {
+          "id": "FB715-C-P2-E01-D3-P15-R2",
+          "text": "İçerik farkı (tek yıldız vs çok sayıda yıldız+gaz+toz) ile iddiayı doğru çürütür.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız katılmadığını yazar."
+        },
+        {
+          "id": "FB715-C-P2-E01-D3-P15-R3",
+          "text": "Evrenin tüm galaksileri kapsadığını doğru belirtir.",
+          "points": 5,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB715-C-P2-E01-D3-P15-R1",
+            "text": "P’nin yıldız, Q’nun galaksi olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini doğru yazar."
+          },
+          {
+            "id": "FB715-C-P2-E01-D3-P15-R2",
+            "text": "İçerik farkı (tek yıldız vs çok sayıda yıldız+gaz+toz) ile iddiayı doğru çürütür.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız katılmadığını yazar."
+          },
+          {
+            "id": "FB715-C-P2-E01-D3-P15-R3",
+            "text": "Evrenin tüm galaksileri kapsadığını doğru belirtir.",
+            "points": 5,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: C-P2-E01 köküne yıldız–galaksi–evren bağlantısı eklendi.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-iki-gozlem.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB715-C-P2-M02-D3",
+      "supersedes": "FB715-C-P2-M02",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "title": "Güneş, galaksi ve evren kapsama ilişkisi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Bir öğrenci, Güneş ile uzak bir galaksinin ikisinin de ışık yaydığını söyleyerek aynı tür gök cismi olduklarını savunuyor. a) Bu sonuca katılır mısınız? Her iki yapının içeriği üzerinden gerekçelendiriniz. b) Güneş, galaksi ve evren kavramlarını küçükten büyüğe kapsama sırasına koyunuz.",
+      "sample_answer": "a) Katılmam; Güneş tek bir yıldızdır, galaksi ise çok sayıda yıldız, gaz ve toz içeren bir sistemdir. b) Yıldız (Güneş) → Galaksi → Evren.",
+      "rubric": [
+        {
+          "id": "FB715-C-P2-M02-D3-P10-R1",
+          "text": "Sonuca katılmadığını belirtip Güneş’in tek yıldız olduğunu yazar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB715-C-P2-M02-D3-P10-R2",
+          "text": "Galaksinin çok sayıda yıldız, gaz ve tozdan oluşan sistem olduğunu açıklar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız çok yıldız yazar."
+        },
+        {
+          "id": "FB715-C-P2-M02-D3-P10-R3",
+          "text": "Yıldız → Galaksi → Evren kapsama sırasını doğru yazar.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-C-P2-M02-D3-P10-R1",
+            "text": "Sonuca katılmadığını belirtip Güneş’in tek yıldız olduğunu yazar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P10-R2",
+            "text": "Galaksinin çok sayıda yıldız, gaz ve tozdan oluşan sistem olduğunu açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız çok yıldız yazar."
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P10-R3",
+            "text": "Yıldız → Galaksi → Evren kapsama sırasını doğru yazar.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "15": [
+          {
+            "id": "FB715-C-P2-M02-D3-P15-R1",
+            "text": "Sonuca katılmadığını ve Güneş’in tek yıldız olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P15-R2",
+            "text": "Galaksinin çok sayıda yıldız, gaz ve toz içerdiğini açıklar.",
+            "points": 5,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P15-R3",
+            "text": "Yıldız → Galaksi → Evren kapsama sırasını doğru yazar.",
+            "points": 5,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-C-P2-M02-D3-P20-R1",
+            "text": "Sonuca katılmadığını ve Güneş’in tek yıldız olduğunu yazar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P20-R2",
+            "text": "Galaksinin çok sayıda yıldız, gaz ve toz içerdiğini açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Eksik içerik."
+          },
+          {
+            "id": "FB715-C-P2-M02-D3-P20-R3",
+            "text": "Yıldız → Galaksi → Evren kapsama sırasını doğru yazar.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: C-P2-M02 köküne yıldız–galaksi–evren kapsama ilişkisi eklendi.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-iki-gozlem.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB715-V8-M04-D3",
+      "supersedes": "FB715-V8-M04",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "title": "Galaksi gözlem kaydı ve evren ilişkisi",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Bir gözlem dosyasındaki görüntüye ait ölçüm notlarında, çok sayıda yıldızın gaz ve tozla birlikte büyük bir sistem oluşturduğu belirtiliyor. a) Bu veriler hangi tür gök yapısını gösterir? Ölçüm notlarından yararlanarak gerekçelendiriniz. b) Bir öğrenci “Dosyada tek bir yapı görüntülendiğine göre evrende bunun dışında böyle bir yapı bulunmaz” diyor. Bu çıkarımı yıldız–galaksi–evren ilişkisiyle değerlendiriniz.",
+      "sample_answer": "a) Galaksi; çok sayıda yıldız, gaz ve tozdan oluşur. b) Yanlıştır; evren tek bir galaksiden değil, Samanyolu gibi çok sayıda galaksiyi ve tüm yıldız sistemlerini kapsayan çok daha büyük bir bütünden oluşur; tek fotoğraf yalnızca sınırlı bir gökyüzü bölgesini gösterir.",
+      "rubric": [
+        {
+          "id": "FB715-V8-M04-D3-P10-R1",
+          "text": "Verilerden galaksi türünü belirleyip yıldız+gaz+toz gerekçesini yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız galaksi adını yazar."
+        },
+        {
+          "id": "FB715-V8-M04-D3-P10-R2",
+          "text": "Tek görüntünün sınırlı bir bölgeyi gösterdiğini ve evrenin çok sayıda galaksiyi kapsadığını açıklar.",
+          "points": 6,
+          "return_card_ids": [],
+          "partial_points": 3,
+          "partial_description": "Yalnız yanlış der."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-M04-D3-P10-R1",
+            "text": "Verilerden galaksi türünü belirleyip yıldız+gaz+toz gerekçesini yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız galaksi adını yazar."
+          },
+          {
+            "id": "FB715-V8-M04-D3-P10-R2",
+            "text": "Tek görüntünün sınırlı bir bölgeyi gösterdiğini ve evrenin çok sayıda galaksiyi kapsadığını açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız yanlış der."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-M04-D3-P20-R1",
+            "text": "Galaksi türünü ve yıldız+gaz+toz gerekçesini yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız adını yazar."
+          },
+          {
+            "id": "FB715-V8-M04-D3-P20-R2",
+            "text": "Tek görüntünün sınırlı bölge olduğunu ve evrenin çok sayıda galaksiyi kapsadığını açıklar.",
+            "points": 12,
+            "return_card_ids": [],
+            "partial_points": 6,
+            "partial_description": "Yalnız yanlış der."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: V8-M04 köküne yıldız–galaksi–evren ilişkisi netleştirildi.",
+      "visual": {
+        "asset": "assets/andromeda.jpg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB715-V8-E06-D3",
+      "supersedes": "FB715-V8-E06",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Derin uzay görüntüsü: yıldız, galaksi ve evren",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Hubble’ın dar bir gökyüzü bölgesinden aldığı bu görüntüde çok sayıda galaksi seçilebiliyor. a) Bu fotoğraf evrenin tamamı mıdır? Galaksi–evren ilişkisini kullanarak açıklayınız. b) Fotoğrafta görülen her bir galaksinin temel bileşenleri ile Güneş’in bu hiyerarşideki yerini kısaca belirtiniz.",
+      "sample_answer": "a) Hayır; evren bu galaksileri ve tüm diğer fiziksel yapıları kapsar, görüntü yalnız dar bir gökyüzü bölgesini gösterir. b) Her galaksi çok sayıda yıldız, gaz ve tozdan oluşur; Güneş de Samanyolu Galaksisi’ndeki tek bir yıldızdır.",
+      "rubric": [
+        {
+          "id": "FB715-V8-E06-D3-P10-R1",
+          "text": "Fotoğrafın evrenin tamamı olmadığını, evrenin tüm galaksileri kapsadığını açıklar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız hayır yazar."
+        },
+        {
+          "id": "FB715-V8-E06-D3-P10-R2",
+          "text": "Galaksilerin çok sayıda yıldız, gaz ve tozdan oluştuğunu ve Güneş’in bir yıldız olduğunu yazar.",
+          "points": 5,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız birini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-E06-D3-P10-R1",
+            "text": "Fotoğrafın evrenin tamamı olmadığını, evrenin tüm galaksileri kapsadığını açıklar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız hayır yazar."
+          },
+          {
+            "id": "FB715-V8-E06-D3-P10-R2",
+            "text": "Galaksilerin çok sayıda yıldız, gaz ve tozdan oluştuğunu ve Güneş’in bir yıldız olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB715-V8-E06-D3-P15-R1",
+            "text": "Fotoğrafın evrenin tamamı olmadığını galaksi–evren ilişkisiyle açıklar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız hayır yazar."
+          },
+          {
+            "id": "FB715-V8-E06-D3-P15-R2",
+            "text": "Galaksilerin yıldız/gaz/tozdan oluştuğunu ve Güneş’in yıldız olduğunu yazar.",
+            "points": 7,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-E06-D3-P20-R1",
+            "text": "Fotoğrafın evrenin tamamı olmadığını galaksi–evren ilişkisiyle açıklar.",
+            "points": 10,
+            "return_card_ids": [],
+            "partial_points": 5,
+            "partial_description": "Yalnız hayır yazar."
+          },
+          {
+            "id": "FB715-V8-E06-D3-P20-R2",
+            "text": "Galaksilerin yıldız/gaz/tozdan oluştuğunu ve Güneş’in yıldız olduğunu yazar.",
+            "points": 10,
+            "return_card_ids": [],
+            "partial_points": 5,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB715-V6-H02",
+        "FB715-V8-H02"
+      ],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: V8-E06 köküne galaksilerin yıldızlardan oluştuğu vurgusu eklendi.",
+      "visual": {
+        "asset": "assets/deepfield.jpg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB715-V8-E04-D3",
+      "supersedes": "FB715-V8-E04",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "easy",
+      "title": "Samanyolu, Güneş Sistemi ve evren kapsama ilişkisi",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Bir öğrenci “Samanyolu, Güneş Sistemi’nin içinde yer alan bir yıldızdır.” diyor. a) Bu ifadeyi değerlendirip Samanyolu’nun türünü ve Güneş Sistemi ile kapsama ilişkisini düzeltiniz. b) Samanyolu Galaksisi ile evren arasındaki kapsama ilişkisini belirtiniz.",
+      "sample_answer": "a) İfade yanlıştır; Samanyolu bir yıldız değil galaksidir ve Güneş Sistemi Samanyolu’nun içindedir. b) Samanyolu Galaksisi, diğer tüm galaksilerle birlikte evrenin içinde yer alır (evren Samanyolu’nu kapsar).",
+      "rubric": [
+        {
+          "id": "FB715-V8-E04-D3-P10-R1",
+          "text": "Samanyolu’nun yıldız değil galaksi olduğunu doğru düzeltir.",
+          "points": 4,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB715-V8-E04-D3-P10-R2",
+          "text": "Güneş Sistemi’nin Samanyolu içinde yer aldığını doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB715-V8-E04-D3-P10-R3",
+          "text": "Evrenin Samanyolu ve diğer galaksileri kapsadığını doğru yazar.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-V8-E04-D3-P10-R1",
+            "text": "Samanyolu’nun yıldız değil galaksi olduğunu doğru düzeltir.",
+            "points": 4,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E04-D3-P10-R2",
+            "text": "Güneş Sistemi’nin Samanyolu içinde yer aldığını doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E04-D3-P10-R3",
+            "text": "Evrenin Samanyolu ve diğer galaksileri kapsadığını doğru yazar.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-V8-E04-D3-P20-R1",
+            "text": "Samanyolu’nun yıldız değil galaksi olduğunu doğru düzeltir.",
+            "points": 8,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E04-D3-P20-R2",
+            "text": "Güneş Sistemi’nin Samanyolu içinde yer aldığını doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-V8-E04-D3-P20-R3",
+            "text": "Evrenin Samanyolu ve diğer galaksileri kapsadığını doğru yazar.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB715-V6-M03",
+        "FB715-V8-M03"
+      ],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: V8-E04 köküne evren kapsama ilişkisi eklendi."
+    },
+    {
+      "id": "FB715-C-V1-M01-D3",
+      "supersedes": "FB715-C-V1-M01",
+      "grade": 7,
+      "outcome_id": "FB.7.1.5",
+      "difficulty": "medium",
+      "title": "Kozmik adres kapsama modeli",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "Modelde 4 en içte, 1 en dışta olmak üzere dört kapsama alanı var. Bunlar uzaydaki gerçek uzaklık veya şekilleri göstermiyor. a) Samanyolu, Dünya, Evren ve Güneş Sistemi adlarını uygun alanlara yerleştiriniz. b) Samanyolu dışında başka bir galaksi eklenecekse hangi alanın içinde, hangisinin dışında kalır? Güneş bu modelde hangi alanın içinde yer alır?",
+      "sample_answer": "a) 4: Dünya, 3: Güneş Sistemi, 2: Samanyolu, 1: Evren. b) Başka bir galaksi 1’in (Evren) içinde, 2’nin (Samanyolu) dışında yer alır. Güneş (yıldız) 3 numaralı Güneş Sistemi (ve dolayısıyla 2 ve 1) alanının içinde yer alır.",
+      "rubric": [
+        {
+          "id": "FB715-C-V1-M01-D3-P10-R1",
+          "text": "4 Dünya, 3 Güneş Sistemi, 2 Samanyolu, 1 Evren yerleştirmesini doğru yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Dördünden ikisini doğru yerleştirir."
+        },
+        {
+          "id": "FB715-C-V1-M01-D3-P10-R2",
+          "text": "Başka galaksinin 1’in içinde, 2’nin dışında kalacağını doğru açıklar.",
+          "points": 3,
+          "return_card_ids": []
+        },
+        {
+          "id": "FB715-C-V1-M01-D3-P10-R3",
+          "text": "Güneş’in 3 numaralı Güneş Sistemi alanında ve dolayısıyla Samanyolu içinde bulunduğunu doğru belirtir.",
+          "points": 3,
+          "return_card_ids": []
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB715-C-V1-M01-D3-P10-R1",
+            "text": "4 Dünya, 3 Güneş Sistemi, 2 Samanyolu, 1 Evren yerleştirmesini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Dördünden ikisini doğru yerleştirir."
+          },
+          {
+            "id": "FB715-C-V1-M01-D3-P10-R2",
+            "text": "Başka galaksinin 1’in içinde, 2’nin dışında kalacağını doğru açıklar.",
+            "points": 3,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-V1-M01-D3-P10-R3",
+            "text": "Güneş’in 3 numaralı Güneş Sistemi alanında ve dolayısıyla Samanyolu içinde bulunduğunu doğru belirtir.",
+            "points": 3,
+            "return_card_ids": []
+          }
+        ],
+        "20": [
+          {
+            "id": "FB715-C-V1-M01-D3-P20-R1",
+            "text": "Dört alanı doğru yerleştirir.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "İkisini doğru yerleştirir."
+          },
+          {
+            "id": "FB715-C-V1-M01-D3-P20-R2",
+            "text": "Başka galaksinin 1’in içinde, 2’nin dışında kalacağını doğru açıklar.",
+            "points": 6,
+            "return_card_ids": []
+          },
+          {
+            "id": "FB715-C-V1-M01-D3-P20-R3",
+            "text": "Güneş’in 3 numaralı Güneş Sistemi alanında ve dolayısıyla Samanyolu içinde bulunduğunu doğru belirtir.",
+            "points": 6,
+            "return_card_ids": []
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.1.5: C-V1-M01 köküne yıldız kavramının modeldeki yeri eklendi.",
+      "visual": {
+        "asset": "assets/g7-visual-c-v1/715-capsama.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    },
+    {
+      "id": "FB723-B-V1-M01-D3",
+      "supersedes": "FB723-B-V1-M01",
+      "grade": 7,
+      "outcome_id": "FB.7.2.3",
+      "difficulty": "medium",
+      "title": "Yay–araba–rampa sisteminde enerji dönüşümü ve korunumu",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [],
+      "stem": "A’da sıkıştırılmış yay durgun arabaya temas ediyor. Araba yaydan ayrıldıktan sonra B’de yatay pistte ilerliyor ve rampada C’ye kadar çıkıp bir an duruyor. Sürtünme ve hava direnci ihmal ediliyor. a) A’dan B’ye ve B’den C’ye baskın enerji dönüşümlerini yazınız. b) Aynı yay esneklik sınırı içinde daha fazla sıkıştırılırsa arabanın ulaşacağı yükseklik nasıl değişir? Nedenini enerji aktarımıyla açıklayınız. c) Sürtünme ve hava direnci ihmal edildiğinde A, B ve C konumlarında sistemin toplam enerjisi nasıl değişir? Gerekçesiyle belirtiniz.",
+      "sample_answer": "a) A→B: esneklik potansiyel enerjisi kinetik enerjiye; B→C: kinetik enerji çekim potansiyel enerjisine dönüşür. b) Yay daha fazla sıkışınca daha çok esneklik potansiyel enerjisi depolanır ve araba daha yüksek bir noktaya çıkar. c) Değişmez (korunur); sürtünme ve hava direnci ihmal edildiğinde enerji yalnızca tür değiştirir, toplam sistem enerjisi sabit kalır.",
+      "rubric": [
+        {
+          "id": "FB723-B-V1-M01-D3-P10-R1",
+          "text": "A→B (esneklik potansiyel → kinetik) ve B→C (kinetik → çekim potansiyel) dönüşümlerini doğru yazar.",
+          "points": 4,
+          "return_card_ids": [],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir dönüşümü doğru yazar."
+        },
+        {
+          "id": "FB723-B-V1-M01-D3-P10-R2",
+          "text": "Yay daha fazla sıkıştırıldığında daha fazla enerji depolandığı için yüksekliğin artacağını açıklar.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız artar yazar."
+        },
+        {
+          "id": "FB723-B-V1-M01-D3-P10-R3",
+          "text": "İdeal koşullarda toplam enerjinin değişmediğini (korunduğunu), yalnız tür değiştirdiğini belirtir.",
+          "points": 3,
+          "return_card_ids": [],
+          "partial_points": 1,
+          "partial_description": "Yalnız değişmez yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB723-B-V1-M01-D3-P10-R1",
+            "text": "A→B (esneklik potansiyel → kinetik) ve B→C (kinetik → çekim potansiyel) dönüşümlerini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir dönüşümü doğru yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P10-R2",
+            "text": "Yay daha fazla sıkıştırıldığında daha fazla enerji depolandığı için yüksekliğin artacağını açıklar.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız artar yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P10-R3",
+            "text": "İdeal koşullarda toplam enerjinin değişmediğini (korunduğunu), yalnız tür değiştirdiğini belirtir.",
+            "points": 3,
+            "return_card_ids": [],
+            "partial_points": 1,
+            "partial_description": "Yalnız değişmez yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB723-B-V1-M01-D3-P15-R1",
+            "text": "Her iki enerji dönüşümünü doğru yazar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P15-R2",
+            "text": "Daha fazla sıkıştırmada yüksekliğin artacağını enerji aktarımıyla açıklar.",
+            "points": 4,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız artar yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P15-R3",
+            "text": "İdeal koşullarda toplam sistem enerjisinin korunduğunu açıklar.",
+            "points": 5,
+            "return_card_ids": [],
+            "partial_points": 2,
+            "partial_description": "Yalnız korunur yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB723-B-V1-M01-D3-P20-R1",
+            "text": "Her iki enerji dönüşümünü doğru yazar.",
+            "points": 8,
+            "return_card_ids": [],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P20-R2",
+            "text": "Daha fazla sıkıştırmada yüksekliğin artacağını enerji aktarımıyla açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız artar yazar."
+          },
+          {
+            "id": "FB723-B-V1-M01-D3-P20-R3",
+            "text": "İdeal koşullarda toplam sistem enerjisinin korunduğunu açıklar.",
+            "points": 6,
+            "return_card_ids": [],
+            "partial_points": 3,
+            "partial_description": "Yalnız korunur yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Sam 23:10 G7 FB.7.2.3: 2Y S5 tek kota için M01 köküne ideal koşullarda toplam sistem enerjisinin korunumu eklendi (MEBİ 2Y Q4).",
+      "visual": {
+        "asset": "assets/g7-2y-b-v1/723-m01.svg",
+        "assetBase": "data/exam/content-v6/"
+      }
+    }
+  ]
+}

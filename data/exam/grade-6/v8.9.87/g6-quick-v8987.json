@@ -1,0 +1,429 @@
+{
+  "version": "8.9.87",
+  "grade": 6,
+  "total_outcomes": 19,
+  "total_historical_cards": 101,
+  "outcomes": [
+    {
+      "outcome_id": "FB.6.1.1",
+      "title": "Güneş Sistemindeki Gezegenler",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB611-V1-K00",
+        "FB611-V1-K01",
+        "FB611-V1-K02",
+        "FB611-V1-K03",
+        "FB611-V1-K04",
+        "FB611-V1-K05",
+        "FB611-V1-K06"
+      ],
+      "quick_text": "Güneş’e en yakından en uzağa 8 gezegen: Merkür, Venüs, Dünya, Mars (iç/karasal) — Jüpiter, Satürn, Uranüs, Neptün (dış/gazsal). İç gezegenler kayalık yapılı ve halkasızdır; Merkür ve Venüs’ün doğal uydusu yoktur. Dış gezegenler gazsal yapılıdır, daha büyüktür, çok sayıda uydusu vardır ve dördü de halkalıdır. Mars ile Jüpiter arasında asteroit kuşağı bulunur. Uzaydaki küçük kaya parçası gök taşı, atmosfere girip sürtünmeyle ışık izi bırakan olay meteor, yeryüzüne ulaşan parça meteorittir. Hacimce en büyük gezegen Jüpiter, en küçük gezegen Merkür’dür; en sıcak gezegen ise kalın atmosferi nedeniyle Venüs’tür.",
+      "visual": [
+        {
+          "asset": "assets/v8984/g6-study-611-planets-v3-alpha.png",
+          "print_asset": "assets/v8984/g6-study-611-planets-v3-print.png",
+          "caption": "Sekiz gezegenin Güneş’e yakınlık sırası: İç (karasal) ve Dış (gazsal) gruplar; dört dış gezegenin tümünde halka bulunur (Satürn’ün halkası belirgindir). Boyutlar ve uzaklıklar ölçekli değildir.",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        },
+        {
+          "asset": "assets/v8984/g6-study-611-meteor-process-alpha.png",
+          "print_asset": "assets/v8984/g6-study-611-meteor-process-print.png",
+          "caption": "Gök taşı (atmosfer dışı), meteor (atmosferde ışık izi) ve meteorit (yere ulaşabilen parça). Her gök taşı yere ulaşmaz ve krater oluşturmaz.",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.1.2",
+      "title": "Güneş Sistemi Modeli (Yalnız Çalışma)",
+      "study_only": true,
+      "historical_card_ids": [
+        "FB612-V1-K00",
+        "FB612-V1-K01",
+        "FB612-V1-K02",
+        "FB612-V1-K03",
+        "FB612-V1-K04"
+      ],
+      "quick_text": "Modelinde hangi özelliği göstereceğini seç: gezegenlerin sırası, büyüklükleri veya halkaları. Asteroit kuşağını Mars ile Jüpiter arasına yerleştir. Modelini güvenilir bir kaynakla karşılaştır, bulduğun farkı düzelt ve değişikliği kaydet.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-612-model-scale-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-612-model-scale-paper.svg",
+        "caption": "Güneş sistemi modeli (şematik, ölçekli değildir): iç (karasal) gezegenler, Mars–Jüpiter arasındaki asteroit kuşağı ve dört dış gezegen (hepsi halkalı).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.1.3",
+      "title": "Güneş ve Ay Tutulmaları",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB613-V1-K00",
+        "FB613-V1-K01",
+        "FB613-V1-K02",
+        "FB613-V1-K03",
+        "FB613-V1-K04"
+      ],
+      "quick_text": "Güneş tutulmasında yeni ay evresindeki Ay, Güneş ile Dünya arasındadır. Ay’ın gölgesi Dünya’nın sınırlı bir bölgesine düşer ve olay gündüz görülür. Ay tutulmasında dolunay evresindeki Ay, Dünya’nın gölgesine girer. Olay gece, Ay’ın ufkun üstünde olduğu geniş bir bölgeden görülebilir. Uygun evreye her gelindiğinde tutulma olmaz; hizalanma da gerekir. Güneş’e çıplak gözle veya filtresiz optik araçla bakılmaz.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-613-eclipses-labeled-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-613-eclipses-labeled-paper.svg",
+        "caption": "Güneş tutulması (Güneş–Ay–Dünya, Yeni Ay) ve Ay tutulması (Güneş–Dünya–Ay, Dolunay) gölge konileri (ölçekli değildir).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.1.4",
+      "title": "Tutulma Modeli (Yalnız Çalışma)",
+      "study_only": true,
+      "historical_card_ids": [
+        "FB614-V1-K00",
+        "FB614-V1-K01",
+        "FB614-V1-K02",
+        "FB614-V1-K03",
+        "FB614-V1-K04"
+      ],
+      "quick_text": "Fener Güneş’i, büyük top Dünya’yı, küçük top Ay’ı temsil eder. Önce küçük topu ortaya al, sonra büyük topu ortaya al ve gölgenin nereye düştüğünü kaydet. Küçük topu hizanın dışına kaydırıp gözlemini tekrarla.",
+      "visual": {
+        "asset": "assets/v8.9.75/art/g6-study-614-tabletop-alpha.png",
+        "print_asset": "assets/v8.9.75/art/g6-study-614-tabletop-print.png",
+        "caption": "El feneri ve kürelerle masaüstü Güneş ve Ay tutulması modeli (modelleme amaçlı, ölçekli değildir).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.2.1",
+      "title": "Bileşke Kuvvet",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB621-V1-K00",
+        "FB621-V1-K01",
+        "FB621-V1-K02",
+        "FB621-V1-K03",
+        "FB621-V1-K04",
+        "FB621-V1-K05",
+        "FB621-V1-K06"
+      ],
+      "quick_text": "Kuvvetin üç temel özelliği vardır: doğrultusu, yönü ve büyüklüğü (birimi Newton, N). Aynı doğrultuda ve aynı yönlü kuvvetler toplanır; zıt yönlü kuvvetlerde büyükten küçük çıkarılır ve bileşke büyük kuvvet yönündedir. Örnek: Batıya 4 N, doğuya 7 N ve 5 N (toplam 12 N) etki ederse bileşke kuvvet R = 8 N doğudur. Dengeleyici kuvvet, bileşke kuvvetle eşit büyüklükte ve zıt yönlüdür (örnekte 8 N batı) ve toplam net kuvveti 0 N yapar. Kuvvetin dört temel özelliği doğrultu, yön, büyüklük ve uygulama noktasıdır.",
+      "visual": {
+        "asset": "assets/v8984/g6-study-621-forces-v2-dark.svg",
+        "print_asset": "assets/v8984/g6-study-621-forces-v2-paper.svg",
+        "caption": "Ölçekli gösterim (1 N = 16 px). Aynı doğrultuda kuvvetler: Batı 4 N ve Doğu 7 N + 5 N = 12 N için bileşke 8 N doğu, dengeleyici kuvvet 8 N batıdır.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.2.2",
+      "title": "Dengelenmiş ve Dengelenmemiş Kuvvetler",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB622-V1-K00",
+        "FB622-V1-K01",
+        "FB622-V1-K02",
+        "FB622-V1-K03",
+        "FB622-V1-K04",
+        "FB622-V1-K05"
+      ],
+      "quick_text": "Dengelenmiş kuvvetlerde bileşke kuvvet sıfırdır (R = 0 N); örneğin batıya 4 N ve doğuya 4 N etki ettiğinde başlangıçta durgun cisim durmaya devam eder, hareket hâlindeyse sabit süratle yoluna devam eder. Dengelenmemiş kuvvetlerde bileşke kuvvet sıfırdan farklıdır (R ≠ 0 N); örneğin batıya 4 N ve doğuya 7 N etki ettiğinde R = 3 N doğu olur ve durgun cisim doğuya harekete geçer. Dengelenmiş kuvvetlerin etkisindeki hareketli bir cisim düz yolda aynı yön ve sabit süratle hareketini sürdürür.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-622-balanced-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-622-balanced-paper.svg",
+        "caption": "Başlangıçta durgun cisimde dengelenmiş (4 N / 4 N, R = 0 N) ve dengelenmemiş (4 N / 7 N, R = 3 N doğu) kuvvetler.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.2.3",
+      "title": "Sabit Süratli ve Sabit Hızlı Hareket",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB623-V1-K00",
+        "FB623-V1-K01",
+        "FB623-V1-K02",
+        "FB623-V1-K03",
+        "FB623-V1-K04",
+        "FB623-V1-K05",
+        "FB623-V1-K06"
+      ],
+      "quick_text": "Sürat, birim zamanda alınan yoldur; izlenen rotanın uzunluğuna bağlıdır ve yön belirtilmez (yönsüz büyüklük). Hız, birim zamandaki yer değiştirmedir; başlangıçtan bitişe en kısa yönlü uzaklığa bağlıdır ve yön belirtilir (yönlü büyüklük). Bir hareketlinin yönü değiştiğinde sürati aynı kalsa bile hızı değişir.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-623-speed-velocity-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-623-speed-velocity-paper.svg",
+        "caption": "Nitel karşılaştırma: Alınan yol (sürat — yönsüz) ile A’dan B’ye en kısa yönlü uzaklık olan yer değiştirme (hız — yönlü).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.1",
+      "title": "Eşeyli ve Eşeysiz Üreme",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB631-V1-K00",
+        "FB631-V1-K01",
+        "FB631-V1-K02",
+        "FB631-V1-K03",
+        "FB631-V1-K04",
+        "FB631-V1-K05"
+      ],
+      "quick_text": "Eşeysiz üremede döllenme yoktur; tek ana canlıdan kalıtsal olarak aynı yavrular oluşur: bölünme (amip), tomurcuklanma (hidra), vejetatif üreme (çilek/patates) ve yenilenme ile üreme (planarya; denizyıldızında merkezî disk parçası gerekir). Kertenkelenin kopan kuyruğunun yeniden çıkması üreme değil, onarım (yenilenme) olayıdır. Eşeyli üremede temel ölçüt döllenmedir ve kalıtsal çeşitlilik sağlar (ör. tavşan ailesi); her eşeyli üremede mutlaka iki farklı birey bulunması şart değildir (bazı çiçekli bitkiler kendi kendine döllenebilir). Eşeysiz üremede oluşan yavrular ana canlıyla genellikle aynı kalıtsal özelliktedir.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-631-repro-v2-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-631-repro-v2-print.png",
+        "caption": "Sol: Dört eşeysiz üreme türü (bölünme–amip, tomurcuklanma–hidra, vejetatif–çilek, rejenerasyon–planarya). Sağ: Eşeyli üreme örneği (tavşan ailesi).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.2",
+      "title": "Bitkilerde Üreme, Büyüme ve Gelişme",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB632-V1-K00",
+        "FB632-V1-K01",
+        "FB632-V1-K02",
+        "FB632-V1-K03",
+        "FB632-V1-K04",
+        "FB632-V1-K05",
+        "FB632-V1-K06"
+      ],
+      "quick_text": "Çanak yaprak tomurcuğu dış etkenlerden korur; renkli ve kokulu taç yapraklar böcekleri çekerek tozlaşmayı kolaylaştırır. Erkek organ (sapçık ve polen üreten başçık) ile dişi organ (tepecik, dişicik borusu ve yumurtalık) üremeden sorumludur. Tozlaşma ve döllenme sonrasında tohum taslağı tohuma, yumurtalık ise meyveye dönüşür. Bitki büyüme ve gelişmesi için su, ışık, uygun sıcaklık, mineral ve hava gereklidir; büyüme boy/kütle artışı, gelişme ise yeni organ ve yapıların oluşmasıdır.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-632-flower-labeled-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-632-flower-labeled-print.png",
+        "caption": "Çiçekli bitkide üreme yapıları: Çanak yaprak (tomurcuğu korur), taç yaprak (tozlaşma), erkek organ (başçık, sapçık) ve dişi organ (tepecik, dişicik borusu, yumurtalık, tohum taslağı).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.3",
+      "title": "Tohumun Çimlenmesine Etki Eden Faktörler",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB633-V1-K00",
+        "FB633-V1-K01",
+        "FB633-V1-K02",
+        "FB633-V1-K03",
+        "FB633-V1-K04",
+        "FB633-V1-K05"
+      ],
+      "quick_text": "Tohumun çimlenmesi için üç temel koşul gerekir: su (nem), oksijen (hava) ve uygun sıcaklık. Çimlenme aşamasında ışık ve toprak şart değildir. Kontrollü deneyde yalnız araştırılan değişken değiştirilir, diğer tüm koşullar sabit tutulur (ör. 0., 3. ve 5. gün hipotetik nemli–kuru pamuk karşılaştırması). Test edilebilir hipotez “Eğer … değiştirilirse, … sonucu değişir” biçiminde yazılır; bağımsız değişken (değiştirilen), bağımlı değişken (ölçülen/gözlenen) ve sabit tutulan en az iki koşul belirtilir (ör. su: 22 °C’de nemli ve kuru ortamda 5’er fasulye). Dikkat: Ağzı kapatılan bir kapta içeride hava bulunduğu için kap otomatik olarak oksijensiz kabul edilmez.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-633-germination-v2-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-633-germination-v2-print.png",
+        "caption": "Hipotetik çimlenme örneği: Üstte nemli (çimlenen) ve kuru (çimlenmeyen) pamuk; altta 0., 3. ve 5. gün aşamaları. Çimlenme için su, oksijen ve uygun sıcaklık gerekir.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.4",
+      "title": "Hayvanlarda Üreme, Büyüme ve Gelişme",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB634-V1-K00",
+        "FB634-V1-K01",
+        "FB634-V1-K02",
+        "FB634-V1-K03",
+        "FB634-V1-K04",
+        "FB634-V1-K05",
+        "FB634-V1-K06"
+      ],
+      "quick_text": "Kurbağa ve kelebek gibi bazı hayvanlar başkalaşım geçirir: kurbağada yumurta → erken larva → gelişmiş iribaş → genç ve ergin kurbağa; kelebekte yumurta → larva (tırtıl) → pupa → ergin kelebek. Memeliler ve kuşlarda yavru bakımı görülürken balıklar, kurbağalar ve sürüngenlerin çoğunda yavru bakımı görülmez. Hayvanlarda büyüme ve gelişmeyi besin, su, uygun sıcaklık gibi çevresel etkenler ile yavru bakımı (koruma ve besleme) etkiler.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-634-frog-labeled-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-634-frog-labeled-print.png",
+        "caption": "Kurbağada başkalaşım evreleri: yumurta → erken larva → gelişmiş iribaş → genç kurbağa → ergin kurbağa.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.5",
+      "title": "İnsanda Üreme Sistemi",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB635-V1-K00",
+        "FB635-V1-K01",
+        "FB635-V1-K02",
+        "FB635-V1-K03",
+        "FB635-V1-K04"
+      ],
+      "quick_text": "Dişi üreme sistemi: yumurtalık yumurta (dişi üreme hücresi) üretir; yumurta kanalı yumurtayı taşır ve döllenme burada gerçekleşir; döl yatağı (rahim) embriyo ve fetüsün yerleşip geliştiği yerdir; vajina doğum ve dış ortamla bağlantı yoludur. Erkek üreme sistemi: testis sperm (erkek üreme hücresi) üretir; sperm kanalı spermleri taşır; salgı bezleri spermlere besleyici sıvı katar; penis spermleri dişi vücuduna ileten ve dış ortamla bağlantı sağlayan yapıdır. Gelişim sırası: yumurta kanalında döllenme → zigot → embriyo → fetüs → doğum (bebek). Âdet döngüsü aylık hazırlık sürecidir; döllenme olmazsa döl yatağının iç dokusu âdet kanaması ile atılır. Adet döngüsü (çevrim) bir adet döneminin ilk kanama gününden bir sonraki dönemin ilk kanama gününe kadar geçen süredir.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-635-embryo-v2-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-635-embryo-v2-print.png",
+        "caption": "İnsanda üreme ve gelişme sırası: Yumurta kanalında döllenme ile oluşan zigot → embriyo → fetüs → doğum (bebek).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      },
+      "visuals": [
+        {
+          "asset": "assets/v8.9.77/study/g6-study-635-repro-systems-labeled-alpha.png",
+          "print_asset": "assets/v8.9.77/study/g6-study-635-repro-systems-labeled-print.png",
+          "caption": "Dişi (yumurtalık, yumurta kanalı, döl yatağı, vajina) ve erkek (testis, sperm kanalı, salgı bezleri, penis) üreme sistemleri.",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        },
+        {
+          "asset": "assets/v8.9.77/study/g6-study-635-embryo-v2-alpha.png",
+          "print_asset": "assets/v8.9.77/study/g6-study-635-embryo-v2-print.png",
+          "caption": "Yumurta kanalında döllenme sonrası gelişim sırası: zigot → embriyo → fetüs → doğum (bebek).",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.3.6",
+      "title": "Sinir Sistemi",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB636-V1-K00",
+        "FB636-V1-K01",
+        "FB636-V1-K02",
+        "FB636-V1-K03",
+        "FB636-V1-K04"
+      ],
+      "quick_text": "Merkezî sinir sistemi: beyin (istemli hareket, hafıza, öğrenme), beyincik (denge ve kas uyumu), omurilik soğanı (solunum, kalp atışı gibi istemsiz yaşamsal olaylar) ve omurilik (iletim ve omurilik refleksleri). Çevresel sinirler uyarıları organlardan merkeze, cevapları merkezden organlara taşır. Sıcak çaydanlığa dokunulduğunda elin hızla çekilmesi veya diz kapağı refleksi omurilik tarafından yönetilen refleks örnekleridir (tüm refleksler yalnız omurilikten yönetilmez).",
+      "visual": [
+        {
+          "asset": "assets/v8984/g6-study-636-brain-side-alpha.png",
+          "print_asset": "assets/v8984/g6-study-636-brain-side-print.png",
+          "caption": "Merkezî sinir sisteminin yan kesiti: Beyin, beyincik, omurilik soğanı ve omurilik.",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        },
+        {
+          "asset": "assets/v8984/g6-study-636-cns-pns-alpha.png",
+          "print_asset": "assets/v8984/g6-study-636-cns-pns-print.png",
+          "caption": "Merkezî ve çevresel sinir sistemi iletişim yolu: Uyarı → Çevresel sinir → Merkezî sinir sistemi → Çevresel sinir → Kas / tepki (üst gövde şeması).",
+          "assetBase": "data/exam/grade-6/",
+          "print_alt_pending": false
+        }
+      ]
+    },
+    {
+      "outcome_id": "FB.6.3.7",
+      "title": "İç Salgı Bezleri ve Hormonlar",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB637-V1-K00",
+        "FB637-V1-K01",
+        "FB637-V1-K02",
+        "FB637-V1-K03",
+        "FB637-V1-K04",
+        "FB637-V1-K05"
+      ],
+      "quick_text": "İç salgı bezleri hormon adı verilen kimyasal habercileri kana salgılar ve sinir sistemiyle birlikte vücudu yavaş ama uzun süreli düzenler. Hipofiz bezi büyüme hormonunu salgılar ve diğer iç salgı bezlerinin çalışmasını düzenler. Tiroit bezi tiroksin (enerji kullanım hızı), böbrek üstü bezleri adrenalin (korku ve heyecan anında kalp atışı ve solunumu hızlandırır), pankreas insülin (kan şekerini düşürür) ve glukagon (kan şekerini yükseltir), yumurtalık östrojen ve testis testosteron salgılar.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-637-endocrine-v2-labeled-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-637-endocrine-v2-labeled-print.png",
+        "caption": "Erkek (sol) ve dişi (sağ) vücudundaki başlıca iç salgı bezleri: Hipofiz, tiroit, böbrek üstü bezleri, pankreas ile testis (erkek) ve yumurtalık (dişi).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.8",
+      "title": "Ergenlik Dönemi Değişimleri",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB638-V1-K00",
+        "FB638-V1-K01",
+        "FB638-V1-K02",
+        "FB638-V1-K03",
+        "FB638-V1-K04"
+      ],
+      "quick_text": "Ergenlikte boy uzaması, terleme, kıllanma ve sivilce görülebilir. Âdetin başlaması kızlarda, sesin belirgin kalınlaşması ve sakal-bıyık gelişimi erkeklerde tipik örneklerdir. Duygular, ilgi alanları ve bağımsız karar verme isteği de değişebilir. Değişimlerin başlangıcı ve hızı kişiden kişiye farklıdır.",
+      "visual": {
+        "asset": "assets/v8.9.75/art/g6-study-638-puberty-alpha.png",
+        "print_asset": "assets/v8.9.75/art/g6-study-638-puberty-print.png",
+        "study_only_visual": true,
+        "caption": "Ergenlikte bedensel değişimler (sol) ile ruhsal ve sosyal değişimler (sağ); bu süreç her bireyde farklı zaman ve hızda ilerleyebilir.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.3.9",
+      "title": "Sinir ve İç Salgı Sistemlerinin Sağlığı (Yalnız Çalışma)",
+      "study_only": true,
+      "historical_card_ids": [],
+      "quick_text": "Dengeli beslenme, yeterli uyku ve düzenli hareket sinir ve iç salgı sistemlerinin sağlığını destekler. Bisiklet veya kaykayda uygun koruyucu ekipman kullan. Bilinçsiz ilaç kullanımından kaçın. Bir sağlık önerisini iki güvenilir kaynaktan karşılaştır ve kaynaklarıyla kaydet.",
+      "visual": {
+        "asset": "assets/v8.9.75/art/g6-study-639-health-alpha.png",
+        "print_asset": "assets/v8.9.75/art/g6-study-639-health-print.png",
+        "study_only_visual": true,
+        "caption": "Araştırma adımları: Kaynak seç → Bilgi topla → Karşılaştır ve doğrula → Kaydet. Altta koruyucu alışkanlıklar (kask, su, dengeli beslenme, düzenli uyku, spor).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.4.1",
+      "title": "Işığın Yansıması (Düzgün ve Dağınık)",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB641-V1-K01",
+        "FB641-V1-K02",
+        "FB641-V1-K03",
+        "FB641-V1-K04"
+      ],
+      "quick_text": "Işık yüzeylerden yansıyabilir. Düzgün yüzeye paralel gelen ışınlar paralel yansır. Pürüzlü yüzeye paralel gelen ışınlar farklı yönlere yansıyabilir; buna dağınık yansıma denir. Her iki durumda da ışık yansır. Ay’ı, Güneş ışığını yansıttığı için görürüz.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-641-reflection-types-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-641-reflection-types-paper.svg",
+        "caption": "Pürüzsüz yüzeyde düzgün yansıma (net görüntü) ve pürüzlü yüzeyde dağınık yansıma (ışınlar farklı yönlere dağılır).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.4.2",
+      "title": "Yansıma Kanunları ve Açı Ölçümü",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB642-V1-K01",
+        "FB642-V1-K02",
+        "FB642-V1-K03",
+        "FB642-V1-K04"
+      ],
+      "quick_text": "Gelen ışın, yansıyan ışın ve yüzeye 90° dik çizilen yüzey normali aynı düzlemdedir. Gelme açısı (gelen ışın ile normal arasındaki açı), yansıma açısına (yansıyan ışın ile normal arasındaki açı) daima eşittir. Dikkat: Işının yüzeyle yaptığı açı verilirse 90°’den çıkarılır (ör. yüzeyle 75° → gelme açısı 15°; yüzeyle 52° → gelme açısı 38°). Yüzeye dik (normal üzerinden, 0° gelme açısıyla) gelen ışın kendi üzerinden geri yansır.",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-642-laws-dark.svg",
+        "print_asset": "assets/v8.9.77/study/g6-study-642-laws-paper.svg",
+        "caption": "Yansıma kanunları: Gelme açısı = Yansıma açısı (ör. yüzeyle 75° → normalle 15°; 52° → 38°). Normal üzerinden 0° ile dik gelen ışın kendi üzerinden döner.",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    },
+    {
+      "outcome_id": "FB.6.4.3",
+      "title": "Düz, Tümsek ve Çukur Aynalar",
+      "study_only": false,
+      "historical_card_ids": [
+        "FB643-V1-K01",
+        "FB643-V1-K02",
+        "FB643-V1-K03",
+        "FB643-V1-K04"
+      ],
+      "quick_text": "Düz ayna: Görüntü cisimle aynı boyda, düz ve aynaya eşit uzaklıktadır (ev/boy aynası, periskop, kuaför aynası). Çukur ayna: Yakındaki cismin görüntüsü büyük ve düzdür; cisim uzaklaştıkça görüntü ters ve farklı boylarda oluşabilir (makyaj aynası, diş hekimi aynası, el feneri/far yansıtıcısı). Tümsek ayna: Görüntü daima cisimden küçük ve düzdür; geniş görüş alanı sağlar (viraj/kavşak güvenlik aynası, araç yan aynası, mağaza güvenlik aynası).",
+      "visual": {
+        "asset": "assets/v8.9.77/study/g6-study-643-mirrors-v2-alpha.png",
+        "print_asset": "assets/v8.9.77/study/g6-study-643-mirrors-v2-print.png",
+        "caption": "Günlük yaşamda aynalar: Düz ayna (aynı boy, düz), çukur ayna yakından (büyük, düz — uzaklığa göre değişir) ve tümsek ayna (küçük, düz, geniş görüş alanı).",
+        "assetBase": "data/exam/grade-6/",
+        "print_alt_pending": false
+      }
+    }
+  ]
+}
