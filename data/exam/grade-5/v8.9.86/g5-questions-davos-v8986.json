@@ -1,0 +1,3346 @@
+{
+  "version": "g5-davos-v8.9.86",
+  "grade": 5,
+  "date": "2026-12-28",
+  "base": "64b0ee6a6dd5c6ecfd0c1372ee51e10fe8cf3269",
+  "description": "G5 Davos hedefli kapanış + Astra 21:39 RED: 25 P1/P2 soru revizyonu (14 ilk Davos + 11 tek kota beceri/karşılaştırma: 513-E03/E06/M02/M03, 514-E06, 521-E02/M02/M03/M04, 531-E01/M02).",
+  "archive_ids": [
+    "FB521-V2-E06",
+    "FB521-V2-E01",
+    "FB521-V2-E03",
+    "FB513-V2-H01",
+    "FB513-V2-E01",
+    "FB513-V2-E02",
+    "FB513-V2-E05",
+    "FB514-V2-E01",
+    "FB514-V2-E02",
+    "FB514-V2-E04",
+    "FB514-V2-E05",
+    "FB523-V1-M01",
+    "FB524-V1-E01",
+    "FB531-V1-E02",
+    "FB513-V2-E03",
+    "FB513-V2-E06",
+    "FB513-V2-M02",
+    "FB513-V2-M03",
+    "FB514-V2-E06",
+    "FB521-V2-E02",
+    "FB521-V2-M02",
+    "FB521-V2-M03",
+    "FB521-V2-M04",
+    "FB531-V1-E01",
+    "FB531-V1-M02"
+  ],
+  "questions": [
+    {
+      "id": "FB521-V2-E06-D1",
+      "supersedes": "FB521-V2-E06",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "easy",
+      "title": "Dinamometrede doğrusal uzama ve ölçüm sınırı",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K06"
+      ],
+      "stem": "Aynı dinamometrede esneklik sınırı aşılmadan yapılan ölçümler tabloda verilmiştir: 0 N → 0 cm, 2 N → 2 cm, 4 N → 4 cm, 6 N → 6 cm. a) Kuvvet arttıkça yay uzamasının nasıl değiştiğini ölçüm verilerine dayanarak açıklayınız. b) Aynı dinamometreye 5 N kuvvet uygulandığında beklenen uzama kaç cm olur? c) Tabloya bakarak 8 N için kesin bir uzama değeri yazılabilir mi? Nedenini açıklayınız.",
+      "sample_answer": "a) Uygulanan kuvvet her 2 N arttığında yay uzaması eşit miktarda (2 cm) artmaktadır; kuvvet ile uzama doğru orantılıdır. b) 5 cm. c) Kesin yazılamaz; 8 N tabloda ölçülmemiştir ve dinamometrenin en çok kaç N ölçebildiği (esneklik sınırı) bu kayıttan bilinmemektedir (esneklik sınırı aşılmazsa 8 cm beklenebilir).",
+      "rubric": [
+        {
+          "id": "FB521-V2-E06-D1-P10-R1",
+          "text": "Verilere dayanarak kuvvet arttıkça uzamanın düzenli/eşit aralıklarla (her 1 N için 1 cm) arttığını açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K06"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız uzamanın arttığını belirtir, düzenli artış örüntüsünü kurmaz."
+        },
+        {
+          "id": "FB521-V2-E06-D1-P10-R2",
+          "text": "5 N için beklenen uzamanın 5 cm olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K06"
+          ]
+        },
+        {
+          "id": "FB521-V2-E06-D1-P10-R3",
+          "text": "8 N için kesin değer yazılamayacağını, ölçüm kapasitesinin/esneklik sınırının bilinmemesiyle gerekçelendirir (esneklik sınırı içinde 8 cm koşullu tahminini de kabul eder).",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K06"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız kesin olmadığını yazar, sınır gerekçesi eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-E06-D1-P10-R1",
+            "text": "Verilere dayanarak kuvvet arttıkça uzamanın düzenli/eşit aralıklarla (her 1 N için 1 cm) arttığını açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız uzamanın arttığını belirtir, düzenli artış örüntüsünü kurmaz."
+          },
+          {
+            "id": "FB521-V2-E06-D1-P10-R2",
+            "text": "5 N için beklenen uzamanın 5 cm olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ]
+          },
+          {
+            "id": "FB521-V2-E06-D1-P10-R3",
+            "text": "8 N için kesin değer yazılamayacağını, ölçüm kapasitesinin/esneklik sınırının bilinmemesiyle gerekçelendirir (esneklik sınırı içinde 8 cm koşullu tahminini de kabul eder).",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız kesin olmadığını yazar, sınır gerekçesi eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-E06-D1-P20-R1",
+            "text": "Verilere dayanarak kuvvet arttıkça uzamanın düzenli/eşit aralıklarla (her 1 N için 1 cm) arttığını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız uzamanın arttığını belirtir."
+          },
+          {
+            "id": "FB521-V2-E06-D1-P20-R2",
+            "text": "5 N için beklenen uzamanın 5 cm olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ]
+          },
+          {
+            "id": "FB521-V2-E06-D1-P20-R3",
+            "text": "8 N için kesin değer yazılamayacağını, ölçüm kapasitesinin/esneklik sınırının bilinmemesiyle gerekçelendirir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K06"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız kesin olmadığını yazar, gerekçe eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB523-V1-E01"
+      ],
+      "revision_note": "Davos P1-2 FB.5.2.1: fiziksel tutarlı doğrusal uzama verisi (0→0, 2→2, 4→4, 6→6 cm), 5 N öngörüsü ve 8 N koşullu sınır.",
+      "visual": {
+        "type": "html_card",
+        "title": "Dinamometre Uzama Ölçüm Tablosu",
+        "alt": "0 N: 0 cm, 2 N: 2 cm, 4 N: 4 cm, 6 N: 6 cm kuvvet ve yay uzaması kayıt tablosu.",
+        "rows": [
+          {
+            "label": "0 N",
+            "value": "0 cm uzama (yüksüz başlangıç)"
+          },
+          {
+            "label": "2 N",
+            "value": "2 cm uzama"
+          },
+          {
+            "label": "4 N",
+            "value": "4 cm uzama"
+          },
+          {
+            "label": "6 N",
+            "value": "6 cm uzama"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FB521-V2-E01-D1",
+      "supersedes": "FB521-V2-E01",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "easy",
+      "title": "Dinamometre ölçeği okuma ve kuvvet birimi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K05"
+      ],
+      "stem": "Bir öğrenci 0–10 N arasında 10 eşit bölmeye ayrılmış yaylı bir ölçüm aracına bir cisim asıyor. Gösterge 6. bölmede duruyor. a) Ölçülen kuvvetin değerini biriminin sembolüyle birlikte yazınız. b) Kullanılan ölçüm aracının adını ve kuvvet biriminin tam adını yazınız.",
+      "sample_answer": "a) 6 N (her bölme 1 N olduğu için 6. bölme 6 N gösterir). b) Ölçüm aracı: dinamometre; kuvvet birimi: Newton.",
+      "rubric": [
+        {
+          "id": "FB521-V2-E01-D1-P10-R1",
+          "text": "Bölme değerini (1 N) kullanarak ölçülen kuvveti 6 N biçiminde sayı ve sembolle doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K05"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız 6 sayısını veya yalnız N sembolünü yazar."
+        },
+        {
+          "id": "FB521-V2-E01-D1-P10-R2",
+          "text": "Ölçüm aracının dinamometre olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K05"
+          ]
+        },
+        {
+          "id": "FB521-V2-E01-D1-P10-R3",
+          "text": "Kuvvet biriminin tam adını (Newton) doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K05"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-E01-D1-P10-R1",
+            "text": "Bölme değerini (1 N) kullanarak ölçülen kuvveti 6 N biçiminde sayı ve sembolle doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız 6 sayısını veya yalnız N sembolünü yazar."
+          },
+          {
+            "id": "FB521-V2-E01-D1-P10-R2",
+            "text": "Ölçüm aracının dinamometre olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          },
+          {
+            "id": "FB521-V2-E01-D1-P10-R3",
+            "text": "Kuvvet biriminin tam adını (Newton) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB521-V2-E01-D1-P15-R1",
+            "text": "Ölçülen kuvveti 6 N biçiminde sayı ve sembolle doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız 6 sayısını veya yalnız N sembolünü yazar."
+          },
+          {
+            "id": "FB521-V2-E01-D1-P15-R2",
+            "text": "Ölçüm aracının dinamometre olduğunu doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          },
+          {
+            "id": "FB521-V2-E01-D1-P15-R3",
+            "text": "Kuvvet biriminin tam adını (Newton) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-E01-D1-P20-R1",
+            "text": "Ölçülen kuvveti 6 N biçiminde sayı ve sembolle doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız 6 sayısını veya yalnız N sembolünü yazar."
+          },
+          {
+            "id": "FB521-V2-E01-D1-P20-R2",
+            "text": "Ölçüm aracının dinamometre olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          },
+          {
+            "id": "FB521-V2-E01-D1-P20-R3",
+            "text": "Kuvvet biriminin tam adını (Newton) doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB523-V1-E01",
+        "FB523-V1-M02"
+      ],
+      "revision_note": "Davos P1-3 FB.5.2.1: tek kotalı soruda gerçek ölçek okuma + araç/birim/sembol."
+    },
+    {
+      "id": "FB521-V2-E03-D1",
+      "supersedes": "FB521-V2-E03",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "easy",
+      "title": "Dinamometre kapasitesi ve esneklik sınırı",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K03",
+        "FB521-V1-K04"
+      ],
+      "stem": "En çok 10 N ölçebilen bir dinamometreye 6 N’luk yük asılıp çıkarıldığında yay eski boyuna dönüyor; ancak 18 N’luk yük asılıp çıkarıldığında yay artık eski boyuna dönmüyor. a) Bu iki gözlemi esnek cisim ve esneklik sınırı kavramlarıyla açıklayınız. b) 18 N’luk yükten sonra aynı dinamometre ile 4 N’luk bir kuvvet güvenle ölçülebilir mi? Neden?",
+      "sample_answer": "a) 6 N, dinamometrenin esneklik sınırı (10 N) içinde olduğu için yay esnek cisim özelliği gösterip eski boyuna döner; 18 N esneklik sınırını aştığı için yayda kalıcı uzama olur. b) Güvenle ölçülemez; yay kalıcı biçimde uzadığı için ölçüm doğruluğu bozulabilir.",
+      "rubric": [
+        {
+          "id": "FB521-V2-E03-D1-P10-R1",
+          "text": "6 N’da yayın eski hâline dönmesini esnek cisim özelliği / ölçüm sınırı içinde kalmasıyla açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K03",
+            "FB521-V1-K04"
+          ]
+        },
+        {
+          "id": "FB521-V2-E03-D1-P10-R2",
+          "text": "18 N’da yayın eski hâline dönmemesini esneklik sınırının (10 N kapasitesinin) aşılmasıyla açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K03",
+            "FB521-V1-K04"
+          ]
+        },
+        {
+          "id": "FB521-V2-E03-D1-P10-R3",
+          "text": "Sonrasında 4 N’luk ölçümün güvenilir olmayacağını yayın kalıcı uzaması/doğruluğun bozulması gerekçesiyle belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K03",
+            "FB521-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız güvenilir olmadığını yazar, gerekçe eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-E03-D1-P10-R1",
+            "text": "6 N’da yayın eski hâline dönmesini esnek cisim özelliği / ölçüm sınırı içinde kalmasıyla açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ]
+          },
+          {
+            "id": "FB521-V2-E03-D1-P10-R2",
+            "text": "18 N’da yayın eski hâline dönmemesini esneklik sınırının (10 N kapasitesinin) aşılmasıyla açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ]
+          },
+          {
+            "id": "FB521-V2-E03-D1-P10-R3",
+            "text": "Sonrasında 4 N’luk ölçümün güvenilir olmayacağını yayın kalıcı uzaması/doğruluğun bozulması gerekçesiyle belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız güvenilir olmadığını yazar, gerekçe eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-E03-D1-P20-R1",
+            "text": "6 N’da yayın eski hâline dönmesini esnek cisim özelliği / ölçüm sınırı içinde kalmasıyla açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ]
+          },
+          {
+            "id": "FB521-V2-E03-D1-P20-R2",
+            "text": "18 N’da yayın eski hâline dönmemesini esneklik sınırının aşılmasıyla açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ]
+          },
+          {
+            "id": "FB521-V2-E03-D1-P20-R3",
+            "text": "Sonrasında 4 N’luk ölçümün güvenilir olmayacağını yayın kalıcı uzaması gerekçesiyle belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K03",
+              "FB521-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız güvenilir olmadığını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P1-3 FB.5.2.1: esneklik sınırını dinamometre kapasitesi ve ölçüm güvenilirliğiyle ilişkilendirme."
+    },
+    {
+      "id": "FB513-V2-H01-D1",
+      "supersedes": "FB513-V2-H01",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "hard",
+      "title": "Ay evreleri kaydı ve boş daire çizimi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB513-V1-K02",
+        "FB513-V1-K03",
+        "FB513-V1-K04"
+      ],
+      "stem": "Türkiye için kullanılan ders kitabı görünümüne göre üç Ay kaydı veriliyor. K’de yalnız sağda ince bir yay aydınlık. L’de sağ yarı aydınlık. M’de sol taraf dâhil diskin yarısından fazlası aydınlık ve sağ kenarda karanlık bir bölüm var. a) K, L ve M’nin evre adlarını yazınız. b) Verilen iki boş dairede dolunay ve son dördünün aydınlık bölümlerini çizerek veya sözle betimleyerek gösteriniz.",
+      "sample_answer": "a) K: hilal, L: ilk dördün, M: şişkin ay. b) Dolunay dairesinin tamamı aydınlık (açık) bırakılır; son dördün dairesinin sol yarısı aydınlık, sağ yarısı karanlık gösterilir.",
+      "rubric": [
+        {
+          "id": "FB513-V2-H01-D1-P10-R1",
+          "text": "K kaydının evre adını (hilal) doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K03",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-H01-D1-P10-R2",
+          "text": "L kaydının evre adını (ilk dördün) doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K03",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-H01-D1-P10-R3",
+          "text": "M kaydının evre adını (şişkin ay) doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K03",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-H01-D1-P10-R4",
+          "text": "Dolunay dairesinde tüm diskin aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K03",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-H01-D1-P10-R5",
+          "text": "Son dördün dairesinde sol yarının aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K03",
+            "FB513-V1-K04"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-H01-D1-P10-R1",
+            "text": "K kaydının evre adını (hilal) doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P10-R2",
+            "text": "L kaydının evre adını (ilk dördün) doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P10-R3",
+            "text": "M kaydının evre adını (şişkin ay) doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P10-R4",
+            "text": "Dolunay dairesinde tüm diskin aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P10-R5",
+            "text": "Son dördün dairesinde sol yarının aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB513-V2-H01-D1-P15-R1",
+            "text": "K kaydının evre adını (hilal) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P15-R2",
+            "text": "L kaydının evre adını (ilk dördün) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P15-R3",
+            "text": "M kaydının evre adını (şişkin ay) doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P15-R4",
+            "text": "Dolunay dairesinde tüm diskin aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P15-R5",
+            "text": "Son dördün dairesinde sol yarının aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB513-V2-H01-D1-P20-R1",
+            "text": "K kaydının evre adını (hilal) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P20-R2",
+            "text": "L kaydının evre adını (ilk dördün) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P20-R3",
+            "text": "M kaydının evre adını (şişkin ay) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P20-R4",
+            "text": "Dolunay dairesinde tüm diskin aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-H01-D1-P20-R5",
+            "text": "Son dördün dairesinde sol yarının aydınlık olduğunu çizimle veya sözle doğru gösterir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K03",
+              "FB513-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E02-D1",
+        "FB513-V2-E04",
+        "FB513-V2-E05-D1",
+        "FB513-V2-E06-D1",
+        "FB513-V2-M02-D1",
+        "FB513-V2-H02"
+      ],
+      "revision_note": "Davos P2-3 FB.5.1.3: H01 için ekranda ve öğrenci PDF’sinde iki boş daire cevap alanı eklendi (ipucu yok).",
+      "visual": {
+        "asset": "assets/v8986/g5-q-513-h01-blank-circles-dark.svg",
+        "print_asset": "assets/v8986/g5-q-513-h01-blank-circles-paper.svg",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "Dolunay ve Son Dördün için aydınlık bölümü öğrencinin dolduracağı iki boş daire."
+      }
+    },
+    {
+      "id": "FB513-V2-E01-D1",
+      "supersedes": "FB513-V2-E01",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "easy",
+      "title": "Ay evreleri modeli ve görünüm değişimi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB513-V1-K01"
+      ],
+      "stem": "Ay kendi şeklini değiştirmediği hâlde Dünya’dan bakıldığında farklı şekillerde görünür. a) Bir masa lambası, bir beyaz top ve kendi başınızı kullanarak Ay evrelerini göstermek için hangi parçanın hangi gök cismini temsil edeceğini yazınız. b) Bu modelde topu başınızın çevresinde dolandırırken neden farklı evreler gördüğünüzü açıklayınız.",
+      "sample_answer": "a) Masa lambası Güneş’i, beyaz top Ay’ı, gözlemcinin başı Dünya’yı temsil eder. b) Ay’ın Dünya çevresinde dolanmasıyla, Ay’ın Güneş’ten ışık alan yarısının Dünya’dan görünen bölümü sürekli değişir.",
+      "rubric": [
+        {
+          "id": "FB513-V2-E01-D1-P10-R1",
+          "text": "Modelde lambayı Güneş, topu Ay, başı/gözlemciyi Dünya ile doğru eşleştirir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB513-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Üç eşleştirmeden ikisini doğru yazar."
+        },
+        {
+          "id": "FB513-V2-E01-D1-P10-R2",
+          "text": "Ay’ın Dünya çevresinde dolanmasıyla aydınlık yarının Dünya’dan görünen bölümünün değiştiğini açıklar.",
+          "points": 6,
+          "return_card_ids": [
+            "FB513-V1-K01"
+          ],
+          "partial_points": 3,
+          "partial_description": "Yalnız Ay’ın dolanmasını veya yalnız aydınlık bölüm değişimini yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-E01-D1-P10-R1",
+            "text": "Modelde lambayı Güneş, topu Ay, başı/gözlemciyi Dünya ile doğru eşleştirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç eşleştirmeden ikisini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-E01-D1-P10-R2",
+            "text": "Ay’ın Dünya çevresinde dolanmasıyla aydınlık yarının Dünya’dan görünen bölümünün değiştiğini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız Ay’ın dolanmasını veya yalnız aydınlık bölüm değişimini yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB513-V2-E01-D1-P15-R1",
+            "text": "Modelde lambayı Güneş, topu Ay, başı/gözlemciyi Dünya ile doğru eşleştirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç eşleştirmeden ikisini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-E01-D1-P15-R2",
+            "text": "Ay’ın Dünya çevresinde dolanmasıyla aydınlık yarının Dünya’dan görünen bölümünün değiştiğini açıklar.",
+            "points": 9,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız Ay’ın dolanmasını veya yalnız aydınlık bölüm değişimini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB513-V2-E01-D1-P20-R1",
+            "text": "Modelde lambayı Güneş, topu Ay, başı/gözlemciyi Dünya ile doğru eşleştirir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Üç eşleştirmeden ikisini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-E01-D1-P20-R2",
+            "text": "Ay’ın Dünya çevresinde dolanmasıyla aydınlık yarının Dünya’dan görünen bölümünün değiştiğini açıklar.",
+            "points": 12,
+            "return_card_ids": [
+              "FB513-V1-K01"
+            ],
+            "partial_points": 6,
+            "partial_description": "Yalnız bir yönünü açıklar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-M01",
+        "FB513-V2-M04",
+        "FB513-V2-H02"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.3: tek kotalı temel soruda lamba-top modeli kurulumu ve evre nedeni."
+    },
+    {
+      "id": "FB513-V2-E02-D1",
+      "supersedes": "FB513-V2-E02",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "easy",
+      "title": "Ana evreler sırası ve görünüm modeli",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB513-V1-K02",
+        "FB513-V1-K04"
+      ],
+      "stem": "a) Ay’ın dört ana evresinin adlarını Yeni Ay’dan başlayarak oluşum sırasına göre yazınız. b) Türkiye için kullanılan ders kitabı görünümüne göre İlk Dördün ve Son Dördün evrelerinde Ay diskinin hangi yarısının aydınlık göründüğünü ayrı ayrı belirtiniz.",
+      "sample_answer": "a) Yeni Ay → İlk Dördün → Dolunay → Son Dördün. b) İlk Dördün’de Ay’ın sağ yarısı, Son Dördün’de ise Ay’ın sol yarısı aydınlık görünür.",
+      "rubric": [
+        {
+          "id": "FB513-V2-E02-D1-P15-R1",
+          "text": "Yeni Ay’dan sonra İlk Dördün evresini doğru sırada yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-E02-D1-P15-R2",
+          "text": "İlk Dördün’den sonra Dolunay evresini doğru sırada yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-E02-D1-P15-R3",
+          "text": "Dolunay’dan sonra Son Dördün evresini doğru sırada yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-E02-D1-P15-R4",
+          "text": "İlk Dördün’de sağ yarının aydınlık göründüğünü belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-E02-D1-P15-R5",
+          "text": "Son Dördün’de sol yarının aydınlık göründüğünü belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB513-V2-E02-D1-P15-R1",
+            "text": "Yeni Ay’dan sonra İlk Dördün evresini doğru sırada yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-E02-D1-P15-R2",
+            "text": "İlk Dördün’den sonra Dolunay evresini doğru sırada yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-E02-D1-P15-R3",
+            "text": "Dolunay’dan sonra Son Dördün evresini doğru sırada yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-E02-D1-P15-R4",
+            "text": "İlk Dördün’de sağ yarının aydınlık göründüğünü belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-E02-D1-P15-R5",
+            "text": "Son Dördün’de sol yarının aydınlık göründüğünü belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E03-D1",
+        "FB513-V2-E05-D1",
+        "FB513-V2-E06-D1",
+        "FB513-V2-M02-D1",
+        "FB513-V2-H01-D1",
+        "FB513-V2-H02"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.3: dört ana evre sırasına ek olarak İlk/Son Dördün görünüm modeli betimlemesi."
+    },
+    {
+      "id": "FB513-V2-E05-D1",
+      "supersedes": "FB513-V2-E05",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "easy",
+      "title": "Dolunay sonrası evre ve görünüm betimlemesi",
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB513-V1-K02",
+        "FB513-V1-K05"
+      ],
+      "stem": "5 Ekim tarihinde gökyüzünde Ay’ın tamamının aydınlık göründüğü (Dolunay) evreyi gözlemleyen bir öğrenci, yaklaşık bir hafta sonra (12 Ekim’de) hangi ana evreyi gözlemler? Türkiye için kullanılan ders kitabı görünümüne göre bu evrede Ay diskinin hangi yarısı aydınlık görünür?",
+      "sample_answer": "Son Dördün evresini gözlemler. Bu evrede Ay diskinin sol yarısı aydınlık (sağ yarısı karanlık) görünür.",
+      "rubric": [
+        {
+          "id": "FB513-V2-E05-D1-P10-R1",
+          "text": "Yaklaşık bir hafta sonra Son Dördün evresinin gözleneceğini doğru yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K05"
+          ]
+        },
+        {
+          "id": "FB513-V2-E05-D1-P10-R2",
+          "text": "Son Dördün evresinde Ay diskinin sol yarısının aydınlık göründüğünü doğru belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K05"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-E05-D1-P10-R1",
+            "text": "Yaklaşık bir hafta sonra Son Dördün evresinin gözleneceğini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ]
+          },
+          {
+            "id": "FB513-V2-E05-D1-P10-R2",
+            "text": "Son Dördün evresinde Ay diskinin sol yarısının aydınlık göründüğünü doğru belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E02-D1",
+        "FB513-V2-E06-D1",
+        "FB513-V2-M02-D1",
+        "FB513-V2-H01-D1"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.3: takvim tahminine ek olarak modeldeki aydınlık yarının betimlenmesi."
+    },
+    {
+      "id": "FB514-V2-E01-D1",
+      "supersedes": "FB514-V2-E01",
+      "grade": 5,
+      "outcome_id": "FB.5.1.4",
+      "difficulty": "easy",
+      "title": "Güneş, Dünya ve Ay büyüklük modeli",
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB514-V1-K01"
+      ],
+      "stem": "a) Güneş, Dünya ve Ay’ı hacimsel büyüklüklerine göre büyükten küçüğe doğru sıralayınız. b) Bu üç gök cismini göstermek için farklı büyüklüklerde üç günlük nesne seçerek bir model öneriniz; hangi nesnenin hangi gök cismini temsil ettiğini yazınız.",
+      "sample_answer": "a) Güneş > Dünya > Ay. b) Örneğin basketbol topu (veya karpuz) Güneş’i, misket/nohut (veya portakal) Dünya’yı, mercimek/toplu iğne başı (veya nohut) Ay’ı temsil edebilir (büyükten küçüğe uyumlu herhangi üç nesne kabul edilir).",
+      "rubric": [
+        {
+          "id": "FB514-V2-E01-D1-P10-R1",
+          "text": "Güneş > Dünya > Ay hacimsel sıralamasını doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB514-V1-K01"
+          ]
+        },
+        {
+          "id": "FB514-V2-E01-D1-P10-R2",
+          "text": "Büyüklük sırasına uygun üç günlük nesne seçip her birini Güneş, Dünya ve Ay ile tutarlı biçimde eşleştirir.",
+          "points": 6,
+          "return_card_ids": [
+            "FB514-V1-K01"
+          ],
+          "partial_points": 3,
+          "partial_description": "Üç nesneden ikisini büyüklük sırasına uygun eşleştirir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB514-V2-E01-D1-P10-R1",
+            "text": "Güneş > Dünya > Ay hacimsel sıralamasını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB514-V1-K01"
+            ]
+          },
+          {
+            "id": "FB514-V2-E01-D1-P10-R2",
+            "text": "Büyüklük sırasına uygun üç günlük nesne seçip her birini Güneş, Dünya ve Ay ile tutarlı biçimde eşleştirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç nesneden ikisini büyüklük sırasına uygun eşleştirir."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB514-V2-E02-D1",
+        "FB514-V2-M01",
+        "FB514-V2-M02",
+        "FB514-V2-H01",
+        "FB514-V2-H02"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.4: büyüklük sıralamasına ek olarak üç günlük nesneyle model önerme."
+    },
+    {
+      "id": "FB514-V2-E02-D1",
+      "supersedes": "FB514-V2-E02",
+      "grade": 5,
+      "outcome_id": "FB.5.1.4",
+      "difficulty": "easy",
+      "title": "Meyve modeli ve dolanma yönü",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB514-V1-K01"
+      ],
+      "stem": "Bir öğrenci Güneş, Dünya ve Ay’ın hacimsel büyüklüklerini göstermek için karpuz, portakal ve nohut tanesi kullanacaktır. a) Hangi malzemenin hangi gök cismini temsil etmesi gerektiğini yazınız. b) Bu modelde Dünya’nın Güneş çevresindeki dolanma yönünü (kuzeyden üstten bakışta) ve Ay’ın hangi gök cisminin çevresinde dolanacağını belirtiniz.",
+      "sample_answer": "a) Karpuz: Güneş, portakal: Dünya, nohut tanesi: Ay. b) Dünya, Güneş çevresinde saat yönünün tersine (batıdan doğuya) dolanır; Ay ise Dünya’nın çevresinde dolanır.",
+      "rubric": [
+        {
+          "id": "FB514-V2-E02-D1-P15-R1",
+          "text": "Karpuz → Güneş, portakal → Dünya, nohut → Ay eşleştirmesini doğru yapar.",
+          "points": 6,
+          "return_card_ids": [
+            "FB514-V1-K01"
+          ],
+          "partial_points": 3,
+          "partial_description": "Üç eşleştirmeden ikisini doğru yapar."
+        },
+        {
+          "id": "FB514-V2-E02-D1-P15-R2",
+          "text": "Dünya’nın Güneş çevresinde saat yönünün tersine (batıdan doğuya) dolandığını belirtir.",
+          "points": 5,
+          "return_card_ids": [
+            "FB514-V1-K01"
+          ]
+        },
+        {
+          "id": "FB514-V2-E02-D1-P15-R3",
+          "text": "Ay’ın Dünya çevresinde dolandığını doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB514-V1-K01"
+          ]
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB514-V2-E02-D1-P15-R1",
+            "text": "Karpuz → Güneş, portakal → Dünya, nohut → Ay eşleştirmesini doğru yapar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç eşleştirmeden ikisini doğru yapar."
+          },
+          {
+            "id": "FB514-V2-E02-D1-P15-R2",
+            "text": "Dünya’nın Güneş çevresinde saat yönünün tersine (batıdan doğuya) dolandığını belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB514-V1-K01"
+            ]
+          },
+          {
+            "id": "FB514-V2-E02-D1-P15-R3",
+            "text": "Ay’ın Dünya çevresinde dolandığını doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB514-V1-K01"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB514-V2-E01-D1",
+        "FB514-V2-M01",
+        "FB514-V2-M02",
+        "FB514-V2-H01",
+        "FB514-V2-H02"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.4: meyve modeline ek olarak dolanma ilişkisi ve yönü.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/v8.9.80/q-raster/q-514-e02-alpha.png",
+        "print_asset": "assets/v8.9.80/q-raster/q-514-e02-print.png",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "Yan yana duran bir karpuz, bir portakal ve bir nohut tanesi.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB514-V2-E04-D1",
+      "supersedes": "FB514-V2-E04",
+      "grade": 5,
+      "outcome_id": "FB.5.1.4",
+      "difficulty": "easy",
+      "title": "Dünya’nın hareket süreleri ve model yönü",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB514-V1-K02"
+      ],
+      "stem": "a) Dünya’nın kendi ekseni etrafındaki bir tam dönüşü ile Güneş etrafındaki bir tam dolanmasının yaklaşık sürelerini yazınız. b) Kuzey kutbu yönünden üstten bakılan bir modelde bu iki hareketin hangi yönde (saat yönü / saat yönünün tersi) gösterilmesi gerektiğini belirtiniz.",
+      "sample_answer": "a) Kendi ekseni etrafında dönmesi yaklaşık 24 saat (1 gün), Güneş etrafında dolanması yaklaşık 365 gün 6 saat (1 yıl). b) Her iki hareket de saat yönünün tersine (batıdan doğuya) gösterilir.",
+      "rubric": [
+        {
+          "id": "FB514-V2-E04-D1-P10-R1",
+          "text": "Dünya’nın kendi ekseni etrafındaki dönme süresini yaklaşık 24 saat veya 1 gün olarak doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB514-V1-K02"
+          ]
+        },
+        {
+          "id": "FB514-V2-E04-D1-P10-R2",
+          "text": "Dünya’nın Güneş etrafındaki dolanma süresini yaklaşık 365 gün 6 saat veya 1 yıl olarak doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB514-V1-K02"
+          ]
+        },
+        {
+          "id": "FB514-V2-E04-D1-P10-R3",
+          "text": "Kuzeyden üstten bakışta her iki hareketin saat yönünün tersine (batıdan doğuya) gösterileceğini belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB514-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir hareketin yönünü doğru belirtir."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB514-V2-E04-D1-P10-R1",
+            "text": "Dünya’nın kendi ekseni etrafındaki dönme süresini yaklaşık 24 saat veya 1 gün olarak doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ]
+          },
+          {
+            "id": "FB514-V2-E04-D1-P10-R2",
+            "text": "Dünya’nın Güneş etrafındaki dolanma süresini yaklaşık 365 gün 6 saat veya 1 yıl olarak doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ]
+          },
+          {
+            "id": "FB514-V2-E04-D1-P10-R3",
+            "text": "Kuzeyden üstten bakışta her iki hareketin saat yönünün tersine (batıdan doğuya) gösterileceğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir hareketin yönünü doğru belirtir."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB514-V2-E04-D1-P20-R1",
+            "text": "Dünya’nın kendi ekseni etrafındaki dönme süresini yaklaşık 24 saat veya 1 gün olarak doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ]
+          },
+          {
+            "id": "FB514-V2-E04-D1-P20-R2",
+            "text": "Dünya’nın Güneş etrafındaki dolanma süresini yaklaşık 365 gün 6 saat veya 1 yıl olarak doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ]
+          },
+          {
+            "id": "FB514-V2-E04-D1-P20-R3",
+            "text": "Kuzeyden üstten bakışta her iki hareketin saat yönünün tersine (batıdan doğuya) gösterileceğini belirtir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB514-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir hareketin yönünü doğru belirtir."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB514-V2-M04"
+      ],
+      "revision_note": "Davos P1-3 + P2 FB.5.1.4: ham markdown ** temizlendi ve modeldeki hareket yönü eklendi."
+    },
+    {
+      "id": "FB514-V2-E05-D1",
+      "supersedes": "FB514-V2-E05",
+      "grade": 5,
+      "outcome_id": "FB.5.1.4",
+      "difficulty": "easy",
+      "title": "Güneş’in görünür hareketi ve model gösterimi",
+      "allowed_points": [
+        10
+      ],
+      "return_card_ids": [
+        "FB514-V1-K03"
+      ],
+      "stem": "Sabah doğudan doğuyor gibi gördüğümüz Güneş’i akşam batıdan batıyor gibi görürüz. a) Bu görünür hareketin nedeni hangi gök cisminin hangi hareketidir? b) Bir yerküre ve sabit bir masa lambasıyla bu olayı modellemek için yerküreyi hangi yönde çevirirsiniz?",
+      "sample_answer": "a) Dünya’nın kendi ekseni etrafında dönme hareketidir. b) Masa lambasını sabit tutup yerküreyi kendi ekseni etrafında batıdan doğuya (kuzeyden üstten bakışta saat yönünün tersine) çeviririz.",
+      "rubric": [
+        {
+          "id": "FB514-V2-E05-D1-P10-R1",
+          "text": "Olayın nedeninin Dünya’nın kendi ekseni etrafında dönme hareketi olduğunu yazar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB514-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız Dünya’yı veya yalnız dönme hareketini yazar."
+        },
+        {
+          "id": "FB514-V2-E05-D1-P10-R2",
+          "text": "Modelde lambayı sabit tutup yerküreyi batıdan doğuya / saat yönünün tersine çevireceğini açıklar.",
+          "points": 5,
+          "return_card_ids": [
+            "FB514-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız yerküreyi çevireceğini yazar, yön eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB514-V2-E05-D1-P10-R1",
+            "text": "Olayın nedeninin Dünya’nın kendi ekseni etrafında dönme hareketi olduğunu yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB514-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız Dünya’yı veya yalnız dönme hareketini yazar."
+          },
+          {
+            "id": "FB514-V2-E05-D1-P10-R2",
+            "text": "Modelde lambayı sabit tutup yerküreyi batıdan doğuya / saat yönünün tersine çevireceğini açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB514-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız yerküreyi çevireceğini yazar, yön eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB514-V2-M04"
+      ],
+      "revision_note": "Davos P1-3 FB.5.1.4: Güneş’in görünür hareketine küre-lamba modeli gösterimi eklendi."
+    },
+    {
+      "id": "FB523-V1-M01-D1",
+      "supersedes": "FB523-V1-M01",
+      "grade": 5,
+      "outcome_id": "FB.5.2.3",
+      "difficulty": "medium",
+      "title": "Dünya ve Ay’da kütle ve ağırlık karşılaştırması",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB523-V1-K01",
+        "FB523-V1-K05"
+      ],
+      "stem": "Kütlesi 6 kg olan kapalı bir numune kutusu önce Dünya’da, sonra Ay’da ölçülüyor; içinden hiçbir madde çıkarılmıyor. (Dünya’da 1 kg kütleye etki eden ağırlık yaklaşık 10 N; Ay’daki ağırlık Dünya’dakinin yaklaşık 1/6’sıdır.) a) Kutunun Dünya’da ve Ay’daki kütlesini (kg) ve yaklaşık ağırlığını (N) yazınız. b) Ay’da ağırlığın neden daha küçük olduğunu ve kutu Dünya’ya geri getirildiğinde ağırlığının ne olacağını açıklayınız.",
+      "sample_answer": "a) Kütle hem Dünya’da hem Ay’da 6 kg’dır (değişmez). Ağırlık Dünya’da yaklaşık 60 N, Ay’da yaklaşık 10 N’dur. b) Ay’da cisme etki eden çekim kuvveti Dünya’dakinden küçük olduğu için ağırlık daha küçüktür. Kutu Dünya’ya geri getirildiğinde ağırlığı yeniden yaklaşık 60 N (ilk Dünya ölçümü) olur.",
+      "rubric": [
+        {
+          "id": "FB523-V1-M01-D1-P10-R1",
+          "text": "Madde miktarı değişmediği için kütlenin hem Dünya’da hem Ay’da 6 kg kaldığını yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K05"
+          ]
+        },
+        {
+          "id": "FB523-V1-M01-D1-P10-R2",
+          "text": "Kutunun yaklaşık ağırlığını Dünya’da 60 N, Ay’da 10 N olarak doğru hesaplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K05"
+          ],
+          "partial_points": 2,
+          "partial_description": "Dünya (60 N) veya Ay (10 N) ağırlığından yalnız birini doğru bulur."
+        },
+        {
+          "id": "FB523-V1-M01-D1-P10-R3",
+          "text": "Ay’da ağırlığın daha küçük olmasını Ay’ın çekim kuvvetinin daha küçük olmasıyla açıklar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K05"
+          ]
+        },
+        {
+          "id": "FB523-V1-M01-D1-P10-R4",
+          "text": "Dünya’ya geri getirildiğinde ağırlığın ilk Dünya ölçümüne (60 N) döneceğini belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K05"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB523-V1-M01-D1-P10-R1",
+            "text": "Madde miktarı değişmediği için kütlenin hem Dünya’da hem Ay’da 6 kg kaldığını yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          },
+          {
+            "id": "FB523-V1-M01-D1-P10-R2",
+            "text": "Kutunun yaklaşık ağırlığını Dünya’da 60 N, Ay’da 10 N olarak doğru hesaplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Dünya (60 N) veya Ay (10 N) ağırlığından yalnız birini doğru bulur."
+          },
+          {
+            "id": "FB523-V1-M01-D1-P10-R3",
+            "text": "Ay’da ağırlığın daha küçük olmasını Ay’ın çekim kuvvetinin daha küçük olmasıyla açıklar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          },
+          {
+            "id": "FB523-V1-M01-D1-P10-R4",
+            "text": "Dünya’ya geri getirildiğinde ağırlığın ilk Dünya ölçümüne (60 N) döneceğini belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB523-V1-M01-D1-P20-R1",
+            "text": "Madde miktarı değişmediği için kütlenin hem Dünya’da hem Ay’da 6 kg kaldığını yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          },
+          {
+            "id": "FB523-V1-M01-D1-P20-R2",
+            "text": "Kutunun yaklaşık ağırlığını Dünya’da 60 N, Ay’da 10 N olarak doğru hesaplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini doğru bulur."
+          },
+          {
+            "id": "FB523-V1-M01-D1-P20-R3",
+            "text": "Ay’da ağırlığın daha küçük olmasını Ay’ın çekim kuvvetinin daha küçük olmasıyla açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          },
+          {
+            "id": "FB523-V1-M01-D1-P20-R4",
+            "text": "Dünya’ya geri getirildiğinde ağırlığın ilk Dünya ölçümüne (60 N) döneceğini belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K05"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB523-V1-E03",
+        "FB523-V1-H02"
+      ],
+      "revision_note": "Davos P1-4 FB.5.2.3: MEB s.74 Dünya–Ay basit sayısal karşılaştırması (6 kg -> 60 N / 10 N, sadece Dünya ve Ay)."
+    },
+    {
+      "id": "FB524-V1-E01-D1",
+      "supersedes": "FB524-V1-E01",
+      "grade": 5,
+      "outcome_id": "FB.5.2.4",
+      "difficulty": "easy",
+      "title": "Yüzey pürüzlülüğü, sürtünme yönü ve durma mesafesi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB524-V1-K01"
+      ],
+      "stem": "a) Kuru zımpara ile düz cam, çakıllı yol ile düzgün buz yüzeyi kendi çiftleri içinde karşılaştırıldığında hangileri daha pürüzlüdür? b) Düz yatay masada doğuya doğru kayan bir silgiye masanın uyguladığı sürtünme kuvveti hangi yöndedir? c) Aynı oyuncak araba eşit koşullarda bu çiftlerden daha pürüzlü yüzeyde bırakılırsa durma mesafesi nasıl değişir? Neden?",
+      "sample_answer": "a) Kuru zımpara ve çakıllı yol daha pürüzlüdür. b) Hareket yönüne zıt olduğu için batı yönündedir. c) Durma mesafesi kısalır (daha kısa yol alıp durur), çünkü pürüzlülük arttıkça sürtünme kuvveti artar ve hareketi daha çok zorlaştırır.",
+      "rubric": [
+        {
+          "id": "FB524-V1-E01-D1-P10-R1",
+          "text": "Kuru zımpara ve çakıllı yolun daha pürüzlü olduğunu doğru belirler.",
+          "points": 3,
+          "return_card_ids": [
+            "FB524-V1-K01"
+          ],
+          "partial_points": 1,
+          "partial_description": "İki çiftten yalnız birini doğru belirler."
+        },
+        {
+          "id": "FB524-V1-E01-D1-P10-R2",
+          "text": "Sürtünme kuvvetinin batıya (harekete zıt yönde) olduğunu doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB524-V1-K01"
+          ]
+        },
+        {
+          "id": "FB524-V1-E01-D1-P10-R3",
+          "text": "Daha pürüzlü yüzeyde durma mesafesinin kısalacağını, artan sürtünme kuvvetiyle gerekçelendirir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB524-V1-K01"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız durma mesafesinin kısaldığını yazar, gerekçe eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB524-V1-E01-D1-P10-R1",
+            "text": "Kuru zımpara ve çakıllı yolun daha pürüzlü olduğunu doğru belirler.",
+            "points": 3,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 1,
+            "partial_description": "İki çiftten yalnız birini doğru belirler."
+          },
+          {
+            "id": "FB524-V1-E01-D1-P10-R2",
+            "text": "Sürtünme kuvvetinin batıya (harekete zıt yönde) olduğunu doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ]
+          },
+          {
+            "id": "FB524-V1-E01-D1-P10-R3",
+            "text": "Daha pürüzlü yüzeyde durma mesafesinin kısalacağını, artan sürtünme kuvvetiyle gerekçelendirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız durma mesafesinin kısaldığını yazar, gerekçe eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB524-V1-E01-D1-P15-R1",
+            "text": "Kuru zımpara ve çakıllı yolun daha pürüzlü olduğunu doğru belirler.",
+            "points": 5,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir çifti doğru belirler."
+          },
+          {
+            "id": "FB524-V1-E01-D1-P15-R2",
+            "text": "Sürtünme kuvvetinin batıya (harekete zıt yönde) olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ]
+          },
+          {
+            "id": "FB524-V1-E01-D1-P15-R3",
+            "text": "Daha pürüzlü yüzeyde durma mesafesinin kısalacağını, artan sürtünme kuvvetiyle gerekçelendirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız kısaldığını yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB524-V1-E01-D1-P20-R1",
+            "text": "Kuru zımpara ve çakıllı yolun daha pürüzlü olduğunu doğru belirler.",
+            "points": 6,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir çifti doğru belirler."
+          },
+          {
+            "id": "FB524-V1-E01-D1-P20-R2",
+            "text": "Sürtünme kuvvetinin batıya (harekete zıt yönde) olduğunu doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ]
+          },
+          {
+            "id": "FB524-V1-E01-D1-P20-R3",
+            "text": "Daha pürüzlü yüzeyde durma mesafesinin kısalacağını, artan sürtünme kuvvetiyle gerekçelendirir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB524-V1-K01"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız kısaldığını yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Davos P2 FB.5.2.4: pürüzlülük + yön + eşit koşullarda durma mesafesi genellemesi."
+    },
+    {
+      "id": "FB531-V1-E02-D1",
+      "supersedes": "FB531-V1-E02",
+      "grade": 5,
+      "outcome_id": "FB.5.3.1",
+      "difficulty": "easy",
+      "title": "Hücrenin temel kısımları ve bitki-hayvan farkı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB531-V1-K03"
+      ],
+      "stem": "Şekilde bir hücrenin üç temel kısmı 1, 2 ve 3 ile gösterilmiştir. a) 1, 2 ve 3 numaralı kısımların adlarını ve 1 ile 3’ün birer görevini yazınız. b) Bu üç temel kısım tipik bitki ve hayvan hücrelerinin ikisinde de ortak mıdır? Bitki hücresinde olup hayvan hücresinde bulunmayan bir yapı örneği yazınız.",
+      "sample_answer": "a) 1: hücre zarı (hücreyi çevreler, madde giriş çıkışını kontrol eder), 2: sitoplazma, 3: çekirdek (hücrenin yönetim merkezidir). b) Evet, bu üç temel kısım tipik bitki ve hayvan hücrelerinin ikisinde de ortaktır. Bitki hücresinde olup hayvan hücresinde bulunmayan yapıya örnek: hücre duvarı (çeper) veya kloroplast.",
+      "rubric": [
+        {
+          "id": "FB531-V1-E02-D1-P10-R1",
+          "text": "1 (hücre zarı), 2 (sitoplazma) ve 3 (çekirdek) adlarını doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB531-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Üç kısımdan ikisini doğru yazar."
+        },
+        {
+          "id": "FB531-V1-E02-D1-P10-R2",
+          "text": "1 (hücre zarı) ve 3 (çekirdek) için birer doğru görev yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB531-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız birinin görevini doğru yazar."
+        },
+        {
+          "id": "FB531-V1-E02-D1-P10-R3",
+          "text": "Üç kısmın bitki ve hayvan hücrelerinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan bir yapı (hücre duvarı veya kloroplast) yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB531-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız ortak olduğunu veya yalnız bitkiye özgü yapıyı yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB531-V1-E02-D1-P10-R1",
+            "text": "1 (hücre zarı), 2 (sitoplazma) ve 3 (çekirdek) adlarını doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Üç kısımdan ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P10-R2",
+            "text": "1 (hücre zarı) ve 3 (çekirdek) için birer doğru görev yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız birinin görevini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P10-R3",
+            "text": "Üç kısmın bitki ve hayvan hücrelerinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan bir yapı (hücre duvarı veya kloroplast) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ortak olduğunu veya yalnız bitkiye özgü yapıyı yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB531-V1-E02-D1-P15-R1",
+            "text": "1 (hücre zarı), 2 (sitoplazma) ve 3 (çekirdek) adlarını doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "İkisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P15-R2",
+            "text": "1 (hücre zarı) ve 3 (çekirdek) için birer doğru görev yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız birinin görevini yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P15-R3",
+            "text": "Üç kısmın ortak olduğunu belirtip yalnız bitki hücresinde bulunan bir yapı (hücre duvarı veya kloroplast) yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB531-V1-E02-D1-P20-R1",
+            "text": "1 (hücre zarı), 2 (sitoplazma) ve 3 (çekirdek) adlarını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "İkisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P20-R2",
+            "text": "1 (hücre zarı) ve 3 (çekirdek) için birer doğru görev yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız birinin görevini yazar."
+          },
+          {
+            "id": "FB531-V1-E02-D1-P20-R3",
+            "text": "Üç kısmın ortak olduğunu belirtip yalnız bitki hücresinde bulunan bir yapı (hücre duvarı veya kloroplast) yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB531-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız birini yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB531-V1-H02"
+      ],
+      "revision_note": "Davos P2 FB.5.3.1: temel kısımlara ek olarak bitki–hayvan ortak/farklı yapı karşılaştırması.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/v8.9.80/q-raster/q-531-e02-alpha.png",
+        "print_asset": "assets/v8.9.80/q-raster/q-531-e02-print.png",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "Kesit alınmış hücre modelinde 1 dış ince sınır, 2 açık renkli iç alan ve 3 mor merkez yapı oklarla işaretlenmiştir.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB513-V2-E03-D1",
+      "supersedes": "FB513-V2-E03",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "easy",
+      "title": "Yörünge konumları ve ana evre modelleme",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB513-V1-K01",
+        "FB513-V1-K02"
+      ],
+      "stem": "Şemadaki modelde Güneş sol taraftadır. Ay’ın Dünya çevresindeki yörüngesinde işaretlenen 1 ve 3 numaralı konumlarda gözlenen ana evrelerin adlarını yazınız. Ardından 1 ve 3 numaralı evrelerin Dünya’dan görünümünü iki basit daire çizerek veya aydınlık-karanlık bölümünü sözle betimleyerek modelleyiniz.",
+      "sample_answer": "1 numaralı konum Yeni Ay (Dünya’ya dönük yüz karanlık görünür, dairenin tamamı karanlık/taralı gösterilir); 3 numaralı konum Dolunay (Dünya’ya dönük yüzün tamamı aydınlık görünür, dairenin tamamı açık/aydınlık gösterilir).",
+      "rubric": [
+        {
+          "id": "FB513-V2-E03-D1-P10-R1",
+          "text": "1 numaralı konumdaki ana evreyi Yeni Ay olarak doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K01",
+            "FB513-V1-K02"
+          ]
+        },
+        {
+          "id": "FB513-V2-E03-D1-P10-R2",
+          "text": "3 numaralı konumdaki ana evreyi Dolunay olarak doğru yazar.",
+          "points": 2,
+          "return_card_ids": [
+            "FB513-V1-K01",
+            "FB513-V1-K02"
+          ]
+        },
+        {
+          "id": "FB513-V2-E03-D1-P10-R3",
+          "text": "Yeni Ay’ın Dünya’dan görünümünü (dairenin tamamı karanlık/taralı) çizimle veya sözle doğru modeller.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K01",
+            "FB513-V1-K02"
+          ]
+        },
+        {
+          "id": "FB513-V2-E03-D1-P10-R4",
+          "text": "Dolunay’ın Dünya’dan görünümünü (dairenin tamamı aydınlık/açık) çizimle veya sözle doğru modeller.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K01",
+            "FB513-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-E03-D1-P10-R1",
+            "text": "1 numaralı konumdaki ana evreyi Yeni Ay olarak doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P10-R2",
+            "text": "3 numaralı konumdaki ana evreyi Dolunay olarak doğru yazar.",
+            "points": 2,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P10-R3",
+            "text": "Yeni Ay’ın Dünya’dan görünümünü (dairenin tamamı karanlık/taralı) çizimle veya sözle doğru modeller.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P10-R4",
+            "text": "Dolunay’ın Dünya’dan görünümünü (dairenin tamamı aydınlık/açık) çizimle veya sözle doğru modeller.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB513-V2-E03-D1-P20-R1",
+            "text": "1 numaralı konumdaki ana evreyi Yeni Ay olarak doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P20-R2",
+            "text": "3 numaralı konumdaki ana evreyi Dolunay olarak doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P20-R3",
+            "text": "Yeni Ay’ın Dünya’dan görünümünü (dairenin tamamı karanlık/taralı) çizimle veya sözle doğru modeller.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          },
+          {
+            "id": "FB513-V2-E03-D1-P20-R4",
+            "text": "Dolunay’ın Dünya’dan görünümünü (dairenin tamamı aydınlık/açık) çizimle veya sözle doğru modeller.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K01",
+              "FB513-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E02-D1",
+        "FB513-V2-M02-D1",
+        "FB513-V2-H02"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.1.3: tek kotalı E03 köküne 1 ve 3 numaralı evreler için basit daire / aydınlık-karanlık modelleme adımı eklendi.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "diagram",
+        "asset": "assets/v8.9.80/q-geometry/513-E03-dark.svg",
+        "print_asset": "assets/v8.9.80/q-geometry/513-E03-paper.svg",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "Solda Güneş, ortada Dünya ve yörüngede solda 1, altta 2, sağda 3, üstte 4 numaralı Ay konumlarını gösteren üstten şema.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB513-V2-E06-D1",
+      "supersedes": "FB513-V2-E06",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "easy",
+      "title": "Ana evre sırası ve ara evre modelleme",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB513-V1-K02",
+        "FB513-V1-K04"
+      ],
+      "stem": "Şemada A, B, C ve D harfleriyle karışık olarak verilen Ay’ın dört ana evresini Yeni Ay’dan başlayarak oluşum sırasına göre harfleriyle yazınız. Ardından bu döngüde D’den A’ya geçerken araya gelecek ara evrenin adını yazıp aydınlık bölümünü bir daire çizerek veya sözle betimleyerek modelleyiniz.",
+      "sample_answer": "Oluşum sırası: B – D – A – C (Yeni Ay – İlk Dördün – Dolunay – Son Dördün). D’den A’ya geçerken araya gelen ara evre şişkin aydır; sağ tarafından başlayarak diskin yarısından fazlası aydınlık, sol kenarında dar bir karanlık bölüm kalacak biçimde modellenir.",
+      "rubric": [
+        {
+          "id": "FB513-V2-E06-D1-P15-R1",
+          "text": "Yeni Ay’dan başlayarak dört ana evrenin oluşum sırasını B – D – A – C biçiminde doğru yazar.",
+          "points": 6,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ],
+          "partial_points": 3,
+          "partial_description": "En az iki ana evrenin sıralamasını doğru yazar."
+        },
+        {
+          "id": "FB513-V2-E06-D1-P15-R2",
+          "text": "D’den A’ya (İlk Dördün’den Dolunay’a) geçerken araya gelen ara evrenin şişkin ay olduğunu doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ]
+        },
+        {
+          "id": "FB513-V2-E06-D1-P15-R3",
+          "text": "Şişkin ayın aydınlık bölümünü (sağdan başlayarak diskin yarısından fazlası aydınlık, sol kenarı dar karanlık) çizimle veya sözle doğru modeller.",
+          "points": 5,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnızca yarısından fazlasının aydınlık olduğunu belirtir, yönü/karanlık bölümü eksik."
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB513-V2-E06-D1-P15-R1",
+            "text": "Yeni Ay’dan başlayarak dört ana evrenin oluşum sırasını B – D – A – C biçiminde doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "En az iki ana evrenin sıralamasını doğru yazar."
+          },
+          {
+            "id": "FB513-V2-E06-D1-P15-R2",
+            "text": "D’den A’ya (İlk Dördün’den Dolunay’a) geçerken araya gelen ara evrenin şişkin ay olduğunu doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ]
+          },
+          {
+            "id": "FB513-V2-E06-D1-P15-R3",
+            "text": "Şişkin ayın aydınlık bölümünü (sağdan başlayarak diskin yarısından fazlası aydınlık, sol kenarı dar karanlık) çizimle veya sözle doğru modeller.",
+            "points": 5,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnızca yarısından fazlasının aydınlık olduğunu belirtir, yönü/karanlık bölümü eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E02-D1",
+        "FB513-V2-E05-D1",
+        "FB513-V2-M02-D1",
+        "FB513-V2-H01-D1"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.1.3: tek kotalı E06 köküne D’den A’ya geçişteki ara evreyi adlandırma ve aydınlık bölümünü modelleme eklendi.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "illustration",
+        "asset": "assets/v8.9.80/q-raster/q-513-e06-alpha.png",
+        "print_asset": "assets/v8.9.80/q-raster/q-513-e06-print.png",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "A (tamamı aydınlık), B (karanlık), C (sol yarısı aydınlık) ve D (sağ yarısı aydınlık) harfleriyle işaretlenmiş dört Ay görünümü.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB513-V2-M02-D1",
+      "supersedes": "FB513-V2-M02",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "medium",
+      "title": "Ay gözlem takvimi tahmini ve evre modelleme",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB513-V1-K02",
+        "FB513-V1-K05"
+      ],
+      "stem": "Defne, 10 Kasım’da Ay’ın Türkiye için kullanılan ders kitabı çizimindeki gibi sağ yarısını aydınlık görüyor. a) Yaklaşık olarak 3, 17 ve 24 Kasım’da hangi ana evrelerin görülmesi beklenir? Tahminlerinizi hangi zaman aralığına dayandırdığınızı belirtiniz. b) 24 Kasım’da gözlenecek ana evrenin aydınlık ve karanlık bölümünü basit bir daire çizerek veya sözle betimleyerek modelleyiniz.",
+      "sample_answer": "a) 10 Kasım İlk Dördün olduğundan ana evreler arasında yaklaşık 1 hafta (7 gün) bulunur: 3 Kasım Yeni Ay, 17 Kasım Dolunay, 24 Kasım Son Dördün beklenir. b) 24 Kasım (Son Dördün) modelinde dairenin sol yarısı aydınlık, sağ yarısı karanlık gösterilir.",
+      "rubric": [
+        {
+          "id": "FB513-V2-M02-D1-P10-R1",
+          "text": "3 Kasım Yeni Ay, 17 Kasım Dolunay ve 24 Kasım Son Dördün tahminlerini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Üç tarihten en az birini doğru yazar."
+        },
+        {
+          "id": "FB513-V2-M02-D1-P10-R2",
+          "text": "Tahminini iki ana evre arasındaki yaklaşık 1 haftalık (7 günlük) zaman aralığına dayandırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K05"
+          ]
+        },
+        {
+          "id": "FB513-V2-M02-D1-P10-R3",
+          "text": "24 Kasım (Son Dördün) için dairenin sol yarısının aydınlık, sağ yarısının karanlık olduğunu çizimle veya sözle doğru modeller.",
+          "points": 4,
+          "return_card_ids": [
+            "FB513-V1-K02",
+            "FB513-V1-K05"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yarısının aydınlık olduğunu belirtir, sol-sağ yönü eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-M02-D1-P10-R1",
+            "text": "3 Kasım Yeni Ay, 17 Kasım Dolunay ve 24 Kasım Son Dördün tahminlerini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Üç tarihten en az birini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-M02-D1-P10-R2",
+            "text": "Tahminini iki ana evre arasındaki yaklaşık 1 haftalık (7 günlük) zaman aralığına dayandırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ]
+          },
+          {
+            "id": "FB513-V2-M02-D1-P10-R3",
+            "text": "24 Kasım (Son Dördün) için dairenin sol yarısının aydınlık, sağ yarısının karanlık olduğunu çizimle veya sözle doğru modeller.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yarısının aydınlık olduğunu belirtir, sol-sağ yönü eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB513-V2-M02-D1-P15-R1",
+            "text": "3 Kasım Yeni Ay, 17 Kasım Dolunay ve 24 Kasım Son Dördün tahminlerini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç tarihten ikisini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-M02-D1-P15-R2",
+            "text": "Tahminini iki ana evre arasındaki yaklaşık 1 haftalık (7 günlük) zaman aralığına dayandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ]
+          },
+          {
+            "id": "FB513-V2-M02-D1-P15-R3",
+            "text": "24 Kasım (Son Dördün) için dairenin sol yarısının aydınlık, sağ yarısının karanlık olduğunu çizimle veya sözle doğru modeller.",
+            "points": 5,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yarısının aydınlık olduğunu belirtir, sol-sağ yönü eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB513-V2-M02-D1-P20-R1",
+            "text": "3 Kasım Yeni Ay, 17 Kasım Dolunay ve 24 Kasım Son Dördün tahminlerini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç tarihten ikisini doğru yazar."
+          },
+          {
+            "id": "FB513-V2-M02-D1-P20-R2",
+            "text": "Tahminini iki ana evre arasındaki yaklaşık 1 haftalık (7 günlük) zaman aralığına dayandırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ]
+          },
+          {
+            "id": "FB513-V2-M02-D1-P20-R3",
+            "text": "24 Kasım (Son Dördün) için dairenin sol yarısının aydınlık, sağ yarısının karanlık olduğunu çizimle veya sözle doğru modeller.",
+            "points": 8,
+            "return_card_ids": [
+              "FB513-V1-K02",
+              "FB513-V1-K05"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yarısının aydınlık olduğunu belirtir, sol-sağ yönü eksik."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB513-V2-E02-D1",
+        "FB513-V2-E03-D1",
+        "FB513-V2-E05-D1",
+        "FB513-V2-E06-D1",
+        "FB513-V2-H01-D1",
+        "FB513-V2-H02"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.1.3: tek kotalı M02 köküne 24 Kasım (Son Dördün) görünümü için basit daire modelleme eklendi.",
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"q-data-card\" style=\"background:#0f172a;color:#f1f5f9;border:1px solid #334155;border-radius:10px;padding:12px 14px;text-align:left;\"><div class=\"q-data-title\" style=\"font-weight:700;font-size:0.92rem;color:#38bdf8;margin-bottom:8px;\">Ay Gözlem Takvimi (Kasım)</div><table class=\"q-data-table\" style=\"width:100%;border-collapse:collapse;font-size:0.86rem;color:#e2e8f0;\"><thead><tr><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Tarih</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">3 Kasım</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">10 Kasım (Gözlenen)</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">17 Kasım</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">24 Kasım</th></tr></thead><tbody><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Evre</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">?</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Sağ yarısı aydınlık</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">?</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">?</td></tr></tbody></table></div>",
+        "alt": "3, 10, 17 ve 24 Kasım tarihlerini içeren gözlem takvimi.",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB513-V2-M03-D1",
+      "supersedes": "FB513-V2-M03",
+      "grade": 5,
+      "outcome_id": "FB.5.1.3",
+      "difficulty": "medium",
+      "title": "Yörünge turu, görünüm döngüsü ve model düzeltme",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB513-V1-K05"
+      ],
+      "stem": "Bir araştırmada iki kayıt var. K, Ay’ın Dünya çevresindeki ilk konumundan başlayıp yörüngede bir tam turunu tamamlamasına ait. L, Dünya’dan aynı Ay görünümü art arda iki kez kaydedilene kadar sürmüş. İki ölçüm yaklaşık 29,5 gün ve 27 gün 8 saattir. a) K ile L’ye uygun süreyi eşleştiriniz ve Ay takvimindeki görünüm döngüsünü incelemek isteyen öğrencinin hangi kaydı kullanacağını nedeniyle yazınız. b) Bir öğrencinin “Ay’ın evreleri 27 gün 8 saatte bir tamamen aynı görünümde tekrarlanır” model açıklamasındaki hatayı düzelterek Dünya’nın Güneş çevresindeki hareketini içeren doğru model açıklamasını yazınız.",
+      "sample_answer": "a) K: yaklaşık 27 gün 8 saat, L: yaklaşık 29,5 gün. Görünüm döngüsü için L kaydı kullanılır; çünkü aynı evrenin Dünya’dan yeniden görülmesi yaklaşık 29,5 gün sürer. b) Hata, evre döngüsünün 27 gün 8 saat sanılmasıdır. Doğru model açıklaması: Ay yörünge turunu 27 gün 8 saatte tamamlarken Dünya da Güneş çevresinde ilerlediği için Ay’ın aynı evreye (Güneş’e göre aynı konuma) yeniden ulaşması yaklaşık 29,5 gün sürer.",
+      "rubric": [
+        {
+          "id": "FB513-V2-M03-D1-P10-R1",
+          "text": "K kaydını ~27 gün 8 saat, L kaydını ~29,5 gün ile doğru eşleştirir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir kaydı doğru eşleştirir."
+        },
+        {
+          "id": "FB513-V2-M03-D1-P10-R2",
+          "text": "Ay takvimindeki görünüm döngüsü için L kaydının seçileceğini aynı evre tekrarı gerekçesiyle açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB513-V1-K05"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız L kaydını seçer, gerekçe eksik."
+        },
+        {
+          "id": "FB513-V2-M03-D1-P10-R3",
+          "text": "Modeldeki 27 gün 8 saat hatasını düzeltip Dünya’nın Güneş çevresindeki hareketi nedeniyle aynı evreye ~29,5 günde ulaşıldığını açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB513-V1-K05"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız sürenin 29,5 gün olduğunu düzeltir, Dünya’nın hareketini belirtmez."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB513-V2-M03-D1-P10-R1",
+            "text": "K kaydını ~27 gün 8 saat, L kaydını ~29,5 gün ile doğru eşleştirir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir kaydı doğru eşleştirir."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P10-R2",
+            "text": "Ay takvimindeki görünüm döngüsü için L kaydının seçileceğini aynı evre tekrarı gerekçesiyle açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız L kaydını seçer, gerekçe eksik."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P10-R3",
+            "text": "Modeldeki 27 gün 8 saat hatasını düzeltip Dünya’nın Güneş çevresindeki hareketi nedeniyle aynı evreye ~29,5 günde ulaşıldığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız sürenin 29,5 gün olduğunu düzeltir, Dünya’nın hareketini belirtmez."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB513-V2-M03-D1-P15-R1",
+            "text": "K kaydını ~27 gün 8 saat, L kaydını ~29,5 gün ile doğru eşleştirir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir kaydı doğru eşleştirir."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P15-R2",
+            "text": "Ay takvimindeki görünüm döngüsü için L kaydının seçileceğini aynı evre tekrarı gerekçesiyle açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız L kaydını seçer, gerekçe eksik."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P15-R3",
+            "text": "Modeldeki 27 gün 8 saat hatasını düzeltip Dünya’nın Güneş çevresindeki hareketi nedeniyle aynı evreye ~29,5 günde ulaşıldığını açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız sürenin 29,5 gün olduğunu düzeltir, Dünya’nın hareketini belirtmez."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB513-V2-M03-D1-P20-R1",
+            "text": "K kaydını ~27 gün 8 saat, L kaydını ~29,5 gün ile doğru eşleştirir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir kaydı doğru eşleştirir."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P20-R2",
+            "text": "Ay takvimindeki görünüm döngüsü için L kaydının seçileceğini aynı evre tekrarı gerekçesiyle açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız L kaydını seçer, gerekçe eksik."
+          },
+          {
+            "id": "FB513-V2-M03-D1-P20-R3",
+            "text": "Modeldeki 27 gün 8 saat hatasını düzeltip Dünya’nın Güneş çevresindeki hareketi nedeniyle aynı evreye ~29,5 günde ulaşıldığını açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB513-V1-K05"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız sürenin 29,5 gün olduğunu düzeltir, Dünya’nın hareketini belirtmez."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 21:39 RED FB.5.1.3: tek kotalı M03 köküne 27 gün 8 saat / 29,5 gün farkı üzerinden hatalı evre model açıklamasını düzeltme eklendi.",
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"q-data-card\" style=\"background:#0f172a;color:#f1f5f9;border:1px solid #334155;border-radius:10px;padding:12px 14px;text-align:left;\"><div class=\"q-data-title\" style=\"font-weight:700;font-size:0.92rem;color:#38bdf8;margin-bottom:8px;\">Araştırma Kayıtları</div><table class=\"q-data-table\" style=\"width:100%;border-collapse:collapse;font-size:0.86rem;color:#e2e8f0;\"><thead><tr><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Kayıt</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Gözlem Tanımı</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Yaklaşık Süre</th></tr></thead><tbody><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">K</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Ay’ın Dünya çevresinde ilk konumundan başlayıp bir tam yörünge turu</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">?</td></tr><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">L</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Dünya’dan aynı Ay görünümünün art arda iki kez kaydedilmesi</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">?</td></tr></tbody></table><div class=\"q-data-note\" style=\"margin-top:8px;font-size:0.8rem;color:#94a3b8;\">Eşleştirilecek iki yaklaşık ölçüm: 29,5 gün · 27 gün 8 saat</div></div>",
+        "alt": "K ve L araştırma kayıtları için boş süre tablosu ve eşleştirilecek iki süre seçeneği.",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB514-V2-E06-D1",
+      "supersedes": "FB514-V2-E06",
+      "grade": 5,
+      "outcome_id": "FB.5.1.4",
+      "difficulty": "easy",
+      "title": "Dönme-dolanma sınıflama ve Güneş hareket oku ekleme",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB514-V1-K02",
+        "FB514-V1-K03"
+      ],
+      "stem": "Şekilde dört hareket 1, 2, 3 ve 4 ile numaralanmıştır. a) Hangi numaralar dönmeyi, hangileri dolanmayı gösterir? Dolanmayı gösteren iki hareketin her birinde hareket eden gök cismini ve çevresinde hareket ettiği gök cismini yazınız. b) Modelde eksik bırakılan Güneş’in kendi ekseni çevresindeki dönme hareketini kuzeyden üstten bakışa göre doğru yönü gösteren bir ok çizerek veya yönünü sözle tarif ederek modele ekleyiniz.",
+      "sample_answer": "a) Dönme: 2 ve 4; dolanma: 1 ve 3. 1’de Dünya Güneş çevresinde, 3’te Ay Dünya çevresinde dolanır. b) Güneş’in çevresine kuzeyden üstten bakışta saat yönünün tersine (batıdan doğuya) dönen kavisli bir ok eklenir.",
+      "rubric": [
+        {
+          "id": "FB514-V2-E06-D1-P10-R1",
+          "text": "Dönme hareketlerini 2 ve 4, dolanma hareketlerini 1 ve 3 olarak doğru ayırır.",
+          "points": 3,
+          "return_card_ids": [
+            "FB514-V1-K02",
+            "FB514-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız dönme veya yalnız dolanma numaralarını doğru yazar."
+        },
+        {
+          "id": "FB514-V2-E06-D1-P10-R2",
+          "text": "1’de Dünya’nın Güneş çevresinde, 3’te Ay’ın Dünya çevresinde dolandığını doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB514-V1-K02",
+            "FB514-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "Yalnız bir dolanma hareketini doğru yazar."
+        },
+        {
+          "id": "FB514-V2-E06-D1-P10-R3",
+          "text": "Güneş’in kendi ekseni çevresinde saat yönünün tersine (batıdan doğuya) dönme okunu modele çizerek veya sözle tarif ederek doğru ekler.",
+          "points": 4,
+          "return_card_ids": [
+            "FB514-V1-K02",
+            "FB514-V1-K03"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB514-V2-E06-D1-P10-R1",
+            "text": "Dönme hareketlerini 2 ve 4, dolanma hareketlerini 1 ve 3 olarak doğru ayırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız dönme veya yalnız dolanma numaralarını doğru yazar."
+          },
+          {
+            "id": "FB514-V2-E06-D1-P10-R2",
+            "text": "1’de Dünya’nın Güneş çevresinde, 3’te Ay’ın Dünya çevresinde dolandığını doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "Yalnız bir dolanma hareketini doğru yazar."
+          },
+          {
+            "id": "FB514-V2-E06-D1-P10-R3",
+            "text": "Güneş’in kendi ekseni çevresinde saat yönünün tersine (batıdan doğuya) dönme okunu modele çizerek veya sözle tarif ederek doğru ekler.",
+            "points": 4,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB514-V2-E06-D1-P20-R1",
+            "text": "Dönme hareketlerini 2 ve 4, dolanma hareketlerini 1 ve 3 olarak doğru ayırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız dönme veya yalnız dolanma numaralarını doğru yazar."
+          },
+          {
+            "id": "FB514-V2-E06-D1-P20-R2",
+            "text": "1’de Dünya’nın Güneş çevresinde, 3’te Ay’ın Dünya çevresinde dolandığını doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir dolanma hareketini doğru yazar."
+          },
+          {
+            "id": "FB514-V2-E06-D1-P20-R3",
+            "text": "Güneş’in kendi ekseni çevresinde saat yönünün tersine (batıdan doğuya) dönme okunu modele çizerek veya sözle tarif ederek doğru ekler.",
+            "points": 8,
+            "return_card_ids": [
+              "FB514-V1-K02",
+              "FB514-V1-K03"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB514-V2-M02",
+        "FB514-V2-H01",
+        "FB512-V2-E04"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.1.4: tek kotalı E06 köküne modelde eksik olan Güneş dönme okunu saat yönünün tersi yönünde ekleme adımı eklendi.",
+      "visual": {
+        "kind": "image",
+        "visual_type": "diagram",
+        "asset": "assets/v8.9.80/q-geometry/514-E06-dark.svg",
+        "print_asset": "assets/v8.9.80/q-geometry/514-E06-paper.svg",
+        "assetBase": "data/exam/grade-5/",
+        "alt": "Kuzeyden üstten görünümde Güneş, Dünya ve Ay ile 1, 2, 3 ve 4 numaralı saat yönünün tersi hareket okları.",
+        "fit": "contain",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB521-V2-E02-D1",
+      "supersedes": "FB521-V2-E02",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "easy",
+      "title": "Kuvvetin etkileri ve dinamometre ölçeği okuma",
+      "allowed_points": [
+        15
+      ],
+      "return_card_ids": [
+        "FB521-V1-K01",
+        "FB521-V1-K02",
+        "FB521-V1-K03"
+      ],
+      "stem": "a) Bir çocuk süngeri iki eliyle sıkıştırıyor, bir kaleci kendisine gelen topu tutuyor ve başka bir çocuk sağlam bir duvarı itiyor. İlk iki örnekte kuvvetin etkisini yazınız; üçüncü örnekte kuvvet uygulanması duvarın mutlaka yer değiştireceği anlamına gelir mi? b) Bir öğrenci oyuncağı 0–20 N aralığında 10 eşit bölmeli dinamometreye astığında gösterge 4. bölmede duruyor. Her bölme kaç N’u gösterir ve ölçülen kuvvet kaç N’dur?",
+      "sample_answer": "a) Süngerde şekil değiştirme, topta durdurma (hareketi değiştirme) etkisi görülür; duvara kuvvet uygulanması mutlaka yer değiştirmeye yol açmaz. b) 20 N / 10 bölme = 2 N/bölme; 4. bölmede ölçülen kuvvet 4 × 2 = 8 N’dur.",
+      "rubric": [
+        {
+          "id": "FB521-V2-E02-D1-P15-R1",
+          "text": "Süngerde şekil değiştirme, topta durdurma/yavaşlatma etkisini doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K01",
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "İki örnekten yalnız birinin etkisini doğru yazar."
+        },
+        {
+          "id": "FB521-V2-E02-D1-P15-R2",
+          "text": "Duvara kuvvet uygulanmasının mutlaka yer değiştirmeye yol açmayacağını doğru belirtir.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K01",
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız hayır yazar, açıklaması eksik."
+        },
+        {
+          "id": "FB521-V2-E02-D1-P15-R3",
+          "text": "0–20 N aralığındaki 10 eşit bölmede her bölmenin 2 N olduğunu doğru hesaplar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K01",
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ]
+        },
+        {
+          "id": "FB521-V2-E02-D1-P15-R4",
+          "text": "4. bölmedeki kuvveti birimiyle birlikte 8 N olarak doğru okur.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K01",
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "N birimini yazmadan yalnız 8 yazar."
+        }
+      ],
+      "rubrics": {
+        "15": [
+          {
+            "id": "FB521-V2-E02-D1-P15-R1",
+            "text": "Süngerde şekil değiştirme, topta durdurma/yavaşlatma etkisini doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K01",
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki örnekten yalnız birinin etkisini doğru yazar."
+          },
+          {
+            "id": "FB521-V2-E02-D1-P15-R2",
+            "text": "Duvara kuvvet uygulanmasının mutlaka yer değiştirmeye yol açmayacağını doğru belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K01",
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız hayır yazar, açıklaması eksik."
+          },
+          {
+            "id": "FB521-V2-E02-D1-P15-R3",
+            "text": "0–20 N aralığındaki 10 eşit bölmede her bölmenin 2 N olduğunu doğru hesaplar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K01",
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ]
+          },
+          {
+            "id": "FB521-V2-E02-D1-P15-R4",
+            "text": "4. bölmedeki kuvveti birimiyle birlikte 8 N olarak doğru okur.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K01",
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "N birimini yazmadan yalnız 8 yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB521-V2-M03-D1"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.2.1: tek kotalı E02 köküne 0–20 N / 10 bölme dinamometre gösterge okuması (8 N) eklendi (MEB s.63–65)."
+    },
+    {
+      "id": "FB521-V2-M02-D1",
+      "supersedes": "FB521-V2-M02",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "medium",
+      "title": "Yay yapısı özellikleri ve dinamometre bölme değeri okuma",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K06",
+        "FB521-V1-K07"
+      ],
+      "stem": "A ve B yayları aynı başlangıç boyunda ve ikisi de 10 eşit bölmeli dinamometrelerde kullanılıyor. A dinamometresi en çok 10 N, B dinamometresi en çok 50 N ölçüyor. İkisine de 4 N uygulanınca A daha fazla uzuyor. a) Öğrencinin “Başlangıç boyları aynı olduğuna göre yayların yapısı da aynıdır” iddiasını değerlendiriniz ve uzama farkını açıklayabilecek, yayın yapısıyla ilgili iki farklı özellik yazınız. b) Aynı 10 N’luk bir cisim A ve B dinamometrelerine ayrı ayrı asıldığında göstergeler kaçıncı bölmede durur?",
+      "sample_answer": "a) İddia yanlıştır; aynı kuvvette farklı uzamaları yayların yapısının farklı olduğunu gösterir. Yayın kalınlığı ve yapıldığı maddenin cinsi (veya sarım sayısı) farklı olabilir. b) A’da her bölme 1 N olduğundan 10. bölmede; B’de her bölme 5 N olduğundan 2. bölmede durur.",
+      "rubric": [
+        {
+          "id": "FB521-V2-M02-D1-P10-R1",
+          "text": "Öğrencinin iddiasının yanlış olduğunu belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB521-V1-K06",
+            "FB521-V1-K07"
+          ]
+        },
+        {
+          "id": "FB521-V2-M02-D1-P10-R2",
+          "text": "Uzama farkını açıklayan yayın yapısıyla ilgili iki farklı özellik (kalınlık, yapıldığı maddenin cinsi / sarım sayısı) yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K06",
+            "FB521-V1-K07"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir yapısal özellik yazar."
+        },
+        {
+          "id": "FB521-V2-M02-D1-P10-R3",
+          "text": "Bölme değerlerinden hareketle 10 N’luk cismin A’da 10. bölmede, B’de 2. bölmede duracağını doğru hesaplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K06",
+            "FB521-V1-K07"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-M02-D1-P10-R1",
+            "text": "Öğrencinin iddiasının yanlış olduğunu belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ]
+          },
+          {
+            "id": "FB521-V2-M02-D1-P10-R2",
+            "text": "Uzama farkını açıklayan yayın yapısıyla ilgili iki farklı özellik (kalınlık, yapıldığı maddenin cinsi / sarım sayısı) yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir yapısal özellik yazar."
+          },
+          {
+            "id": "FB521-V2-M02-D1-P10-R3",
+            "text": "Bölme değerlerinden hareketle 10 N’luk cismin A’da 10. bölmede, B’de 2. bölmede duracağını doğru hesaplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB521-V2-M02-D1-P15-R1",
+            "text": "Öğrencinin iddiasının yanlış olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ]
+          },
+          {
+            "id": "FB521-V2-M02-D1-P15-R2",
+            "text": "Uzama farkını açıklayan yayın yapısıyla ilgili iki farklı özellik (kalınlık, yapıldığı maddenin cinsi / sarım sayısı) yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir yapısal özellik yazar."
+          },
+          {
+            "id": "FB521-V2-M02-D1-P15-R3",
+            "text": "Bölme değerlerinden hareketle 10 N’luk cismin A’da 10. bölmede, B’de 2. bölmede duracağını doğru hesaplar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-M02-D1-P20-R1",
+            "text": "Öğrencinin iddiasının yanlış olduğunu belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ]
+          },
+          {
+            "id": "FB521-V2-M02-D1-P20-R2",
+            "text": "Uzama farkını açıklayan yayın yapısıyla ilgili iki farklı özellik (kalınlık, yapıldığı maddenin cinsi / sarım sayısı) yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir yapısal özellik yazar."
+          },
+          {
+            "id": "FB521-V2-M02-D1-P20-R3",
+            "text": "Bölme değerlerinden hareketle 10 N’luk cismin A’da 10. bölmede, B’de 2. bölmede duracağını doğru hesaplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K06",
+              "FB521-V1-K07"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 21:39 RED FB.5.2.1: tek kotalı M02 köküne A (10 N/10 bölme) ve B (50 N/10 bölme) dinamometrelerinde 10 N için bölme okuma eklendi."
+    },
+    {
+      "id": "FB521-V2-M03-D1",
+      "supersedes": "FB521-V2-M03",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "medium",
+      "title": "Kuvvetin farklı etkileri ve dinamometreden kuvvet okuma",
+      "allowed_points": [
+        10,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K02",
+        "FB521-V1-K03"
+      ],
+      "stem": "Özdeş oyuncak vagonlarla üç kayıt alınmıştır: I. Duran vagon 0–15 N aralığında 5 eşit bölmeli dinamometre ile çekilip 2. bölmede sabit gösterge okunduğunda ilerlemeye başlıyor. II. Hareketli vagona, hareket yönünün tersine bir kuvvet uygulanınca vagon daha yavaş ilerliyor. III. Vagondaki oyun hamuru bastırılınca düzleşiyor. a) “Kuvvetin tek etkisi cismi hızlandırmaktır” iddiasına karşı iki kayıt seçip her kaydın gösterdiği farklı etkiyi açıklayınız. b) I. kayıtta vagonu harekete geçiren çekme kuvveti kaç N’dur? Bölme değerini göstererek yazınız.",
+      "sample_answer": "a) II. kayıt kuvvetin yavaşlatma etkisini, III. kayıt ise şekil değiştirme etkisini gösterir. b) Her bölme 15 N / 5 = 3 N’dur; 2. bölmede okunan kuvvet 2 × 3 = 6 N’dur.",
+      "rubric": [
+        {
+          "id": "FB521-V2-M03-D1-P10-R1",
+          "text": "II. kayıtta yavaşlatma ve III. kayıtta şekil değiştirme etkisini doğru seçip açıklar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ],
+          "partial_points": 2,
+          "partial_description": "İki kayıttan yalnız birini doğru seçip açıklar."
+        },
+        {
+          "id": "FB521-V2-M03-D1-P10-R2",
+          "text": "5 eşit bölmede her bölmenin 3 N olduğunu doğru belirler.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ]
+        },
+        {
+          "id": "FB521-V2-M03-D1-P10-R3",
+          "text": "2. bölmede okunan çekme kuvvetini birimiyle birlikte 6 N olarak doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K02",
+            "FB521-V1-K03"
+          ],
+          "partial_points": 1,
+          "partial_description": "N birimini yazmadan yalnız 6 yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-M03-D1-P10-R1",
+            "text": "II. kayıtta yavaşlatma ve III. kayıtta şekil değiştirme etkisini doğru seçip açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 2,
+            "partial_description": "İki kayıttan yalnız birini doğru seçip açıklar."
+          },
+          {
+            "id": "FB521-V2-M03-D1-P10-R2",
+            "text": "5 eşit bölmede her bölmenin 3 N olduğunu doğru belirler.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ]
+          },
+          {
+            "id": "FB521-V2-M03-D1-P10-R3",
+            "text": "2. bölmede okunan çekme kuvvetini birimiyle birlikte 6 N olarak doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 1,
+            "partial_description": "N birimini yazmadan yalnız 6 yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-M03-D1-P20-R1",
+            "text": "II. kayıtta yavaşlatma ve III. kayıtta şekil değiştirme etkisini doğru seçip açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 4,
+            "partial_description": "İki kayıttan yalnız birini doğru seçip açıklar."
+          },
+          {
+            "id": "FB521-V2-M03-D1-P20-R2",
+            "text": "5 eşit bölmede her bölmenin 3 N olduğunu doğru belirler.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ]
+          },
+          {
+            "id": "FB521-V2-M03-D1-P20-R3",
+            "text": "2. bölmede okunan çekme kuvvetini birimiyle birlikte 6 N olarak doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K02",
+              "FB521-V1-K03"
+            ],
+            "partial_points": 3,
+            "partial_description": "N birimini yazmadan yalnız 6 yazar."
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB521-V2-E02-D1"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.2.1: tek kotalı M03 köküne 0–15 N / 5 bölme dinamometre gösterge okuması (6 N) eklendi."
+    },
+    {
+      "id": "FB521-V2-M04-D1",
+      "supersedes": "FB521-V2-M04",
+      "grade": 5,
+      "outcome_id": "FB.5.2.1",
+      "difficulty": "medium",
+      "title": "İki dinamometrede bölme okuması ve ölçüm kapasitesi",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB521-V1-K04",
+        "FB521-V1-K06",
+        "FB521-V1-K07",
+        "FB521-V1-K08"
+      ],
+      "stem": "Aynı 6 N’luk yük ayrı ayrı 10 eşit bölmeli P (en çok 10 N) ve R (en çok 30 N) dinamometrelerine takılıyor. İkisi de 6 N gösteriyor; P’nin yayı 5 cm, R’nin yayı 2 cm uzuyor. a) 6 N’luk yük takılıyken P ve R dinamometrelerinin göstergeleri kaçıncı bölmede durur? b) Bir öğrenci, “Daha çok uzayan yayın bulunduğu araç kesinlikle daha büyük kuvvetleri ölçebilir” diyor. Bu çıkarım güvenilir mi? Daha büyük bir yük denemeden önce her araçla ilgili hangi bilgiye bakarsınız?",
+      "sample_answer": "a) P’de her bölme 1 N olduğundan 6. bölmede; R’de her bölme 3 N olduğundan 2. bölmede durur. b) Çıkarım güvenilir değildir (aksine daha fazla uzayan P’nin ölçüm sınırı 10 N ile daha küçüktür). Daha büyük yük denemeden önce her dinamometrenin en çok ölçebileceği kuvvet değerine (ölçüm kapasitesine / esneklik sınırına) bakılır.",
+      "rubric": [
+        {
+          "id": "FB521-V2-M04-D1-P10-R1",
+          "text": "Bölme değerlerinden hareketle 6 N’da P’nin 6. bölmede, R’nin 2. bölmede duracağını doğru hesaplar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB521-V1-K04",
+            "FB521-V1-K06",
+            "FB521-V1-K07",
+            "FB521-V1-K08"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+        },
+        {
+          "id": "FB521-V2-M04-D1-P10-R2",
+          "text": "Öğrencinin çıkarımının güvenilir olmadığını belirtir.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K04",
+            "FB521-V1-K06",
+            "FB521-V1-K07",
+            "FB521-V1-K08"
+          ]
+        },
+        {
+          "id": "FB521-V2-M04-D1-P10-R3",
+          "text": "Daha büyük yük denemeden önce dinamometrelerin ölçüm kapasitesine / esneklik sınırına bakılması gerektiğini yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB521-V1-K04",
+            "FB521-V1-K06",
+            "FB521-V1-K07",
+            "FB521-V1-K08"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB521-V2-M04-D1-P10-R1",
+            "text": "Bölme değerlerinden hareketle 6 N’da P’nin 6. bölmede, R’nin 2. bölmede duracağını doğru hesaplar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          },
+          {
+            "id": "FB521-V2-M04-D1-P10-R2",
+            "text": "Öğrencinin çıkarımının güvenilir olmadığını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          },
+          {
+            "id": "FB521-V2-M04-D1-P10-R3",
+            "text": "Daha büyük yük denemeden önce dinamometrelerin ölçüm kapasitesine / esneklik sınırına bakılması gerektiğini yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB521-V2-M04-D1-P15-R1",
+            "text": "Bölme değerlerinden hareketle 6 N’da P’nin 6. bölmede, R’nin 2. bölmede duracağını doğru hesaplar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          },
+          {
+            "id": "FB521-V2-M04-D1-P15-R2",
+            "text": "Öğrencinin çıkarımının güvenilir olmadığını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          },
+          {
+            "id": "FB521-V2-M04-D1-P15-R3",
+            "text": "Daha büyük yük denemeden önce dinamometrelerin ölçüm kapasitesine / esneklik sınırına bakılması gerektiğini yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB521-V2-M04-D1-P20-R1",
+            "text": "Bölme değerlerinden hareketle 6 N’da P’nin 6. bölmede, R’nin 2. bölmede duracağını doğru hesaplar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız bir dinamometrenin bölmesini doğru bulur."
+          },
+          {
+            "id": "FB521-V2-M04-D1-P20-R2",
+            "text": "Öğrencinin çıkarımının güvenilir olmadığını belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          },
+          {
+            "id": "FB521-V2-M04-D1-P20-R3",
+            "text": "Daha büyük yük denemeden önce dinamometrelerin ölçüm kapasitesine / esneklik sınırına bakılması gerektiğini yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB521-V1-K04",
+              "FB521-V1-K06",
+              "FB521-V1-K07",
+              "FB521-V1-K08"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB521-V2-E05",
+        "FB521-V2-M01",
+        "FB523-V1-E01"
+      ],
+      "revision_note": "Astra 21:39 RED FB.5.2.1: tek kotalı M04 köküne P (10 N/10 bölme) ve R (30 N/10 bölme) dinamometrelerinde 6 N için bölme okuması eklendi.",
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"q-data-card\" style=\"background:#0f172a;color:#f1f5f9;border:1px solid #334155;border-radius:10px;padding:12px 14px;text-align:left;\"><div class=\"q-data-title\" style=\"font-weight:700;font-size:0.92rem;color:#38bdf8;margin-bottom:8px;\">Aynı 6 N Yük ile İki Dinamometre</div><table class=\"q-data-table\" style=\"width:100%;border-collapse:collapse;font-size:0.86rem;color:#e2e8f0;\"><thead><tr><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Dinamometre</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Okunan Değer</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Yay Uzaması</th></tr></thead><tbody><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">P</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">6 N</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">5 cm</td></tr><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">R</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">6 N</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">2 cm</td></tr></tbody></table></div>",
+        "alt": "6 N yük takıldığında P’de 5 cm, R’de 2 cm uzama gösteren ölçüm tablosu.",
+        "pedagogical_visual": true
+      }
+    },
+    {
+      "id": "FB531-V1-E01-D1",
+      "supersedes": "FB531-V1-E01",
+      "grade": 5,
+      "outcome_id": "FB.5.3.1",
+      "difficulty": "easy",
+      "title": "Mikroskop bölümleri ve soğan zarı–hayvan hücresi farkı",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB531-V1-K01",
+        "FB531-V1-K02"
+      ],
+      "stem": "Bir öğrenci, ince soğan zarı örneğinde hücrelerin sınırlarını çıplak gözle ayırt edemiyor. a) Bu örneği incelemede mikroskop ne sağlar? Mikroskopta gözün yaklaştırıldığı merceğin, örneğin konduğu bölümün ve görüntüyü netleştiren parçaların adlarını yazınız. b) Öğrenci aynı mikroskopla bir hayvan hücresi (ağız içi epitel) örneğini de incelediğinde, soğan zarı hücresinde gözleyip hayvan hücresinde gözleyemeyeceği bir yapısal farkı yazınız.",
+      "sample_answer": "a) Mikroskop çıplak gözle görülemeyen hücreleri büyüterek incelemeyi sağlar. Göz merceği (oküler), tabla (lamın konduğu yer) ve ayar vidaları (kaba/ince ayar). b) Soğan zarı (bitki) hücresinde hücre duvarı bulunur ve hücre köşeli biçimdedir; hayvan hücresinde hücre duvarı yoktur ve biçimi daha yuvarlak/düzensizdir.",
+      "rubric": [
+        {
+          "id": "FB531-V1-E01-D1-P10-R1",
+          "text": "Mikroskobun çıplak gözle görülemeyen yapıları büyüterek görünür kıldığını belirtir.",
+          "points": 2,
+          "return_card_ids": [
+            "FB531-V1-K01",
+            "FB531-V1-K02"
+          ]
+        },
+        {
+          "id": "FB531-V1-E01-D1-P10-R2",
+          "text": "Oküler (göz merceği), tabla ve ayar vidalarını doğru adlandırır.",
+          "points": 4,
+          "return_card_ids": [
+            "FB531-V1-K01",
+            "FB531-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Üç parçadan en az ikisini doğru yazar."
+        },
+        {
+          "id": "FB531-V1-E01-D1-P10-R3",
+          "text": "Soğan zarı (bitki) ve hayvan hücresi arasında mikroskopta gözlenebilen geçerli bir yapısal farkı (hücre duvarı veya köşeli–yuvarlak/düzensiz biçim) doğru yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB531-V1-K01",
+            "FB531-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız tek hücreden söz eder, karşılaştırma eksik."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB531-V1-E01-D1-P10-R1",
+            "text": "Mikroskobun çıplak gözle görülemeyen yapıları büyüterek görünür kıldığını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ]
+          },
+          {
+            "id": "FB531-V1-E01-D1-P10-R2",
+            "text": "Oküler (göz merceği), tabla ve ayar vidalarını doğru adlandırır.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç parçadan en az ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E01-D1-P10-R3",
+            "text": "Soğan zarı (bitki) ve hayvan hücresi arasında mikroskopta gözlenebilen geçerli bir yapısal farkı (hücre duvarı veya köşeli–yuvarlak/düzensiz biçim) doğru yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız tek hücreden söz eder, karşılaştırma eksik."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB531-V1-E01-D1-P15-R1",
+            "text": "Mikroskobun çıplak gözle görülemeyen yapıları büyüterek görünür kıldığını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ]
+          },
+          {
+            "id": "FB531-V1-E01-D1-P15-R2",
+            "text": "Oküler (göz merceği), tabla ve ayar vidalarını doğru adlandırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç parçadan en az ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E01-D1-P15-R3",
+            "text": "Soğan zarı (bitki) ve hayvan hücresi arasında mikroskopta gözlenebilen geçerli bir yapısal farkı (hücre duvarı veya köşeli–yuvarlak/düzensiz biçim) doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız tek hücreden söz eder, karşılaştırma eksik."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB531-V1-E01-D1-P20-R1",
+            "text": "Mikroskobun çıplak gözle görülemeyen yapıları büyüterek görünür kıldığını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ]
+          },
+          {
+            "id": "FB531-V1-E01-D1-P20-R2",
+            "text": "Oküler (göz merceği), tabla ve ayar vidalarını doğru adlandırır.",
+            "points": 8,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Üç parçadan en az ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-E01-D1-P20-R3",
+            "text": "Soğan zarı (bitki) ve hayvan hücresi arasında mikroskopta gözlenebilen geçerli bir yapısal farkı (hücre duvarı veya köşeli–yuvarlak/düzensiz biçim) doğru yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB531-V1-K01",
+              "FB531-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız tek hücreden söz eder, karşılaştırma eksik."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 21:39 RED FB.5.3.1: E01 + M02 birlikte seçildiğinde bitki-hayvan karşılaştırması garantisi için soğan zarı vs hayvan hücresi farkı eklendi."
+    },
+    {
+      "id": "FB531-V1-M02-D1",
+      "supersedes": "FB531-V1-M02",
+      "grade": 5,
+      "outcome_id": "FB.5.3.1",
+      "difficulty": "medium",
+      "title": "Organel benzetmesi ve bitki–hayvan hücresi karşılaştırması",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB531-V1-K04"
+      ],
+      "stem": "Bir öğrenci, hücre ile bir kargo merkezini karşılaştırıyor. Üç bölüme ayrı görevler veriyor: A ürün yapar, B ürünleri merkez içinde taşır, C gönderilecek maddeleri hazırlar ve paketler. A’yı hücrede protein üreten yapıya benzetiyor. a) A, B ve C hangi yapı veya organellere benzetilebilir? C benzetmesinin uygunluğunu görev üzerinden açıklayınız. b) Bu benzetme hem bitki hem hayvan hücresi için geçerli midir? Yalnız bitki hücresinde bulunan ve besin üretiminden sorumlu organelin adını yazınız.",
+      "sample_answer": "a) A: ribozom, B: endoplazmik retikulum, C: golgi cisimciği. Golgi cisimciği hücrede salgı maddelerini hazırlayıp paketlediği için C benzetmesi uygundur. b) Evet, bu üç organel hem bitki hem hayvan hücresinde ortaktır. Yalnız bitki hücresinde bulunan ve besin (fotosentez) üreten organel kloroplasttır.",
+      "rubric": [
+        {
+          "id": "FB531-V1-M02-D1-P10-R1",
+          "text": "A (ribozom), B (endoplazmik retikulum) ve C (golgi cisimciği) eşleştirmesini doğru yazar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB531-V1-K04"
+          ],
+          "partial_points": 1,
+          "partial_description": "Üç organelden en az birini doğru yazar."
+        },
+        {
+          "id": "FB531-V1-M02-D1-P10-R2",
+          "text": "C benzetmesinin golgi cisimciğinin hazırlama ve paketleme göreviyle uyumunu açıklar.",
+          "points": 3,
+          "return_card_ids": [
+            "FB531-V1-K04"
+          ]
+        },
+        {
+          "id": "FB531-V1-M02-D1-P10-R3",
+          "text": "Üç organelin bitki ve hayvan hücresinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan besin üreten organelin kloroplast olduğunu yazar.",
+          "points": 4,
+          "return_card_ids": [
+            "FB531-V1-K04"
+          ],
+          "partial_points": 2,
+          "partial_description": "Yalnız ortak olduğunu veya yalnız kloroplastı yazar."
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB531-V1-M02-D1-P10-R1",
+            "text": "A (ribozom), B (endoplazmik retikulum) ve C (golgi cisimciği) eşleştirmesini doğru yazar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 1,
+            "partial_description": "Üç organelden en az birini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-M02-D1-P10-R2",
+            "text": "C benzetmesinin golgi cisimciğinin hazırlama ve paketleme göreviyle uyumunu açıklar.",
+            "points": 3,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ]
+          },
+          {
+            "id": "FB531-V1-M02-D1-P10-R3",
+            "text": "Üç organelin bitki ve hayvan hücresinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan besin üreten organelin kloroplast olduğunu yazar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Yalnız ortak olduğunu veya yalnız kloroplastı yazar."
+          }
+        ],
+        "15": [
+          {
+            "id": "FB531-V1-M02-D1-P15-R1",
+            "text": "A (ribozom), B (endoplazmik retikulum) ve C (golgi cisimciği) eşleştirmesini doğru yazar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 2,
+            "partial_description": "Üç organelden ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-M02-D1-P15-R2",
+            "text": "C benzetmesinin golgi cisimciğinin hazırlama ve paketleme göreviyle uyumunu açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ]
+          },
+          {
+            "id": "FB531-V1-M02-D1-P15-R3",
+            "text": "Üç organelin bitki ve hayvan hücresinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan besin üreten organelin kloroplast olduğunu yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Yalnız ortak olduğunu veya yalnız kloroplastı yazar."
+          }
+        ],
+        "20": [
+          {
+            "id": "FB531-V1-M02-D1-P20-R1",
+            "text": "A (ribozom), B (endoplazmik retikulum) ve C (golgi cisimciği) eşleştirmesini doğru yazar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 3,
+            "partial_description": "Üç organelden ikisini doğru yazar."
+          },
+          {
+            "id": "FB531-V1-M02-D1-P20-R2",
+            "text": "C benzetmesinin golgi cisimciğinin hazırlama ve paketleme göreviyle uyumunu açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ]
+          },
+          {
+            "id": "FB531-V1-M02-D1-P20-R3",
+            "text": "Üç organelin bitki ve hayvan hücresinde ortak olduğunu belirtip yalnız bitki hücresinde bulunan besin üreten organelin kloroplast olduğunu yazar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB531-V1-K04"
+            ],
+            "partial_points": 4,
+            "partial_description": "Yalnız ortak olduğunu veya yalnız kloroplastı yazar."
+          }
+        ]
+      },
+      "incompatible_with": [],
+      "revision_note": "Astra 21:39 RED FB.5.3.1: E01 + M02 birlikte seçildiğinde bitki-hayvan karşılaştırması garantisi için ortaklık + kloroplast farkı eklendi.",
+      "visual": {
+        "kind": "html_card",
+        "html_card": "<div class=\"q-data-card\" style=\"background:#0f172a;color:#f1f5f9;border:1px solid #334155;border-radius:10px;padding:12px 14px;text-align:left;\"><div class=\"q-data-title\" style=\"font-weight:700;font-size:0.92rem;color:#38bdf8;margin-bottom:8px;\">Kargo Merkezi Benzetme Tablosu</div><table class=\"q-data-table\" style=\"width:100%;border-collapse:collapse;font-size:0.86rem;color:#e2e8f0;\"><thead><tr><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Bölüm</th><th style=\"text-align:left;padding:6px 8px;border-bottom:1px solid #475569;color:#f8fafc;font-weight:700;background:#1e293b;\">Görev</th></tr></thead><tbody><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">A</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Ürün yapar (protein üreten yapıya benzetiliyor)</td></tr><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">B</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Ürünleri merkez içinde taşır</td></tr><tr><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">C</td><td style=\"padding:6px 8px;border-bottom:1px solid #1e293b;color:#e2e8f0;\">Gönderilecek maddeleri hazırlar ve paketler</td></tr></tbody></table></div>",
+        "alt": "A, B ve C kargo merkezi bölümlerinin görev tablosu.",
+        "pedagogical_visual": true
+      }
+    }
+  ]
+}

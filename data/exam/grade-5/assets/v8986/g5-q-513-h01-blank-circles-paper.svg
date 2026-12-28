@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" font-family="system-ui,-apple-system,sans-serif">
+  <text x="320" y="24" text-anchor="middle" fill="#475569" font-size="13" font-weight="600">Çizim / Betimleme Alanı (Aydınlık bölümü belirleyiniz)</text>
+  <circle cx="190" cy="116" r="64" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+  <text x="190" y="206" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">Dolunay</text>
+  <circle cx="450" cy="116" r="64" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+  <text x="450" y="206" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">Son Dördün</text>
+</svg>
