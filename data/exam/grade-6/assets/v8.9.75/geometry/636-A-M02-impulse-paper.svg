@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+      <defs>
+        <marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/></marker>
+        <marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/></marker>
+      </defs>
+      <rect x="8" y="8" width="624" height="204" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+      <!-- Left box: Hand + cold glass -->
+      <rect x="28" y="42" width="160" height="136" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="88" y="64" width="40" height="58" rx="6" fill="#0369a1" fill-opacity="0.25" stroke="#0369a1" stroke-width="2"/>
+      <line x1="94" y1="80" x2="122" y2="80" stroke="#0369a1" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <text x="108" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">El ve El Kasları</text>
+      <text x="108" y="164" text-anchor="middle" font-size="11.5" fill="#475569">(Soğuk bardak)</text>
+
+      <!-- Right box: Center -->
+      <rect x="452" y="42" width="160" height="136" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <circle cx="532" cy="96" r="28" fill="#7e22ce" fill-opacity="0.22" stroke="#7e22ce" stroke-width="2"/>
+      <text x="532" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Merkez</text>
+      <text x="532" y="152" text-anchor="middle" font-size="11.5" fill="#475569">Değerlendirme bölümü</text>
+
+      <!-- Arrow I: Left to Right (top) -->
+      <path d="M 196 82 Q 320 52 440 82" fill="none" stroke="#0369a1" stroke-width="3.2" marker-end="url(#m1)"/>
+      <circle cx="320" cy="60" r="15" fill="#f8fafc" stroke="#0369a1" stroke-width="2"/>
+      <text x="320" y="65" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">I</text>
+
+      <!-- Arrow II: Right to Left (bottom) -->
+      <path d="M 444 138 Q 320 168 200 138" fill="none" stroke="#c2410c" stroke-width="3.2" marker-end="url(#m2)"/>
+      <circle cx="320" cy="160" r="15" fill="#f8fafc" stroke="#c2410c" stroke-width="2"/>
+      <text x="320" y="165" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c">II</text>
+    </svg>

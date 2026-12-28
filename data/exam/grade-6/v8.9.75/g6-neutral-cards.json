@@ -1,0 +1,56 @@
+{
+  "version": "8.9.75-b2",
+  "note": "Nötr HTML veri kartları; öğrenciye cevap veya kavram etiketi sızdırmaz. Gemini 2. tur çizimleri geldiğinde eşleştirilebilir.",
+  "cards": {
+    "FB633-A-M01": {
+      "outcome": "FB.6.3.3",
+      "title": "Dört Kap Gözlem Tablosu",
+      "alt": "1, 2, 3 ve 4 numaralı hava alan kapların nem, sıcaklık, ışık koşulları ve çimlenme gözlem sonuçları tablosu.",
+      "html": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kap</th><th>Pamuk</th><th>Sıcaklık</th><th>Ortam</th><th>Gözlem Sonucu</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>Nemli</td><td>22 °C</td><td>Aydınlık</td><td>Çimlenme görüldü</td></tr><tr><td><strong>2</strong></td><td>Kuru</td><td>22 °C</td><td>Aydınlık</td><td>Çimlenme görülmedi</td></tr><tr><td><strong>3</strong></td><td>Nemli</td><td>22 °C</td><td>Karanlık</td><td>Çimlenme görüldü</td></tr><tr><td><strong>4</strong></td><td>Nemli</td><td>4 °C</td><td>Karanlık</td><td>Çimlenme görülmedi</td></tr></tbody></table>"
+    },
+    "FB633-A-H01-R2": {
+      "outcome": "FB.6.3.3",
+      "title": "A ve B Kapları Başlangıç Koşulları",
+      "alt": "A kabında nemli pamukta 24 °C’de 10 fasulye, B kabında kuru pamukta 4 °C’de 10 mercimek bulunduğunu gösteren başlangıç koşulları tablosu.",
+      "html": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kap</th><th>Tohum Türü</th><th>Tohum Sayısı</th><th>Pamuk Nemi</th><th>Sıcaklık</th><th>Hava</th></tr></thead><tbody><tr><td><strong>A Kabı</strong></td><td>Fasulye</td><td>10</td><td>Nemli</td><td>24 °C</td><td>Hava alan</td></tr><tr><td><strong>B Kabı</strong></td><td>Mercimek</td><td>10</td><td>Kuru</td><td>4 °C</td><td>Hava alan</td></tr></tbody></table>"
+    },
+    "FB634-A-H01": {
+      "outcome": "FB.6.3.4",
+      "title": "Üç Hayvan Gözlem Kaydı",
+      "alt": "K, L ve M hayvanlarına ait üreme biçimi, yavru bakımı ve gelişim gözlem tablosu.",
+      "html": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kayıt</th><th>Üreme Biçimi</th><th>Yavru Bakımı</th><th>Gelişim Gözlemi</th></tr></thead><tbody><tr><td><strong>K</strong></td><td>Doğurur</td><td>Yavrusunu sütle besler</td><td>Doğrudan gelişir</td></tr><tr><td><strong>L</strong></td><td>Yumurtlar</td><td>Yavrusunu yuvada besler</td><td>Başkalaşım gözlenmez</td></tr><tr><td><strong>M</strong></td><td>Yumurtlar</td><td>Yavru bakımı gözlenmez</td><td>Yavru başkalaşım geçirir</td></tr></tbody></table>"
+    },
+    "FB637-B-M01": {
+      "outcome": "FB.6.3.7",
+      "title": "İki Kan Şekeri Gözlem Kartı",
+      "alt": "X (yüksek kan şekeri) ve Y (düşük kan şekeri) durumlarını gösteren iki nötr gözlem kartı.",
+      "html": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>X Kartı</strong><p>Yemek sonrasında kandaki şeker düzeyi normalin üzerine çıkmıştır.</p></div><div class=\"neutral-card\"><strong>Y Kartı</strong><p>Uzun süreli açlık sonrasında kandaki şeker düzeyi normalin altına düşmüştür.</p></div></div>"
+    },
+    "FB638-B-M01": {
+      "outcome": "FB.6.3.8",
+      "title": "Dört Öğrenci Gözlem Kaydı",
+      "alt": "Ergenlik dönemindeki dört öğrenciye ait bedensel ve ruhsal gözlem kayıtları.",
+      "html": "<table class=\"comp-table neutral-data-card\"><thead><tr><th>Kayıt</th><th>Grup</th><th>Gözlenen Değişimler</th></tr></thead><tbody><tr><td><strong>Kayıt 1</strong></td><td>Kız</td><td>Âdet başlangıcı, boy uzaması, gün içinde duyguların hızlı değişmesi</td></tr><tr><td><strong>Kayıt 2</strong></td><td>Kız</td><td>Sivilce görülmesi, kendi kararlarını verme isteğinin artması</td></tr><tr><td><strong>Kayıt 3</strong></td><td>Erkek</td><td>Ses kalınlaşması, boy artışı, çabuk heyecanlanma</td></tr><tr><td><strong>Kayıt 4</strong></td><td>Erkek</td><td>Sakal-bıyık çıkması, sivilce görülmesi, arkadaş grubunun önem kazanması</td></tr></tbody></table>"
+    },
+    "FB637-B-H01-R2": {
+      "outcome": "FB.6.3.7",
+      "title": "Ani Korna Sesi Öncesi ve Sonrası Gözlem Kartları",
+      "alt": "Aynı kişinin ani korna sesinden önceki sakin durumu ile sonrasındaki irkilme, kalp atışı ve solunum hızlanması gözlemi.",
+      "html": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>Kart 1 · Korna Öncesi</strong><ul><li>Sakin yürüyüş</li><li>Normal kalp atış hızı</li><li>Düzenli solunum</li></ul></div><div class=\"neutral-card\"><strong>Kart 2 · Ani Korna Sonrası</strong><ul><li>Aniden irkilme tepkisi</li><li>Kalp atışının hızlanması</li><li>Solunumun hızlanması</li></ul></div></div>"
+    },
+    "FB611-C-H01": {
+      "outcome": "FB.6.1.1",
+      "title": "Sergi Not Kartları",
+      "alt": "Güneş sistemi ve uzay taşları hakkında üç sergi notunu içeren nötr veri kartları.",
+      "html": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>Not I</strong><p>Güneş'e en yakın gezegen aynı zamanda en sıcak gezegendir.</p></div><div class=\"neutral-card\"><strong>Not II</strong><p>Halkası olan tek gezegen Satürn'dür.</p></div><div class=\"neutral-card\"><strong>Not III</strong><p>Dünya atmosferine giren her küçük kaya parçası yere ulaşır.</p></div></div>",
+      "art_note": "Gemini 2. tur çizimleri geldiğinde eşleştirilebilir."
+    },
+    "FB613-C-H01": {
+      "outcome": "FB.6.1.3",
+      "title": "İki Gök Olayı Gözlem Kaydı",
+      "alt": "K (gündüz, dar bölge, kısa süre) ve L (gece, geniş bölge, daha uzun süre) gök olayı gözlem kayıtları.",
+      "html": "<div class=\"neutral-card-grid\"><div class=\"neutral-card\"><strong>K Kaydı</strong><ul><li>Gündüz gözlendi</li><li>Dar bir bölgeden görüldü</li><li>Kısa sürdü</li></ul></div><div class=\"neutral-card\"><strong>L Kaydı</strong><ul><li>Gece gözlendi</li><li>Daha geniş bir bölgeden görüldü</li><li>Daha uzun sürdü</li></ul></div></div>",
+      "art_note": "Gemini 2. tur çizimleri geldiğinde eşleştirilebilir."
+    }
+  }
+}
