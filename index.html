@@ -59,6 +59,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Caveat:wght@500;600;700&family=Kalam:wght@400;500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.8.9.55.css">
     <link rel="stylesheet" href="exam.8.9.78.css?v=8.9.78">
+    <link rel="stylesheet" href="exam-question-zoom.8.9.88.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -4719,7 +4720,6 @@
                             <option value="2" selected>Senaryo 2</option>
                             <option value="3">Senaryo 3</option>
                             <option value="4">Senaryo 4</option>
-                            <option value="5">Senaryo 5</option>
                         </select>
                     </div>
                 </div>
@@ -4912,39 +4912,11 @@
             <div id="practice-setup-box" class="exam-panel">
                 <div class="exam-card-eyebrow">Yazılı Provası Ayarları</div>
                 <h3 class="exam-section-heading" id="exam-practice-setup-heading">7 Soruluk Provanı Hazırla</h3>
-                <p class="exam-body-p" id="exam-practice-setup-description">Senaryo 2 dağılımı: Uzay araştırmaları (2), uzay kirliliği (1), evren (1), fiziksel iş (3) olmak üzere toplam 7 açık uçlu sorudur. Zorluk düzeyini ve çözüm modunu seçerek başlayabilirsin.</p>
+                <p class="exam-body-p" id="exam-practice-setup-description">Senaryo 2 dağılımı: Uzay araştırmaları (2), uzay kirliliği (1), evren (1), fiziksel iş (3) olmak üzere toplam 7 açık uçlu sorudur. Çözüm biçimini seçerek başlayabilirsin.</p>
 
-                <!-- Zorluk Düzey Profilleri (Tekil Seçimli / Radio Benzeri) -->
-                <div class="exam-profile-select-group" role="radiogroup" aria-label="Zorluk düzeyi">
-                    <div class="profile-header-row">
-                        <label class="exam-scope-label">Çalışma Düzeyi (FenUp X Zorluk Profili):</label>
-                        <div id="exam-selected-profile-badge" class="exam-selected-profile-badge">
-                            Seçilen düzey: <strong>Dengeli</strong> (4 kolay · 2 orta · 1 zor)
-                        </div>
-                    </div>
-                    <div class="exam-profiles-grid">
-                        <button type="button" class="exam-profile-btn" data-exam-profile="temel" role="radio" aria-checked="false">
-                            <div class="profile-radio-header">
-                                <span class="profile-name">Temel</span>
-                                <span class="profile-check-icon"><i class="fas fa-check-circle"></i></span>
-                            </div>
-                            <small>6 kolay · 1 orta</small>
-                        </button>
-                        <button type="button" class="exam-profile-btn active" data-exam-profile="dengeli" role="radio" aria-checked="true">
-                            <div class="profile-radio-header">
-                                <span class="profile-name">Dengeli</span>
-                                <span class="profile-check-icon"><i class="fas fa-check-circle"></i></span>
-                            </div>
-                            <small>4 kolay · 2 orta · 1 zor</small>
-                        </button>
-                        <button type="button" class="exam-profile-btn" data-exam-profile="zorlayici" role="radio" aria-checked="false">
-                            <div class="profile-radio-header">
-                                <span class="profile-name">Zorlayıcı</span>
-                                <span class="profile-check-icon"><i class="fas fa-check-circle"></i></span>
-                            </div>
-                            <small>1 kolay · 3 orta · 3 zor</small>
-                        </button>
-                    </div>
+                <div class="exam-profile-select-group" aria-labelledby="exam-oyss-profile-title">
+                    <h4 id="exam-oyss-profile-title">OYSS Tarzı Yazılı Provası</h4>
+                    <p id="exam-selected-profile-badge" class="exam-selected-profile-badge"></p>
                 </div>
 
                 <!-- Çözüm Modu Tercihi: Ekranda vs Kâğıtta -->
@@ -5212,7 +5184,7 @@
     </div>
 
     <!-- 9. Görsel Büyütme Modalı (Lightbox) -->
-    <div id="exam-lightbox-modal" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1" style="display: none;">
+    <div id="exam-lightbox-modal" class="modal-overlay is-hidden" role="dialog" aria-label="Büyütülmüş soru görseli" aria-modal="true" aria-hidden="true" tabindex="-1" style="display: none;">
         <div class="exam-lightbox-dialog">
             <button type="button" class="exam-lightbox-close" id="btn-lightbox-close" aria-label="Görseli Kapat">
                 <i class="fas fa-times"></i>
@@ -5614,7 +5586,7 @@
     <script>
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
     </script>
-    <script type="module" src="exam-engine.8.9.87.js?v=8.9.87"></script>
+    <script type="module" src="exam-engine.8.9.88.js?v=8.9.88"></script>
     <script type="module" src="lab-engine.js?v=8.9.54"></script>
     <script type="module" src="script.8.9.59.js"></script>
 </body>
