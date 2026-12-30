@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390">
+  <defs>
+    <marker id="sunArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="ccwArr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <clipPath id="clipEarth"><circle cx="375" cy="200" r="32"/></clipPath>
+    <clipPath id="clipM1"><circle cx="259" cy="200" r="18"/></clipPath>
+    <clipPath id="clipM3"><circle cx="491" cy="200" r="18"/></clipPath>
+    <clipPath id="clipM4"><circle cx="375" cy="84" r="18"/></clipPath>
+  </defs>
+  <rect width="860" height="390" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="330" y="34" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Uzaydan Kuzeyden Üstten Bakış (Ölçekli değildir)</text>
+  <text x="72" y="106" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">Güneş Işığı</text>
+  <g stroke="#d97706" stroke-width="4" marker-end="url(#sunArr)">
+    <line x1="28" y1="142" x2="145" y2="142"/>
+    <line x1="28" y1="200" x2="145" y2="200"/>
+    <line x1="28" y1="258" x2="145" y2="258"/>
+  </g>
+  <circle cx="375" cy="200" r="116" fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="7,6"/>
+  <path d="M 278 265 A 116 116 0 0 0 306 294" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#ccwArr)"/>
+  <path d="M 444 294 A 116 116 0 0 0 472 265" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#ccwArr)"/>
+  <path d="M 472 135 A 116 116 0 0 0 444 106" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#ccwArr)"/>
+  <path d="M 306 106 A 116 116 0 0 0 278 135" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#ccwArr)"/>
+  <g clip-path="url(#clipEarth)">
+    <rect x="343" y="168" width="32" height="64" fill="#e0f2fe"/>
+    <rect x="375" y="168" width="32" height="64" fill="#475569"/>
+  </g>
+  <circle cx="375" cy="200" r="32" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="375" y="250" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Dünya</text>
+  <g clip-path="url(#clipM1)">
+    <rect x="241" y="182" width="18" height="36" fill="#ffffff"/>
+    <rect x="259" y="182" width="18" height="36" fill="#334155"/>
+  </g>
+  <circle cx="259" cy="200" r="18" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="218" cy="200" r="13" fill="#0f172a"/>
+  <text x="218" y="205" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <g clip-path="url(#clipM3)">
+    <rect x="473" y="182" width="18" height="36" fill="#ffffff"/>
+    <rect x="491" y="182" width="18" height="36" fill="#334155"/>
+  </g>
+  <circle cx="491" cy="200" r="18" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="532" cy="200" r="13" fill="#0f172a"/>
+  <text x="532" y="205" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <g clip-path="url(#clipM4)">
+    <rect x="357" y="66" width="18" height="36" fill="#ffffff"/>
+    <rect x="375" y="66" width="18" height="36" fill="#334155"/>
+  </g>
+  <circle cx="375" cy="84" r="18" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="375" cy="52" r="13" fill="#0f172a"/>
+  <text x="375" y="57" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <circle cx="375" cy="316" r="20" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="4,3"/>
+  <text x="375" y="322" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">?</text>
+  <circle cx="375" cy="356" r="13" fill="#0f172a"/>
+  <text x="375" y="361" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="596" y="42" width="236" height="308" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="714" y="72" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">2. KONUM (BOŞ DİSK)</text>
+  <circle cx="640" cy="100" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="656" y="105" font-family="Arial, sans-serif" font-size="13" fill="#334155">Aydınlık</text>
+  <circle cx="732" cy="100" r="9" fill="#334155" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="748" y="105" font-family="Arial, sans-serif" font-size="13" fill="#334155">Karanlık</text>
+  <circle cx="714" cy="212" r="66" fill="#ffffff" stroke="#0f172a" stroke-width="2.6"/>
+  <line x1="714" y1="146" x2="714" y2="278" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <text x="714" y="308" font-family="Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle">Uzaydan bakışa göre aydınlık</text>
+  <text x="714" y="326" font-family="Arial, sans-serif" font-size="12.5" fill="#475569" text-anchor="middle">yarıyı çizerek / tarayarak gösteriniz.</text>
+</svg>

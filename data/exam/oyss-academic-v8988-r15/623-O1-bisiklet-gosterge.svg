@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360">
+  <rect width="560" height="360" fill="#ffffff"/>
+  <!-- Handlebar bar -->
+  <rect x="24" y="270" width="512" height="32" rx="16" fill="#475569" stroke="#1e293b" stroke-width="3"/>
+  <rect x="252" y="230" width="56" height="54" rx="8" fill="#334155" stroke="#0f172a" stroke-width="3"/>
+  <!-- Outer device casing -->
+  <rect x="116" y="34" width="328" height="214" rx="34" fill="#0f172a" stroke="#334155" stroke-width="4"/>
+  <!-- Inner LCD screen -->
+  <rect x="142" y="58" width="276" height="146" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <!-- Neutral digital value ONLY: 12 km/sa (NO direction, NO word "sürat") -->
+  <text x="246" y="158" font-family="monospace, Arial, sans-serif" font-size="88" font-weight="900" fill="#0f172a" text-anchor="middle">12</text>
+  <text x="358" y="154" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#14532d" text-anchor="middle">km/sa</text>
+  <!-- Bottom indicator button (neutral) -->
+  <rect x="244" y="218" width="72" height="14" rx="7" fill="#64748b"/>
+</svg>

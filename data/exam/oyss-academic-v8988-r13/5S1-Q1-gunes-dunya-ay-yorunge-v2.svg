@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390">
+  <rect width="720" height="390" fill="#ffffff"/>
+  <!-- Earth orbit (blank dashed ellipse, NO arrow!) -->
+  <ellipse cx="325" cy="180" rx="275" ry="138" fill="none" stroke="#475569" stroke-width="3.5" stroke-dasharray="11,9"/>
+  <!-- Sun -->
+  <circle cx="325" cy="180" r="62" fill="#facc15" stroke="#ea580c" stroke-width="4"/>
+  <circle cx="325" cy="180" r="49" fill="#fde047"/>
+  <text x="325" y="190" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#7c2d12" text-anchor="middle">Güneş</text>
+  <!-- Moon orbit around Earth (blank dashed circle, NO arrow!) -->
+  <circle cx="600" cy="180" r="80" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8,7"/>
+  <!-- Earth -->
+  <circle cx="600" cy="180" r="28" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/>
+  <path d="M586,168 Q598,162 610,170 Q614,185 600,192 Q588,187 586,168 Z" fill="#22c55e"/>
+  <text x="600" y="242" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="#0f172a" text-anchor="middle">Dünya</text>
+  <!-- Moon -->
+  <circle cx="600" cy="100" r="15" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <text x="630" y="110" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="#0f172a" text-anchor="start">Ay</text>
+  <!-- Readable scale disclaimer (26px -> 10.3px on 390px) -->
+  <text x="360" y="366" font-family="Arial, sans-serif" font-size="26" font-style="italic" font-weight="700" fill="#334155" text-anchor="middle">Temsilîdir, ölçekli değildir.</text>
+</svg>

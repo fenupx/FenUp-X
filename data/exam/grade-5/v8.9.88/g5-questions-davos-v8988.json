@@ -1,0 +1,318 @@
+{
+  "version": "g5-davos-v8.9.88",
+  "grade": 5,
+  "retained_exclusions": {
+    "FB523-V1-E04-D2": [
+      "FB523-V1-E01",
+      "FB523-V1-E03"
+    ],
+    "FB524-V1-E01-D1": [
+      "FB524-V1-M01",
+      "FB524-V1-H02"
+    ]
+  },
+  "questions": [
+    {
+      "id": "FB523-V1-M02-D3",
+      "supersedes": "FB523-V1-M02-D2",
+      "grade": 5,
+      "outcome_id": "FB.5.2.3",
+      "difficulty": "medium",
+      "family_id": "FB.5.2.3-definition-units",
+      "skill": "tanımlama_ve_birim_karşılaştırma",
+      "title": "Kütle ve ağırlık kayıtlarında birim düzeltmesi ve karşılaştırma",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB523-V1-K01",
+        "FB523-V1-K02"
+      ],
+      "stem": "Dünya’daki aynı cisim için bir öğrencinin hatalı birimlerle tuttuğu iki kayıt şöyledir: K: “Cisimdeki madde miktarı: 2,5 N.” L: “Cisme etki eden yer çekimi kuvveti: 25 kg.” (Dünya’da 1 kg kütleye etki eden ağırlık yaklaşık 10 N’dur.) a) K ve L kayıtlarının hangi fiziksel özelliklere ait olduğunu belirterek aynı cisim için doğru birim ve değerlerle nasıl yazılması gerektiğini açıklayınız. b) Düzeltilen kütle ve ağırlık sayıları doğrudan karşılaştırılarak “bir özellik diğerinden büyüktür” denebilir mi? Gerekçesiyle yazınız.",
+      "sample_answer": "a) K kütle kaydıdır; birimi kilogram (kg) veya gramdır ve bu cisim için 2,5 kg olarak yazılmalıdır. L ağırlık kaydıdır; birimi newton (N) olup Dünya’da 2,5 kg kütleli bu cisim için yaklaşık 25 N olarak yazılmalıdır. b) Hayır, denemez; çünkü kütle ve ağırlık farklı fiziksel büyüklüklerdir ve birimleri (kg ile N) farklı olduğundan sayıları doğrudan büyüklük bakımından karşılaştırılamaz.",
+      "rubric": [
+        {
+          "id": "FB523-V1-M02-D3-P10-R1",
+          "text": "K’nin kütle (2,5 kg), L’nin ağırlık (yaklaşık 25 N) kaydı olduğunu doğru birim ve değerlerle düzeltir.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K02"
+          ],
+          "partial_points": 2,
+          "partial_description": "Özellik-birim eşleştirmesini doğru yapar ancak değerlerden yalnız birini düzeltir."
+        },
+        {
+          "id": "FB523-V1-M02-D3-P10-R2",
+          "text": "Kütle ve ağırlık sayılarının doğrudan “biri diğerinden büyüktür” diye karşılaştırılamayacağını belirtir.",
+          "points": 2,
+          "weight": 2,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K02"
+          ]
+        },
+        {
+          "id": "FB523-V1-M02-D3-P10-R3",
+          "text": "Kütle ve ağırlığın farklı fiziksel özellikler ve farklı birimler olduğunu gerekçe olarak açıklar.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB523-V1-K01",
+            "FB523-V1-K02"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB523-V1-M02-D3-P10-R1",
+            "text": "K’nin kütle (2,5 kg), L’nin ağırlık (yaklaşık 25 N) kaydı olduğunu doğru birim ve değerlerle düzeltir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ],
+            "partial_points": 2,
+            "partial_description": "Özellik-birim eşleştirmesini doğru yapar ancak değerlerden yalnız birini düzeltir."
+          },
+          {
+            "id": "FB523-V1-M02-D3-P10-R2",
+            "text": "Kütle ve ağırlık sayılarının doğrudan “biri diğerinden büyüktür” diye karşılaştırılamayacağını belirtir.",
+            "points": 2,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          },
+          {
+            "id": "FB523-V1-M02-D3-P10-R3",
+            "text": "Kütle ve ağırlığın farklı fiziksel özellikler ve farklı birimler olduğunu gerekçe olarak açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB523-V1-M02-D3-P15-R1",
+            "text": "K’nin kütle (2,5 kg), L’nin ağırlık (yaklaşık 25 N) kaydı olduğunu doğru birim ve değerlerle düzeltir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ],
+            "partial_points": 3,
+            "partial_description": "Özellik-birim eşleştirmesini doğru yapar ancak değerlerden yalnız birini düzeltir."
+          },
+          {
+            "id": "FB523-V1-M02-D3-P15-R2",
+            "text": "İki sayının doğrudan büyüklük bakımından karşılaştırılamayacağını belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          },
+          {
+            "id": "FB523-V1-M02-D3-P15-R3",
+            "text": "Farklı fiziksel büyüklükler ve farklı birimler olduğu gerekçesini açıklar.",
+            "points": 6,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB523-V1-M02-D3-P20-R1",
+            "text": "K’nin kütle (2,5 kg), L’nin ağırlık (yaklaşık 25 N) kaydı olduğunu doğru birim ve değerlerle düzeltir.",
+            "points": 8,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ],
+            "partial_points": 4,
+            "partial_description": "Özellik-birim eşleştirmesini doğru yapar ancak değerlerden yalnız birini düzeltir."
+          },
+          {
+            "id": "FB523-V1-M02-D3-P20-R2",
+            "text": "İki sayının doğrudan büyüklük bakımından karşılaştırılamayacağını belirtir.",
+            "points": 4,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          },
+          {
+            "id": "FB523-V1-M02-D3-P20-R3",
+            "text": "Farklı fiziksel büyüklükler ve farklı birimler olduğu gerekçesini açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB523-V1-K01",
+              "FB523-V1-K02"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB523-V1-E01",
+        "FB523-V1-E02",
+        "FB521-V2-E01-D1"
+      ],
+      "revision_note": "Davos 29 Aralık FB.5.2.3: Tutarsız 250 N / 2,5 kg yerine aynı cisimle tutarlı hatalı 2,5 N / 25 kg ve doğrusu 2,5 kg / yaklaşık 25 N kurgulandı."
+    },
+    {
+      "id": "FB524-V1-M02-D1",
+      "supersedes": "FB524-V1-M02",
+      "grade": 5,
+      "outcome_id": "FB.5.2.4",
+      "difficulty": "medium",
+      "family_id": "FB.5.2.4-daily-control",
+      "skill": "sürtünmeyi_azaltma_uygulaması_yorumlama",
+      "title": "Kutunun altında silindir kullanımı ve sürtünmenin azaltılması",
+      "allowed_points": [
+        10,
+        15,
+        20
+      ],
+      "return_card_ids": [
+        "FB524-V1-K05",
+        "FB524-V1-K06"
+      ],
+      "stem": "Bir öğrenci grubu aynı ağır ahşap kutuyu yatay tahta zeminde önce doğrudan iterek kaydırıyor (1. durum), ardından kutunun altına silindir biçimli kalemler yerleştirip aynı yatay zeminde itiyor (2. durum). İkinci durumda kutuyu hareket ettirmenin belirgin biçimde kolaylaştığı gözleniyor. a) İki durumdaki hareket biçimini karşılaştırarak silindirlerin sürtünme kuvvetinin hareketi zorlaştırıcı etkisini nasıl değiştirdiğini açıklayınız. b) Kutu 1. durumdaki gibi doğrudan tahta zeminde sürekli sürtülerek çekilseydi temas eden yüzeylerde zamanla nasıl bir değişim gözlenirdi? Bu durum sürtünmenin olumlu mu yoksa olumsuz mu etkisine örnektir?",
+      "sample_answer": "a) 1. durumda kutu zemin üzerinde kayarak ilerler; 2. durumda alttaki silindirler yuvarlanma hareketi yapar ve harekete karşı koyan sürtünme etkisi azaldığı için kutu daha kolay hareket ettirilir (sürtünme tamamen sıfırlanmaz, azalır). b) Temas eden yüzeyler zamanla aşınır ve yıpranır (ayrıca ısınabilir); bu durum sürtünme kuvvetinin olumsuz etkisine örnektir.",
+      "rubric": [
+        {
+          "id": "FB524-V1-M02-D1-P10-R1",
+          "text": "1. durumdaki kayma hareketi ile 2. durumdaki silindirlerin yuvarlanma hareketini karşılaştırır.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB524-V1-K05",
+            "FB524-V1-K06"
+          ]
+        },
+        {
+          "id": "FB524-V1-M02-D1-P10-R2",
+          "text": "Silindir kullanımının sürtünmenin hareketi zorlaştırıcı etkisini azalttığını (tamamen yok etmediğini) açıklar.",
+          "points": 4,
+          "weight": 4,
+          "return_card_ids": [
+            "FB524-V1-K05",
+            "FB524-V1-K06"
+          ]
+        },
+        {
+          "id": "FB524-V1-M02-D1-P10-R3",
+          "text": "Doğrudan sürtünmede yüzeylerin aşınacağını/yıpranacağını ve bunun sürtünmenin olumsuz etkisi olduğunu yazar.",
+          "points": 3,
+          "weight": 3,
+          "return_card_ids": [
+            "FB524-V1-K05",
+            "FB524-V1-K06"
+          ]
+        }
+      ],
+      "rubrics": {
+        "10": [
+          {
+            "id": "FB524-V1-M02-D1-P10-R1",
+            "text": "1. durumdaki kayma hareketi ile 2. durumdaki silindirlerin yuvarlanma hareketini karşılaştırır.",
+            "points": 3,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P10-R2",
+            "text": "Silindir kullanımının sürtünmenin hareketi zorlaştırıcı etkisini azalttığını açıklar.",
+            "points": 4,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P10-R3",
+            "text": "Doğrudan sürtünmede yüzeylerin aşınacağını/yıpranacağını ve bunun olumsuz etki olduğunu belirtir.",
+            "points": 3,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          }
+        ],
+        "15": [
+          {
+            "id": "FB524-V1-M02-D1-P15-R1",
+            "text": "1. durumdaki kayma hareketi ile 2. durumdaki silindirlerin yuvarlanma hareketini karşılaştırır.",
+            "points": 5,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P15-R2",
+            "text": "Silindir kullanımının sürtünmenin hareketi zorlaştırıcı etkisini azalttığını açıklar.",
+            "points": 5,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P15-R3",
+            "text": "Doğrudan sürtünmede yüzeylerin aşınacağını/yıpranacağını ve bunun olumsuz etki olduğunu belirtir.",
+            "points": 5,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          }
+        ],
+        "20": [
+          {
+            "id": "FB524-V1-M02-D1-P20-R1",
+            "text": "1. durumdaki kayma hareketi ile 2. durumdaki silindirlerin yuvarlanma hareketini karşılaştırır.",
+            "points": 6,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P20-R2",
+            "text": "Silindir kullanımının sürtünmenin hareketi zorlaştırıcı etkisini azalttığını açıklar.",
+            "points": 8,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          },
+          {
+            "id": "FB524-V1-M02-D1-P20-R3",
+            "text": "Doğrudan sürtünmede yüzeylerin aşınacağını/yıpranacağını ve bunun olumsuz etki olduğunu belirtir.",
+            "points": 6,
+            "return_card_ids": [
+              "FB524-V1-K05",
+              "FB524-V1-K06"
+            ]
+          }
+        ]
+      },
+      "incompatible_with": [
+        "FB524-V1-E04"
+      ],
+      "revision_note": "Davos 29 Aralık FB.5.2.4: İlgisiz ikinci durum (kalem-kâğıt çizgisi) kaldırılarak tek bağlamda MEB s.83 kutu-silindir etkinliği korundu."
+    }
+  ]
+}

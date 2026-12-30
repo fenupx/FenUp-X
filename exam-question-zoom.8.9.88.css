@@ -1,0 +1,207 @@
+.exam-question-zoom-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-block: 4px 8px;
+}
+
+.exam-question-zoom {
+    min-height: 44px;
+    padding: 6px 12px;
+    border: 1px solid #64748b;
+    border-radius: 7px;
+    background: #17263a;
+    color: #e7f6ff;
+    font: inherit;
+    font-size: .85rem;
+    cursor: pointer;
+}
+
+.exam-question-zoom:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+}
+
+/* Keep a wide question table from enlarging the image's grid track on phones. */
+#scene-yazili .exam-qgrid > * {
+    min-width: 0;
+}
+
+/* Preserve genuine LF line breaks (a/b/c sub-items) in question stems across viewports and print preview. */
+#scene-yazili .exam-question-item .exam-body-p,
+#scene-yazili .practice-card .exam-body-p,
+#exam-print-sheet .print-q-stem {
+    white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+    #scene-yazili .exam-qgrid .exam-table th,
+    #scene-yazili .exam-qgrid .exam-table td {
+        min-width: 0;
+        padding: 6px;
+    }
+}
+
+/* R17-UX: Readable left-aligned rubric criteria with full mobile text width, >=44px touch targets, and visible keyboard focus. */
+#scene-yazili #eval-partial-breakdown .eval-criteria-list {
+    text-align: left;
+}
+
+#scene-yazili #eval-partial-breakdown .exam-criterion-item {
+    text-align: left !important;
+    align-items: flex-start !important;
+    min-height: 44px;
+}
+
+#scene-yazili #eval-partial-breakdown .exam-criterion-checkbox {
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    clip-path: inset(50%) !important;
+}
+
+#scene-yazili #eval-partial-breakdown .exam-criterion-item:focus-within {
+    outline: 2px solid #38bdf8 !important;
+    outline-offset: 2px !important;
+}
+
+#scene-yazili #eval-partial-breakdown .criterion-custom-box {
+    margin-top: 2px;
+}
+
+#scene-yazili #eval-partial-breakdown .criterion-body,
+#scene-yazili #eval-partial-breakdown .criterion-text {
+    text-align: left !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 640px) {
+    #scene-yazili #eval-partial-breakdown {
+        padding: 12px 10px !important;
+    }
+
+    #scene-yazili #eval-partial-breakdown .exam-criterion-item:not(.grade6-partial-criterion) {
+        display: grid !important;
+        grid-template-columns: 24px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 10px !important;
+        row-gap: 6px !important;
+        align-items: start !important;
+        padding: 12px 12px !important;
+    }
+
+    #scene-yazili #eval-partial-breakdown .exam-criterion-item:not(.grade6-partial-criterion) .criterion-custom-box {
+        grid-column: 1;
+        grid-row: 1;
+        margin-top: 2px;
+    }
+
+    #scene-yazili #eval-partial-breakdown .exam-criterion-item:not(.grade6-partial-criterion) .criterion-body {
+        grid-column: 2;
+        grid-row: 1;
+        width: 100%;
+    }
+
+    #scene-yazili #eval-partial-breakdown .exam-criterion-item:not(.grade6-partial-criterion) .criterion-point-badge {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: end;
+        font-size: 0.8rem;
+        padding: 3px 9px;
+    }
+
+    #scene-yazili #eval-partial-breakdown .grade6-partial-criterion {
+        padding: 12px !important;
+        gap: 8px !important;
+    }
+
+    #scene-yazili #eval-partial-breakdown .grade6-partial-criterion .criterion-body {
+        flex: 1 1 100%;
+    }
+
+    #scene-yazili #eval-partial-breakdown .grade6-partial-criterion .exam-select {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+
+/* R17-Board-Scroll: Stable single scroll owner per mode + ETAP/smartboard touch-action pan-y. */
+@media (min-width: 821px) {
+    /* Standalone class rule (no :has in selector list) for older ETAP browsers. */
+    #scene-yazili.study-active.quick-stream-active:not(.is-hidden) {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    /* Separate progressive-enhancement fallback for modern browsers. */
+    #scene-yazili.study-active:not(.is-hidden):has(#exam-view-study.quick-stream:not(.fullscreen-study-active)) {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    #scene-yazili.study-active:not(.is-hidden) #exam-view-study.quick-stream:not(.fullscreen-study-active),
+    #scene-yazili.study-active:not(.is-hidden) #exam-view-study.quick-stream:not(.fullscreen-study-active) .exam-cards-layout {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+}
+
+#exam-view-study.quick-stream:not(.fullscreen-study-active) #exam-card-article {
+    touch-action: pan-y;
+}
+
+body.exam-fullscreen-open {
+    touch-action: pan-y !important;
+}
+
+#exam-view-study#exam-view-study.quick-stream.fullscreen-study-active .exam-cards-layout {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+}
+
+#exam-view-study#exam-view-study.quick-stream.fullscreen-study-active #exam-card-article {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y !important;
+    overscroll-behavior-y: contain;
+}
+
+#exam-view-study#exam-view-study.quick-stream.fullscreen-study-active .study-card-content-area.quick-section {
+    display: block !important;
+    justify-content: initial !important;
+    flex: 0 0 auto !important;
+    overflow: visible !important;
+}
+
+#exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .exam-cards-layout {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    overflow: hidden !important;
+}
+
+#exam-view-study#exam-view-study.fullscreen-study-active #exam-card-article.comprehensive-mode {
+    height: 100% !important;
+    max-height: 100% !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y !important;
+    overscroll-behavior-y: contain;
+}

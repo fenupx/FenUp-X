@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="516" viewBox="0 0 540 516">
+  <rect width="540" height="516" fill="#ffffff"/>
+  <!-- K Dynamometer (0-10 N, 10 equal ticks, pointer at 6 N = y 264) -->
+  <rect x="26" y="14" width="218" height="46" rx="10" fill="#0f172a"/>
+  <text x="135" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">K (0–10 N)</text>
+  <circle cx="135" cy="76" r="10" fill="none" stroke="#475569" stroke-width="3.5"/>
+  <rect x="64" y="88" width="152" height="298" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="78" y="102" width="38" height="270" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M 97 105 L 97 111 L 85.0 119.1 L 109.0 127.1 L 85.0 135.2 L 109.0 143.2 L 85.0 151.3 L 109.0 159.3 L 85.0 167.4 L 109.0 175.4 L 85.0 183.5 L 109.0 191.6 L 85.0 199.6 L 109.0 207.7 L 85.0 215.7 L 109.0 223.8 L 85.0 231.8 L 109.0 239.9 L 85.0 247.9 L 109.0 256.0 L 97 262" fill="none" stroke="#334155" stroke-width="2.8" stroke-linejoin="round"/>
+  <line x1="97" y1="264" x2="97" y2="386" stroke="#475569" stroke-width="3"/>
+  <line x1="128" y1="114" x2="162" y2="114" stroke="#0f172a" stroke-width="3"/><text x="172" y="122" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">0</text><line x1="138" y1="139" x2="162" y2="139" stroke="#0f172a" stroke-width="1.8"/><line x1="128" y1="164" x2="162" y2="164" stroke="#0f172a" stroke-width="3"/><text x="172" y="172" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">2</text><line x1="138" y1="189" x2="162" y2="189" stroke="#0f172a" stroke-width="1.8"/><line x1="128" y1="214" x2="162" y2="214" stroke="#0f172a" stroke-width="3"/><text x="172" y="222" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">4</text><line x1="138" y1="239" x2="162" y2="239" stroke="#0f172a" stroke-width="1.8"/><line x1="128" y1="264" x2="162" y2="264" stroke="#0f172a" stroke-width="3"/><text x="172" y="272" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">6</text><line x1="138" y1="289" x2="162" y2="289" stroke="#0f172a" stroke-width="1.8"/><line x1="128" y1="314" x2="162" y2="314" stroke="#0f172a" stroke-width="3"/><text x="172" y="322" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">8</text><line x1="138" y1="339" x2="162" y2="339" stroke="#0f172a" stroke-width="1.8"/><line x1="128" y1="364" x2="162" y2="364" stroke="#0f172a" stroke-width="3"/><text x="172" y="372" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">10</text>
+  <line x1="80" y1="264" x2="164" y2="264" stroke="#dc2626" stroke-width="5"/>
+  <polygon points="116,256 132,264 116,272" fill="#dc2626"/>
+  <path d="M135,386 L135,408 Q135,420 125,420" fill="none" stroke="#475569" stroke-width="3.5"/>
+  <rect x="97" y="420" width="76" height="68" rx="10" fill="#fbbf24" stroke="#b45309" stroke-width="3"/>
+  <text x="135" y="466" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" text-anchor="middle">P</text>
+
+  <!-- L Dynamometer (0-20 N, 10 equal ticks, pointer at 6 N = 3rd tick y 189) -->
+  <rect x="294" y="14" width="218" height="46" rx="10" fill="#0f172a"/>
+  <text x="403" y="46" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">L (0–20 N)</text>
+  <circle cx="403" cy="76" r="10" fill="none" stroke="#475569" stroke-width="3.5"/>
+  <rect x="328" y="88" width="152" height="298" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="342" y="102" width="38" height="270" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M 361 105 L 361 111 L 349.0 115.4 L 373.0 119.8 L 349.0 124.1 L 373.0 128.5 L 349.0 132.9 L 373.0 137.3 L 349.0 141.6 L 373.0 146.0 L 349.0 150.4 L 373.0 154.8 L 349.0 159.1 L 373.0 163.5 L 349.0 167.9 L 373.0 172.3 L 349.0 176.6 L 373.0 181.0 L 361 187" fill="none" stroke="#1e293b" stroke-width="3.8" stroke-linejoin="round"/>
+  <line x1="361" y1="189" x2="361" y2="386" stroke="#475569" stroke-width="3"/>
+  <line x1="392" y1="114" x2="426" y2="114" stroke="#0f172a" stroke-width="3"/><text x="436" y="122" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">0</text><line x1="402" y1="139" x2="426" y2="139" stroke="#0f172a" stroke-width="1.8"/><line x1="392" y1="164" x2="426" y2="164" stroke="#0f172a" stroke-width="3"/><text x="436" y="172" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">4</text><line x1="402" y1="189" x2="426" y2="189" stroke="#0f172a" stroke-width="1.8"/><line x1="392" y1="214" x2="426" y2="214" stroke="#0f172a" stroke-width="3"/><text x="436" y="222" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">8</text><line x1="402" y1="239" x2="426" y2="239" stroke="#0f172a" stroke-width="1.8"/><line x1="392" y1="264" x2="426" y2="264" stroke="#0f172a" stroke-width="3"/><text x="436" y="272" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">12</text><line x1="402" y1="289" x2="426" y2="289" stroke="#0f172a" stroke-width="1.8"/><line x1="392" y1="314" x2="426" y2="314" stroke="#0f172a" stroke-width="3"/><text x="436" y="322" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">16</text><line x1="402" y1="339" x2="426" y2="339" stroke="#0f172a" stroke-width="1.8"/><line x1="392" y1="364" x2="426" y2="364" stroke="#0f172a" stroke-width="3"/><text x="436" y="372" font-family="Arial, sans-serif" font-size="23" font-weight="800" fill="#0f172a">20</text>
+  <line x1="344" y1="189" x2="428" y2="189" stroke="#dc2626" stroke-width="5"/>
+  <polygon points="380,181 396,189 380,197" fill="#dc2626"/>
+  <path d="M403,386 L403,408 Q403,420 393,420" fill="none" stroke="#475569" stroke-width="3.5"/>
+  <rect x="365" y="420" width="76" height="68" rx="10" fill="#fbbf24" stroke="#b45309" stroke-width="3"/>
+  <text x="403" y="466" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" text-anchor="middle">P</text>
+</svg>

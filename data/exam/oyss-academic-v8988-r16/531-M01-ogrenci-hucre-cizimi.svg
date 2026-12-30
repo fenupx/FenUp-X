@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <!-- Sketch 1 (Left): Unclosed outer boundary + nucleus OUTSIDE -->
+  <rect x="16" y="16" width="332" height="348" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+  <circle cx="56" cy="56" r="26" fill="#0f172a"/>
+  <text x="56" y="67" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+  <!-- Cytoplasm fill (same soft tint) -->
+  <circle cx="176" cy="206" r="96" fill="#fef3c7"/>
+  <!-- Open/unclosed boundary arc (clear wide gap on upper-right) -->
+  <path d="M 244 138 A 96 96 0 1 0 264 244" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <!-- Nucleus drawn OUTSIDE the open boundary -->
+  <circle cx="288" cy="144" r="30" fill="#a855f7" stroke="#6b21a8" stroke-width="4"/>
+  <circle cx="288" cy="144" r="10" fill="#581c87"/>
+
+  <!-- Sketch 2 (Right): Closed membrane + cytoplasm & nucleus INSIDE -->
+  <rect x="372" y="16" width="332" height="348" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+  <circle cx="412" cy="56" r="26" fill="#0f172a"/>
+  <text x="412" y="67" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+  <!-- Closed membrane + cytoplasm fill -->
+  <circle cx="538" cy="206" r="96" fill="#fef3c7" stroke="#b45309" stroke-width="6"/>
+  <!-- Nucleus cleanly INSIDE -->
+  <circle cx="538" cy="206" r="30" fill="#a855f7" stroke="#6b21a8" stroke-width="4"/>
+  <circle cx="538" cy="206" r="10" fill="#581c87"/>
+</svg>

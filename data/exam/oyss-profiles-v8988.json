@@ -1,0 +1,1639 @@
+{
+  "version": "oyss-v1-8.9.88",
+  "profile_id": "oyss",
+  "profile_label": "OYSS Tarzı Yazılı Provası",
+  "target_pool_per_outcome": {
+    "easy": 6,
+    "medium": 6,
+    "hard": 4,
+    "total": 16,
+    "note": "Bağımsız özgün soru hedefi; akademik üretim ve Astra denetimi ayrı yürütülür (sahte varyantla doldurma yapılmaz)."
+  },
+  "profiles_by_question_count": {
+    "6": {
+      "question_count": 6,
+      "counts": {
+        "easy": 2,
+        "medium": 3,
+        "hard": 1
+      },
+      "point_ranges": {
+        "easy": [
+          10,
+          15
+        ],
+        "medium": [
+          15,
+          20
+        ],
+        "hard": [
+          20,
+          25
+        ]
+      },
+      "default_balanced_points": {
+        "easy": [
+          15,
+          15
+        ],
+        "medium": [
+          16,
+          17,
+          17
+        ],
+        "hard": [
+          20
+        ]
+      },
+      "verification_status": "provisional_configurable_default",
+      "is_official_fen_proven": false,
+      "source": "MEB OYSS Uygulama Kılavuzu (Aralık 2026, basılı s.11 ve s.14, 6 soruluk Matematik örneği puan aralığı) — Fen Bilimleri 6 soruluk resmî profil henüz kanıtlanmadığından ayarlanabilir FenUp X varsayılanıdır."
+    },
+    "7": {
+      "question_count": 7,
+      "counts": {
+        "easy": 2,
+        "medium": 3,
+        "hard": 2
+      },
+      "point_ranges": {
+        "easy": [
+          5,
+          10
+        ],
+        "medium": [
+          10,
+          15
+        ],
+        "hard": [
+          15,
+          20
+        ]
+      },
+      "default_balanced_points": {
+        "easy": [
+          10,
+          10
+        ],
+        "medium": [
+          15,
+          15,
+          15
+        ],
+        "hard": [
+          17,
+          18
+        ]
+      },
+      "verification_status": "partial_verified_total_only",
+      "is_official_fen_proven": false,
+      "source": "Kullanıcının 7 soruluk Fen ekranlarında yalnızca toplam zorluk sayısı (2K/3O/2Z) ve zorluk puan aralıkları (5–10 / 10–15 / 15–20) doğrulandı; okula özel seçim/soru kullanılmadı."
+    },
+    "8": {
+      "question_count": 8,
+      "counts": {
+        "easy": 3,
+        "medium": 3,
+        "hard": 2
+      },
+      "point_ranges": {
+        "easy": [
+          5,
+          10
+        ],
+        "medium": [
+          10,
+          15
+        ],
+        "hard": [
+          15,
+          20
+        ]
+      },
+      "default_balanced_points": {
+        "easy": [
+          10,
+          10,
+          10
+        ],
+        "medium": [
+          13,
+          13,
+          14
+        ],
+        "hard": [
+          15,
+          15
+        ]
+      },
+      "verification_status": "partial_verified_total_only",
+      "is_official_fen_proven": false,
+      "source": "Kullanıcının 8 soruluk Fen ekranlarında yalnızca toplam zorluk sayısı (3K/3O/2Z) ve zorluk puan aralıkları (5–10 / 10–15 / 15–20) doğrulandı; okula özel seçim/soru kullanılmadı."
+    },
+    "9": {
+      "question_count": 9,
+      "counts": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 2
+      },
+      "point_ranges": {
+        "easy": [
+          5,
+          10
+        ],
+        "medium": [
+          10,
+          15
+        ],
+        "hard": [
+          15,
+          20
+        ]
+      },
+      "default_balanced_points": {
+        "easy": [
+          8,
+          9,
+          9
+        ],
+        "medium": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "hard": [
+          15,
+          15
+        ]
+      },
+      "verification_status": "provisional_configurable_default",
+      "is_official_fen_proven": false,
+      "source": "Fen Bilimleri 9 soruluk resmî profil henüz kanıtlanmadığından 7–8 soruluk Fen puan aralıklarıyla uyumlu ayarlanabilir FenUp X varsayılanıdır."
+    }
+  },
+  "scenario_overrides": {},
+  "question_metadata": {
+    "FB512-V2-E01": {
+      "family_id": "FB.5.1.2-light-satellite",
+      "skill": "kavram_yanılgısı_düzeltme"
+    },
+    "FB512-V2-M01": {
+      "family_id": "FB.5.1.2-craters",
+      "skill": "veri_ve_atmosfer_ilişkilendirme"
+    },
+    "FB512-V2-M02": {
+      "family_id": "FB.5.1.2-synchronous-model",
+      "skill": "model_sınırlılığı_analizi"
+    },
+    "FB512-V2-M03": {
+      "family_id": "FB.5.1.2-synchronous-model",
+      "skill": "eşdönme_model_çıkarımı"
+    },
+    "FB512-V2-M04": {
+      "family_id": "FB.5.1.2-surface-water-evidence",
+      "skill": "kanıt_genelleme_sorgulama"
+    },
+    "FB512-V2-H02": {
+      "family_id": "FB.5.1.2-lunar-base-conditions",
+      "skill": "çoklu_koşul_ve_kanıt_değerlendirme"
+    },
+    "FB512-V2-E02": {
+      "family_id": "FB.5.1.2-craters",
+      "skill": "nitelik_tanımlama"
+    },
+    "FB512-V2-E03": {
+      "family_id": "FB.5.1.2-footprints-atmosphere",
+      "skill": "nedensel_açıklama"
+    },
+    "FB512-V2-E06": {
+      "family_id": "FB.5.1.2-thermal-weathering",
+      "skill": "etki_sonuç_açıklama"
+    },
+    "FB513-V2-E04": {
+      "family_id": "FB.5.1.3-intermediate-phases",
+      "skill": "ara_evre_tanımlama"
+    },
+    "FB513-V2-M04": {
+      "family_id": "FB.5.1.3-shadow-misconception",
+      "skill": "model_hatası_ve_yanılgı_çözümleme"
+    },
+    "FB513-V2-H02": {
+      "family_id": "FB.5.1.3-dual-light-direction",
+      "skill": "değişken_yönü_model_karşılaştırma"
+    },
+    "FB514-V2-E03": {
+      "family_id": "FB.5.1.4-ccw-arrows",
+      "skill": "hareket_yönü_gösterme"
+    },
+    "FB514-V2-M01": {
+      "family_id": "FB.5.1.4-flawed-model-fix",
+      "skill": "hatalı_model_düzeltme"
+    },
+    "FB514-V2-M02": {
+      "family_id": "FB.5.1.4-mechanical-arm-design",
+      "skill": "mekanik_model_tasarlama"
+    },
+    "FB521-V2-E04": {
+      "family_id": "FB.5.2.1-visual-scale-20n",
+      "skill": "görselden_ölçek_okuma"
+    },
+    "FB521-V2-E05": {
+      "family_id": "FB.5.2.1-zero-check-range-pick",
+      "skill": "uygun_ölçüm_aracı_seçme"
+    },
+    "FB521-V2-M01": {
+      "family_id": "FB.5.2.1-zero-check-range-pick",
+      "skill": "hassasiyet_ve_kapasite_karşılaştırma"
+    },
+    "FB521-V2-H01": {
+      "family_id": "FB.5.2.1-calibration-cross-check",
+      "skill": "kalibrasyon_çizelgesi_çözümleme"
+    },
+    "FB521-V2-H02": {
+      "family_id": "FB.5.2.1-interpolation-precision",
+      "skill": "ara_değer_ve_hassasiyet_muhakemesi"
+    },
+    "FB521-V2-E01-D1": {
+      "family_id": "FB.5.2.1-basic-scale-unit",
+      "skill": "ölçek_okuma_ve_birim"
+    },
+    "FB513-V2-H01-D1": {
+      "family_id": "FB.5.1.3-multi-record-identify",
+      "skill": "çoklu_gözlem_yapılandırma"
+    },
+    "FB513-V2-E01-D1": {
+      "family_id": "FB.5.1.3-lamp-ball-model",
+      "skill": "model_kurma"
+    },
+    "FB514-V2-E01-D1": {
+      "family_id": "FB.5.1.4-size-everyday-objects",
+      "skill": "büyüklük_sıralama_ve_eşleştirme"
+    },
+    "FB514-V2-E05-D1": {
+      "family_id": "FB.5.1.4-apparent-sun-motion",
+      "skill": "görünür_hareket_açıklama"
+    },
+    "FB513-V2-E03-D1": {
+      "family_id": "FB.5.1.3-orbit-diagram-phases",
+      "skill": "yörünge_şeması_okuma"
+    },
+    "FB513-V2-E06-D1": {
+      "family_id": "FB.5.1.3-mixed-cards-sequence",
+      "skill": "görsel_sıralama_ve_tamamlama"
+    },
+    "FB513-V2-M02-D1": {
+      "family_id": "FB.5.1.3-calendar-multiweek",
+      "skill": "takvim_verisiyle_çıkarım"
+    },
+    "FB513-V2-M03-D1": {
+      "family_id": "FB.5.1.3-27d-vs-29d-cycle",
+      "skill": "süre_farkı_ve_takvim_analizi"
+    },
+    "FB514-V2-E06-D1": {
+      "family_id": "FB.5.1.4-four-numbered-motions",
+      "skill": "şema_üzerinde_sınıflandırma"
+    },
+    "FB521-V2-E02-D1": {
+      "family_id": "FB.5.2.1-force-effects-and-read",
+      "skill": "kuvvet_etkisi_belirleme"
+    },
+    "FB521-V2-M02-D1": {
+      "family_id": "FB.5.2.1-spring-thickness-material",
+      "skill": "yay_özelliği_değişken_analizi"
+    },
+    "FB521-V2-M03-D1": {
+      "family_id": "FB.5.2.1-force-effects-and-read",
+      "skill": "iddia_çürütme_ve_veri_okuma"
+    },
+    "FB512-V2-E04-D2": {
+      "family_id": "FB.5.1.2-three-motions-durations",
+      "skill": "süre_ve_hareket_eşleştirme"
+    },
+    "FB512-V2-E05-D2": {
+      "family_id": "FB.5.1.2-daytime-visibility",
+      "skill": "gözlem_kaydı_yorumlama"
+    },
+    "FB513-V2-E02-D2": {
+      "family_id": "FB.5.1.3-main-phase-order-draw",
+      "skill": "evre_sıralama_ve_çizim"
+    },
+    "FB513-V2-E05-D2": {
+      "family_id": "FB.5.1.3-calendar-1week-predict",
+      "skill": "zaman_aralığıyla_tahmin"
+    },
+    "FB513-V2-M01-D2": {
+      "family_id": "FB.5.1.3-lamp-ball-model",
+      "skill": "model_konum_tasarımı"
+    },
+    "FB514-V2-E02-D2": {
+      "family_id": "FB.5.1.4-size-everyday-objects",
+      "skill": "model_geliştirme_ok_ekleme"
+    },
+    "FB514-V2-E04-D2": {
+      "family_id": "FB.5.1.4-earth-durations",
+      "skill": "süre_ve_yörünge_modelleme"
+    },
+    "FB514-V2-M03-D2": {
+      "family_id": "FB.5.1.4-apparent-size-distance",
+      "skill": "uzaklık_görünür_boyut_sorgulama"
+    },
+    "FB514-V2-M04-D2": {
+      "family_id": "FB.5.1.4-earth-durations",
+      "skill": "kavram_yanılgısı_düzeltme"
+    },
+    "FB514-V2-H02-D2": {
+      "family_id": "FB.5.1.4-scale-limitation",
+      "skill": "ölçek_ve_model_sınırlılığı_analizi"
+    },
+    "FB521-V2-E03-D2": {
+      "family_id": "FB.5.2.1-elastic-limit-damage",
+      "skill": "esneklik_sınırı_yorumlama"
+    },
+    "FB521-V2-E06-D2": {
+      "family_id": "FB.5.2.1-extension-table",
+      "skill": "tablo_örüntüsü_çıkarımı"
+    },
+    "FB521-V2-M04-D2": {
+      "family_id": "FB.5.2.1-zero-check-range-pick",
+      "skill": "yanılgı_değerlendirme_ve_karşılaştırma"
+    },
+    "FB512-V2-H01-D1": {
+      "family_id": "FB.5.1.2-synchronous-model",
+      "skill": "model_hatası_düzeltme"
+    },
+    "FB514-V2-H01-D1": {
+      "family_id": "FB.5.1.4-flawed-model-fix",
+      "skill": "çoklu_model_kusuru_değerlendirme"
+    },
+    "FB523-V1-E01": {
+      "family_id": "FB.5.2.3-definition-units",
+      "skill": "ölçüm_aracı_ve_birim_eşleştirme"
+    },
+    "FB523-V1-E02": {
+      "family_id": "FB.5.2.3-conceptual-distinction",
+      "skill": "kavramsal_fark_açıklama"
+    },
+    "FB523-V1-E03": {
+      "family_id": "FB.5.2.3-earth-location",
+      "skill": "konum_etkisi_yorumlama"
+    },
+    "FB523-V1-H01": {
+      "family_id": "FB.5.2.3-controlled-comparison",
+      "skill": "kontrollü_karşılaştırma_analizi"
+    },
+    "FB523-V1-H02": {
+      "family_id": "FB.5.2.3-earth-location",
+      "skill": "hipotez_sınama_tasarımı"
+    },
+    "FB524-V1-E02": {
+      "family_id": "FB.5.2.4-air-resistance",
+      "skill": "hava_direnci_gözlem_tahmini"
+    },
+    "FB524-V1-E03": {
+      "family_id": "FB.5.2.4-water-resistance",
+      "skill": "su_direnci_ve_tasarım_açıklama"
+    },
+    "FB524-V1-E04": {
+      "family_id": "FB.5.2.4-daily-control",
+      "skill": "günlük_uygulama_sınıflandırma"
+    },
+    "FB524-V1-M01": {
+      "family_id": "FB.5.2.4-surface-stopping",
+      "skill": "ölçüm_verisi_sıralama_ve_sabit_değişken"
+    },
+    "FB524-V1-M02-D1": {
+      "family_id": "FB.5.2.4-daily-control",
+      "skill": "sürtünmeyi_azaltma_uygulaması_yorumlama"
+    },
+    "FB524-V1-H01": {
+      "family_id": "FB.5.2.4-air-resistance",
+      "skill": "model_amacı_ve_ölçüm_planlama"
+    },
+    "FB524-V1-H02": {
+      "family_id": "FB.5.2.4-surface-stopping",
+      "skill": "deney_hatası_ve_değişken_kontrolü"
+    },
+    "FB531-V1-E03": {
+      "family_id": "FB.5.3.1-plant-vs-animal-model",
+      "skill": "model_üzerinde_sınıflandırma"
+    },
+    "FB531-V1-E04": {
+      "family_id": "FB.5.3.1-vacuole-comparison",
+      "skill": "organel_karşılaştırma"
+    },
+    "FB531-V1-M01": {
+      "family_id": "FB.5.3.1-plant-vs-animal-model",
+      "skill": "kanıtla_hücre_ayırt_etme"
+    },
+    "FB531-V1-H01": {
+      "family_id": "FB.5.3.1-organelle-inference",
+      "skill": "genelleme_çürütme_ve_görev_analizi"
+    },
+    "FB531-V1-H02": {
+      "family_id": "FB.5.3.1-poster-error-onion",
+      "skill": "model_hatası_ve_soğan_zarı_muhakemesi"
+    },
+    "FB532-V1-E01": {
+      "family_id": "FB.5.3.2-hierarchy-order",
+      "skill": "hiyerarşi_tamamlama"
+    },
+    "FB532-V1-E02": {
+      "family_id": "FB.5.3.2-analogy",
+      "skill": "analoji_yorumlama"
+    },
+    "FB532-V1-E03": {
+      "family_id": "FB.5.3.2-hierarchy-order",
+      "skill": "örnek_sıralama"
+    },
+    "FB532-V1-E04": {
+      "family_id": "FB.5.3.2-hierarchy-order",
+      "skill": "bütünden_parçaya_sıralama"
+    },
+    "FB532-V1-M01": {
+      "family_id": "FB.5.3.2-analogy",
+      "skill": "özgün_analoji_üretme"
+    },
+    "FB532-V1-M02": {
+      "family_id": "FB.5.3.2-system-harmony",
+      "skill": "kavram_yanılgısı_düzeltme"
+    },
+    "FB532-V1-H01": {
+      "family_id": "FB.5.3.2-hierarchy-order",
+      "skill": "model_sınırlılığı_ve_hiyerarşi"
+    },
+    "FB532-V1-H02": {
+      "family_id": "FB.5.3.2-analogy",
+      "skill": "analoji_hatası_ve_sınır_değerlendirme"
+    },
+    "FB523-V1-M01-D1": {
+      "family_id": "FB.5.2.3-earth-moon-ratio",
+      "skill": "dünya_ay_oranı_hesap_yorumlama"
+    },
+    "FB524-V1-E01-D1": {
+      "family_id": "FB.5.2.4-surface-stopping",
+      "skill": "yüzey_pürüzlülüğü_ve_yön_belirleme"
+    },
+    "FB531-V1-E02-D1": {
+      "family_id": "FB.5.3.1-basic-three-parts",
+      "skill": "temel_kısım_tanımlama"
+    },
+    "FB531-V1-E01-D1": {
+      "family_id": "FB.5.3.1-microscope-parts",
+      "skill": "mikroskop_bölümü_ve_gözlem"
+    },
+    "FB531-V1-M02-D1": {
+      "family_id": "FB.5.3.1-organelle-analogy",
+      "skill": "analoji_kurma_ve_eşleştirme"
+    },
+    "FB523-V1-M02-D3": {
+      "family_id": "FB.5.2.3-definition-units",
+      "skill": "tanımlama_ve_birim_karşılaştırma"
+    },
+    "FB523-V1-E04-D2": {
+      "family_id": "FB.5.2.3-earth-location",
+      "skill": "yükseklik_sıralama_ve_karşılaştırma"
+    },
+    "FB611-V2-E03": {
+      "family_id": "FB.6.1.1-volume-extremes",
+      "skill": "hacim_uç_değer_karşılaştırma"
+    },
+    "FB611-V2-E04": {
+      "family_id": "FB.6.1.1-rings-comparison",
+      "skill": "halka_özelliği_karşılaştırma"
+    },
+    "FB611-V2-M02": {
+      "family_id": "FB.6.1.1-order-diagram",
+      "skill": "şema_üzerinde_sıra_ve_grup_karşılaştırma"
+    },
+    "FB611-V2-M04": {
+      "family_id": "FB.6.1.1-clue-cards",
+      "skill": "ipucu_verilerinden_gezegen_çıkarımı"
+    },
+    "FB613-V2-M02": {
+      "family_id": "FB.6.1.3-every-month-tilt",
+      "skill": "küresel_görünürlük_ve_sıklık_yanılgısı"
+    },
+    "FB613-V2-M04": {
+      "family_id": "FB.6.1.3-table-complete",
+      "skill": "karşılaştırma_tablosu_yapılandırma"
+    },
+    "FB613-V2-H01": {
+      "family_id": "FB.6.1.3-root-v2-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB621-V2-E02": {
+      "family_id": "FB.6.2.1-same-dir-sum",
+      "skill": "aynı_yönlü_bileşke_bulma"
+    },
+    "FB621-V2-E03": {
+      "family_id": "FB.6.2.1-opp-dir-diff",
+      "skill": "zıt_yönlü_bileşke_bulma"
+    },
+    "FB621-V2-E05": {
+      "family_id": "FB.6.2.1-equilibrant-from-R",
+      "skill": "dengeleyici_kuvvet_tanımlama"
+    },
+    "FB621-V2-M01": {
+      "family_id": "FB.6.2.1-three-force-grid",
+      "skill": "çoklu_kuvvet_ve_vektör_çizimi"
+    },
+    "FB621-V2-M03": {
+      "family_id": "FB.6.2.1-reverse-equilibrant",
+      "skill": "dengeleyiciden_bileşke_çıkarımı"
+    },
+    "FB621-V2-M04": {
+      "family_id": "FB.6.2.1-workers-friction-net",
+      "skill": "günlük_durum_net_kuvvet_analizi"
+    },
+    "FB621-V2-H01": {
+      "family_id": "FB.6.2.1-unknown-force-solve",
+      "skill": "bilinmeyen_kuvvet_muhakemesi"
+    },
+    "FB622-V2-E02": {
+      "family_id": "FB.6.2.2-moving-zero-net",
+      "skill": "hareketli_cisimde_sıfır_bileşke_yorumlama"
+    },
+    "FB622-V2-E03": {
+      "family_id": "FB.6.2.2-stationary-tug",
+      "skill": "durgun_cisimde_zıt_çekiş_analizi"
+    },
+    "FB622-V2-E06": {
+      "family_id": "FB.6.2.2-four-daily-cases",
+      "skill": "günlük_hareket_durumu_sınıflandırma"
+    },
+    "FB622-V2-M02": {
+      "family_id": "FB.6.2.2-stationary-tug",
+      "skill": "iki_denemeli_çekiş_karşılaştırma"
+    },
+    "FB622-V2-M03": {
+      "family_id": "FB.6.2.2-experiment-plan",
+      "skill": "deney_malzemesi_ve_tahmin_oluşturma"
+    },
+    "FB622-V2-M04": {
+      "family_id": "FB.6.2.2-moving-zero-net",
+      "skill": "kavram_yanılgısı_çürütme"
+    },
+    "FB622-V2-H02": {
+      "family_id": "FB.6.2.2-flawed-surface-test",
+      "skill": "hatalı_deney_tasarımı_eleştirisi"
+    },
+    "FB623-V2-E04": {
+      "family_id": "FB.6.2.3-scalar-vs-vector-note",
+      "skill": "yönlü_ve_yönsüz_kayıt_ayırt_etme"
+    },
+    "FB623-V2-E06": {
+      "family_id": "FB.6.2.3-compare-concepts",
+      "skill": "benzerlik_ve_farklılık_yazma"
+    },
+    "FB623-V2-M03": {
+      "family_id": "FB.6.2.3-curved-path-velocity",
+      "skill": "örnekle_genelleme_sorgulama"
+    },
+    "FB623-V2-M04": {
+      "family_id": "FB.6.2.3-scalar-vs-vector-note",
+      "skill": "haber_kaydından_sürat_hız_yorumlama"
+    },
+    "FB623-V2-H01": {
+      "family_id": "FB.6.2.3-round-trip",
+      "skill": "iki_koşucuda_ortalama_sürat_hız_muhakemesi"
+    },
+    "FB623-V2-H02": {
+      "family_id": "FB.6.2.3-curved-path-velocity",
+      "skill": "doğrusal_ve_çembersel_pist_karşılaştırma"
+    },
+    "FB631-V2-E04": {
+      "family_id": "FB.6.3.1-root-v2-e04",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-V2-M02": {
+      "family_id": "FB.6.3.1-root-v2-m02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-V2-M03": {
+      "family_id": "FB.6.3.1-root-v2-m03",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-V2-H01": {
+      "family_id": "FB.6.3.1-root-v2-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB611-C-E01": {
+      "family_id": "FB.6.1.1-asteroid-belt",
+      "skill": "sıra_numarasından_gezegen_ve_kuşak_okuma"
+    },
+    "FB611-C-M01": {
+      "family_id": "FB.6.1.1-satellite-ring-cards",
+      "skill": "uydu_ve_halka_kart_analizi"
+    },
+    "FB613-C-E01": {
+      "family_id": "FB.6.1.3-dual-models-phase",
+      "skill": "iki_modelde_tutulma_ve_evre_tanıma"
+    },
+    "FB613-C-M01": {
+      "family_id": "FB.6.1.3-single-diagram-time",
+      "skill": "modelden_gölge_ve_gözlem_zamanı_çıkarımı"
+    },
+    "FB613-C-H01": {
+      "family_id": "FB.6.1.3-records-safety-frequency",
+      "skill": "çoklu_kayıt_güvenlik_ve_sıklık_sentezi"
+    },
+    "FB621-C-M01": {
+      "family_id": "FB.6.2.1-three-force-grid",
+      "skill": "şemadan_bileşke_ve_dengeleme"
+    },
+    "FB621-C-H01": {
+      "family_id": "FB.6.2.1-force-removal-change",
+      "skill": "kuvvet_değişimi_etki_analizi"
+    },
+    "FB622-C-E01": {
+      "family_id": "FB.6.2.2-stationary-tug",
+      "skill": "şemadan_dengelenmiş_dengelenmemiş_ayırt_etme"
+    },
+    "FB622-C-M01": {
+      "family_id": "FB.6.2.2-controlled-tabletop",
+      "skill": "kontrollü_deney_değişken_belirleme"
+    },
+    "FB623-C-E01": {
+      "family_id": "FB.6.2.3-opposite-cars",
+      "skill": "zıt_yönde_sürat_eşitliği_hız_farkı"
+    },
+    "FB623-C-M01": {
+      "family_id": "FB.6.2.3-two-routes-ab",
+      "skill": "görsel_rotada_ortalama_sürat_ve_hız"
+    },
+    "FB623-C-H01": {
+      "family_id": "FB.6.2.3-curved-path-velocity",
+      "skill": "viraj_görselinde_hız_değişimi_analizi"
+    },
+    "FB631-C-H01-R2": {
+      "family_id": "FB.6.3.1-root-c-h01-r2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB611-V2-E06-D1": {
+      "family_id": "FB.6.1.1-inner-outer-classify",
+      "skill": "karasal_gazsal_gruplandırma"
+    },
+    "FB621-C-E01-D1": {
+      "family_id": "FB.6.2.1-grid-representation",
+      "skill": "birim_kareli_model_okuma"
+    },
+    "FB621-V2-E04-D1": {
+      "family_id": "FB.6.2.1-opp-dir-equilibrant",
+      "skill": "zıt_yönlü_dengeleyici_belirleme"
+    },
+    "FB621-V2-E06-D1": {
+      "family_id": "FB.6.2.1-same-dir-sum",
+      "skill": "bileşke_ve_dengeleyici_bulma"
+    },
+    "FB622-V2-E04-D1": {
+      "family_id": "FB.6.2.2-moving-two-cases",
+      "skill": "hareketli_cisimde_iki_durum_karşılaştırma"
+    },
+    "FB622-V2-E05-D1": {
+      "family_id": "FB.6.2.2-stationary-two-cases",
+      "skill": "durgun_cisimde_iki_durum_karşılaştırma"
+    },
+    "FB622-C-H01-D1": {
+      "family_id": "FB.6.2.2-moving-zero-net",
+      "skill": "zıt_bileşkede_ilk_an_yavaşlama_muhakemesi"
+    },
+    "FB631-C-E01-D1": {
+      "family_id": "FB.6.3.1-root-c-e01-d1",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-C-M01-D1": {
+      "family_id": "FB.6.3.1-root-c-m01-d1",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB631-V2-E01-D2": {
+      "family_id": "FB.6.3.1-root-v2-e01-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-V2-E02-D2": {
+      "family_id": "FB.6.3.1-root-v2-e02-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB631-V2-E05-D2": {
+      "family_id": "FB.6.3.1-root-v2-e05-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB623-V2-E01-D2": {
+      "family_id": "FB.6.2.3-two-routes-ab",
+      "skill": "farklı_rotada_yol_ve_yer_değiştirme"
+    },
+    "FB623-V2-E02-D2": {
+      "family_id": "FB.6.2.3-opposite-cars",
+      "skill": "zıt_yönlü_harekette_birim_ve_hız_farkı"
+    },
+    "FB623-V2-E03-D2": {
+      "family_id": "FB.6.2.3-round-trip",
+      "skill": "gidiş_dönüşte_sıfır_yer_değiştirme"
+    },
+    "FB611-C-H02-D2": {
+      "family_id": "FB.6.1.1-mixed-cards-meteor",
+      "skill": "ölçütlü_sınıflandırma_ve_atmosfer_olayı"
+    },
+    "FB611-V2-M03-D2": {
+      "family_id": "FB.6.1.1-meteor-and-group",
+      "skill": "sınıflandırma_ve_yıldız_kayması_yanılgısı"
+    },
+    "FB611-C-H01-D3": {
+      "family_id": "FB.6.1.1-exhibit-misconceptions",
+      "skill": "halka_ve_meteorit_genelleme_eleştirisi"
+    },
+    "FB611-V2-E02-D3": {
+      "family_id": "FB.6.1.1-asteroid-belt",
+      "skill": "kuşak_konumu_belirleme"
+    },
+    "FB611-V2-E05-D3": {
+      "family_id": "FB.6.1.1-meteor-process",
+      "skill": "gök_taşı_meteor_meteorit_ayırt_etme"
+    },
+    "FB613-V2-E04-D3": {
+      "family_id": "FB.6.1.3-day-night-records",
+      "skill": "gözlem_kaydından_tutulma_ayırt_etme"
+    },
+    "FB613-V2-E05-D3": {
+      "family_id": "FB.6.1.3-linear-light-shadow",
+      "skill": "ışığın_doğrusal_yayılması_ve_gölge"
+    },
+    "FB613-V2-E02-D3": {
+      "family_id": "FB.6.1.3-dual-models-phase",
+      "skill": "evre_ve_dizilim_eşleştirme"
+    },
+    "FB613-V2-E06-D3": {
+      "family_id": "FB.6.1.3-eye-safety-solar",
+      "skill": "güvenli_gözlem_ve_dizilim"
+    },
+    "FB613-V2-M03-D3": {
+      "family_id": "FB.6.1.3-area-comparison",
+      "skill": "ortak_farklı_yön_ve_gözlem_alanı_açıklama"
+    },
+    "FB631-V2-M04-D3": {
+      "family_id": "FB.6.3.1-root-v2-m04-d3",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB632-V1-E01": {
+      "family_id": "FB.6.3.2-root-v1-e01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB632-V1-E03": {
+      "family_id": "FB.6.3.2-root-v1-e03",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB632-V1-E04": {
+      "family_id": "FB.6.3.2-root-v1-e04",
+      "skill": "veri_okuma_ve_karşılaştırma"
+    },
+    "FB632-V1-M01": {
+      "family_id": "FB.6.3.2-root-v1-m01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB632-V1-M02": {
+      "family_id": "FB.6.3.2-root-v1-m02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB632-V1-H02": {
+      "family_id": "FB.6.3.2-root-v1-h02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB635-V1-E03": {
+      "family_id": "FB.6.3.5-root-v1-e03",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB635-V1-E04": {
+      "family_id": "FB.6.3.5-root-v1-e04",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB635-V1-M01": {
+      "family_id": "FB.6.3.5-root-v1-m01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB635-V1-M02": {
+      "family_id": "FB.6.3.5-root-v1-m02",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB635-V1-H01": {
+      "family_id": "FB.6.3.5-root-v1-h01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB636-V1-M01": {
+      "family_id": "FB.6.3.6-sports-three-centers",
+      "skill": "spor_örneğinde_üç_merkez_analizi"
+    },
+    "FB636-V1-M02": {
+      "family_id": "FB.6.3.6-reflex-vs-voluntary",
+      "skill": "istemli_hareket_ve_refleks_karşılaştırma"
+    },
+    "FB637-V1-E01": {
+      "family_id": "FB.6.3.7-root-v1-e01",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB637-V1-E03": {
+      "family_id": "FB.6.3.7-root-v1-e03",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB637-V1-E04": {
+      "family_id": "FB.6.3.7-root-v1-e04",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB637-V1-M01": {
+      "family_id": "FB.6.3.7-root-v1-m01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB637-V1-M02": {
+      "family_id": "FB.6.3.7-root-v1-m02",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB637-V1-H01": {
+      "family_id": "FB.6.3.7-root-v1-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB637-V1-H02": {
+      "family_id": "FB.6.3.7-root-v1-h02",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB641-V1-E01": {
+      "family_id": "FB.6.4.1-root-v1-e01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB641-V1-E02": {
+      "family_id": "FB.6.4.1-root-v1-e02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB641-V1-E03": {
+      "family_id": "FB.6.4.1-root-v1-e03",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB641-V1-M02": {
+      "family_id": "FB.6.4.1-root-v1-m02",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB641-V1-H01": {
+      "family_id": "FB.6.4.1-root-v1-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB642-V1-M01": {
+      "family_id": "FB.6.4.2-root-v1-m01",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB643-V1-E01": {
+      "family_id": "FB.6.4.3-plane-mirror-distance",
+      "skill": "düz_aynada_boy_uzaklık_ve_simetri"
+    },
+    "FB643-V1-E03": {
+      "family_id": "FB.6.4.3-three-uses-match",
+      "skill": "kullanım_amacına_göre_ayna_seçme"
+    },
+    "FB643-V1-M01": {
+      "family_id": "FB.6.4.3-concave-two-distances",
+      "skill": "kaşık_gözleminden_çukur_ayna_çıkarımı"
+    },
+    "FB643-V1-M02": {
+      "family_id": "FB.6.4.3-store-cabin-corner",
+      "skill": "problem_çözümü_için_ayna_seçimi"
+    },
+    "FB643-V1-H01": {
+      "family_id": "FB.6.4.3-three-mirrors-ambulance",
+      "skill": "üç_ayna_kaydı_ve_ambulans_simetrisi"
+    },
+    "FB632-A-E01": {
+      "family_id": "FB.6.3.2-root-a-e01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB632-A-M01": {
+      "family_id": "FB.6.3.2-root-a-m01",
+      "skill": "veri_okuma_ve_karşılaştırma"
+    },
+    "FB632-A-H01": {
+      "family_id": "FB.6.3.2-root-a-h01",
+      "skill": "veri_okuma_ve_karşılaştırma"
+    },
+    "FB635-A-E01": {
+      "family_id": "FB.6.3.5-root-a-e01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB635-A-M01": {
+      "family_id": "FB.6.3.5-root-a-m01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB635-A-H01": {
+      "family_id": "FB.6.3.5-root-a-h01",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB636-A-M01": {
+      "family_id": "FB.6.3.6-sports-three-centers",
+      "skill": "yüzücü_örneğinde_üç_merkez_analizi"
+    },
+    "FB636-A-M02": {
+      "family_id": "FB.6.3.6-pns-sensory-motor",
+      "skill": "çevresel_sinir_iletim_yönü_çözümleme"
+    },
+    "FB636-A-H01": {
+      "family_id": "FB.6.3.6-cns-full-synthesis",
+      "skill": "dört_yapılı_modelde_refleks_ve_karar_sentezi"
+    },
+    "FB637-B-M01": {
+      "family_id": "FB.6.3.7-root-b-m01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB637-B-H01-R2": {
+      "family_id": "FB.6.3.7-root-b-h01-r2",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB641-B-E01": {
+      "family_id": "FB.6.4.1-root-b-e01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB641-B-M01": {
+      "family_id": "FB.6.4.1-root-b-m01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB641-B-H01": {
+      "family_id": "FB.6.4.1-root-b-h01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB642-B-M01": {
+      "family_id": "FB.6.4.2-root-b-m01",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB642-B-H01": {
+      "family_id": "FB.6.4.2-root-b-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB642-B-H02": {
+      "family_id": "FB.6.4.2-root-b-h02",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB643-B-E01-R2": {
+      "family_id": "FB.6.4.3-plane-mirror-distance",
+      "skill": "düz_aynada_görüntü_ve_kullanım_alanı"
+    },
+    "FB643-B-E02": {
+      "family_id": "FB.6.4.3-convex-traffic",
+      "skill": "tümsek_aynada_görüş_alanı_açıklama"
+    },
+    "FB643-B-M01": {
+      "family_id": "FB.6.4.3-concave-two-distances",
+      "skill": "iki_uzaklık_kaydından_görüntü_yönü_analizi"
+    },
+    "FB643-B-M02": {
+      "family_id": "FB.6.4.3-store-cabin-corner",
+      "skill": "mağaza_senaryosunda_ayna_karşılaştırma"
+    },
+    "FB643-B-H01": {
+      "family_id": "FB.6.4.3-side-profile-compare",
+      "skill": "kesit_profilinden_ayna_ve_görüntü_muhakemesi"
+    },
+    "FB635-A-H02-D1": {
+      "family_id": "FB.6.3.5-root-a-h02-d1",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB637-B-E01-D1": {
+      "family_id": "FB.6.3.7-root-b-e01-d1",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB642-B-E01-D1": {
+      "family_id": "FB.6.4.2-root-b-e01-d1",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB636-V1-E02-D2": {
+      "family_id": "FB.6.3.6-cns-model-vital",
+      "skill": "modelde_yaşamsal_merkez_tanıma"
+    },
+    "FB642-V1-E02-D2": {
+      "family_id": "FB.6.4.2-root-v1-e02-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB642-V1-E03-D2": {
+      "family_id": "FB.6.4.2-root-v1-e03-d2",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB642-V1-M02-D2": {
+      "family_id": "FB.6.4.2-root-v1-m02-d2",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB642-V1-E04-D2": {
+      "family_id": "FB.6.4.2-root-v1-e04-d2",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB636-A-E01-D3": {
+      "family_id": "FB.6.3.6-cns-model-vital",
+      "skill": "modelde_denge_ve_istemli_karar_eşleştirme"
+    },
+    "FB636-A-E02-D3": {
+      "family_id": "FB.6.3.6-reflex-vs-voluntary",
+      "skill": "modelde_yapı_ve_refleks_merkezi"
+    },
+    "FB641-V1-M01-D3": {
+      "family_id": "FB.6.4.1-root-v1-m01-d3",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB643-V1-E04-D3": {
+      "family_id": "FB.6.4.3-ibn-al-haytham-method",
+      "skill": "bilimsel_gözlem_tekrarı_değerlendirme"
+    },
+    "FB633-V1-E03": {
+      "family_id": "FB.6.3.3-root-v1-e03",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-V1-M02": {
+      "family_id": "FB.6.3.3-root-v1-m02",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB634-V1-E02": {
+      "family_id": "FB.6.3.4-root-v1-e02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB634-V1-E03": {
+      "family_id": "FB.6.3.4-root-v1-e03",
+      "skill": "günlük_yaşam_uygulaması_ilişkilendirme"
+    },
+    "FB634-V1-E04": {
+      "family_id": "FB.6.3.4-root-v1-e04",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB634-V1-M02": {
+      "family_id": "FB.6.3.4-root-v1-m02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB634-V1-H01": {
+      "family_id": "FB.6.3.4-root-v1-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB638-V1-E01": {
+      "family_id": "FB.6.3.8-root-v1-e01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB638-V1-M01": {
+      "family_id": "FB.6.3.8-root-v1-m01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB638-V1-M02": {
+      "family_id": "FB.6.3.8-root-v1-m02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB638-V1-H01": {
+      "family_id": "FB.6.3.8-root-v1-h01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB634-A-E01": {
+      "family_id": "FB.6.3.4-root-a-e01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB634-A-M01": {
+      "family_id": "FB.6.3.4-root-a-m01",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB634-A-H01": {
+      "family_id": "FB.6.3.4-root-a-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB638-B-E01": {
+      "family_id": "FB.6.3.8-root-b-e01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB638-B-M01": {
+      "family_id": "FB.6.3.8-root-b-m01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB638-B-H01": {
+      "family_id": "FB.6.3.8-root-b-h01",
+      "skill": "veri_okuma_ve_karşılaştırma"
+    },
+    "FB633-A-E01-D1": {
+      "family_id": "FB.6.3.3-root-a-e01-d1",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-A-M01-D1": {
+      "family_id": "FB.6.3.3-root-a-m01-d1",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-A-H01-R2-D1": {
+      "family_id": "FB.6.3.3-root-a-h01-r2-d1",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-V1-E02-D2": {
+      "family_id": "FB.6.3.3-root-v1-e02-d2",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-V1-E04-D2": {
+      "family_id": "FB.6.3.3-root-v1-e04-d2",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB633-V1-M01-D2": {
+      "family_id": "FB.6.3.3-root-v1-m01-d2",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB638-V1-E02-D2": {
+      "family_id": "FB.6.3.8-root-v1-e02-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB638-V1-E03-D2": {
+      "family_id": "FB.6.3.8-root-v1-e03-d2",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB633-V1-E01-D3": {
+      "family_id": "FB.6.3.3-root-v1-e01-d3",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB711-V6-M01": {
+      "family_id": "FB.7.1.1-transport",
+      "skill": "tablo_görev_ve_yeniden_kullanım_değerlendirme"
+    },
+    "FB711-V6-M02": {
+      "family_id": "FB.7.1.1-mission",
+      "skill": "görev_aşamasına_araç_eşleştirme"
+    },
+    "FB711-V6-H01": {
+      "family_id": "FB.7.1.1-mission",
+      "skill": "görev_planı_eleştirisi_ve_revizyon"
+    },
+    "FB711-V6-H02": {
+      "family_id": "FB.7.1.1-classification",
+      "skill": "çoklu_hedef_için_araç_uygunluğu_tartışma"
+    },
+    "FB721-V8-E02": {
+      "family_id": "FB.7.2.1-no-displacement",
+      "skill": "iş_koşulu_hareketsiz_cisim"
+    },
+    "FB721-V8-E03": {
+      "family_id": "FB.7.2.1-force-factor",
+      "skill": "kuvvet_büyüklüğü_karşılaştırma"
+    },
+    "FB721-V8-E04": {
+      "family_id": "FB.7.2.1-distance-factor",
+      "skill": "yer_değiştirme_karşılaştırma"
+    },
+    "FB721-V8-E06": {
+      "family_id": "FB.7.2.1-perpendicular-carry",
+      "skill": "dik_kuvvet_iş_yapmama_analizi"
+    },
+    "FB721-V8-M01": {
+      "family_id": "FB.7.2.1-force-factor",
+      "skill": "grafik_okuma_ve_kuvvet_sıralama"
+    },
+    "FB721-V8-M02": {
+      "family_id": "FB.7.2.1-distance-factor",
+      "skill": "kontrollü_düzenek_seçimi"
+    },
+    "FB721-V8-M03": {
+      "family_id": "FB.7.2.1-missing-data",
+      "skill": "eksik_veri_sorgulama"
+    },
+    "FB722-V8-E02": {
+      "family_id": "FB.7.2.2-parked-vs-moving",
+      "skill": "hareket_durumu_kinetik_analizi"
+    },
+    "FB722-V8-E03": {
+      "family_id": "FB.7.2.2-shelf-potential",
+      "skill": "yükseklik_potansiyel_karşılaştırma"
+    },
+    "FB722-V8-M02": {
+      "family_id": "FB.7.2.2-shelf-potential",
+      "skill": "kontrollü_düzenek_seçimi"
+    },
+    "FB722-V8-M04": {
+      "family_id": "FB.7.2.2-drone-dual-energy",
+      "skill": "aynı_anda_iki_enerji_yorumlama"
+    },
+    "FB722-V8-H01": {
+      "family_id": "FB.7.2.2-compare-ke-pe",
+      "skill": "benzerlik_ve_farklılık_yapılandırma"
+    },
+    "FB714-V8-H01": {
+      "family_id": "FB.7.1.4-root-v8-h01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB714-V8-H02": {
+      "family_id": "FB.7.1.4-root-v8-h02",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB711-V8-M04": {
+      "family_id": "FB.7.1.1-service",
+      "skill": "veri_türüne_göre_uydu_sınıflandırma"
+    },
+    "FB714-V8-E03": {
+      "family_id": "FB.7.1.4-e03",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB714-V8-E04": {
+      "family_id": "FB.7.1.4-e04",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB714-V8-M01": {
+      "family_id": "FB.7.1.4-m01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB714-V8-M04": {
+      "family_id": "FB.7.1.4-m04",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB715-V8-E01": {
+      "family_id": "FB.7.1.5-definition",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB715-V8-H02": {
+      "family_id": "FB.7.1.5-address-transfer",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB711-V8-E03": {
+      "family_id": "FB.7.1.1-satellite",
+      "skill": "milli_uyduları_amaca_göre_sınıflandırma"
+    },
+    "FB711-V8-E06": {
+      "family_id": "FB.7.1.1-service",
+      "skill": "proje_ihtiyacına_uydu_seçme"
+    },
+    "FB711-V8-E05": {
+      "family_id": "FB.7.1.1-groundspace",
+      "skill": "yer_ve_uzay_teleskobu_karşılaştırma"
+    },
+    "FB715-V8-M01": {
+      "family_id": "FB.7.1.5-nested",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB715-V8-M03": {
+      "family_id": "FB.7.1.5-error",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB715-V8-E02": {
+      "family_id": "FB.7.1.5-address",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB715-V8-H01": {
+      "family_id": "FB.7.1.5-model",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB715-V8-E03": {
+      "family_id": "FB.7.1.5-galaxy",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB721-B-V1-M01": {
+      "family_id": "FB.7.2.1-both-factors-table",
+      "skill": "tablodan_çift_değişken_eşleştirme"
+    },
+    "FB722-B-V1-E01": {
+      "family_id": "FB.7.2.2-elastic-spring",
+      "skill": "esneklik_potansiyel_yorumlama"
+    },
+    "FB714-C-V1-E01": {
+      "family_id": "FB.7.1.4-root-c-v1-e01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB711-C-P1-E01": {
+      "family_id": "FB.7.1.1-transport",
+      "skill": "araç_görev_karşılaştırma"
+    },
+    "FB711-C-P1-M03": {
+      "family_id": "FB.7.1.1-imaging",
+      "skill": "gözlem_hedefi_farkı_sorgulama"
+    },
+    "FB714-C-P2-H01": {
+      "family_id": "FB.7.1.4-root-c-p2-h01",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB715-C-P2-H01": {
+      "family_id": "FB.7.1.5-root-c-p2-h01",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB711-C-P2-H01": {
+      "family_id": "FB.7.1.1-groundspace",
+      "skill": "gözlemevi_yeri_kriter_değerlendirme"
+    },
+    "FB711-C-P2-E01": {
+      "family_id": "FB.7.1.1-photo-pair",
+      "skill": "fotoğraftan_uzay_aracı_tanıma"
+    },
+    "FB711-C-P2-E02": {
+      "family_id": "FB.7.1.1-observatory",
+      "skill": "istasyon_ve_uzay_teleskobu_karşılaştırma"
+    },
+    "FB711-C-P2-E04": {
+      "family_id": "FB.7.1.1-crewed",
+      "skill": "mekik_ve_istasyon_dönüş_karşılaştırma"
+    },
+    "FB722-V9-M01": {
+      "family_id": "FB.7.2.2-mass-kinetic-cars",
+      "skill": "kütle_kinetik_deney_çıkarımı"
+    },
+    "FB722-B-V2-H01": {
+      "family_id": "FB.7.2.2-table-cars-ke-pe",
+      "skill": "tablo_ve_yanılgı_değerlendirme"
+    },
+    "FB722-V8-E01-D1": {
+      "family_id": "FB.7.2.2-table-cars-ke-pe",
+      "skill": "tablo_verisi_karşılaştırma"
+    },
+    "FB722-V8-E06-D1": {
+      "family_id": "FB.7.2.2-table-cars-ke-pe",
+      "skill": "tablo_verisi_karşılaştırma"
+    },
+    "FB722-B-V1-M01-D1": {
+      "family_id": "FB.7.2.2-shelf-moving-boxes",
+      "skill": "çoklu_değişken_kinetik_potansiyel"
+    },
+    "FB714-V9-E06-D2": {
+      "family_id": "FB.7.1.4-e06",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB714-V8-M02-D2": {
+      "family_id": "FB.7.1.4-m02",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB714-V8-E05-D2": {
+      "family_id": "FB.7.1.4-e05",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB714-V8-E02-D2": {
+      "family_id": "FB.7.1.4-e02",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB714-V8-M03-D2": {
+      "family_id": "FB.7.1.4-m03",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB714-C-V1-M01-D3": {
+      "family_id": "FB.7.1.4-root-c-v1-m01-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB721-B-V1-E01-D3": {
+      "family_id": "FB.7.2.1-three-postures-full",
+      "skill": "üç_durum_karşılaştırma_ve_etken"
+    },
+    "FB721-V8-E05-D3": {
+      "family_id": "FB.7.2.1-both-factors-car",
+      "skill": "iki_değişken_etkisi_yorumlama"
+    },
+    "FB721-C-P2-H01-D3": {
+      "family_id": "FB.7.2.1-experimental-flaw",
+      "skill": "hatalı_deney_eleştirisi_ve_tasarım"
+    },
+    "FB711-C-V1-M01-D3": {
+      "family_id": "FB.7.1.1-service",
+      "skill": "kayıtlardan_uydu_sınıflandırma"
+    },
+    "FB715-V8-E05-D3": {
+      "family_id": "FB.7.1.5-root-v8-e05-d3",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB715-C-P2-E01-D3": {
+      "family_id": "FB.7.1.5-root-c-p2-e01-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB715-C-P2-M02-D3": {
+      "family_id": "FB.7.1.5-root-c-p2-m02-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB715-V8-M04-D3": {
+      "family_id": "FB.7.1.5-root-v8-m04-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB715-V8-E06-D3": {
+      "family_id": "FB.7.1.5-root-v8-e06-d3",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB715-V8-E04-D3": {
+      "family_id": "FB.7.1.5-root-v8-e04-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB715-C-V1-M01-D3": {
+      "family_id": "FB.7.1.5-root-c-v1-m01-d3",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB713-V8-M01": {
+      "family_id": "FB.7.1.3-prevention",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB713-V8-E03": {
+      "family_id": "FB.7.1.3-endmission",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB713-V8-E05": {
+      "family_id": "FB.7.1.3-fragment",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB713-V8-E06": {
+      "family_id": "FB.7.1.3-small",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB713-V8-M02": {
+      "family_id": "FB.7.1.3-magnet",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB713-V8-H01": {
+      "family_id": "FB.7.1.3-design",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB713-B-V1-M01": {
+      "family_id": "FB.7.1.3-root-b-v1-m01",
+      "skill": "karşılaştırma_ve_sınıflandırma"
+    },
+    "FB713-B-V1-H01": {
+      "family_id": "FB.7.1.3-root-b-v1-h01",
+      "skill": "kontrollü_deney_ve_değişken_analizi"
+    },
+    "FB713-B-P1-E02": {
+      "family_id": "FB.7.1.3-collision",
+      "skill": "kavramsal_açıklama"
+    },
+    "FB713-B-P1-M03": {
+      "family_id": "FB.7.1.3-data",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB713-V9-H02": {
+      "family_id": "FB.7.1.3-evidence",
+      "skill": "günlük_yaşam_uygulaması_ilişkilendirme"
+    },
+    "FB713-B-V1-E01-D2": {
+      "family_id": "FB.7.1.3-root-b-v1-e01-d2",
+      "skill": "süreç_ve_hiyerarşi_yapılandırma"
+    },
+    "FB713-V8-E04-D2": {
+      "family_id": "FB.7.1.3-services",
+      "skill": "günlük_yaşam_uygulaması_ilişkilendirme"
+    },
+    "FB713-V6-M04-D3": {
+      "family_id": "FB.7.1.3-root-v6-m04-d3",
+      "skill": "bilimsel_iddia_ve_yanılgı_değerlendirme"
+    },
+    "FB723-V1-H02": {
+      "family_id": "FB.7.2.3-three-obs-generalize",
+      "skill": "çoklu_gözlemden_örüntü_ve_genelleme"
+    },
+    "FB736-V1-M01": {
+      "family_id": "FB.7.3.6-tree-branch-model",
+      "skill": "ağaç_dallanma_modeli_yapı_eşleştirme"
+    },
+    "FB731-A-V1-E01": {
+      "family_id": "FB.7.3.1-non-digest-tract",
+      "skill": "sindirim_olmayan_organ_ve_yardımcı_organ"
+    },
+    "FB731-A-V1-M01": {
+      "family_id": "FB.7.3.1-villus-absorption",
+      "skill": "villus_yapısı_ve_bağırsak_emilim_karşılaştırma"
+    },
+    "FB731-A-V1-H01": {
+      "family_id": "FB.7.3.1-accessory-secretions",
+      "skill": "safra_ve_pankreas_salgısı_karşılaştırma"
+    },
+    "FB733-A-V1-E01": {
+      "family_id": "FB.7.3.3-vessels-direction",
+      "skill": "damar_türlerini_akış_yönüyle_tanıma"
+    },
+    "FB733-A-V1-M01": {
+      "family_id": "FB.7.3.3-pulmonary-systemic",
+      "skill": "akciğer_damarlarında_oksijen_istisnası"
+    },
+    "FB733-A-V1-H01": {
+      "family_id": "FB.7.3.3-circulation-full-claim",
+      "skill": "dolaşım_yönü_ve_damar_tanımı_sentezi"
+    },
+    "FB736-A-V1-E01": {
+      "family_id": "FB.7.3.6-upper-airway-nose",
+      "skill": "üst_solunum_yolu_ve_burun_görevi"
+    },
+    "FB736-A-V1-M02": {
+      "family_id": "FB.7.3.6-breathing-mechanics",
+      "skill": "diyafram_ve_kaburga_kası_karşılaştırma"
+    },
+    "FB731-PILOT-V2-3": {
+      "family_id": "FB.7.3.1-chem-start-organs",
+      "skill": "kimyasal_sindirim_başlangıcı_eşleştirme"
+    },
+    "FB731-PILOT-V2-4": {
+      "family_id": "FB.7.3.1-accessory-secretions",
+      "skill": "kontrollü_tüp_deneyinde_safra_ve_enzim"
+    },
+    "FB733-PILOT-V2-5": {
+      "family_id": "FB.7.3.3-root-pilot-v2-5",
+      "skill": "model_üzerinde_yapı_ve_görev_analizi"
+    },
+    "FB722-PILOT-V2-1": {
+      "family_id": "FB.7.2.2-four-carts-visual",
+      "skill": "görsel_veri_karşılaştırma"
+    },
+    "FB723-PILOT-V2-2": {
+      "family_id": "FB.7.2.3-friction-heat-loss",
+      "skill": "sürtünmesiz_ve_sürtünmeli_pist_karşılaştırma"
+    },
+    "FB723-B-P1-E01": {
+      "family_id": "FB.7.2.3-free-fall-ball",
+      "skill": "düşen_cisimde_enerji_dönüşümü"
+    },
+    "FB736-V2-E02": {
+      "family_id": "FB.7.3.6-breathing-mechanics",
+      "skill": "soluk_alma_verme_şema_okuma"
+    },
+    "FB723-C-P2-E04": {
+      "family_id": "FB.7.2.3-friction-heat-loss",
+      "skill": "sürtünmeyle_ısıya_dönüşüm_ve_korunum"
+    },
+    "FB723-B-V2-E01": {
+      "family_id": "FB.7.2.3-pendulum-swing",
+      "skill": "sarkaçta_dönüşüm_ve_korunum"
+    },
+    "FB736-A-V2-M01": {
+      "family_id": "FB.7.3.6-alveolus-gas",
+      "skill": "alt_solunum_yolu_ve_alveol_gaz_alışverişi"
+    },
+    "FB736-V3-E03": {
+      "family_id": "FB.7.3.6-alveolus-gas",
+      "skill": "alveol_kesitinde_gaz_geçiş_yönü"
+    },
+    "FB736-A-V2-H01": {
+      "family_id": "FB.7.3.6-bottle-balloon-limit",
+      "skill": "şişe_balon_modeli_ve_sınırlılık_analizi"
+    },
+    "FB723-B-V2-H01": {
+      "family_id": "FB.7.2.3-friction-heat-loss",
+      "skill": "eğik_düzlem_sıcaklık_artışı_genellemesi"
+    },
+    "FB731-V1-E02-D3": {
+      "family_id": "FB.7.3.1-mouth-phys-chem",
+      "skill": "ağızda_fiziksel_ve_kimyasal_sindirim"
+    },
+    "FB731-V1-M01-D3": {
+      "family_id": "FB.7.3.1-chem-start-organs",
+      "skill": "üç_besin_grubunun_başlangıç_ve_bitiş_organı"
+    },
+    "FB731-V1-H01-D3": {
+      "family_id": "FB.7.3.1-poster-misconceptions",
+      "skill": "sindirim_yanılgılarını_modelle_düzeltme"
+    },
+    "FB731-V1-H02-D3": {
+      "family_id": "FB.7.3.1-digestion-vs-absorption",
+      "skill": "sindirim_ve_emilim_süreci_ayırt_etme"
+    },
+    "FB731-A-V1-M02-D3": {
+      "family_id": "FB.7.3.1-chem-start-organs",
+      "skill": "doğrudan_emilen_ve_sindirilen_besin_grupları"
+    },
+    "FB733-V1-E01-D3": {
+      "family_id": "FB.7.3.3-pulmonary-systemic",
+      "skill": "küçük_ve_büyük_dolaşım_model_okuma"
+    },
+    "FB733-V1-E03-D3": {
+      "family_id": "FB.7.3.3-blood-components",
+      "skill": "yaralanma_senaryosunda_kan_hücreleri"
+    },
+    "FB733-V1-M03-D3": {
+      "family_id": "FB.7.3.3-pulmonary-systemic",
+      "skill": "egzersiz_nabız_ve_dolaşım_yolu_ilişkisi"
+    },
+    "FB733-A-V1-M02-D3": {
+      "family_id": "FB.7.3.3-blood-components",
+      "skill": "plazma_ve_alyuvar_taşıma_iddiası_sorgulama"
+    },
+    "FB733-PILOT-V2-6-D3": {
+      "family_id": "FB.7.3.3-blood-components",
+      "skill": "dört_kan_bileşeni_görev_eşleştirme"
+    },
+    "FB736-V1-E02-D3": {
+      "family_id": "FB.7.3.6-upper-airway-nose",
+      "skill": "burun_yapılarının_havayı_hazırlama_işlevi"
+    },
+    "FB723-B-V1-M01-D3": {
+      "family_id": "FB.7.2.3-spring-to-ramp",
+      "skill": "yaydan_hareket_ve_konum_enerjisine_zincir"
+    },
+    "FB734-V1-E01": {
+      "family_id": "FB.7.3.4-dual-benefit",
+      "skill": "bireysel_ve_toplumsal_önem_açıklama"
+    },
+    "FB734-V1-E02": {
+      "family_id": "FB.7.3.4-kizilay-role",
+      "skill": "resmî_kurum_ve_görev_belirleme"
+    },
+    "FB734-V1-E03": {
+      "family_id": "FB.7.3.4-regular-stock",
+      "skill": "düzenli_bağış_gerekçelendirme"
+    },
+    "FB734-V1-E04": {
+      "family_id": "FB.7.3.4-school-awareness",
+      "skill": "farkındalık_çalışması_önerme"
+    },
+    "FB734-V1-M02": {
+      "family_id": "FB.7.3.4-school-awareness",
+      "skill": "etki_zinciri_ve_etkinlik_planlama"
+    },
+    "FB734-V1-H01": {
+      "family_id": "FB.7.3.4-two-views-plan",
+      "skill": "iki_görüş_değerlendirme_ve_ölçme"
+    },
+    "FB734-B-V1-M01": {
+      "family_id": "FB.7.3.4-period-chart-claim",
+      "skill": "grafik_verisiyle_iddia_çürütme"
+    },
+    "FB734-B-V1-H01": {
+      "family_id": "FB.7.3.4-student-agency-verify",
+      "skill": "kaynak_doğrulama_ve_farkındalık_tasarımı"
+    },
+    "FB734-PILOT-V2-7": {
+      "family_id": "FB.7.3.4-only-relatives-claim",
+      "skill": "mantıksal_çelişki_tartışma"
+    }
+  }
+}

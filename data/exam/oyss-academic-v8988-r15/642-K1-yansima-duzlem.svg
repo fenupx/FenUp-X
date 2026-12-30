@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+  <rect width="720" height="440" fill="#ffffff"/>
+  <!-- Flat mirror backplate (top) -->
+  <polygon points="110,68 610,68 610,118 110,118" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <!-- Mirror hatching -->
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="130" y1="68" x2="115" y2="86"/><line x1="165" y1="68" x2="150" y2="86"/>
+    <line x1="200" y1="68" x2="185" y2="86"/><line x1="235" y1="68" x2="220" y2="86"/>
+    <line x1="270" y1="68" x2="255" y2="86"/><line x1="305" y1="68" x2="290" y2="86"/>
+    <line x1="340" y1="68" x2="325" y2="86"/><line x1="375" y1="68" x2="360" y2="86"/>
+    <line x1="410" y1="68" x2="395" y2="86"/><line x1="445" y1="68" x2="430" y2="86"/>
+    <line x1="480" y1="68" x2="465" y2="86"/><line x1="515" y1="68" x2="500" y2="86"/>
+    <line x1="550" y1="68" x2="535" y2="86"/><line x1="585" y1="68" x2="570" y2="86"/>
+  </g>
+  <rect x="110" y="106" width="500" height="12" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+  <text x="360" y="50" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="#0f172a" text-anchor="middle">Düz Ayna</text>
+
+  <!-- White cardboard surface in perspective -->
+  <polygon points="110,118 610,118 670,396 50,396" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="360" y="428" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#475569" text-anchor="middle">Beyaz karton yüzeyi</text>
+
+  <!-- Perpendicular Normal (dashed) at point of incidence (360, 118) -->
+  <line x1="360" y1="118" x2="360" y2="362" stroke="#475569" stroke-width="3.5" stroke-dasharray="10,8"/>
+  <!-- 90-degree square marker -->
+  <polyline points="360,144 386,144 386,118" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="373" cy="131" r="2.5" fill="#475569"/>
+  <text x="360" y="386" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#334155" text-anchor="middle">Normal</text>
+
+  <!-- Incident ray (left -> mirror point 360,118) -->
+  <line x1="156" y1="336" x2="360" y2="118" stroke="#ea580c" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="266,218 242,226 258,242" fill="#ea580c"/>
+  <text x="150" y="218" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#c2410c" text-anchor="middle">Gelen</text>
+  <text x="150" y="244" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#c2410c" text-anchor="middle">ışın</text>
+
+  <!-- Reflected ray (mirror point 360,118 -> right) -->
+  <line x1="360" y1="118" x2="564" y2="336" stroke="#dc2626" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="484,251 474,225 458,240" fill="#dc2626"/>
+  <text x="572" y="218" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#b91c1c" text-anchor="middle">Yansıyan</text>
+  <text x="572" y="244" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#b91c1c" text-anchor="middle">ışın</text>
+
+  <!-- Point of incidence dot -->
+  <circle cx="360" cy="118" r="7" fill="#0f172a"/>
+</svg>
