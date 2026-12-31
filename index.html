@@ -63,7 +63,7 @@
     <link rel="stylesheet" href="exam.8.9.147.css?v=8.9.147">
     <link rel="stylesheet" href="exam-question-zoom.8.9.88.css">
     <link rel="stylesheet" href="exam-question-flow.8.9.144.css">
-    <link rel="stylesheet" href="exam-part-answers.8.9.146.css">
+    <link rel="stylesheet" href="exam-part-answers.8.9.148.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -4777,42 +4777,10 @@
                 <h3 class="exam-section-heading">Nasıl hazırlanmak istersin?</h3>
             </div>
 
-            <div class="exam-choice-cards-grid">
-                <!-- Kart 1: Konuları Çalış -->
-                <div class="exam-choice-card" id="card-choice-study">
-                    <div class="choice-icon-wrap"><i class="fas fa-book-open"></i></div>
-                    <h4>Konuları Çalış</h4>
-                    <p>Senaryondaki konuları adım adım tekrar et.</p>
-                    <div class="choice-badge-row">
-                        <span class="choice-mini-badge" id="choice-study-count">4 konu · 34 bilgi kartı</span>
-                    </div>
-                    <button id="btn-choice-go-study" class="exam-btn-primary full-width" type="button">
-                        <span>Konu Çalışmaya Başla</span> <i class="fas fa-arrow-right"></i>
-                    </button>
-                </div>
-
-                <!-- Kart 2: Yazılı Provası Yap -->
-                <div class="exam-choice-card featured" id="card-choice-practice">
-                    <div class="choice-icon-wrap"><i class="fas fa-file-signature"></i></div>
-                    <h4>Yazılı Provası Yap</h4>
-                    <p>Senaryona uygun sorularla kendini dene.</p>
-                    <div class="choice-badge-row">
-                        <span class="choice-mini-badge" id="choice-practice-count">7 soruluk prova</span>
-                    </div>
-                    <button id="btn-choice-go-practice" class="exam-btn-primary full-width" type="button">
-                        <span>Provaya Başla</span> <i class="fas fa-arrow-right"></i>
-                    </button>
-                </div>
-            </div>
-
-            <!-- İkincil Bölüm: Kaldığın Yerden Devam Et (Tek Kompakt Kart) -->
-            <button id="btn-resume-focused-study" class="exam-btn-secondary" type="button" hidden>Konu tekrarına dön</button>
-            <details id="exam-historical-s5-archive" class="exam-panel" hidden></details>
-            <section id="exam-study-only-panel" class="exam-panel exam-study-only-panel" hidden></section>
             <div id="choice-saved-works-section" class="choice-saved-works-section is-hidden" style="display: none;" aria-label="Kaldığın Çalışmalar">
                 <div class="choice-saved-works-header">
                     <h4 class="choice-saved-works-heading"><i class="fas fa-clock-rotate-left"></i> Kaldığın Yerden Devam Et</h4>
-                    <p class="choice-saved-works-sub">Önceki çalışmana kaldığın yerden devam edebilir veya yukarıdan yeni bir çalışma başlatabilirsin.</p>
+                    <p class="choice-saved-works-sub">Önceki çalışmana kaldığın yerden devam edebilir veya aşağıdan yeni bir çalışma başlatabilirsin.</p>
                 </div>
 
                 <div class="choice-saved-works-list">
@@ -4862,6 +4830,40 @@
                     </div>
                 </div>
             </div>
+
+            <div class="exam-choice-cards-grid">
+                <!-- Kart 1: Konuları Çalış -->
+                <div class="exam-choice-card" id="card-choice-study">
+                    <div class="choice-icon-wrap"><i class="fas fa-book-open"></i></div>
+                    <h4>Konuları Çalış</h4>
+                    <p>Senaryondaki konuları adım adım tekrar et.</p>
+                    <div class="choice-badge-row">
+                        <span class="choice-mini-badge" id="choice-study-count">4 konu · 34 bilgi kartı</span>
+                    </div>
+                    <button id="btn-choice-go-study" class="exam-btn-primary full-width" type="button">
+                        <span>Konu Çalışmaya Başla</span> <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Kart 2: Yazılı Provası Yap -->
+                <div class="exam-choice-card featured" id="card-choice-practice">
+                    <div class="choice-icon-wrap"><i class="fas fa-file-signature"></i></div>
+                    <h4>Yazılı Provası Yap</h4>
+                    <p>Senaryona uygun sorularla kendini dene.</p>
+                    <div class="choice-badge-row">
+                        <span class="choice-mini-badge" id="choice-practice-count">7 soruluk prova</span>
+                    </div>
+                    <button id="btn-choice-go-practice" class="exam-btn-primary full-width" type="button">
+                        <span>Provaya Başla</span> <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- İkincil Bölüm: Kaldığın Yerden Devam Et (Tek Kompakt Kart) -->
+            <button id="btn-resume-focused-study" class="exam-btn-secondary" type="button" hidden>Konu tekrarına dön</button>
+            <details id="exam-historical-s5-archive" class="exam-panel" hidden></details>
+            <section id="exam-study-only-panel" class="exam-panel exam-study-only-panel" hidden></section>
+
         </section>
 
         <!-- 4. Aşama 3a: Konu Kartları Çalışma Ekranı -->
@@ -5590,7 +5592,7 @@
     <script>
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
     </script>
-    <script type="module" src="exam-engine.8.9.146.js?v=8.9.146"></script>
+    <script type="module" src="exam-engine.8.9.148.js?v=8.9.148"></script>
     <script type="module" src="lab-engine.js?v=8.9.54"></script>
     <script type="module" src="script.8.9.146.js"></script>
 </body>
