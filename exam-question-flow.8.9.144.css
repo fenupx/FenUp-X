@@ -1,0 +1,109 @@
+#scene-yazili .oyss-question-flow {
+    min-width: 0;
+    margin-block-end: 16px;
+}
+
+#scene-yazili .oyss-question-flow .exam-body-p {
+    margin: 0 0 8px;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+}
+
+#scene-yazili .oyss-question-materials {
+    min-width: 0;
+    margin: 8px 0 12px;
+}
+
+#scene-yazili .oyss-question-materials .exam-qimage-box,
+#scene-yazili .oyss-question-materials .exam-vector-response {
+    width: min(100%, 580px);
+    margin-inline: auto;
+}
+
+#scene-yazili .oyss-question-materials .exam-tablewrap {
+    margin: 0 0 8px;
+}
+
+#scene-yazili .oyss-question-materials .exam-qimage-box {
+    max-height: none;
+}
+
+#scene-yazili .oyss-stem-part,
+#exam-print-sheet .oyss-stem-part {
+    padding-inline-start: .6rem;
+}
+
+#scene-yazili .oyss-question-flow .exam-table th,
+#scene-yazili .oyss-question-flow .exam-table td {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+
+#exam-print-sheet .oyss-question-materials {
+    margin-block: 4px 8px;
+}
+
+@media (max-width: 600px) {
+    #scene-yazili .oyss-question-flow .exam-table th,
+    #scene-yazili .oyss-question-flow .exam-table td {
+        min-width: 0;
+        padding: 6px;
+    }
+}
+
+#scene-yazili .oyss-graph-flow .exam-qimage-box {
+    width: 100%;
+    max-width: none;
+}
+
+#scene-yazili .oyss-graph-data summary {
+    min-height: 44px;
+    padding-block: 10px;
+    cursor: pointer;
+}
+
+#exam-print-sheet .oyss-graph-data-print {
+    margin-block: 4px;
+}
+
+#scene-yazili .oyss-question-materials .exam-tablewrap:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+}
+
+#scene-yazili .oyss-question-materials .exam-tablewrap {
+    max-width: 100%;
+    touch-action: auto;
+}
+
+#scene-yazili .oyss-question-materials .exam-question-zoom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+}
+
+@media (max-width: 480px) {
+    #scene-yazili .oyss-question-materials .exam-question-zoom-row {
+        align-self: stretch;
+        margin: 0 0 2px;
+    }
+
+    #scene-yazili .oyss-question-materials .exam-question-zoom {
+        width: 44px;
+        min-width: 44px;
+        height: 44px;
+        padding: 0;
+    }
+
+    #scene-yazili .oyss-question-materials .exam-question-zoom-text {
+        display: none;
+    }
+
+    #scene-yazili .oyss-question-materials .exam-table th,
+    #scene-yazili .oyss-question-materials .exam-table td {
+        font-size: .85rem;
+        padding: 5px 6px;
+    }
+}
