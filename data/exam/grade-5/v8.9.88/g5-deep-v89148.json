@@ -1,0 +1,663 @@
+{
+  "version": "8.9.88",
+  "grade": 5,
+  "outcomes": {
+    "FB.5.1.1": {
+      "title": "Güneş’in Yapısı ve Dönme Hareketi",
+      "study_only": true,
+      "summary": "Güneş küresel ve katmanlı sıcak gazlardan oluşan, kendi ekseninde saat yönünün tersine dönen bir yıldızdır.",
+      "sections": [
+        {
+          "heading": "Güneş’in Yapısı, Sıcaklığı ve Görünen Boyutu",
+          "paragraphs": [
+            "Güneş, Dünya’ya en yakın yıldızdır ve yeryüzündeki yaşamın temel ısı ve ışık kaynağıdır. Katı kayalardan değil, çok yüksek sıcaklıktaki katmanlı gazlardan oluşur; iç kısımları yüzeyine göre çok daha sıcaktır.",
+            "Güneş gerçekte Dünya’dan ve Ay’dan çok daha büyük olmasına karşın, Dünya’ya çok uzak olduğu için gökyüzünde küçük görünür. Yakındaki küçük bir topun uzaktaki büyük bir topla aynı boyutta görünmesi bu optik etkinin günlük modelidir."
+          ],
+          "visual": {
+            "asset": "assets/v8.9.80/study/study-511-sun-alpha.png",
+            "print_asset": "assets/v8.9.80/study/study-511-sun-print.png",
+            "caption": "Güneş katmanlı sıcak gazlardan oluşur; koyu görünen Güneş lekeleri çevresine göre daha serin bölgelerdir.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Güneş Lekeleri, Dönme Hareketi ve Güvenli Gözlem",
+          "paragraphs": [
+            "Güneş yüzeyinde teleskopla gözlenen koyu bölgeler “Güneş lekesi” olarak adlandırılır. Bu lekeler delik veya katı kaya parçası değil, çevrelerine göre sıcaklığı daha düşük (serin) gaz bölgeleridir.",
+            "Galileo Galilei’nin art arda günlerde yaptığı gözlemlerde Güneş lekelerinin aynı yönde yer değiştirdiği görülmüştür. Bu gözlem, Güneş’in kendi ekseni çevresinde kuzeyden bakıldığında saat yönünün tersine (batıdan doğuya) döndüğünün doğrudan kanıtıdır.",
+            "Göz sağlığını korumak için Güneş’e asla çıplak gözle, sıradan güneş gözlüğüyle veya özel güneş filtresi olmayan dürbün ve teleskopla bakılmamalıdır."
+          ]
+        }
+      ]
+    },
+    "FB.5.1.2": {
+      "title": "Ay’ın Özellikleri ve Hareketleri",
+      "study_only": false,
+      "summary": "Ay Dünya’nın tek doğal uydusudur; çok ince atmosferi yüzünden kraterler ve ayak izleri korunur, eşdönme nedeniyle hep aynı yüzü görülür.",
+      "sections": [
+        {
+          "heading": "Ay’ın Yüzey Özellikleri ve Çok İnce Atmosferi",
+          "paragraphs": [
+            "Ay bir ışık kaynağı değildir; Güneş’ten aldığı ışığı yansıttığı için parlak görünür. Bu nedenle uygun konumlarda yalnızca gece değil, gündüz saatlerinde de gökyüzünde seçilebilir.",
+            "Ay yüzeyinde toz, kaya parçaları, dağlar, vadiler, düz alanlar ve gök taşlarının çarpmasıyla oluşmuş derin çukurlar (kraterler) bulunur. Ay’ın atmosferi yok denecek kadar incedir; bu yüzden rüzgâr, yağmur gibi hava olayları gerçekleşmez.",
+            "Hava olaylarının bulunmaması nedeniyle astronotların bıraktığı ayak izleri ve kraterler çok uzun süre bozulmadan kalır; ayrıca gece ile gündüz arasındaki sıcaklık farkı aşırı derecede büyüktür."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-512-moon-surface-alpha.png",
+            "print_asset": "assets/v8986/g5-study-512-moon-surface-print.png",
+            "caption": "Ay yüzeyindeki kraterler gök taşı çarpmasıyla oluşur; rüzgâr ve yağış olmadığı için ayak izleri uzun süre silinmez.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Ay’ın Üç Hareketi ve Hep Aynı Yüzünün Görünmesi",
+          "paragraphs": [
+            "Ay üç hareket yapar: (1) kendi ekseni çevresinde döner, (2) Dünya çevresinde dolanır, (3) Dünya ile birlikte Güneş çevresinde dolanır. Kuzeyden üstten bakışta bu hareketlerin tümü saat yönünün tersinedir.",
+            "Ay’ın kendi ekseni çevresinde bir tam dönme süresi ile Dünya çevresinde bir tam dolanma süresi birbirine neredeyse eşittir (yaklaşık 27 gün 8 saat). Bu eşzamanlı hareket nedeniyle Dünya’dan bakıldığında Ay’ın hep aynı yüzü görülür. Ay’ın Dünya ile birlikte Güneş çevresindeki dolanma hareketi ise yaklaşık 365 gün 6 saat (1 yıl) sürer."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-512-synchronous-dark.svg",
+            "print_asset": "assets/v8986/g5-study-512-synchronous-paper.svg",
+            "caption": "Eşdönme diyagramı: Ay yörüngesinde 90° ilerlerken kendi ekseninde de 90° döner; işaretli yüz her konumda Dünya’ya bakar.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Yüzey Bölgeleri, Sıcaklık Farkı ve Su Kanıtı",
+          "paragraphs": [
+            "Ay küresel şekildedir ve Dünya’ya en yakın gök cismidir (ortalama uzaklığı yaklaşık 384.400 km). Teleskopla bakıldığında açık renkli görünen kısımlar yüksek ve engebeli arazileri, koyu renkli görünen kısımlar ise geniş düzlükleri temsil eder.",
+            "Ay’ın atmosferi çok ince olduğundan gündüzleri yaklaşık 125 °C’ye ulaşan sıcaklık geceleri yaklaşık −174 °C’ye kadar düşer. Bu büyük sıcaklık farkı kayaların zamanla genleşip büzülerek parçalanmasına ve yüzeyde toz tabakasının oluşmasına yol açar.",
+            "Bilimsel gözlemler Ay’ın belirli bölgelerinde suya ilişkin kanıtlar ortaya koymuştur; ancak belirli bir bölgedeki su kanıtı tüm Ay yüzeyinde yaygın su bulunduğu anlamına gelmez."
+          ]
+        },
+        {
+          "heading": "Astronomi Tarihinden Katkılar: Ali Kuşçu ve Caca Bey",
+          "paragraphs": [
+            "Ay’ın ve gök cisimlerinin gözlemlenmesi tarih boyunca bilim insanlarının ilgisini çekmiştir. Ali Kuşçu, Ay’ın haritasını çıkaran ve Ay’ın şekillerinin çizimlerini içeren eser kaleme alan önemli astronomlardandır; Caca Bey ise Kırşehir’de kurduğu medresede gök bilimi gözlemleri ve eğitimi yaptırmıştır."
+          ]
+        }
+      ]
+    },
+    "FB.5.1.3": {
+      "title": "Ay’ın Evreleri",
+      "study_only": false,
+      "summary": "Ay’ın evreleri Güneş’in aydınlattığı yarının Dünya’dan görünen kısmının değişmesiyle oluşur; 4 ana ve 4 ara evre yaklaşık 29,5 günde tamamlanır.",
+      "sections": [
+        {
+          "heading": "Evrelerin Nedeni ve 4 Ana Evre",
+          "paragraphs": [
+            "Ay kendi şeklini değiştirmez ve evrelerin nedeni Dünya’nın gölgesi değildir. Güneş her zaman Ay’ın kendisine bakan yarısını aydınlatır; Ay Dünya çevresinde dolandıkça bu aydınlık yarının Dünya’dan gördüğümüz bölümü değişir.",
+            "Dört ana evre sırasıyla şöyledir: Yeni Ay (Dünya’ya dönük yüzün aydınlık kısmı gözlenmez; Ay’ın Güneş’e bakan yarısı aydınlıktır), İlk Dördün (Türkiye görünümünde sağ yarı aydınlık, “D” harfine benzer), Dolunay (görünen diskin tamamı aydınlık) ve Son Dördün (sol yarı aydınlık, ters “D” biçiminde)."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-513-moon-phases-alpha.png",
+            "print_asset": "assets/v8986/g5-study-513-moon-phases-print.png",
+            "caption": "Üst panel uzaydan görünümü (her konumda Güneş’e bakan yarı aydınlık), alt panel Dünya’dan gözlenen 4 ana evreyi gösterir.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Ara Evreler ve 27 Gün 8 Saat – 29,5 Gün Farkı",
+          "paragraphs": [
+            "Ana evreler arasında iki ara evre gözlenir: ince bir yay biçimindeki Hilal ve diskin yarısından fazlasının aydınlık olduğu Şişkin Ay. Tam 8 evre sırası Yeni Ay → Hilal → İlk Dördün → Şişkin Ay → Dolunay → Şişkin Ay → Son Dördün → Hilal şeklindedir.",
+            "Ardışık iki ana evre arasında yaklaşık 1 hafta (7 gün) geçer. Ay’ın Dünya çevresinde bir turu yaklaşık 27 gün 8 saat sürerken, aynı evrenin yeniden görülmesi yaklaşık 29,5 gün sürer; çünkü bu sürede Dünya da Güneş çevresindeki yörüngesinde ilerlemiştir.",
+            "Ay’ın evreleri arasındaki düzenli zaman farkları takvim oluşturmada kullanılır. Örneğin Ay’ın Dünya çevresindeki hareketini temel alan hicri takvimde (Ay takvimi) bir ay yaklaşık 29,5 gün, on iki ay ise 354 gün olarak hesaplanır."
+          ],
+          "visual": {
+            "asset": "assets/v8.9.80/study/study-513-8phases-dark.svg",
+            "print_asset": "assets/v8.9.80/study/study-513-8phases-paper.svg",
+            "caption": "Ay’ın 4 ana ve 4 ara evresinin Dünya’dan (Türkiye) gözlenen sırası.",
+            "fit": "contain"
+          },
+          "table": {
+            "headers": [
+              "Ana Evre",
+              "Dünya’dan Görünümü (Türkiye)",
+              "Yeni Ay’dan Yaklaşık Süre"
+            ],
+            "rows": [
+              [
+                "Yeni Ay",
+                "Aydınlık kısım görülmez (karanlık)",
+                "Başlangıç (0. gün)"
+              ],
+              [
+                "İlk Dördün",
+                "Sağ yarısı aydınlık",
+                "~1 hafta sonra"
+              ],
+              [
+                "Dolunay",
+                "Görünen diskin tamamı aydınlık",
+                "~2 hafta sonra"
+              ],
+              [
+                "Son Dördün",
+                "Sol yarısı aydınlık",
+                "~3 hafta sonra"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "FB.5.1.4": {
+      "title": "Güneş, Dünya ve Ay’ın Büyüklükleri ve Hareketleri",
+      "study_only": false,
+      "summary": "Hacimsel sıralama Güneş > Dünya > Ay’dır; kuzeyden bakışta tüm dönme ve dolanma hareketleri saat yönünün tersinedir.",
+      "sections": [
+        {
+          "heading": "Büyüklük Karşılaştırması ve Sınıf Modelleri",
+          "paragraphs": [
+            "Güneş, Dünya ve Ay küresel gök cisimleridir ve hacimsel büyüklük sıralaması Güneş > Dünya > Ay şeklindedir. Günlük yaşamdan karpuz (Güneş), elma veya portakal (Dünya) ve erik veya nohut (Ay) benzetmesi bu sıralamayı göstermek için kullanılır.",
+            "Sınıf içi modellerde gerçek büyüklük oranlarını ve aradaki çok büyük uzaklıkları aynı anda ölçekli göstermek mümkün değildir; bu nedenle modellerin “ölçekli olmadığı” mutlaka belirtilir."
+          ],
+          "visual": {
+            "asset": "assets/v8.9.80/study/study-514-size-model-alpha.png",
+            "print_asset": "assets/v8.9.80/study/study-514-size-model-print.png",
+            "caption": "Güneş > Dünya > Ay büyüklük sıralaması için karpuz–elma–erik benzetmesi (ölçekli değildir).",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Dönme ve Dolanma Hareketlerinin Yönü ve Süreleri",
+          "paragraphs": [
+            "Kuzey kutbu yönünden üstten bakıldığında Güneş’in kendi ekseninde dönmesi, Dünya’nın kendi ekseninde dönmesi ve Güneş çevresinde dolanması ile Ay’ın kendi ekseninde dönmesi ve Dünya çevresinde dolanması saat yönünün tersinedir.",
+            "Dünya’nın kendi ekseninde batıdan doğuya dönmesi nedeniyle Güneş gün içinde doğudan doğup batıdan batıyormuş gibi görünür. İnsanlar bu düzenli hareketleri esas alarak takvimler oluşturmuştur: ülkemizde kullanılan miladi takvim Dünya’nın Güneş çevresindeki hareketini (Güneş yılı), hicri takvim (Ay takvimi) ise Ay’ın Dünya çevresindeki hareketini (Ay yılı) esas alır."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-514-motion-dark.svg",
+            "print_asset": "assets/v8986/g5-study-514-motion-paper.svg",
+            "caption": "Güneş–Dünya–Ay sisteminde tüm dönme ve dolanma hareketleri kuzeyden bakışta saat yönünün tersinedir.",
+            "fit": "contain"
+          },
+          "table": {
+            "headers": [
+              "Gök Cismi",
+              "Hareket Türü",
+              "Yön (Kuzeyden Üstten)",
+              "Yaklaşık Süre"
+            ],
+            "rows": [
+              [
+                "Dünya",
+                "Kendi ekseni çevresinde dönme",
+                "Saat yönünün tersi",
+                "24 saat (1 gün)"
+              ],
+              [
+                "Dünya",
+                "Güneş çevresinde dolanma",
+                "Saat yönünün tersi",
+                "365 gün 6 saat (1 yıl)"
+              ],
+              [
+                "Ay",
+                "Kendi ekseni çevresinde dönme",
+                "Saat yönünün tersi",
+                "27 gün 8 saat"
+              ],
+              [
+                "Ay",
+                "Dünya çevresinde dolanma",
+                "Saat yönünün tersi",
+                "27 gün 8 saat"
+              ],
+              [
+                "Ay (Dünya ile birlikte)",
+                "Güneş çevresinde dolanma",
+                "Saat yönünün tersi",
+                "365 gün 6 saat (1 yıl)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hacim Kavramı ve Birimleri",
+          "paragraphs": [
+            "Gök cisimlerinin büyüklüklerini karşılaştırırken uzayda kapladıkları yer yani hacim (cm³, m³) dikkate alınır; hacim sıralaması Güneş > Dünya > Ay şeklindedir. Gök bilimi tarihinde Ali Kuşçu ve Caca Bey’in gözlemleri bu bilgi birikimine katkı sağlamıştır."
+          ]
+        }
+      ]
+    },
+    "FB.5.2.1": {
+      "title": "Kuvvet ve Dinamometre ile Ölçümü",
+      "study_only": false,
+      "summary": "Kuvvet dinamometre ile ölçülür ve birimi newton (N)’dur; yayın inceliği hassasiyeti ve ölçüm sınırını belirler.",
+      "sections": [
+        {
+          "heading": "Kuvvetin Etkileri ve Yay Özelliği",
+          "paragraphs": [
+            "Kuvvet, duran bir cismi harekete geçirebilir, hareketli cismi hızlandırabilir, yavaşlatabilir, durdurabilir, yönünü veya şeklini değiştirebilir. Dinamometrelerin içinde esnek sarmal yay bulunur; yaya uygulanan kuvvet arttıkça yayın uzama miktarı da düzenli biçimde artar.",
+            "Aynı cins metalden yapılmış ve aynı uzunluktaki yaylara aynı ağırlık asıldığında ince telli yay daha fazla uzar; bu nedenle ince yaylı dinamometreler küçük kuvvetleri daha hassas ölçer. Kalın telli yay daha az uzar ve daha büyük kuvvetleri ölçmek için uygundur."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-521-dynamometer-springs-alpha.png",
+            "print_asset": "assets/v8986/g5-study-521-dynamometer-springs-print.png",
+            "caption": "Aynı yük asıldığında ince telli yay (solda) daha fazla, kalın telli yay (sağda) daha az uzar.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Ölçek Okuma ve Ölçüm Sınırı (Ölçüm Üst Sınırı ve Esneklik)",
+          "paragraphs": [
+            "Bir dinamometrede her bir bölmenin kaç newtona karşılık geldiğini bulmak için toplam ölçüm kapasitesi toplam eşit bölme sayısına bölünür. Örneğin 0–10 N arasında 10 eşit aralığı olan bir dinamometrede her aralık 1 N’dur; sıfır çizgisinden sonraki 6. çizgi 6 N’u gösterir.",
+            "Dinamometre ile ölçüm yapmadan önce yüksüz göstergenin tam 0 N çizgisinde olduğu kontrol edilmelidir. Ölçüm sınırının üzerinde bir kuvvet uygulanırsa yay kalıcı biçimde uzayabilir ve ölçüm doğruluğu bozulabilir."
+          ],
+          "visual": {
+            "asset": "assets/v8.9.80/study/study-521-scale-10n-dark.svg",
+            "print_asset": "assets/v8.9.80/study/study-521-scale-10n-paper.svg",
+            "caption": "0–10 N arası 10 eşit bölmeli dinamometrede 1 bölme = 1 N; gösterge 6. çizgide 6 N değerini gösterir.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Ölçüm Üst Sınırı, Yay Maddesi Etkisi ve Esneklik Sınırı Ayrımı",
+          "paragraphs": [
+            "Dinamometrede kullanılan yayın yapıldığı maddenin cinsi ve kalınlığı aynı kuvvetteki uzama miktarını etkiler. Araç üzerinde yazan en büyük değer (ör. 10 N) güvenli ölçüm üst sınırıdır; yayın kesin esneklik sınırı yalnızca 6 N’da geri dönen ve 18 N’da kalıcı uzayan iki deneyden kesin belirlenemez."
+          ]
+        }
+      ]
+    },
+    "FB.5.2.2": {
+      "title": "Basit Dinamometre Tasarımı",
+      "study_only": true,
+      "summary": "Esnek yay, karton gövde, kâğıt şerit ve bilinen yüklerle sıfırlanmış, kalibre edilmiş basit bir dinamometre hazırlanabilir.",
+      "sections": [
+        {
+          "heading": "Malzeme Seçimi ve Ölçeklendirme Adımları",
+          "paragraphs": [
+            "Basit bir dinamometre kurmak için sağlam bir karton gövde, üzerine yapıştırılmış beyaz kâğıt şerit, esnek bir yay, alt uçta kanca ve ağırlığı bilinen özdeş yükler kullanılır.",
+            "İlk adımda yay gövdeye sabitlenir ve kancaya hiçbir yük asılı değilken göstergenin durduğu çizgi “0 N” olarak işaretlenir. İkinci adımda bilinen bir yük (örneğin 1 N) asılarak yeni uzama çizgisi işaretlenir; özdeş yükler sırayla eklenerek eşit aralıklı ölçek tamamlanır.",
+            "Son adımda hazırlanan dinamometrenin doğru çalışıp çalışmadığı bilinen başka bir yük asılarak kontrol edilir ve yayın esneklik sınırını aşacak ağır cisimler asılmaz."
+          ],
+          "visual": {
+            "asset": "assets/v8.9.80/study/study-522-diy-dynamometer-alpha.png",
+            "print_asset": "assets/v8.9.80/study/study-522-diy-dynamometer-print.png",
+            "caption": "Basit dinamometre kurulumu: malzemeler, yüksüz 0 N konumu ve bilinen yük altında uzama işaretlemesi.",
+            "fit": "contain"
+          }
+        }
+      ]
+    },
+    "FB.5.2.3": {
+      "title": "Kütle ve Ağırlık",
+      "study_only": false,
+      "summary": "Kütle madde miktarıdır ve değişmez (terazi, g/kg); ağırlık yer çekimi kuvvetidir ve konuma göre değişir (dinamometre, N).",
+      "sections": [
+        {
+          "heading": "Kütle ve Ağırlık Arasındaki Temel Farklar",
+          "paragraphs": [
+            "Günlük konuşmada kütle ve ağırlık sıkça birbirinin yerine kullanılsa da bilimsel olarak farklı özelliklerdir. Kütle bir cisimdeki madde miktarıdır ve eşit kollu terazi ile ölçülür; birimi gram (g) veya kilogram (kg)’dır.",
+            "Ağırlık ise cisimlere etki eden yer çekimi kuvvetidir ve kuvvet ölçer olan dinamometre ile ölçülür; birimi newton (N)’dur. Örneğin kütlesi 2,5 kg olan bir cismin Dünya’daki ağırlığı yaklaşık 25 N ölçülür; kütleyi “2,5 N” ya da ağırlığı “25 kg” biçiminde yazmak birim hatasıdır ve kütle ile ağırlık sayıları doğrudan “biri diğerinden büyüktür” diye karşılaştırılamaz."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-523-mass-weight-alpha.png",
+            "print_asset": "assets/v8986/g5-study-523-mass-weight-print.png",
+            "caption": "Eşit kollu terazi kütleyi, dinamometre ağırlığı ölçer; aynı cismin kütlesi değişmezken ağırlığı Dünya’da Ay’a göre daha fazladır.",
+            "fit": "contain"
+          },
+          "table": {
+            "headers": [
+              "Özellik",
+              "Kütle",
+              "Ağırlık"
+            ],
+            "rows": [
+              [
+                "Tanım",
+                "Cisimdeki madde miktarı",
+                "Cisme etki eden yer çekimi kuvveti"
+              ],
+              [
+                "Ölçüm Aracı",
+                "Eşit kollu terazi",
+                "Dinamometre"
+              ],
+              [
+                "Birim",
+                "gram (g), kilogram (kg)",
+                "newton (N)"
+              ],
+              [
+                "Konuma Göre Değişim",
+                "Değişmez (Dünya’da ve Ay’da aynı)",
+                "Değişir (çekim kuvvetine bağlıdır)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Konuma Göre Ağırlık Değişimi (Nitel Karşılaştırma)",
+          "paragraphs": [
+            "Aynı kapalı cisim Dünya’dan Ay’a götürüldüğünde içindeki madde miktarı (kütle) değişmez. Ancak Dünya’nın çekim kuvveti Ay’ınkinden daha büyük olduğu için aynı cismin ağırlığı Dünya’da daha büyük, Ay’da daha küçük ölçülür.",
+            "Dünya üzerinde de konum değiştikçe ağırlık küçük miktarlarda değişir: aynı cismin ağırlığı kutuplarda ekvatora göre daha büyük, deniz seviyesinde yüksek bir dağın zirvesine göre daha büyüktür."
+          ]
+        },
+        {
+          "heading": "Dünya ve Ay’da Basit Sayısal Karşılaştırma",
+          "paragraphs": [
+            "Dünya’da 1 kg kütleli bir cisme etki eden yer çekimi kuvveti (ağırlık) yaklaşık 10 N kabul edilir. Ay’ın çekim kuvveti Dünya’nın yaklaşık 1/6’sı olduğundan aynı cismin Ay’daki ağırlığı Dünya’daki ağırlığının yaklaşık altıda biridir. Kütle ise konum değişse de sabit kalır."
+          ],
+          "table": {
+            "caption": "Aynı Kapalı Cisimlerin Dünya ve Ay’daki Kütle ve Yaklaşık Ağırlıkları",
+            "headers": [
+              "Cisim",
+              "Kütle (Dünya & Ay)",
+              "Dünya’daki Ağırlık (~10 N/kg)",
+              "Ay’daki Ağırlık (~1/6)"
+            ],
+            "rows": [
+              [
+                "Numune Kutusu",
+                "6 kg",
+                "60 N",
+                "10 N"
+              ],
+              [
+                "Astronot / Ekipman",
+                "60 kg",
+                "600 N",
+                "100 N"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "FB.5.2.4": {
+      "title": "Sürtünme Kuvveti",
+      "study_only": false,
+      "summary": "Sürtünme temas eden yüzeyler arasında kaymaya karşı koyar; hava ve su direnci de sürtünmedir ve günlük yaşamda bazen artırılır bazen azaltılır.",
+      "sections": [
+        {
+          "heading": "Yüzey Sürtünmesi ve Kontrollü Deney",
+          "paragraphs": [
+            "Sürtünme kuvveti, temas hâlindeki yüzeyler arasında kaymaya veya harekete karşı etki eder. Örneğin yatay masada doğuya doğru kayan bir silgiye masanın uyguladığı kayma sürtünmesi batıya doğrudur.",
+            "Genellikle pürüzlü yüzeylerde (zımpara, halı, çakıllı yol) sürtünme daha büyük, kaygan yüzeylerde (cam, buz, parke) daha küçüktür. Yüzeyin sürtünmeye etkisini sınayan kontrollü bir deneyde yalnız yüzey değiştirilir; kullanılan cisim, başlangıç çizgisi ve başlangıç sürati aynı tutulur."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-524-controlled-ramp-alpha.png",
+            "print_asset": "assets/v8986/g5-study-524-controlled-ramp-print.png",
+            "caption": "Kontrollü sürtünme deneyi: Özdeş araçlar eş rampalardan aynı yükseklikten bırakıldığında verilen bu kuru yüzeylerde pürüzlülük arttığında durma mesafesi genellikle kısalır.",
+            "assetBase": "data/exam/grade-5/",
+            "print_alt_pending": false
+          }
+        },
+        {
+          "heading": "Hava ve Su Direnci ile Günlük Yaşam Uygulamaları",
+          "paragraphs": [
+            "Hava ortamında hareket eden cisimlere hava direnci, su ortamında hareket eden cisimlere su direnci etki eder. Aynı kütleli açık bir kâğıt, buruşturulmuş kâğıda göre daha geniş yüzeyle havaya temas ettiği için daha fazla hava direnciyle karşılaşır ve daha yavaş düşer. Karşılaştırılabilir başlangıç koşullarında bırakılan aynı batan cisim, su direncinin etkisi nedeniyle suda havaya göre daha yavaş hareket eder.",
+            "Günlük yaşamda yürümek, yazı yazmak, fren yapmak ve buzlu yolda lastiğe zincir takmak için sürtünme artırılır. Bisiklet zincirini yağlamak, ağır valizlerde tekerlek kullanmak, tren ve teknelerin önünü sivri tasarlamak sürtünmeyi azaltır."
+          ],
+          "table": {
+            "headers": [
+              "Amaç",
+              "Günlük Yaşam Örnekleri"
+            ],
+            "rows": [
+              [
+                "Sürtünmeyi / Direnci Artırmak",
+                "Buzlu yolda kar zinciri, kaydırmaz eldiven, paraşüt açmak, dişli ayakkabı tabanı"
+              ],
+              [
+                "Sürtünmeyi / Direnci Azaltmak",
+                "Zincir ve menteşe yağlamak, tekerlek/silindir kullanmak, hızlı tren ve tekne ön tasarımı"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kontrollü Yüzey Deneyi, Hava–Su Direnci ve Temsilî Durma Mesafeleri",
+          "paragraphs": [
+            "Yüzey cinsinin sürtünmeye etkisini sınamak için araç, rampa ve bırakma yüksekliği aynı tutulur; yalnızca yatay yüzey değiştirilir. Verilen kuru ve eş koşullarda daha pürüzlü yüzeyde sürtünme kuvveti genellikle daha büyük olur ve aracın durma mesafesi kısalır."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-524-air-water-alpha.png",
+            "print_asset": "assets/v8986/g5-study-524-air-water-print.png",
+            "caption": "Hava ve su direnci: Geniş yüzeyli açık kâğıtta hava direnci daha fazla etki eder; su dolu kapta bırakılan silgi su direnci nedeniyle daha yavaş ilerler.",
+            "assetBase": "data/exam/grade-5/",
+            "print_alt_pending": false
+          },
+          "table": {
+            "caption": "Özdeş Oyuncak Aracın Farklı Yüzeylerdeki Temsilî Durma Mesafeleri",
+            "headers": [
+              "Yatay Yüzey",
+              "Pürüzlülük",
+              "Temsilî Durma Mesafesi",
+              "Yorum"
+            ],
+            "rows": [
+              [
+                "Zımpara",
+                "En pürüzlü",
+                "18 cm",
+                "Sürtünme en fazla, en kısa mesafe"
+              ],
+              [
+                "Halı",
+                "Orta pürüzlü",
+                "42 cm",
+                "Orta düzey sürtünme"
+              ],
+              [
+                "Cam",
+                "En az pürüzlü",
+                "76 cm",
+                "Sürtünme en az, en uzun mesafe"
+              ]
+            ]
+          }
+        }
+      ],
+      "visuals": [
+        {
+          "asset": "assets/v8986/g5-study-524-controlled-ramp-alpha.png",
+          "print_asset": "assets/v8986/g5-study-524-controlled-ramp-print.png",
+          "caption": "Kontrollü sürtünme deneyi: Özdeş araçlar eş rampalardan aynı yükseklikten bırakıldığında verilen bu kuru yüzeylerde pürüzlülük arttığında durma mesafesi genellikle kısalır.",
+          "assetBase": "data/exam/grade-5/",
+          "print_alt_pending": false
+        },
+        {
+          "asset": "assets/v8986/g5-study-524-air-water-alpha.png",
+          "print_asset": "assets/v8986/g5-study-524-air-water-print.png",
+          "caption": "Hava ve su direnci: Geniş yüzeyli açık kâğıtta hava direnci daha fazla etki eder; su dolu kapta bırakılan silgi su direnci nedeniyle daha yavaş ilerler.",
+          "assetBase": "data/exam/grade-5/",
+          "print_alt_pending": false
+        }
+      ]
+    },
+    "FB.5.3.1": {
+      "title": "Hücre, Organeller ve Mikroskop",
+      "study_only": false,
+      "summary": "Hücre zar, sitoplazma ve çekirdekten oluşur; organeller yaşamsal görevleri yürütür ve mikroskopla incelenir.",
+      "sections": [
+        {
+          "heading": "Hücrenin Temel Kısımları ve Organeller",
+          "paragraphs": [
+            "Hücre, canlıların yaşam özelliklerini gösteren en küçük yapı birimidir ve üç temel kısımdan oluşur: hücreyi saran ve madde giriş-çıkışını düzenleyen seçici geçirgen hücre zarı, organellerin içinde bulunduğu yarı akışkan sitoplazma ve hücredeki yaşamsal olayları yönetip kalıtsal bilgiyi taşıyan çekirdek.",
+            "Sitoplazma içinde özelleşmiş görevler yürüten yapılar organel olarak adlandırılır. Hücre duvarı (hücre çeperi) bir organel değildir; bitki hücrelerinde hücre zarının dışında bulunur, hücreye şekil ve dayanıklılık kazandırır.",
+            "Lizozom hayvan hücrelerinde ve bazı bitki hücrelerinde bulunabilir."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-531-cells-alpha.png",
+            "print_asset": "assets/v8986/g5-study-531-cells-print.png",
+            "caption": "Solda bitki hücresi (yeşil dış hücre duvarı, kloroplastlar, büyük koful), sağda hayvan hücresi (yuvarlağa yakın biçim, sentrozom, küçük kofullar).",
+            "fit": "contain"
+          },
+          "table": {
+            "headers": [
+              "Yapı / Organel",
+              "Temel Görevi",
+              "Bitki / Hayvan Durumu"
+            ],
+            "rows": [
+              [
+                "Hücre zarı",
+                "Hücreyi sarar, madde giriş-çıkışını düzenler (seçici geçirgen)",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Sitoplazma",
+                "Organelleri barındırır, yaşamsal olayların gerçekleştiği iç ortam",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Çekirdek",
+                "Hücreyi yönetir, kalıtsal özellikleri taşır",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Mitokondri",
+                "Hücre için gerekli enerjiyi üretir",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Ribozom",
+                "Protein üretir",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Endoplazmik retikulum (ER)",
+                "Hücre içinde madde taşınmasını sağlar",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Golgi cisimciği",
+                "Salgı maddelerini hazırlar ve paketler",
+                "İkisinde de bulunur"
+              ],
+              [
+                "Koful",
+                "Su, besin ve atık maddeleri depolar",
+                "Bitkide büyük ve az; hayvanda küçük ve çok"
+              ],
+              [
+                "Kloroplast",
+                "Güneş ışığıyla besin ve oksijen üretir",
+                "Bitki hücrelerinde (yeşil kısımlar) bulunur"
+              ],
+              [
+                "Lizozom",
+                "Hücre içi sindirimi gerçekleştirir",
+                "Hayvan hücrelerinde ve bazı bitki hücrelerinde bulunabilir"
+              ],
+              [
+                "Sentrozom",
+                "Hücre bölünmesinde görev alır",
+                "Hayvan hücrelerinde bulunur, bitki hücrelerinde bulunmaz"
+              ],
+              [
+                "Hücre duvarı (organel değil)",
+                "Hücre zarının dışında bulunur, destek ve koruma sağlar",
+                "Bitki hücresinde var, hayvan hücresinde yok"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Işık Mikroskobu ile Hücre Gözlemi",
+          "paragraphs": [
+            "Soğan zarı ve ağız içi epitel hücreleri çıplak gözle ayırt edilemeyecek kadar küçüktür; bu nedenle ışık mikroskobu ile incelenir. Örnek lam üzerine konur, gerekirse boyanır ve üzerine lamel kapatılarak tablaya yerleştirilir.",
+            "Işık mikroskobunda göz merceği (oküler) ve objektif mercekleri görüntüyü büyütür; ışık kaynağı örneği aydınlatır; kaba ve ince ayar vidaları görüntüyü netleştirir. Soğan zarı gibi yeşil olmayan bitki hücrelerinde kloroplast görülmese bile hücre duvarı ve köşeli yapı bitki hücresi olduğunu gösterir."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-531-microscope-alpha.png",
+            "print_asset": "assets/v8986/g5-study-531-microscope-print.png",
+            "caption": "Işık mikroskobunun temel bölümleri: üstte göz merceği, döner parçada objektifler, ortada tabla ve lam, yanda ayar vidaları, altta ışık kaynağı.",
+            "fit": "contain"
+          }
+        },
+        {
+          "heading": "Soğan Zarı ve Ağız İçi Epitel Hücresi Gözlem Karşılaştırması",
+          "paragraphs": [
+            "Temsilî bilimsel çizimde soğan zarı hücreleri (bitki) köşeli ve hücre duvarlı görünür; depo yaprağı olduğundan kloroplast içermez. Ağız içi epitel hücreleri (hayvan) ise yuvarlak/düzensiz biçimlidir ve hücre duvarı yoktur. Her iki hücrede de hücre zarı, sitoplazma ve çekirdek ortaktır."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-531-micro-obs-alpha.png",
+            "print_asset": "assets/v8986/g5-study-531-micro-obs-print.png",
+            "caption": "Temsilî bilimsel çizim (gerçek fotoğraf değildir): Soğan zarı (bitki — köşeli, hücre duvarlı, kloroplastsız) ve ağız içi epitel (hayvan — düzensiz/yuvarlak, duvarsız) karşılaştırması.",
+            "assetBase": "data/exam/grade-5/",
+            "print_alt_pending": false
+          }
+        }
+      ],
+      "visuals": [
+        {
+          "asset": "assets/v8986/g5-study-531-micro-obs-alpha.png",
+          "print_asset": "assets/v8986/g5-study-531-micro-obs-print.png",
+          "caption": "Temsilî bilimsel çizim (gerçek fotoğraf değildir): Soğan zarı (bitki — köşeli, hücre duvarlı, kloroplastsız) ve ağız içi epitel (hayvan — düzensiz/yuvarlak, duvarsız) karşılaştırması.",
+          "assetBase": "data/exam/grade-5/",
+          "print_alt_pending": false
+        }
+      ]
+    },
+    "FB.5.3.2": {
+      "title": "Hücreden Organizmaya",
+      "study_only": false,
+      "summary": "Çok hücreli canlılarda hücreler dokuları, farklı dokular organları, organlar sistemleri, sistemler ise organizmayı oluşturur.",
+      "sections": [
+        {
+          "heading": "Beş Yapı Basamağı ve Parça–Bütün İlişkisi",
+          "paragraphs": [
+            "Çok hücreli bir canlı rastgele hücre yığını değildir; belirli bir düzen içinde organize olmuştur. En küçük yapı düzeyinden en kapsamlı bütüne doğru sıralama şöyledir: Hücre → Doku → Organ → Sistem → Organizma.",
+            "Benzer yapı ve görevdeki hücreler bir araya gelerek dokuyu oluşturur. Önemli bir nokta şudur: bir organ tek bir dokudan değil, ortak bir görevi yerine getirmek için birlikte çalışan farklı dokulardan oluşur. Ortak görevli organlar sistemleri, birbiriyle uyumlu çalışan tüm sistemler de organizmayı oluşturur."
+          ],
+          "visual": {
+            "asset": "assets/v8986/g5-study-532-hierarchy-alpha.png",
+            "print_asset": "assets/v8986/g5-study-532-hierarchy-print.png",
+            "caption": "Tutarlı organizasyon örneği: kalp kası hücresi → kalp kası dokusu → kalp (organ) → dolaşım sistemi → insan (organizma).",
+            "fit": "contain"
+          },
+          "table": {
+            "headers": [
+              "Basamak",
+              "Tanım",
+              "1. Örnek (Dolaşım)",
+              "2. Örnek (Destek ve Hareket)"
+            ],
+            "rows": [
+              [
+                "Hücre",
+                "Canlının en küçük yapı ve görev birimi",
+                "Kalp kası hücresi",
+                "Kemik hücresi"
+              ],
+              [
+                "Doku",
+                "Benzer görevli hücrelerin oluşturduğu topluluk",
+                "Kalp kası dokusu",
+                "Kemik dokusu"
+              ],
+              [
+                "Organ",
+                "Farklı dokuların ortak görevle oluşturduğu yapı",
+                "Kalp",
+                "Kemik"
+              ],
+              [
+                "Sistem",
+                "Birlikte çalışan organların oluşturduğu bütün",
+                "Dolaşım sistemi",
+                "Destek ve hareket sistemi"
+              ],
+              [
+                "Organizma",
+                "Tüm sistemlerin uyumlu çalışmasıyla oluşan canlı",
+                "İnsan",
+                "İnsan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Günlük Yaşam Benzetmeleri ve Model Sınırlılıkları",
+          "paragraphs": [
+            "Hiyerarşik düzeni somutlaştırmak için harf → kelime → cümle → paragraf → metin veya tuğla → duvar → oda → bina → mahalle gibi parça–bütün benzetmeleri kullanılabilir.",
+            "İç içe halkalar veya günlük benzetmeler parça–bütün sırasını anlamayı kolaylaştırır; ancak gerçek canlıdaki diğer sistemlerin birbiriyle etkileşimini, organların vücuttaki gerçek yerini veya boyutunu gösteremez."
+          ]
+        }
+      ]
+    }
+  }
+}

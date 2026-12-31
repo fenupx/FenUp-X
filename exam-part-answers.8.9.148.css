@@ -1,0 +1,81 @@
+#scene-yazili .oyss-part-response {
+    margin-block: 0 16px;
+}
+
+#scene-yazili .oyss-part-answer-label {
+    display: block;
+    margin: 0 0 6px;
+    font-weight: 700;
+    text-align: start;
+}
+
+#scene-yazili .oyss-part-textarea {
+    min-height: 0 !important;
+    height: auto !important;
+    line-height: 1.45;
+    resize: vertical;
+}
+
+#scene-yazili .oyss-legacy-answer {
+    padding: 10px 12px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+}
+
+#scene-yazili .oyss-legacy-answer p,
+#scene-yazili .student-answer-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#exam-print-sheet .oyss-print-part {
+    break-inside: avoid;
+    margin-bottom: 6px;
+}
+
+#exam-print-sheet .oyss-print-part .print-line {
+    height: 20px;
+}
+
+#exam-print-sheet .oyss-print-drawing {
+    height: 90px;
+    border: 1px solid #94a3b8;
+}
+
+
+@media print {
+    #exam-print-sheet .print-question-block.oyss-has-part-spaces {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+    #exam-print-sheet.is-answers-mode .print-question-block.oyss-has-part-spaces {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+}
+
+@media print {
+    #exam-print-sheet .print-question-block.oyss-has-part-spaces .print-q-header {
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+    }
+    #exam-print-sheet .oyss-stem-intro { break-after: avoid; }
+}
+
+/* R21: answer key rubrics belong immediately below the corresponding question. */
+#exam-print-sheet.is-answers-mode [data-print-inline-rubric] .exam-print-rubrics {
+    margin: 4px 0 7px;
+    padding-top: 5px;
+    border-top: 1px solid #cbd5e1;
+}
+#exam-print-sheet [data-print-part-solution]:empty,
+#exam-print-sheet [data-print-inline-rubric]:empty,
+#exam-print-sheet .print-answer-lines-container[hidden] { display: none !important; }
+#exam-print-sheet.is-answers-mode .oyss-print-part .exam-print-handwritten-answer { margin: 3px 0 4px; }
+@media print {
+    #exam-print-sheet.is-answers-mode [data-print-inline-rubric] .exam-print-rubrics {
+        page-break-before: auto !important;
+        break-before: auto !important;
+        break-inside: avoid;
+    }
+}
