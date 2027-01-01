@@ -1,0 +1,16 @@
+/* R32 — print preview only; preserve site theme, answer ink and ruled spaces. */
+#exam-print-sheet { color: #000 !important; }
+#exam-print-sheet :is(.print-school-title,.study-print-outcome-title,.study-print-short-title,.study-print-sec-heading,.study-print-block-title,.study-print-table-title,.study-print-card-title) { color: #0f2942 !important; }
+#exam-print-sheet :is(.print-sub-title,.print-instructions,.print-student-info-grid,.print-lines-label,.print-sheet-footer,.exam-caption) { color: #000 !important; }
+#exam-print-sheet .print-instructions :is(strong,b),
+#exam-print-sheet .print-q-stem,
+#exam-print-sheet .print-q-stem :is(strong,b),
+#exam-print-sheet .exam-print-rubrics,
+#exam-print-sheet .exam-print-rubrics :is(p,li) { color: #000 !important; }
+#exam-print-sheet.study-print-mode :is(p,li,td,figcaption,caption,.study-print-unit,.study-print-meta-chip,.study-print-concept-chip,.study-print-roadmap-step,.comp-qc-num,.comp-qc-q,.comp-qc-answer,.comp-panel-cap-detail,.study-print-caption-tags,.comp-info-badge) { color: #000 !important; }
+#exam-print-sheet.study-print-mode :is(.study-print-badge,.comp-roadmap-arrow) { color: #0f766e !important; }
+#exam-print-sheet.study-print-mode .study-print-badge { background: #ecfdf5 !important; }
+#exam-print-sheet :is(.exam-table,.study-print-table,.exam-qcard-body table) { background: #fff !important; color: #000 !important; }
+#exam-print-sheet :is(.exam-table,.study-print-table,.exam-qcard-body table) td { background: #fff !important; color: #000 !important; border-color: #cbd5e1 !important; }
+#exam-print-sheet :is(.exam-table,.study-print-table,.exam-qcard-body table) th { background: #e6f4f4 !important; color: #0f2942 !important; border-color: #cbd5e1 !important; }
+#exam-print-sheet :is(.exam-table,.study-print-table,.exam-qcard-body table) caption { color: #0f2942 !important; }
