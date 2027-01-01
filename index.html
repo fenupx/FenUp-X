@@ -65,6 +65,16 @@
     <link rel="stylesheet" href="exam-question-flow.8.9.144.css">
     <link rel="stylesheet" href="exam-part-answers.8.9.148.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+@media (max-width: 420px) {
+#scene-tournament-lobby > div { gap: 16px !important; }
+#scene-tournament-lobby > div > div { min-width: 0 !important; flex: 1 1 100% !important; max-width: 100%; box-sizing: border-box; }
+#scene-tournament-lobby #group-names-container { grid-template-columns: minmax(0,1fr) minmax(0,1fr) !important; }
+#scene-tournament-lobby .t-team-input { min-width: 0; width: 100%; box-sizing: border-box; }
+#scene-tournament-lobby .action-btn { max-width: 100%; box-sizing: border-box; padding: 14px 16px !important; white-space: normal; }
+#scene-tournament-lobby #preset-names > * { max-width: 100%; overflow-wrap: anywhere; }
+}
+</style>
 </head>
 <body>
     <canvas id="starfield"></canvas>
@@ -193,6 +203,8 @@
     </div>
 
     <div id="scene-crossroads" class="scene is-hidden glass-panel">
+        <p id="competition-restart-notice" hidden role="status" style="max-width:100%;padding:12px;color:#fde68a;border:1px solid #c0841a;border-radius:10px;text-align:center;">Yenilenen veya eski yarışma oturumu güvenle devam ettirilemiyor. Lütfen yarışma türünü seçip yeniden başlayın.</p>
+
         <button class="back-link btn-back-home btn-lab-nav-home" aria-label="Ana Sayfaya Dön">← Ana Sayfa</button>
         <h2>Yarışma Türünü Seç</h2>
         <div class="menu-grid">
@@ -5591,8 +5603,8 @@
     <script>
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
     </script>
-    <script type="module" src="exam-engine.8.9.158.js?v=8.9.158"></script>
+    <script type="module" src="exam-engine.8.9.159.js?v=8.9.159"></script>
     <script type="module" src="lab-engine.js?v=8.9.54"></script>
-    <script type="module" src="script.8.9.158.js"></script>
+    <script type="module" src="script.8.9.159.js"></script>
 </body>
 </html>
