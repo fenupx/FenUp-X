@@ -1,0 +1,63 @@
+// Pilot landing-page handoff. The existing exam module, banks and student records
+// remain untouched: this invokes the same visible controls as a normal visitor.
+(() => {
+  const allowed = new Set(['5-4','6-4','7-2','7-5']);
+  const url = new URL(location.href);
+  const key = url.searchParams.get('fenup-senaryo');
+  if (!allowed.has(key) || (url.hash && url.hash !== '#scene-home')) return;
+  const [grade, scenario] = key.split('-');
+  const get = id => document.getElementById(id);
+  const scope = () => get('exam-view-scope');
+  const visible = el => !!el && !el.classList.contains('is-hidden') && el.getClientRects().length > 0;
+  let cancelled = false;
+  let timer = null;
+  const cancelOnInput = event => {
+    if (event.isTrusted && event.target?.closest?.('#scene-yazili, #scene-home, .top-header')) cancelled = true;
+  };
+  const stop = () => {
+    document.removeEventListener('pointerdown', cancelOnInput, true);
+    document.removeEventListener('keydown', cancelOnInput, true);
+    if (timer) clearTimeout(timer);
+  };
+  const waitFor = (predicate, timeout = 18000) => new Promise(resolve => {
+    const start = Date.now();
+    const tick = () => {
+      if (cancelled || Date.now() - start >= timeout) return resolve(false);
+      if (predicate()) return resolve(true);
+      setTimeout(tick, 80);
+    };
+    tick();
+  });
+  const ready = () => visible(scope()) && scope().getAttribute('aria-busy') === 'false' &&
+    ['exam-select-grade','exam-select-period','exam-select-scenario','btn-scope-continue'].every(id => get(id) && !get(id).disabled && typeof get(id).onchange === 'function' || id === 'btn-scope-continue' && get(id) && !get(id).disabled && typeof get(id).onclick === 'function');
+  const choose = (id, value) => {
+    const select = get(id);
+    if (!select || select.disabled || ![...select.options].some(o => o.value === value)) return false;
+    if (select.value !== value) {
+      select.value = value;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    return true;
+  };
+  async function launch() {
+    // Consume only this one opt-in parameter. Reload and browser history retain
+    // the normal exam scope contract and never launch a new attempt.
+    url.searchParams.delete('fenup-senaryo');
+    history.replaceState(history.state, '', url.pathname + url.search + location.hash);
+    document.addEventListener('pointerdown', cancelOnInput, true);
+    document.addEventListener('keydown', cancelOnInput, true);
+    try {
+      if (!await waitFor(() => visible(get('scene-home')) && get('btn-yazili-modulu')?.onclick && window.FenUpExam)) return;
+      if (cancelled) return;
+      get('btn-yazili-modulu').click();
+      if (!await waitFor(ready) || !choose('exam-select-grade', grade)) return;
+      if (!await waitFor(() => ready() && get('exam-select-grade').value === grade)) return;
+      if (!choose('exam-select-period','1-2') || !choose('exam-select-scenario',scenario)) return;
+      if (!ready() || cancelled || get('exam-select-grade').value !== grade || get('exam-select-period').value !== '1-2' || get('exam-select-scenario').value !== scenario) return;
+      get('btn-scope-continue').click();
+    } finally { stop(); }
+  }
+  // Complete navigation's normal load handler first.
+  if (document.readyState === 'complete') timer = setTimeout(launch, 0);
+  else window.addEventListener('load', () => { timer = setTimeout(launch, 0); }, {once:true});
+})();
