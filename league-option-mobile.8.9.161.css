@@ -1,0 +1,37 @@
+/* Şampiyonlar Ligi: only compact-screen option typography.
+   Preserve 48px touch target, contrast, normal wrap and scrolling. */
+@media (max-width: 480px) {
+  #scene-quiz #options-grid .answer-btn {
+    font-size: clamp(14px, 3.9vw, 17px) !important;
+    line-height: 1.38 !important;
+    min-height: 48px;
+    padding: 10px 8px !important;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  #scene-tournament-quiz #t-options-display {
+    font-size: clamp(14px, 3.9vw, 17px) !important;
+    line-height: 1.38 !important;
+    padding: 6px !important;
+    gap: 8px !important;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  #scene-tournament-quiz #t-options-display .t-main-opt {
+    padding: 5px !important;
+    min-height: 48px;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+/* Tablet landscape and compact board: avoid a large desktop font in two columns. */
+@media (min-width: 769px) and (max-width: 1199px) {
+  #scene-quiz #options-grid .answer-btn {
+    font-size: clamp(16px, 1.8vw, 21px) !important;
+    line-height: 1.4 !important;
+    min-height: 48px;
+    padding: 14px 12px !important;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
