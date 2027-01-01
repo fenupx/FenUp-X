@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-release-version="8.9.174" data-exam-engine="./exam-engine.8.9.174.js" data-lab-engine="./lab-engine.8.9.172.js">
+<html lang="tr" data-release-version="8.9.177" data-exam-engine="./exam-engine.8.9.177.js" data-lab-engine="./lab-engine.8.9.172.js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,22 +34,50 @@
       .module-session-choice[hidden],.module-storage-status[hidden] {display:none!important;}
     </style>
     
-    <!-- Optional analytics: only after visitor's affirmative choice. -->
+    <!-- Optional analytics: opt-in, no answer/score identifiers; visitor can revoke. -->
     <script>
       (function(){
-        let enabled=false;
-        window.enableFenUpAnalytics=function(){
-          if(enabled)return;enabled=true;
-          window.dataLayer=window.dataLayer||[];
-          window.gtag=function(){window.dataLayer.push(arguments);};
-          window.gtag('js',new Date());
-          window.gtag('config','G-HW3RN9415Z',{send_page_view:true});
-          const el=document.createElement('script');el.async=true;
-          el.src='https://www.googletagmanager.com/gtag/js?id=G-HW3RN9415Z';
-          document.head.appendChild(el);
+        const id='G-HW3RN9415Z',disable='ga-disable-'+id,choiceKey='fenupx_cookie_choice_v2',maxAge=180*86400*1000;
+        let enabled=false,loaded=false;
+        window[disable]=true;
+        window.readFenUpCookieChoice=function(){
+          try{const x=JSON.parse(localStorage.getItem(choiceKey)||'null');if(x&&['accepted','necessary'].includes(x.value)&&Number.isFinite(x.at)&&Date.now()-x.at>=0&&Date.now()-x.at<=maxAge)return x.value;
+            // Old refusals are respected. Old affirmative choices are not reused indefinitely.
+            if(!x&&localStorage.getItem('fenupx_cookie_consent')==='necessary'){localStorage.setItem(choiceKey,JSON.stringify({value:'necessary',at:Date.now()}));return 'necessary';}
+          }catch(_){}return null;
         };
-        window.trackFenUpEvent=function(name,params){if(enabled&&window.gtag)window.gtag('event',name,params||{});};
-        try{if(localStorage.getItem('fenupx_cookie_consent')==='accepted')window.enableFenUpAnalytics();}catch(_){}
+        window.enableFenUpAnalytics=function(){
+          if(enabled)return;enabled=true;window[disable]=false;
+          window.dataLayer=window.dataLayer||[];
+          window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
+          if(!loaded){
+            loaded=true;window.gtag('js',new Date());
+            window.gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false,page_location:location.origin+location.pathname,page_title:'FenUp X'});
+            const el=document.createElement('script');el.async=true;el.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(el);
+          }
+          window.gtag('event','page_view',{page_location:location.origin+location.pathname,page_title:'FenUp X'});
+        };
+        window.disableFenUpAnalytics=function(){
+          enabled=false;window[disable]=true;
+          // Expire only first-party analytics cookies; never touch auth/study/consent storage.
+          try{for(const item of document.cookie.split(';')){
+            const name=item.split('=')[0].trim();if(!(/^_ga(?:_[A-Za-z0-9]+)?$/.test(name)))continue;
+            for(const domain of ['', '; domain='+location.hostname, '; domain=.fenupx.com'])document.cookie=name+'=; Max-Age=0; path=/'+domain+'; SameSite=Lax; Secure';
+          }}catch(_){}
+        };
+        window.trackFenUpEvent=function(name,params){
+          if(!enabled||window[disable]||!window.gtag)return;
+          const safe=params||{};
+          if(name==='senaryo_secildi'){
+            const grade=String(safe.grade||'');const senaryo=String(safe.senaryo||'');
+            if(!/^[567]$/.test(grade)||!/^senaryo-[1-6]$/.test(senaryo))return;
+            window.gtag('event',name,{grade,senaryo,page_location:location.origin+location.pathname});
+          }else if(name==='kart_goruntulendi')window.gtag('event','konu_goruntulendi',{page_location:location.origin+location.pathname});
+          else if(['pdf_onizleme_acildi','pdf_cevap_anahtari_goruntulendi'].includes(name))window.gtag('event',name,{page_location:location.origin+location.pathname});
+          // No student answer, question ID, question score, or assessment status.
+        };
+        if(window.readFenUpCookieChoice()==='accepted')window.enableFenUpAnalytics();
+        window.addEventListener('storage',e=>{if(e.key===choiceKey&&window.readFenUpCookieChoice()!=='accepted')window.disableFenUpAnalytics();});
       })();
     </script>
 
@@ -129,6 +157,7 @@
 .studies-rec-info{min-width:0;overflow-wrap:anywhere}.studies-prev-item{gap:8px;flex-wrap:wrap}
 @media(max-width:480px){#profile-modal .studies-nav-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#profile-modal .studies-tab-btn{min-width:0;min-height:48px;padding:5px 3px;font-size:.72rem;line-height:1.25;white-space:normal;overflow-wrap:normal}} @media(max-width:350px){.studies-rec-item{flex-wrap:wrap}#profile-modal .studies-tab-btn{font-size:.65rem}}
 </style>
+<style>#policy-modal .modal-content{box-sizing:border-box;width:min(94vw,700px);max-width:700px;padding:clamp(15px,3vw,24px)}#modal-title{font-size:clamp(1.2rem,4.5vw,1.85rem)!important;padding-right:34px;line-height:1.25}#policy-modal #btn-close-modal{font-size:1.55rem;line-height:1;width:40px;height:40px;top:9px;right:9px;display:grid;place-items:center}#modal-body a{color:#7dd3fc;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}#modal-body h3{color:var(--neon-blue);font-size:1.08rem;margin:20px 0 9px;line-height:1.35}#modal-body p,#modal-body li{line-height:1.6}#modal-body li{margin-bottom:8px}#modal-body ul{padding-left:20px}.policy-cookie-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.policy-cookie-buttons button{flex:1 1 130px;min-height:42px;white-space:normal}.fenup-about-content h3{line-height:1.3}@media(max-width:480px){.fenup-about-content{font-size:.96rem!important}.fenup-about-content li{margin-left:0}.policy-cookie-buttons button{font-size:.85rem}}</style>
 </head>
 <body>
 <div id="fenup-module-status" role="status" aria-live="polite" hidden style="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:min(92vw,580px);width:max-content;z-index:9998;background:#10253b;border:1px solid #4f9abe;color:#f2f9ff;border-radius:12px;padding:12px 18px;box-shadow:0 5px 22px #0008;font-size:0.95rem;pointer-events:none;line-height:1.4"></div>
@@ -185,7 +214,7 @@
                 <div class="mobile-nav-policies">
                     <button class="mobile-nav-policy-btn btn-kvkk-open" type="button">Gizlilik Politikası</button>
                     <button class="mobile-nav-policy-btn btn-terms-open" type="button">Kullanım Koşulları</button>
-                    <button class="mobile-nav-policy-btn btn-cookies-open" type="button">Çerez Politikası</button>
+                    <button class="mobile-nav-policy-btn btn-cookies-open" type="button">Çerezler ve Tercihler</button>
                 </div>
             </div>
         </nav>
@@ -225,26 +254,21 @@
         <div style="width: 100%; text-align: left; margin-bottom: 20px;">
             <button class="back-link btn-back-home" style="position: relative; top: 0; left: 0;"><i class="fas fa-arrow-left"></i> Ana Sayfa</button>
         </div>
-        <h2 style="color: var(--neon-blue); font-size: 2.5rem; margin-bottom: 20px;">Bilimde Seviye Atlat: FenUp X 🚀</h2>
-        <div style="text-align: left; font-size: 1.2rem; line-height: 1.6; color: #ddd; max-width: 800px; margin: 0 auto;">
-            <p><strong>FenUp X (FenUpX)</strong>; ortaokul 5, 6 ve 7. sınıf öğrencileri ve fen öğretmenleri için Millî Eğitim Bakanlığı (MEB) güncel müfredatına, Türkiye Yüzyılı Maarif Modeli'ne ve Ortak Yazılı Sınav Sistemi (OYSS) standartlarına %100 uyumlu olarak geliştirilmiş yeni nesil bir fen eğitimi platformudur.</p>
-            
-            <h3 style="color: #fff; margin-top: 25px; font-size: 1.5rem;">Misyonumuz</h3>
-            <p>Formül ezberine değil, kavramsal anlama ve bilimsel süreç becerilerine dayalı, ücretsiz ve erişilebilir yeni nesil fen eğitimi sunmaktır. Fen bilimlerini dijital dünyanın etkileşimli imkânlarıyla birleştirerek her öğrencimizin akademik potansiyelini zirveye taşımayı amaçlıyoruz.</p>
-            
-            <h3 style="color: #fff; margin-top: 25px; font-size: 1.5rem;">Kapsam ve Eğitim Modüllerimiz</h3>
-            <ul style="margin-left: 20px; margin-bottom: 15px;">
-                <li style="margin-bottom: 10px;"><strong>Açık Uçlu Yazılı Sınav Provaları (OYSS):</strong> 5, 6 ve 7. sınıflar için MEB konu-soru dağılım tablolarına uygun senaryo bazlı açık uçlu provalar, analitik puanlama anahtarları ve çalışma PDF’leri.</li>
-                <li style="margin-bottom: 10px;"><strong>Hızlı Tekrar ve Kapsamlı Hazırlık:</strong> Öğrencilerin fen kavramlarını pekiştirmesini sağlayan, görsel konu anlatımları ve öğrenme çıktısı bazlı çalışma ekranları.</li>
-                <li style="margin-bottom: 10px;"><strong>Akıllı Tahta (ETAP) Sınıf Modu:</strong> Sınıflardaki Pardus akıllı tahtalarda en arka sıradan rahatça okunabilen optimize tipografi ve dokunmatik sunum deneyimi.</li>
-                <li style="margin-bottom: 10px;"><strong>Formülsüz Sade 2D Sanal Laboratuvarlar:</strong> MEB Maarif Modeli felsefesine tam uyumlu; formül ve matematiksel karmaşadan arındırılmış, bağımsız ve kontrol değişkenlerini yaşayarak öğreten çift düzenekli deneyler.</li>
-                <li><strong>Şampiyonlar Ligi Turnuvaları:</strong> Bireysel ve takım modunda fen bilgisini heyecanlı bir yarışma ortamında pekiştiren eğitsel lig sistemi.</li>
+        <h2 style="color: var(--neon-blue); font-size: 2.5rem; margin-bottom: 20px;">FenUp X ile bilime seviye atlat!</h2>
+        <div class="fenup-about-content" style="text-align:left;font-size:1.05rem;line-height:1.65;color:#ddd;max-width:800px;margin:0 auto;">
+            <p><strong>FenUp X (FenUpX)</strong>, ortaokul 5, 6 ve 7. sınıf öğrencileriyle fen bilimleri öğretmenleri için geliştirilmiş bağımsız bir eğitim platformudur. Konuları çalışmayı, bilgileri günlük yaşamla ilişkilendirmeyi ve öğrenmeyi eğlenceli hale getirmeyi amaçlar.</p>
+            <p>İçerikler hazırlanırken Türkiye Yüzyılı Maarif Modeli öğrenme çıktıları, kapsam sınırları, MEB ders kitapları ve yayımlanan ortak yazılı konu-soru dağılım tabloları esas alınır. FenUp X, MEB’in resmî sitesi veya resmî sınav uygulaması değildir.</p>
+            <h3 style="color:#fff;margin-top:22px;font-size:1.3rem;">Üç öğrenme alanı</h3>
+            <ul style="margin-left:20px;margin-bottom:16px;">
+                <li style="margin-bottom:12px;"><strong>Yazılıya Hazırlık:</strong> Senaryona göre Hızlı Tekrar, Kapsamlı Hazırlık, OYSS tarzı açık uçlu yazılı provaları, öz değerlendirme, cevap anahtarı ve yazdırılabilir PDF’ler.</li>
+                <li style="margin-bottom:12px;"><strong>Sanal Laboratuvar:</strong> Ders kitabındaki etkinlikleri destekleyen etkileşimli deney ve modeller. Değişkenleri gözlemle, sonuçları yorumla; uygun ekranlarda sınıfta tam ekran veya akıllı tahta görünümüyle kullan.</li>
+                <li style="margin-bottom:12px;"><strong>Şampiyonlar Ligi:</strong> Fen bilgisini bireysel ve takım yarışmalarıyla pekiştir. Misafir olarak antrenman yapabilir, ücretsiz üyelikle resmî puan ve sıralama özelliklerinden yararlanabilirsin.</li>
             </ul>
-            
-            <h3 style="color: #fff; margin-top: 25px; font-size: 1.5rem;">Pedagojik İlkelerimiz</h3>
-            <p>Platformumuzda yer alan tüm materyaller; reklam baskısından uzak, öğrenci mahremiyetini ve veri güvenliğini en üst düzeyde koruyan, tamamen ücretsiz bir kamu yararı anlayışıyla üretilmektedir.</p>
-            
-            <p style="margin-top: 35px; font-style: italic; color: var(--neon-blue); font-size: 1.3rem;"><strong>Geliştirici:</strong> FenUp X Ekibi</p>
+            <h3 style="color:#fff;margin-top:22px;font-size:1.3rem;">Kendi öğrenme yolculuğun</h3>
+            <p>Ücretsiz üyelerin Profilim bölümünde çalışma özetleri, öz değerlendirme sonuçları, tekrar önerileri, deney ilerlemesi ve lig başarıları yer alır. Yazılı ve deney kayıtlarının mevcut sürümde bu tarayıcıdaki hesaba özel olarak tutulduğunu unutma.</p>
+            <h3 style="color:#fff;margin-top:22px;font-size:1.3rem;">Eğitim anlayışımız</h3>
+            <p>Ezberden çok kavramları anlamayı, bilimsel süreç becerilerini ve öğrenmeye duyulan merakı önemsiyoruz. Temel eğitim içeriklerimiz ücretsiz ve misafir kullanımına açıktır. Öğrencilerin ve öğretmenlerin geri bildirimleriyle içeriğimizi ve erişilebilirliği geliştirmeye devam ediyoruz.</p>
+            <p style="margin-top:26px;color:var(--neon-blue);font-size:1.05rem;"><strong>FenUp X Ekibi</strong> · Öneri ve hata bildirimleri için İletişim bölümünü kullanabilirsin.</p>
         </div>
     </div>
 
@@ -5445,14 +5469,14 @@
       @media(max-width:600px){#cookie-consent:not(.is-hidden){gap:8px;padding:10px!important;}#cookie-consent p{flex:1 1 100%;font-size:.87rem;}#cookie-consent button{font-size:.85rem!important;padding:8px 10px!important;min-width:0;flex:1 1 40%;}}
     </style>
     <div id="cookie-consent" class="cookie-banner is-hidden">
-        <p>FenUp X, siteyi çalıştırmak için gerekli depolamayı kullanır. İstersen site trafiğini analiz etmek için isteğe bağlı çerezlere izin verebilirsin. Detaylı bilgi için <a href="#" id="cookie-policy-link">Çerez Politikamızı</a> inceleyebilirsiniz.</p>
-        <button id="btn-accept-cookies" class="action-btn green" style="font-size: 1rem; padding: 10px 20px; margin: 0;">Analizi Kabul Et</button>
-        <button id="btn-necessary-cookies" type="button" class="action-btn" style="font-size:1rem;padding:10px 20px;margin:0;">Yalnızca Gerekli Çerezler</button>
+        <p>FenUp X, temel işlevler için gerekli cihaz depolamasını kullanır. Ziyaret istatistikleri için isteğe bağlı analiz çerezlerine izin verebilir veya reddedebilirsin. Her iki durumda eğitim içeriklerine erişebilirsin. <a href="#" id="cookie-policy-link">Çerez Politikası ve tercihler</a>.</p>
+        <button id="btn-accept-cookies" class="action-btn" style="font-size: 1rem; padding: 10px 20px; margin: 0;">Analize izin ver</button>
+        <button id="btn-necessary-cookies" type="button" class="action-btn" style="font-size:1rem;padding:10px 20px;margin:0;">Yalnızca gerekli</button>
     </div>
 
     <div id="policy-modal" class="modal-overlay is-hidden">
         <div class="modal-content glass-panel">
-            <button id="btn-close-modal" class="close-btn"><i class="fas fa-times"></i></button>
+            <button type="button" id="btn-close-modal" class="close-btn" aria-label="Kapat">×</button>
             <h2 id="modal-title" style="color: var(--neon-blue); margin-bottom: 20px; font-size: 2rem;"></h2>
             <div id="modal-body" style="text-align: left; font-size: 1.1rem; line-height: 1.6; color: #ddd; max-height: 60vh; overflow-y: auto; padding-right: 15px;"></div>
         </div>
@@ -5484,7 +5508,7 @@
                         <div class="info-container" style="margin-bottom:0;">
                             <input type="text" id="student-reg-nickname" class="fenupx-input auth-input" placeholder="Yarışmacı Adın (Örn: Cesur Proton)" style="margin-bottom:0; width:100%; padding-right:45px;">
                             <i class="fas fa-info-circle info-icon"></i>
-                            <span class="tooltiptext"><i class="fas fa-exclamation-triangle" style="margin-right:5px;"></i> Lütfen gerçek adınızı veya bilim temalı bir unvan seçin. Kırıcı veya argo isim kullanan hesaplar tablodan kalıcı olarak silinir.</span>
+                            <span class="tooltiptext"><i class="fas fa-exclamation-triangle" style="margin-right:5px;"></i> Gerçek adını, soyadını veya başka kişisel bilgilerini yazmak yerine bilim temalı bir takma ad seç. Kırıcı veya argo isim kullanan hesaplar tablodan kalıcı olarak silinir.</span>
                         </div>
                         <small class="auth-field-hint">Şampiyonlar Ligi liderlik tablosunda görünecek yarışmacı adın (Örn: Cesur Proton).</small>
                     </div>
@@ -5521,6 +5545,7 @@
                         <button type="button" class="fas fa-eye toggle-pass-icon" id="toggle-pass-confirm" aria-label="Tekrar girilen şifreyi göster" aria-pressed="false" style="background:transparent;border:0;padding:4px;line-height:1.2;"></button>
                     </div>
                 </div>
+                <p class="auth-field-hint" style="font-size:.78rem;line-height:1.4;color:#cbd5e1;">Hesap bilgilerinin nasıl kullanıldığını <button class="text-btn btn-kvkk-open" type="button" style="font-size:.78rem;padding:0;text-decoration:underline">Gizlilik Politikası</button> bölümünden öğrenebilirsin. Yarışmacı adında kişisel bilgi kullanma.</p>
                 <button id="btn-student-submit" class="action-btn" style="width: 100%; margin: 10px 0;">GİRİŞ YAP</button>
                 <p class="auth-security-note">🔒 E-postan diğer oyunculara gösterilmez. Liderlik tablosunda yarışmacı adın görünür.</p>
                 <p class="auth-toggle-row" style="color: #aaa; margin-top: 15px; font-size: 0.9rem;">
@@ -5575,7 +5600,7 @@
                 <div id="footer-info-dropdown" class="policy-links footer-links">
                     <button class="text-btn btn-kvkk-open" type="button">Gizlilik Politikası</button>
                     <span class="desktop-only" style="color: #555;">|</span>
-                    <button class="text-btn btn-cookies-open" type="button">Çerez Politikası</button>
+                    <button class="text-btn btn-cookies-open" type="button">Çerezler ve Tercihler</button>
                     <span class="desktop-only" style="color: #555;">|</span>
                     <button class="text-btn btn-terms-open" type="button">Kullanım Koşulları</button>
                 </div>
@@ -5648,9 +5673,9 @@
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
         window.__FENUPX_LEAGUE_BANK_VERSION__ = '8.9.162';
     </script>
-    <script type="module" async src="exam-engine.8.9.174.js"></script>
+    <script type="module" async src="exam-engine.8.9.177.js"></script>
     <script type="module" async src="lab-engine.8.9.172.js"></script>
-    <script type="module" src="script.8.9.174.js"></script>
+    <script type="module" src="script.8.9.177.js"></script>
     <script defer src="seo-scope-entry.8.9.170.js"></script>
 </body>
 </html>
