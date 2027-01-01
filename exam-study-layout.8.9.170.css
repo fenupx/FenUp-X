@@ -1,0 +1,177 @@
+/* R42: compact short-landscape study, single readable scroll pane. Screen only. */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  #exam-view-study#exam-view-study.fullscreen-study-active:not(.is-hidden) {
+    padding: 6px 10px !important;
+    gap: 4px !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 4px !important;
+    padding: 0 0 4px !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: 0 !important;
+    flex: 0 0 auto !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active :is(.study-toolbar-left,.study-toolbar-center,.study-toolbar-right) {
+    width: auto !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    gap: 3px !important;
+    order: 0 !important;
+    flex-wrap: nowrap !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar button {
+    min-height: 38px !important;
+    min-width: 36px !important;
+    padding: 5px 7px !important;
+    font-size: .77rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #study-depth-switch {
+    width: auto !important;
+    max-width: none !important;
+    padding: 2px !important;
+    gap: 2px !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-cards-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    height: auto !important;
+    align-items: stretch !important;
+    overflow: hidden !important;
+    gap: 4px !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active #exam-cardnav {
+    flex: 0 0 auto !important;
+    position: static !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 3px 8px !important;
+    overflow: hidden !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .exam-cards-layout.plan-collapsed #exam-cardnav,
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active.focused-study #exam-cardnav {
+    display: none !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-nav-header,
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-pills,
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-outcome-nav-list {
+    display: none !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-sticky-picker {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    margin: 0 !important;
+    gap: 8px !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-sticky-picker label {
+    flex: none !important;
+    font-size: .8rem !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active #comp-outcome-select {
+    flex: 1 1 0% !important;
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 38px !important;
+    padding: 3px 8px !important;
+    font-size: .85rem !important;
+    margin: 0 !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #exam-card-article {
+    display: block !important;
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #exam-card-article .study-card-content-area {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.quick-stream .quick-filter {
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    gap:8px !important;
+    padding:3px 8px !important;
+    position: sticky !important;
+    top: 0 !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.quick-stream #quick-outcome {
+    flex:1 1 0% !important;
+    width:auto !important;
+    min-width:0 !important;
+    min-height:38px !important;
+    padding:3px 8px !important;
+  }
+}
+/* Compact persistent re-entry button, available only while the main toolbar
+   is out of view. An opaque dock occupies a reserved scroll gutter, not text. */
+@media screen {
+  #exam-study-reenter {
+    position: fixed;
+    right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    z-index: 38;
+    min-height: 42px;
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    background: #102a45;
+    color: #fff;
+    padding: 7px 12px;
+    box-shadow: 0 2px 10px #0007;
+    font: inherit;
+    font-size: .85rem;
+    cursor: pointer;
+  }
+  #exam-study-reenter[hidden] { display:none !important; }
+  #exam-study-reenter:focus-visible { outline:3px solid #fbbf24; outline-offset: 2px; }
+  #exam-view-study#exam-view-study.study-reentry-visible:not(.fullscreen-study-active) #exam-card-article {
+    padding-bottom: 66px !important;
+  }
+}
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar {
+    justify-content: flex-start !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active :is(.study-toolbar-left,.study-toolbar-center,.study-toolbar-right) {
+    max-width: none !important;
+    margin: 0 !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .study-toolbar-right {
+    margin-left: auto !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active :is(#btn-study-back-choice,#btn-study-mode-deep,#btn-study-mode-quick,#btn-study-pdf-download,#btn-study-jump-practice) > span {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-back-choice::after { content:'Geri'; }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-mode-quick::after { content:'Hızlı'; }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-mode-deep::after { content:'Kapsamlı'; }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-pdf-download::after { content:'PDF'; }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-jump-practice::after { content:'Prova'; }
+}
