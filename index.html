@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-release-version="8.9.182" data-exam-engine="./exam-engine.8.9.177.js" data-lab-engine="./lab-engine.8.9.172.js">
+<html lang="tr" data-release-version="8.9.183" data-exam-engine="./exam-engine.8.9.177.js" data-lab-engine="./lab-engine.8.9.172.js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -158,6 +158,55 @@
 @media(max-width:480px){#profile-modal .studies-nav-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#profile-modal .studies-tab-btn{min-width:0;min-height:48px;padding:5px 3px;font-size:.72rem;line-height:1.25;white-space:normal;overflow-wrap:normal}} @media(max-width:350px){.studies-rec-item{flex-wrap:wrap}#profile-modal .studies-tab-btn{font-size:.65rem}}
 </style>
 <style>#policy-modal .modal-content{box-sizing:border-box;width:min(94vw,700px);max-width:700px;padding:clamp(15px,3vw,24px)}#modal-title{font-size:clamp(1.2rem,4.5vw,1.85rem)!important;padding-right:34px;line-height:1.25}#policy-modal #btn-close-modal{font-size:1.55rem;line-height:1;width:40px;height:40px;top:9px;right:9px;display:grid;place-items:center}#modal-body a{color:#7dd3fc;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}#modal-body h3{color:var(--neon-blue);font-size:1.08rem;margin:20px 0 9px;line-height:1.35}#modal-body p,#modal-body li{line-height:1.6}#modal-body li{margin-bottom:8px}#modal-body ul{padding-left:20px}.policy-cookie-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.policy-cookie-buttons button{flex:1 1 130px;min-height:42px;white-space:normal}.fenup-about-content h3{line-height:1.3}@media(max-width:480px){.fenup-about-content{font-size:.96rem!important}.fenup-about-content li{margin-left:0}.policy-cookie-buttons button{font-size:.85rem}}</style>
+<style id="admin-desktop-r52">
+/* R52: desktop system management. Mobile rules and account actions unchanged. */
+@media (min-width: 901px) and (min-height: 521px) {
+  #admin-modal .modal-content {
+    box-sizing: border-box;
+    width: min(96vw, 1400px) !important;
+    max-width: 1400px !important;
+    height: 95dvh !important;
+    max-height: 95dvh !important;
+    padding: 16px 22px !important;
+  }
+  #admin-modal .modal-content > div:has(> h2) {
+    margin-bottom: 10px !important;
+    flex-shrink: 0;
+  }
+  #admin-modal #btn-close-admin { top: 10px; right: 14px; width: 44px; height: 44px; font-size: 28px; line-height: 1; border-radius: 8px; }
+  #admin-modal h2 { font-size: 1.65rem !important; padding-right: 44px; }
+  #admin-modal .admin-tabs { margin-bottom: 10px !important; flex-shrink: 0; }
+  #admin-modal .admin-tab-btn { min-height: 44px !important; padding: 8px 14px !important; }
+  #admin-users-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    margin-bottom: 8px !important;
+    flex-shrink: 0;
+    gap: 8px !important;
+  }
+  #admin-users-stats .admin-stat-card { padding: 7px 12px !important; min-width: 0; }
+  #admin-panel-users > div:has(> #admin-search-input) { margin-bottom: 8px !important; flex-shrink: 0; }
+  #admin-search-input { min-height: 42px; padding: 8px 12px !important; }
+  #admin-panel-users .admin-user-class-filters { margin-bottom: 4px; }
+  #admin-panel-users .admin-user-class-filters button { min-height: 42px; }
+  #admin-user-list { margin-top: 4px !important; padding: 6px 10px !important; }
+  #admin-user-list .admin-user-row {
+    display: grid; grid-template-columns: minmax(0, 2fr) minmax(115px, .9fr) minmax(100px, .65fr) minmax(204px, 1.15fr);
+    gap: 12px; min-height: 60px; padding: 6px 9px !important; align-items: center;
+    min-width: 0; box-sizing: border-box;
+  }
+  #admin-user-list .admin-user-info { grid-column: 1; min-width: 0; gap: 8px; }
+  #admin-user-list .admin-user-avatar { width: 40px; height: 40px; flex-shrink: 0; }
+  #admin-user-list .admin-user-details { min-width: 0; overflow-wrap: anywhere; }
+  #admin-user-list .admin-user-details h4 { font-size: 1rem; }
+  #admin-user-list .admin-user-details p { font-size: .82rem; }
+  #admin-user-list .admin-user-grade-col { grid-column: 2; min-width: 0; }
+  #admin-user-list .admin-grade-select { max-width: 100%; min-height: 36px; }
+  #admin-user-list .admin-user-stats { grid-column: 3; font-size: .98rem; text-align: center; }
+  #admin-user-list .admin-actions { grid-column: 4; min-width: 0; gap: 6px; }
+  #admin-user-list .admin-actions button { font-size: .8rem; padding: 7px 9px; min-height: 40px; white-space: normal; }
+}
+
+</style>
 </head>
 <body>
 <style>
@@ -5322,7 +5371,7 @@
 
     <div id="admin-modal" class="modal-overlay is-hidden">
         <div class="modal-content glass-panel" style="max-height: 90vh; width: 95%; max-width: 900px; padding: 30px; display: flex; flex-direction: column;">
-            <button id="btn-close-admin" class="close-btn"><i class="fas fa-times"></i></button>
+            <button id="btn-close-admin" class="close-btn" aria-label="Sistem yönetimini kapat">×</button>
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
                 <h2 style="color: #f59e0b; font-size: 2.2rem; margin: 0;"><i class="fas fa-crown"></i> Sistem Yönetimi</h2>
             </div>
