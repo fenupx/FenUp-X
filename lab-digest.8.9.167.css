@@ -1,0 +1,310 @@
+/* FenUp X R37 digestion: self-contained, only inside .dg-lab. */
+.dg-lab{--dg-bg:#0e1b2d;--dg-panel:#13263b;--dg-line:#345069;--dg-text:#f0f6fb;--dg-muted:#a9c2d3;--dg-accent:#80e0e7;box-sizing:border-box;width:100%;min-width:0;max-width:100%;padding:clamp(8px,1.2vw,14px);background:#0d1a2b;color:var(--dg-text);font-family:inherit;font-size:14px;line-height:1.45;border:1px solid #314a63;border-radius:13px}
+.dg-lab *,.dg-lab *::before,.dg-lab *::after{box-sizing:border-box}.dg-lab p,.dg-lab h3{margin:0}.dg-lab [hidden]{display:none!important}.dg-lab button,.dg-lab input,.dg-lab select,.dg-lab textarea{font:inherit}.dg-lab button{cursor:pointer;touch-action:manipulation}.dg-lab button:disabled{opacity:.4;cursor:not-allowed}.dg-lab button:focus-visible,.dg-lab select:focus-visible,.dg-lab textarea:focus-visible,.dg-lab a:focus-visible,.dg-lab input:focus-visible{outline:3px solid #f6c873;outline-offset:2px}
+.dg-tabs{display:flex;gap:6px;margin:0 0 9px}.dg-tabs button{border:1px solid #3a5870;border-radius:7px;background:#182e43;color:#d5e6ef;font-weight:700;padding:6px 13px;min-height:35px;font-size:.82rem}.dg-tabs button[aria-pressed=true]{background:#8bdee4;color:#123345;border-color:#b2f1f1}.dg-tabs button span{margin-left:3px;font-size:.7rem;background:#2b4a5d;color:#e9f8ff;padding:1px 5px;border-radius:9px}
+.dg-main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,.75fr);gap:10px;align-items:start}
+.dg-visual,.dg-controls{min-width:0;border:1px solid var(--dg-line);border-radius:12px;background:var(--dg-panel);padding:10px}
+.dg-visual-head{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:7px;min-height:32px}.dg-visual-head>div{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}
+.dg-live-dot{width:9px;height:9px;border-radius:50%;background:#6de2d7;box-shadow:0 0 8px #6de2d7;flex:none}.dg-visual-head strong{font-size:1.02rem;line-height:1.25}.dg-phase{font-size:.72rem;color:#a9dce2;border-left:1px solid #466779;padding-left:8px;line-height:1.2}
+.dg-visual-head button{flex:none;min-height:32px;border-radius:7px;border:1px solid #46687c;color:#e9f6fb;background:#20394f;padding:5px 10px;font-size:.76rem;font-weight:700}
+.dg-stage-art{position:relative;min-width:0;overflow:hidden;background:#fcfaf6;border-radius:8px;line-height:0;display:flex;align-items:center;justify-content:center;aspect-ratio:8/5}
+.dg-stage-art canvas{display:block;width:100%;height:100%;object-fit:contain;max-height:61vh}.dg-stage-art:has(canvas){max-height:61vh}
+.dg-loading{position:absolute;inset:0;display:grid;place-items:center;background:#f7f3ed;color:#2a3d48;font-weight:750;line-height:1.5;padding:18px;text-align:center}
+.dg-map{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:9px;background:#edf7f8;flex-direction:column;padding:9px}.dg-map img{max-height:85%;max-width:100%;object-fit:contain}.dg-map button{background:#193a50;color:white;border:1px solid #5f899b;border-radius:7px;padding:5px 10px;line-height:1.25;min-height:32px}
+.dg-visual-footer{display:flex;align-items:center;gap:10px;margin-top:7px;padding-top:7px;border-top:1px solid #2f4c62;color:#b6cbd8;font-size:.73rem;line-height:1.35}.dg-counter{margin-left:auto;flex:none;color:#b8e4ec;background:#213d52;border:1px solid #41647b;padding:3px 7px;border-radius:99px;font-weight:800}
+.dg-controls{display:flex;flex-direction:column;gap:9px;padding:10px}
+.dg-overline{display:block;font-size:.72rem;color:#a9c8d6;font-weight:750;text-transform:uppercase;letter-spacing:.055em;margin-bottom:5px}
+.dg-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.dg-modes button{min-width:0;min-height:34px;display:flex;align-items:center;justify-content:center;gap:5px;white-space:normal;border:1px solid #47637b;border-radius:7px;color:#e0edf4;background:#20384e;padding:4px 2px;font-weight:700;font-size:.75rem}.dg-modes button[aria-pressed=true]{background:#176273;border-color:#90e7e8;color:#fff;box-shadow:0 0 0 1px #74d8df inset}.dg-mode-icon{width:15px;height:15px;flex:none;background-image:url('./lab-digest-assets/sprites.webp');background-size:200% 200%;background-repeat:no-repeat}.dg-icon-carb{background-position:0 0}.dg-icon-protein{background-position:100% 0}.dg-icon-fat{background-position:0 100%}.dg-icon-meal{background-position:100% 100%}
+.dg-play-panel{border-top:1px solid #35546e;border-bottom:1px solid #35546e;padding:7px 0 8px}.dg-progress-head{display:flex;justify-content:space-between;align-items:center;font-size:.76rem;color:#b9dae3;margin-bottom:5px;font-weight:700}
+.dg-progress{height:7px;background:#29475e;border-radius:20px;overflow:hidden}.dg-progress>div{width:0;height:100%;background:linear-gradient(90deg,#45bacb,#9ce8e5);border-radius:20px}
+.dg-transport{display:grid;grid-template-columns:34px minmax(0,1fr) 34px 34px;gap:5px;margin:8px 0 7px}.dg-transport button{min-height:39px;min-width:0;color:#eaf6fb;background:#243e55;border:1px solid #48697f;border-radius:7px;font-size:1.06rem;font-weight:800;padding:4px}.dg-transport button.dg-play{font-size:.87rem;color:#0c3341;background:#80e0e7;border-color:#a6f0ef}.dg-transport button[aria-pressed=true]{background:#f3c577;color:#382611;border-color:#f8dda8}
+.dg-pace{display:flex;flex-wrap:wrap;align-items:center;gap:5px;font-size:.7rem;color:#c5d7e1;line-height:1.3}.dg-pace>label:first-child{font-weight:750}.dg-pace select{color:#e9f6fb;background:#20394f;border:1px solid #47697e;border-radius:6px;padding:4px;min-height:30px;font-size:.76rem;max-width:100%}.dg-auto{display:flex;align-items:center;gap:4px;font-size:.72rem}.dg-auto input{margin:0;accent-color:#71d2da;width:16px;height:16px}
+.dg-interpretation{background:#1b334a;border:1px solid #3b5a71;border-radius:9px;padding:8px}.dg-interpretation h3{font-size:.95rem;color:#f0faff;margin-bottom:4px;font-weight:800}.dg-interpretation p{font-size:.79rem;color:#d9e8ef;line-height:1.4}
+.dg-nutrients{display:grid;gap:4px;margin-top:7px}.dg-nutrient-state{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:3px;background:#142a3f;border:1px solid #42617a;border-radius:5px;padding:3px 5px;font-size:.68rem;color:#c8e0ec;line-height:1.25}.dg-nutrient-state strong{color:#dce8f1;font-size:.68rem;font-weight:750}.dg-active{border-color:#b18744;color:#ffe0a6}.dg-active strong{color:#ffe1a4}.dg-complete{border-color:#4c9e84;color:#b7f4d5}.dg-complete strong{color:#bdf7d9}
+.dg-step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.dg-step-grid button{display:flex;align-items:center;gap:5px;text-align:left;min-width:0;min-height:31px;background:#162c42;border:1px solid #3b5870;border-radius:6px;color:#d4e5ed;padding:4px 5px;font-size:.72rem;line-height:1.2}.dg-step-grid button span{display:grid;place-items:center;width:19px;height:19px;background:#3c5a70;color:#edf8fa;border-radius:50%;font-weight:800;flex:none}.dg-step-grid button[aria-current=step]{background:#245262;border-color:#88dce4;color:#fff}.dg-step-grid button[aria-current=step] span{background:#9de7e7;color:#124151}
+.dg-record{min-height:35px;width:100%;border:1px solid #6eb3a2;border-radius:7px;background:#1e4f49;color:#bbf3d9;padding:6px;font-size:.78rem;font-weight:800}
+.dg-status{color:#b7f3d0;font-size:.73rem;line-height:1.3}.dg-status:empty{display:none}
+.dg-journal-pane,.dg-guide{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.dg-card{min-width:0;padding:14px;background:#132b41;border:1px solid #3b586f;border-radius:9px}.dg-card h3{font-size:1.05rem;margin-bottom:6px;color:#e8f9fb}.dg-card p,.dg-note-label{font-size:.86rem;color:#d2e4ed;line-height:1.5;margin:6px 0;display:block}.dg-card textarea{display:block;width:100%;color:#e4f6ff;border:1px solid #52758a;background:#0e2638;border-radius:7px;min-height:84px;padding:8px;margin:7px 0;resize:vertical}
+.dg-entry{padding:10px;background:#1d394e;border:1px solid #40627a;border-radius:7px;margin:7px 0}.dg-entry strong{display:block;color:#e8f8fd}.dg-entry span{font-size:.73rem;color:#99cbd3}.dg-entry p{font-size:.8rem;margin:4px 0}.dg-personal-note{color:#baf1db!important;white-space:pre-wrap}.dg-reset{border:1px solid #654f5a;border-radius:7px;color:#f0d7d8;background:#3a293a;padding:6px;font-size:.75rem;min-height:32px}.dg-card a{color:#a0eced;text-decoration:underline}
+.dg-card table{border-collapse:collapse;width:100%;font-size:.78rem;color:#dbe8f2;margin-top:11px}.dg-card th,.dg-card td{border:1px solid #4a6274;text-align:left;padding:6px;overflow-wrap:anywhere}.dg-card th{background:#204153}
+@media(min-width:1250px){.dg-modes{grid-template-columns:repeat(4,minmax(0,1fr))}.dg-modes button{font-size:.7rem;padding:4px 2px}.dg-mode-icon{width:13px;height:13px}.dg-controls{gap:8px}.dg-step-grid button{min-height:29px}.dg-stage-art{max-height:61vh}}
+@media(max-width:850px){.dg-main{grid-template-columns:minmax(0,1fr)}.dg-stage-art{max-height:none}.dg-stage-art canvas{max-height:50vh}.dg-lab{padding:8px}.dg-modes{grid-template-columns:repeat(4,minmax(0,1fr))}.dg-modes button{min-height:42px}.dg-transport button{min-height:44px}.dg-step-grid button{min-height:39px}.dg-tabs button{flex:1;padding:6px 4px;min-height:38px}.dg-journal-pane,.dg-guide{grid-template-columns:minmax(0,1fr)}.dg-visual{padding:6px}.dg-visual-head strong{font-size:.9rem}.dg-phase{font-size:.65rem}.dg-visual-head button{min-height:36px}}
+@media(max-width:420px){.dg-main{gap:8px}.dg-modes button{font-size:.68rem;flex-direction:column;gap:2px;padding:4px}.dg-mode-icon{width:19px;height:19px}.dg-visual-head{gap:4px}.dg-visual-head>div{gap:4px}.dg-phase{padding-left:4px}.dg-visual-head button{font-size:.69rem;padding:4px}.dg-controls{padding:8px}.dg-nutrient-state{font-size:.7rem}.dg-transport{grid-template-columns:39px minmax(0,1fr) 39px 39px}.dg-visual-footer{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.dg-lab *{transition:none!important}}
+/* High-contrast native control and explicit chemistry context. */
+.dg-pace select{appearance:auto;background:#e8f4f7;color:#12384a;border-color:#7ea6b8;font-weight:700}
+.dg-pace select option{background:white;color:#12384a}
+.dg-chem-title{font-size:.67rem;color:#b9dce4;font-weight:750;margin-top:7px;letter-spacing:.035em}
+.dg-nutrients{margin-top:4px}
+.dg-play::before{content:"";display:inline-block;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid currentColor;vertical-align:0;margin-right:7px}
+.dg-play[aria-pressed=true]::before{width:9px;height:11px;border:0;border-left:3px solid currentColor;border-right:3px solid currentColor}
+@media(max-width:420px){.dg-tabs button{font-size:.74rem}.dg-tabs button span{margin-left:1px;display:inline-block}.dg-chem-title{font-size:.7rem}}
+@media(min-width:851px) and (max-height:800px){.dg-lab .dg-controls{gap:6px;padding:8px}.dg-lab .dg-step-grid button{min-height:27px;padding:3px 4px}.dg-lab .dg-interpretation{padding:7px}.dg-lab .dg-chem-title{margin-top:4px}.dg-lab .dg-play-panel{padding:5px 0}.dg-lab .dg-pace select{min-height:28px}.dg-lab .dg-modes button{min-height:31px}}
+.dg-map svg{max-height:85%;max-width:100%;height:85%;width:auto;display:block;overflow:hidden}
+/* Fullscreen: global header already supplies the experiment title. */
+#lab-view.is-lab-fullscreen .dg-lab .dg-tabs{display:none!important}
+#lab-view.is-lab-fullscreen .dg-lab .dg-head{display:none!important}
+@media(min-width:851px) and (min-height:650px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stage-art,
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stage-art canvas{max-height:68dvh}
+}
+@media(min-width:900px) and (max-height:650px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{gap:4px;padding:6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:34px;font-size:.65rem;padding:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button span{width:14px;height:14px;font-size:.64rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-interpretation{padding:5px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{padding:2px 4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stage-art,
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stage-art canvas{max-height:65dvh}
+}
+.dg-compact-stage{display:none}
+@media(min-width:900px) and (max-height:650px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-compact-stage{display:flex;align-items:center;gap:8px;font-size:.76rem;font-weight:750}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-compact-stage select{font:inherit;color:#12384a;background:#e8f4f7;border:1px solid #7ea6b8;padding:4px;border-radius:7px;flex:1;min-width:0}
+}
+
+/* R38 — two simultaneous views, a compact teaching dock, no notes in fullscreen. */
+.dg-lab .dg-main{grid-template-columns:minmax(0,1fr);gap:9px;align-items:start}
+.dg-lab .dg-visual{padding:9px;background:#13283c}
+.dg-lab .dg-visual-head{min-height:28px;margin:0 0 7px}
+.dg-lab .dg-visual-head strong{font-size:clamp(1rem,1.45vw,1.25rem)}
+.dg-lab .dg-phase{font-size:clamp(.74rem,1vw,.95rem);line-height:1.25}
+.dg-lab .dg-scene-grid{display:grid;grid-template-columns:minmax(132px,.30fr) minmax(0,1fr);gap:9px;height:clamp(305px,50vw,490px);min-width:0}
+.dg-lab .dg-overview,.dg-lab .dg-focus{display:flex;flex-direction:column;align-items:center;min-width:0;min-height:0;overflow:hidden;border:1px solid #7899ab;border-radius:9px;background:#f6fafc;color:#17374b;padding:5px}
+.dg-lab .dg-scene-label{display:block;flex:none;font-size:.75rem;line-height:1.2;text-align:center;font-weight:800;color:#274f65;padding:2px 4px}
+.dg-lab .dg-overview svg{display:block;flex:1 1 0;min-height:0;width:100%;max-width:100%;overflow:hidden}
+.dg-lab .dg-overview-active{line-height:1.2;flex:none;background:#e5f2f8;border:1px solid #9dc4d6;border-radius:5px;color:#13506d;font-size:.76rem;font-weight:800;padding:3px 9px;text-align:center}
+.dg-lab .dg-overview-ring.is-done{stroke:#15803d;fill:#22c55e;fill-opacity:.17}
+.dg-lab .dg-focus{padding:5px 6px}
+.dg-lab .dg-stage-art,.dg-lab .dg-stage-art:has(canvas){flex:1 1 0;width:100%;min-height:0;max-height:none;aspect-ratio:auto;overflow:hidden;background:#fcfaf6}
+.dg-lab .dg-stage-art canvas{display:block;object-fit:contain;width:100%;height:100%;max-height:none}
+.dg-lab .dg-caption{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #43677c;background:#203d52;border-radius:7px;color:#f3fafc;margin-top:8px;padding:7px 10px;line-height:1.25}
+.dg-lab .dg-caption strong{font-size:clamp(.76rem,1.25vw,.99rem)}
+.dg-lab .dg-liquid-key{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:.69rem;font-weight:750}
+.dg-lab .dg-liquid-key span{display:inline-flex;align-items:center;gap:4px}
+.dg-lab .dg-liquid-key i{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid #fff}
+.dg-lab .dg-bile{background:#34bd67}.dg-lab .dg-pancreas{background:#f8cc44}
+.dg-lab .dg-visual-footer{margin-top:3px;padding:3px 0 0;border:0;font-size:.67rem}
+.dg-lab .dg-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr) minmax(0,1.32fr);gap:10px;align-items:start;padding:8px}
+.dg-lab .dg-selection,.dg-lab .dg-play-panel,.dg-lab .dg-stages{min-width:0}
+.dg-lab .dg-overline{font-size:.72rem;margin-bottom:4px;letter-spacing:0}
+.dg-lab .dg-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.dg-lab .dg-modes button{min-height:33px;font-size:.76rem;padding:4px}
+.dg-lab .dg-mode-icon{width:17px;height:17px}
+.dg-lab .dg-nutrients{display:flex;flex-direction:column;gap:3px;margin-top:5px}
+.dg-lab .dg-nutrient-state{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:3px 5px;font-size:.69rem;line-height:1.15;min-height:23px}
+.dg-lab .dg-nutrient-state strong{font-size:.69rem;text-align:right}
+.dg-lab .dg-play-panel{border:0;padding:0 9px;border-left:1px solid #35546e;border-right:1px solid #35546e}
+.dg-lab .dg-transport{grid-template-columns:30px minmax(0,1fr) 30px 30px;gap:4px;margin:6px 0 5px}
+.dg-lab .dg-transport button{min-height:33px;padding:3px;line-height:1.15}
+.dg-lab .dg-transport .dg-one{font-size:.76rem}
+.dg-lab .dg-play.dg-all{width:100%;min-height:36px;background:#75e2d9;border:1px solid #aff8eb;border-radius:7px;color:#0b343b;font-size:.8rem;font-weight:850;padding:5px 7px}
+.dg-lab .dg-play.dg-all[aria-pressed=true]{background:#f5c477;color:#412b12;border-color:#ffdfa5}
+.dg-lab .dg-pace{margin-top:5px;justify-content:space-between;font-size:.71rem}
+.dg-lab .dg-pace select{min-height:28px}
+.dg-lab .dg-playhint{color:#adcad8;font-size:.69rem}
+.dg-lab .dg-step-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.dg-lab .dg-step-grid button{min-height:29px;font-size:.72rem;line-height:1.15;padding:3px 5px;gap:5px}
+.dg-lab .dg-step-grid button span{width:18px;height:18px}
+.dg-lab .dg-step-grid button.is-done{background:#1b4d43;border-color:#69b798;color:#c7f8dd}
+.dg-lab .dg-step-grid button.is-done span{background:#81e2ac;color:#123d26}
+.dg-lab .dg-step-grid button.is-done[aria-current=step]{outline:2px solid #b9edd4;outline-offset:-2px}
+.dg-lab .dg-compact-stage{display:none!important}
+.dg-lab .dg-interpretation{grid-column:1 / span 2;min-width:0}
+.dg-lab .dg-record{grid-column:3;min-height:36px}
+.dg-lab .dg-status{grid-column:1/-1}
+#lab-view.is-lab-fullscreen .dg-lab .dg-interpretation,
+#lab-view.is-lab-fullscreen .dg-lab .dg-record,
+#lab-view.is-lab-fullscreen .dg-lab .dg-visual-footer{display:none!important}
+#lab-view.is-lab-fullscreen .dg-lab .dg-status{display:none!important}
+#lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(260px,calc(100dvh - 320px),660px)}
+#lab-view.is-lab-fullscreen .dg-lab .dg-visual,#lab-view.is-lab-fullscreen .dg-lab .dg-controls{padding:7px}
+#lab-view.is-lab-fullscreen .dg-lab .dg-stage-art,#lab-view.is-lab-fullscreen .dg-lab .dg-stage-art canvas{max-height:none}
+@media(min-width:1200px){
+ .dg-lab .dg-controls{grid-template-columns:minmax(0,1.06fr) minmax(0,.9fr) minmax(0,1.37fr)}
+ .dg-lab .dg-modes{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dg-lab .dg-modes button{font-size:.69rem;gap:3px}
+ .dg-lab .dg-step-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dg-lab .dg-step-grid button{min-height:42px}
+ .dg-lab .dg-nutrients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dg-lab .dg-nutrient-state{grid-template-columns:1fr;gap:2px;text-align:center}
+ .dg-lab .dg-nutrient-state strong{text-align:center}
+}
+@media(min-width:851px) and (max-height:650px){
+ #lab-view.is-lab-fullscreen .dg-lab{padding:5px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(220px,calc(100dvh - 282px),350px)}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{padding:6px;gap:6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-overline{font-size:.67rem;margin-bottom:3px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-modes button{min-height:29px;font-size:.69rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:26px;padding:3px;font-size:.65rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport button{min-height:31px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-caption{padding:5px 7px;gap:4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-caption strong{font-size:.75rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-liquid-key{font-size:.63rem}
+}
+@media(max-width:850px){
+ .dg-lab .dg-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .dg-lab .dg-stages{grid-column:1/-1}
+ .dg-lab .dg-interpretation{grid-column:1/-1}
+ .dg-lab .dg-record{grid-column:1/-1}
+ .dg-lab .dg-play-panel{padding:0;border:0}
+ .dg-lab .dg-scene-grid{height:clamp(280px,56vw,420px);grid-template-columns:minmax(105px,.34fr) minmax(0,1fr)}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(280px,56vw,420px)}
+ .dg-lab .dg-step-grid button{font-size:.76rem;min-height:38px}
+ .dg-lab .dg-modes button,.dg-lab .dg-transport button,.dg-lab .dg-play.dg-all{min-height:39px}
+}
+@media(max-width:530px){
+ .dg-lab .dg-scene-grid,#lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:auto;grid-template-columns:minmax(0,1fr)}
+ .dg-lab .dg-overview{height:112px;flex-direction:row;justify-content:center;gap:8px}
+ .dg-lab .dg-overview svg{height:100%;width:auto;flex:0 0 auto;order:1}
+ .dg-lab .dg-overview .dg-scene-label{flex:1;order:0;text-align:right}
+ .dg-lab .dg-overview-active{flex:1;order:2;font-size:.71rem}
+ .dg-lab .dg-focus{height:auto;min-height:0;padding:4px}
+ .dg-lab .dg-stage-art,.dg-lab .dg-stage-art:has(canvas){aspect-ratio:8/5;flex:none;width:100%;height:auto}
+ .dg-lab .dg-stage-art canvas{aspect-ratio:8/5;height:auto;max-height:none}
+ .dg-lab .dg-controls{grid-template-columns:minmax(0,1fr)}
+ .dg-lab .dg-modes{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dg-lab .dg-modes button{font-size:.67rem;flex-direction:column;padding:3px;min-height:48px;gap:3px}
+ .dg-lab .dg-nutrients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dg-lab .dg-nutrient-state{grid-template-columns:1fr;text-align:center;gap:2px}
+ .dg-lab .dg-nutrient-state strong{text-align:center}
+ .dg-lab .dg-step-grid button{min-height:38px}
+ .dg-lab .dg-transport{grid-template-columns:40px minmax(0,1fr) 40px 40px}
+ .dg-lab .dg-transport button,.dg-lab .dg-play.dg-all{min-height:44px}
+ .dg-lab .dg-caption{padding:6px;gap:5px}
+}
+/* Short landscape boards benefit from a side dock instead of compressing the detail. */
+.dg-lab [data-overview-ring].is-done{stroke:#15803d;fill:#22c55e;fill-opacity:.17}
+#lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(260px,calc(100dvh - 357px),660px)}
+@media(min-width:851px) and (max-height:850px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-main{grid-template-columns:minmax(0,1fr) minmax(255px,28%);gap:6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(245px,calc(100dvh - 230px),520px);grid-template-columns:minmax(105px,.28fr) minmax(0,1fr);gap:5px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{grid-template-columns:minmax(0,1fr);gap:5px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel{border:0;border-top:1px solid #3c6176;border-bottom:1px solid #3c6176;padding:4px 0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrients{display:flex;gap:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{min-height:19px;padding:2px 4px;font-size:.72rem;line-height:1.1}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state strong{font-size:.72rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:30px;font-size:.75rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-playhint{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport{margin:4px 0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play.dg-all{min-height:32px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace{margin-top:3px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head strong{font-size:.9rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-phase{font-size:.68rem}
+}
+@media(max-width:850px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(280px,56vw,420px)}
+}
+@media(max-width:530px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:auto}
+}
+
+.dg-lab .dg-chem-short{display:block;font-size:.68rem;color:#b9dce4;font-weight:750;margin:4px 0 2px}
+.dg-lab .dg-nutrients{margin-top:2px}
+
+/* R38 classroom polish: compact right dock, one vertical stage list. */
+.dg-lab .dg-mode-picker,.dg-lab .dg-mode-picker-label{display:none}
+@media(min-width:851px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-main{grid-template-columns:minmax(0,1fr) clamp(218px,19.5vw,284px);gap:7px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{height:clamp(270px,calc(100dvh - 224px),800px);grid-template-columns:minmax(105px,.27fr) minmax(0,1fr);gap:6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{grid-template-columns:minmax(0,1fr);gap:6px;padding:7px;align-items:start;align-content:start}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker-label{display:block;font-size:.76rem;line-height:1.2;font-weight:800;color:#d6e7f0;margin-bottom:4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker{display:block;width:100%;min-height:32px;padding:4px 6px;border:1px solid #81b2c4;border-radius:6px;background:#e8f4f7;color:#12384a;appearance:auto;font-size:.82rem;font-weight:800}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker option{background:#fff;color:#12384a}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-legacy-label,#lab-view.is-lab-fullscreen .dg-lab .dg-modes{display:none!important}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-chem-short{margin:5px 0 2px;font-size:.72rem;line-height:1.2}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrients{display:flex;flex-direction:column;margin-top:0;gap:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px;min-height:24px;line-height:1.15;font-size:.72rem;padding:3px 5px;text-align:left}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state strong{font-size:.72rem;text-align:right}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 31px;grid-template-rows:auto 6px auto auto;gap:5px;border:0;border-top:1px solid #42667a;border-bottom:1px solid #42667a;padding:5px 0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-progress-head{grid-column:1/-1;grid-row:1;margin:0;font-size:.71rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-progress{grid-column:1/-1;grid-row:2;height:6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport{display:contents}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=prev],#lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=next]{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport .dg-one{grid-row:3;grid-column:1;min-height:40px;font-size:.72rem;line-height:1.12;padding:3px 4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play.dg-all{grid-row:3;grid-column:2;min-height:40px;font-size:.72rem;line-height:1.12;padding:3px 4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=replay]{grid-row:3;grid-column:3;min-height:40px;padding:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play::before{margin-right:3px;border-left-width:6px;border-top-width:4px;border-bottom-width:4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play[aria-pressed=true]::before{border:0;border-left:2px solid currentColor;border-right:2px solid currentColor;width:6px;height:9px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace{grid-column:1/-1;grid-row:4;display:flex;justify-content:space-between;gap:4px;margin:0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace select{min-height:27px;padding:3px 5px;font-size:.73rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-playhint{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{display:grid!important;grid-template-columns:minmax(0,1fr);gap:3px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:30px;justify-content:flex-start;text-align:left;gap:7px;padding:4px 7px;font-size:.8rem;line-height:1.12}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button span{width:20px;height:20px;font-size:.72rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-label{font-size:.75rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head strong{font-size:1rem}
+}
+@media(min-width:851px) and (max-height:650px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-main{grid-template-columns:minmax(0,1fr) clamp(218px,22vw,230px)}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{padding:5px;gap:4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head strong{font-size:.91rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker{min-height:28px;padding:3px 5px;font-size:.76rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker-label{font-size:.69rem;margin-bottom:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-chem-short{font-size:.68rem;margin:3px 0 1px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{min-height:19px;padding:2px 4px;font-size:.68rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state strong{font-size:.68rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel{gap:4px;padding:4px 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 28px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport .dg-one,#lab-view.is-lab-fullscreen .dg-lab .dg-play.dg-all,#lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=replay]{min-height:36px;font-size:.69rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace select{min-height:25px;font-size:.69rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{gap:2px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:25px;padding:2px 5px;font-size:.73rem;gap:5px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button span{width:17px;height:17px;font-size:.66rem}
+}
+
+/* Classroom widescreen: preserve the established lab pattern, visual above, controls below.
+   The selector opens the vertical list; eight small step markers retain progress at a glance.
+   Very short boards keep the side dock to avoid compressing the actual model. */
+@media(min-width:1200px) and (min-height:700px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-main{grid-template-columns:minmax(0,1fr);gap:7px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual{display:grid;grid-template-columns:minmax(185px,.29fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:7px;padding:7px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head{grid-column:1;grid-row:1;margin:0;align-self:center;min-width:0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head .dg-phase{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-visual-head strong{font-size:.94rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-caption{grid-column:2;grid-row:1;margin:0;min-width:0;padding:5px 8px;align-self:center;min-height:32px;gap:4px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-caption strong{font-size:.84rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-liquid-key{font-size:.65rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-scene-grid{grid-column:1/-1;grid-row:2;height:clamp(340px,calc(100dvh - 256px),810px);grid-template-columns:minmax(160px,.28fr) minmax(0,1fr);gap:7px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-controls{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.13fr) minmax(0,.86fr);gap:9px;padding:6px 8px;align-items:stretch}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-selection{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 6px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker-label{margin:0;white-space:nowrap}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker{min-height:29px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-chem-short{grid-column:1/-1;margin:0;font-size:.68rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrients{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{grid-template-columns:minmax(0,1fr);text-align:center;font-size:.69rem;gap:1px;padding:3px 4px;min-height:32px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state strong{text-align:center;font-size:.69rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 31px minmax(70px,.46fr);grid-template-rows:auto 6px auto;gap:4px;border:0;border-left:1px solid #42667a;border-right:1px solid #42667a;padding:0 7px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport .dg-one,#lab-view.is-lab-fullscreen .dg-lab .dg-play.dg-all,#lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=replay]{min-height:37px;font-size:.73rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace{grid-column:4;grid-row:3;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:0;font-size:.64rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-pace select{min-height:24px;width:100%;padding:2px 3px;font-size:.65rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stages{display:grid;grid-template-rows:auto auto;gap:6px;align-content:center}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stages>.dg-overline{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-compact-stage{display:flex!important;align-items:center;gap:6px;font-size:.74rem;font-weight:800;line-height:1.2;white-space:nowrap}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-compact-stage select{width:100%;min-width:0;min-height:29px;border:1px solid #81b2c4;border-radius:6px;background:#e8f4f7;color:#12384a;padding:4px;font-size:.76rem;font-weight:750;appearance:auto}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button{min-height:28px;justify-content:center;padding:3px 0;font-size:0;gap:0}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-step-grid button span{font-size:.7rem;width:19px;height:19px}
+}
+@media(min-width:1200px) and (min-height:700px){
+ #lab-view.is-lab-fullscreen .dg-lab .dg-selection{grid-template-columns:80px minmax(0,1fr);column-gap:5px;align-content:center}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker-label{grid-column:1;grid-row:1;font-size:.72rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-mode-picker{grid-column:2;grid-row:1;min-height:27px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-chem-short{grid-column:1;grid-row:2;line-height:1.1;text-align:left;white-space:normal}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrients{grid-column:2;grid-row:2}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state{font-size:.65rem;min-height:32px;padding:2px 1px}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-nutrient-state strong{font-size:.65rem}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel{grid-template-rows:6px auto;align-content:center}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-play-panel .dg-progress-head{display:none}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-progress{grid-row:1}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-transport .dg-one,#lab-view.is-lab-fullscreen .dg-lab .dg-play.dg-all,#lab-view.is-lab-fullscreen .dg-lab .dg-transport [data-action=replay],#lab-view.is-lab-fullscreen .dg-lab .dg-pace{grid-row:2}
+ #lab-view.is-lab-fullscreen .dg-lab .dg-stages{gap:4px}
+}
+
+/* R39: the enlarged bile view uses the existing whole-system map and classroom
+   layout. A single restrained green accent distinguishes physical digestion. */
+.dg-lab[data-bile-zoom=true] .dg-caption{border-color:#72b394;background:#1e4943}
+.dg-lab[data-bile-zoom=true] .dg-focus .dg-scene-label{color:#215b42}
