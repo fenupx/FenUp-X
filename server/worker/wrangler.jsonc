@@ -10,7 +10,8 @@
   "vars": {
     "FIREBASE_PROJECT_ID": "fenup-x",
     "FIREBASE_API_KEY": "AIzaSyCJlQQH64tsze59akzcnBMPRbH2HY7rCho",
-    "ALLOWED_ORIGINS": "https://fenupx.com,https://www.fenupx.com"
+    "ALLOWED_ORIGINS": "https://fenupx.com,https://www.fenupx.com",
+    "SCORE_FIRST_CORRECTED_DAY": "2027-01-02"
   },
   "env": {
     "local": {

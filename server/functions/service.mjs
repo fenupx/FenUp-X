@@ -41,7 +41,8 @@ export async function promoteOne(db, uid, now = new Date()) {
         return true;
     });
 }
-export async function settleAttempt(db, uid, input, now = new Date()) {
+// H7: gate is server-owned and set before the future Istanbul day. No historic recalculation.
+export async function settleAttempt(db, uid, input, now = new Date(), {firstCorrectedDay} = {}) {
     const {attemptId}=input || {};
     if (Object.keys(input || {}).some(k=>k!=='attemptId') || !/^[a-zA-Z0-9-]{16,80}$/.test(attemptId || '')) throw Error('invalid-result');
     const submissionId=attemptId;
@@ -67,7 +68,12 @@ export async function settleAttempt(db, uid, input, now = new Date()) {
         daily.units[unit]=scores;
         const {weekId,monthId}=periodIds(now);
         const previous=es.data() || {};
-        tx.set(er,{weeklyScore:(previous.weekId===weekId ? previous.weeklyScore || 0 : 0)+delta,monthlyScore:(previous.monthId===monthId ? previous.monthlyScore || 0 : 0)+delta,weekId,monthId,isBanned:false,uid,grade,schoolYear:year,nickname:us.data().nickname || '',avatar:us.data().avatar || '',score:(es.data()?.score || 0)+delta,daily,updatedAt:now},{merge:true});
+        const entry = {weeklyScore:(previous.weekId===weekId ? previous.weeklyScore || 0 : 0)+delta,monthlyScore:(previous.monthId===monthId ? previous.monthlyScore || 0 : 0)+delta,weekId,monthId,isBanned:false,uid,grade,schoolYear:year,nickname:us.data().nickname || '',avatar:us.data().avatar || '',score:(es.data()?.score || 0)+delta,daily,updatedAt:now};
+        // Update replaces the complete daily map, unlike merge:true which retains
+        // old unit keys at the day boundary. Unrelated fields stay unchanged.
+        const corrected = typeof firstCorrectedDay==='string' && /^\d{4}-\d{2}-\d{2}$/.test(firstCorrectedDay) && day>=firstCorrectedDay;
+        if (corrected && es.exists) tx.update(er,entry);
+        else tx.set(er,entry,{merge:true});
         tx.create(receipt,{grade,schoolYear:year,unit,score,delta,at:now});
         tx.update(attempt,{questionKeys:as.data().questions.map(q=>q.key),questions:[],responses:{},openedAt:null,pausedAt:null,pausedMs:0,compactedAt:now});
         if (delta>0) tx.update(ur,{totalScore:(us.data().totalScore || 0)+delta,[`totalScore_${grade}`]:(us.data()[`totalScore_${grade}`] || 0)+delta});

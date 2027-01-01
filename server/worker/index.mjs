@@ -53,14 +53,15 @@ export default {
     result=await correctClass(db,uid,data.uid,data.grade);
    }else{
     if(claims.email_verified!==true&&claims.firebase?.sign_in_provider!=='google.com')throw Error('email-verification-required');
-    if(name==='submitCompetitionResult')result=await settleAttempt(db,uid,data);
+    const settle=(input)=>settleAttempt(db,uid,input,new Date(),{firstCorrectedDay:env.SCORE_FIRST_CORRECTED_DAY});
+    if(name==='submitCompetitionResult')result=await settle(data);
     else{
      if(data.action==='start'){
       if(Object.keys(data).some(k=>!['action','grade','unit','startId'].includes(k)))throw Error('unexpected-input');
       await ensureCohort(db,uid); // Annual progression deliberately remains disabled.
       result=await startAttempt(db,uid,data);
      }else result=await actOnAttempt(db,uid,data);
-     if(result.done)result.settlement=await settleAttempt(db,uid,{attemptId:result.attemptId});
+     if(result.done)result.settlement=await settle({attemptId:result.attemptId});
     }
    }
    return reply({result});
