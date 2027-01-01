@@ -1,0 +1,217 @@
+/* Laboratory landscape split: reserve the inter-column gap in the available width.
+   Do not change portrait stacking or the dedicated fullscreen layout. */
+@media (max-width: 1024px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+
+/* Standalone curriculum models use their own responsive lesson body while
+   retaining the established laboratory navigation and global reset/fullscreen. */
+#lab-view #lab-workspace-view.is-custom-lab > .lab-workspace-body,
+#lab-view #lab-workspace-view.is-custom-lab > .lab-mobile-tabs {
+    display:none !important;
+}
+#lab-custom-host[hidden] {display:none !important;}
+#lab-view #lab-workspace-view.is-custom-lab > #lab-custom-host:not([hidden]) {
+    display:block !important;
+    width:100%; min-width:0; max-width:100%;
+    flex:0 0 auto; box-sizing:border-box; padding:0 0 16px;
+}
+#lab-view.is-lab-fullscreen #lab-workspace-view.is-custom-lab > #lab-custom-host {
+    flex: 0 0 auto !important;
+    overflow: visible;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-header {
+    align-items: center;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-title-box {
+    min-width:0;
+}
+
+/* Premium models: classroom presentation only, leaving existing labs untouched. */
+body.lab-fullscreen-open.lab-premium-active .top-header {display:none!important}
+#lab-view.is-lab-fullscreen.is-premium-lab {padding:8px 12px!important;border-radius:0!important}
+#lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-header {padding-bottom:6px!important;margin-top:0;gap:8px;flex-shrink:0}
+#lab-view.is-lab-fullscreen.is-premium-lab #lab-workspace-view.is-custom-lab > #lab-custom-host {flex:1 1 auto!important;min-height:0;padding:0!important;overflow:visible}
+#lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-fs-record,
+#lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-reset {display:none!important}
+@media(max-width:600px) {
+  #lab-view.is-lab-fullscreen.is-premium-lab {padding:6px!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-title-box h3 {font-size:.96rem!important}
+}
+/* Notebook/source drawers remain available on return to normal mode. In
+   classroom presentation only the experiment and its essential actions show. */
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-record,
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-source,
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-guidance {display:none!important}
+@media(max-width:768px){
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-header{
+    display:grid!important;grid-template-columns:40px minmax(0,1fr) 40px;
+    align-items:center!important;gap:5px!important;justify-content:stretch!important;
+  }
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-back-catalog{width:40px;min-height:42px;justify-content:center;padding:5px!important;margin:0!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-back-catalog span{display:none}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-title-box{text-align:center;min-width:0!important;width:auto!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-actions{width:auto!important;min-width:0!important;justify-content:center!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-fullscreen{min-width:40px;width:40px;min-height:42px;padding:4px!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-badge{font-size:.62rem!important}
+}
+
+/* Older canvas experiments: dynamically use the actual remaining screen area.
+   The JS calculates a width from the visible control rows, not an arbitrary fixed offset. */
+@media (min-width:769px) and (min-height:500px){
+  #lab-view.is-lab-fullscreen #lab-workspace-view:not(.is-custom-lab) .lab-canvas-wrapper {
+    width:min(100%,var(--lab-fit-width,calc((100dvh - 256px)*1.6)))!important;
+    max-width:100%!important; flex:0 0 auto!important;
+  }
+}
+/* Older standalone models: keep presentation on the experiment and controls.
+   Full explanatory notes and records remain in ordinary view. */
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-head,
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-record,
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-source,
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-heritage {display:none!important}
+#lab-view.is-lab-fullscreen .fx-lab-revision {padding:10px!important}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-grid {gap:10px!important}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-controls {padding:10px!important;gap:6px!important}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-status {min-height:0;padding:7px 9px}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-result {padding:7px 10px}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-note {padding:8px}
+#lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-visual>.fx-lab-svg {max-height:calc(100dvh - 170px);object-fit:contain}
+@media (min-width:769px) and (min-height:500px){
+  #lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-grid {grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+  #lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-choice,
+  #lab-view.is-lab-fullscreen .fx-lab-revision .fx-lab-action {min-height:36px;padding:5px 7px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-creature {min-height:62px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-creature .fx-lab-svg {max-width:40px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-creature-grid:not(:has(.fx-lab-creature:not(.is-used))) {display:none}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-levels {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-level {min-height:36px;padding:4px;grid-template-columns:minmax(0,1fr) minmax(20px, .6fr)}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.9"] .fx-lab-level strong {grid-column:1/-1;text-align:left}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-grid {grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr)}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-controls {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-controls>*:not(.fx-lab-water-group){grid-column:1/-1}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-water-group {padding:7px;gap:4px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-water-row {padding-top:4px;gap:4px}
+  #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-water-row .fx-lab-choice {padding:5px 4px;min-height:38px;font-size:.8rem}
+}
+@media(min-width:1000px) and (min-height:550px){
+ #lab-view.is-lab-fullscreen .lab-canvas-section.lab-fit-side {
+  display:grid!important;grid-template-columns:minmax(0,1fr) clamp(275px,24vw,380px);
+  grid-template-rows:auto auto auto;gap:8px!important;align-content:start!important;
+  justify-items:center!important;align-items:start!important
+ }
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-wrapper {grid-column:1;grid-row:1}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-metrics-bar {grid-column:1;grid-row:2}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-variables-bar {grid-column:1;grid-row:3}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-quick-controls:not(.is-hidden) {
+  grid-column:2;grid-row:1/4;display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  justify-content:flex-start!important;flex-wrap:nowrap!important;width:100%!important;max-width:none!important;
+  max-height:calc(100dvh - 120px);overflow:auto;gap:9px!important
+ }
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-quick-controls:not(.is-hidden) .lab-quick-lens-row:not(.is-hidden) {flex:0 0 auto!important;width:100%!important;flex-wrap:wrap!important;justify-content:center!important;gap:6px!important;padding:4px!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-toggle-btn-group {flex-wrap:wrap!important;max-width:100%;justify-content:center}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-toggle-btn-group .lab-toggle-btn {white-space:normal;text-align:center;flex:1 1 auto}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-lens-sliders-row {display:flex;flex-direction:column!important;width:100%;gap:8px!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-angle-slider-wrap {min-width:0!important;width:100%!important;flex-basis:auto!important}
+}
+/* Keep more of the phone viewport for the active experiment. */
+@media(max-width:768px){
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-header{
+  display:grid!important;grid-template-columns:38px minmax(0,1fr);gap:4px 8px!important;align-items:center!important;
+  padding-bottom:5px!important;margin-top:0!important
+ }
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) #btn-lab-back-catalog{width:38px;min-height:38px;justify-content:center;padding:4px!important;margin:0!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) #btn-lab-back-catalog span{display:none}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-title-box{width:auto!important;min-width:0!important;text-align:center}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-title-box h3{font-size:.92rem!important;line-height:1.18!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-badge{font-size:.62rem!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-actions{grid-column:1/-1;width:100%!important;justify-content:center!important;gap:5px!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-action-pill{min-height:36px!important;padding:5px 8px!important;font-size:.77rem!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-body{margin-top:4px!important}
+}
+@media(min-width:1000px) and (min-height:550px){
+ /* Reserve two readings rows so a running experiment doesn't jump in size
+    when an observation message wraps onto a second line. */
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-metrics-bar:not(.is-hidden){
+   min-height:58px;align-content:center;align-items:center;justify-content:center
+ }
+}
+#lab-view.is-lab-fullscreen .bs-lab[data-lab-body-systems="7.14"] .bs-tabs{display:none!important}
+@media(min-width:769px) and (min-height:650px){
+ #lab-view.is-lab-fullscreen .bs-lab[data-lab-body-systems="7.14"] .bs-artwork .bs-premium-art {
+  max-height:min(65dvh,760px);width:min(100%,calc(65dvh * var(--model-ratio)));
+ }
+}
+/* Short landscape presentation: use the board's width instead of shrinking
+   a tall control stack under the illustration. All controls remain scrollable. */
+@media(min-width:760px) and (max-height:499px) and (orientation:landscape){
+ #lab-view.is-lab-fullscreen #lab-workspace-view:not(.is-custom-lab) .lab-canvas-wrapper{width:min(100%,var(--lab-fit-width,100%))!important;max-width:100%!important;flex:0 0 auto!important}
+ #lab-view.is-lab-fullscreen .lab-canvas-section.lab-fit-side{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(230px,34%);grid-template-rows:auto auto auto;gap:5px!important;align-content:start!important;justify-items:center!important;align-items:start!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-wrapper{grid-column:1;grid-row:1}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-metrics-bar{grid-column:1;grid-row:2}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-variables-bar{grid-column:1;grid-row:3}
+ #lab-view.is-lab-fullscreen .lab-fit-side>.lab-canvas-quick-controls:not(.is-hidden){grid-column:2;grid-row:1/4;display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;justify-content:flex-start!important;max-height:calc(100dvh - 110px);overflow:auto;width:100%!important;max-width:none!important;gap:5px!important;padding:5px!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-quick-lens-row:not(.is-hidden){flex:0 0 auto!important;flex-wrap:wrap!important;justify-content:center!important;padding:3px!important;width:100%!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-toggle-btn-group{flex-wrap:wrap!important;max-width:100%;justify-content:center}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-toggle-btn-group .lab-toggle-btn{white-space:normal;flex:1 1 auto}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-lens-sliders-row{flex-direction:column!important;width:100%;gap:4px!important}
+ #lab-view.is-lab-fullscreen .lab-fit-side .lab-angle-slider-wrap{min-width:0!important;width:100%!important;flex-basis:auto!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-workspace-title-box h3{font-size:.9rem!important}
+ #lab-view.is-lab-fullscreen:not(.is-premium-lab) .lab-action-pill{font-size:.72rem!important;padding:4px 7px!important;min-height:32px!important}
+}
+@media(min-width:900px) and (max-height:650px){
+ #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-controls .fx-lab-step,
+ #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-controls .fx-lab-result{display:none}
+ #lab-view.is-lab-fullscreen .fx-lab-revision[data-lab-revision="7.10"] .fx-lab-water-row .fx-lab-choice{min-height:34px;padding:3px!important;font-size:.77rem}
+ #lab-view.is-lab-fullscreen .fx-empty-lab .fx-lab-controls{gap:5px}
+}
+
+/* R40: compact ordinary header for the four 7th-grade body models.
+   Keep fullscreen, other lab headers, catalog, and source line unchanged. */
+#lab-view.is-system-lab:not(.is-lab-fullscreen) .lab-workspace-header {
+  padding-bottom:8px!important;margin-bottom:4px!important;gap:8px!important;
+}
+#lab-view.is-system-lab:not(.is-lab-fullscreen) #lab-exp-title {
+  font-size:clamp(1.03rem,1.8vw,1.5rem)!important;line-height:1.2!important;margin:4px 0!important;
+}
+#lab-view.is-system-lab:not(.is-lab-fullscreen) #lab-exp-ref {
+  font-size:.78rem!important;line-height:1.2!important;
+}
+@media(max-width:768px){
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) .lab-workspace-header {
+   display:grid!important;grid-template-columns:40px minmax(0,1fr) 42px;align-items:center!important;gap:5px!important;
+   width:100%;padding-bottom:7px!important;margin-top:0!important;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #btn-lab-back-catalog {
+   width:40px;min-height:42px;justify-content:center;margin:0!important;padding:5px!important;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #btn-lab-back-catalog span,
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #btn-lab-reset span {display:none}
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) .lab-workspace-title-box {
+   text-align:center!important;width:auto!important;min-width:0!important;overflow-wrap:normal;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) .lab-workspace-actions {
+   display:grid!important;grid-template-columns:42px;gap:5px!important;min-width:0!important;width:auto!important;
+   justify-content:center!important;align-items:center!important;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #btn-lab-reset,
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #btn-lab-fullscreen {
+   min-width:42px;width:42px;min-height:42px;padding:4px!important;justify-content:center!important;margin:0!important;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) .lab-badge {
+   font-size:.62rem!important;line-height:1.2!important;white-space:normal!important;
+ }
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #lab-exp-title {font-size:1rem!important;line-height:1.2!important}
+ #lab-view.is-system-lab:not(.is-lab-fullscreen) #lab-exp-ref {font-size:.70rem!important}
+}
