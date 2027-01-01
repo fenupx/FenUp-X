@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-exam-engine="./exam-engine.8.9.170.js" data-lab-engine="./lab-engine.8.9.170.js">
+<html lang="tr" data-release-version="8.9.173" data-exam-engine="./exam-engine.8.9.171.js" data-lab-engine="./lab-engine.8.9.172.js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,6 +26,12 @@
       }
       #lab-route-loading strong{display:block;font-size:clamp(1.25rem,3vw,1.85rem);color:#82e2ed;margin-bottom:6px}
       #lab-route-loading p{margin:0;font-size:1rem;line-height:1.5}
+      .module-session-choice,.module-storage-status {box-sizing:border-box;width:min(100%,44rem);margin:.6rem auto;padding:.65rem .85rem;border:1px solid #45758e;border-radius:.75rem;background:#102337;color:#effaff;text-align:left;font-size:.95rem;line-height:1.45;}
+      .module-session-choice p {margin:0;}
+      .module-session-actions {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem;}
+      .module-session-actions button {min-height:44px;padding:.45rem .8rem;font:inherit;}
+      .module-storage-status {border-color:#d9a54e;color:#ffebb8;}
+      .module-session-choice[hidden],.module-storage-status[hidden] {display:none!important;}
     </style>
     
     <!-- Optional analytics: only after visitor's affirmative choice. -->
@@ -247,11 +253,13 @@
 
         <button class="back-link btn-back-home btn-lab-nav-home" aria-label="Ana Sayfaya Dön">← Ana Sayfa</button>
         <h2>Yarışma Türünü Seç</h2>
+        <section class="module-session-choice" data-module-session="lig" hidden></section>
+
         <div class="menu-grid">
             <button id="btn-mode-bireysel" class="mode-btn"><i class="fas fa-user"></i><br>Bireysel Mod</button>
             <button id="btn-mode-turnuva" class="mode-btn"><i class="fas fa-users"></i><br>Turnuva Modu</button>
         </div>
-        <p class="play-guest-hint" style="margin-top: 24px;">✨ Üye olmadan oynayabilirsin. Puanlarını kaydetmek için ücretsiz hesap oluştur.</p>
+        <p class="play-guest-hint" style="margin-top: 24px;">Antrenman ücretsizdir. Resmî puanlar yalnız uygun üye hesabıyla güvenli yarışmada kaydedilir.</p>
     </div>
 
     <div id="scene-lobby" class="scene is-hidden glass-panel">
@@ -383,6 +391,8 @@
         <div id="rules-content" style="text-align: left; font-size: 1.25rem; line-height: 1.5; max-width: 800px; width: 100%; margin-bottom: 20px; background: rgba(0,0,0,0.5); padding: 25px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); overflow-y: auto; flex-grow: 1;">
             </div>
         <button id="btn-start-from-rules" class="action-btn" style="padding: 15px 40px; font-size: 1.5rem; background: linear-gradient(45deg, #22c55e, #16a34a); box-shadow: 0 0 20px rgba(34, 197, 94, 0.5); flex-shrink: 0;">OKUDUM, YARIŞMAYI BAŞLAT!</button>
+
+        <section class="module-session-choice" data-module-session="kurallar" hidden></section>
         <p id="rules-start-status" class="competition-status" role="status"></p>
     </div>
 
@@ -478,6 +488,9 @@
     </div>
 
     <div id="lab-view" class="scene is-hidden glass-panel full-width lab-view-scene">
+
+        <section class="module-session-choice" data-module-session="lab" hidden></section>
+        <p id="lab-storage-status" class="module-storage-status" role="status" hidden></p>
         <!-- 1. Laboratuvar Katalog Görünümü (#lab-catalog-view) -->
         <div id="lab-catalog-view" class="lab-subview is-hidden">
             <!-- ADIM 1: Sade Sınıf Seçim Karşılaması -->
@@ -4700,6 +4713,8 @@
     <!-- ================================================================= -->
     <div id="scene-yazili" class="scene is-hidden glass-panel full-width exam-scene">
         <div class="exam-back-navigation">
+            <p id="exam-storage-note" role="status" hidden></p>
+            
             <button id="btn-exam-step-back" class="exam-btn-secondary scope-back-home btn-back-home btn-lab-nav-home" type="button">← Ana Sayfa</button>
         </div>
 
@@ -4716,6 +4731,8 @@
             <span class="exam-badge" id="exam-scope-badge" style="display: none;">7. Sınıf · 1. Dönem 1. Yazılı · Senaryo 2</span>
         </div>
 
+
+        <section class="module-session-choice" data-module-session="yazili" hidden></section>
         <!-- 2. Aşama 1: Senaryo ve Kapsam Seçimi Görünümü -->
         <section id="exam-view-scope" class="exam-step-view">
             <div class="exam-scope-card">
@@ -5620,9 +5637,9 @@
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
         window.__FENUPX_LEAGUE_BANK_VERSION__ = '8.9.162';
     </script>
-    <script type="module" async src="exam-engine.8.9.170.js"></script>
-    <script type="module" async src="lab-engine.8.9.170.js"></script>
-    <script type="module" src="script.8.9.170.js"></script>
+    <script type="module" async src="exam-engine.8.9.171.js"></script>
+    <script type="module" async src="lab-engine.8.9.172.js"></script>
+    <script type="module" src="script.8.9.173.js"></script>
     <script defer src="seo-scope-entry.8.9.170.js"></script>
 </body>
 </html>
