@@ -1,0 +1,68 @@
+/* Laboratory landscape split: reserve the inter-column gap in the available width.
+   Do not change portrait stacking or the dedicated fullscreen layout. */
+@media (max-width: 1024px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+
+/* Standalone curriculum models use their own responsive lesson body while
+   retaining the established laboratory navigation and global reset/fullscreen. */
+#lab-view #lab-workspace-view.is-custom-lab > .lab-workspace-body,
+#lab-view #lab-workspace-view.is-custom-lab > .lab-mobile-tabs {
+    display:none !important;
+}
+#lab-custom-host[hidden] {display:none !important;}
+#lab-view #lab-workspace-view.is-custom-lab > #lab-custom-host:not([hidden]) {
+    display:block !important;
+    width:100%; min-width:0; max-width:100%;
+    flex:0 0 auto; box-sizing:border-box; padding:0 0 16px;
+}
+#lab-view.is-lab-fullscreen #lab-workspace-view.is-custom-lab > #lab-custom-host {
+    flex: 0 0 auto !important;
+    overflow: visible;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-header {
+    align-items: center;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-title-box {
+    min-width:0;
+}
+
+/* Premium models: classroom presentation only, leaving existing labs untouched. */
+body.lab-fullscreen-open.lab-premium-active .top-header {display:none!important}
+#lab-view.is-lab-fullscreen.is-premium-lab {padding:8px 12px!important;border-radius:0!important}
+#lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-header {padding-bottom:6px!important;margin-top:0;gap:8px;flex-shrink:0}
+#lab-view.is-lab-fullscreen.is-premium-lab #lab-workspace-view.is-custom-lab > #lab-custom-host {flex:1 1 auto!important;min-height:0;padding:0!important;overflow:visible}
+#lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-fs-record,
+#lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-reset {display:none!important}
+@media(max-width:600px) {
+  #lab-view.is-lab-fullscreen.is-premium-lab {padding:6px!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-title-box h3 {font-size:.96rem!important}
+}
+/* Notebook/source drawers remain available on return to normal mode. In
+   classroom presentation only the experiment and its essential actions show. */
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-record,
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-source,
+#lab-view.is-lab-fullscreen.is-premium-lab .fx-empty-lab .fx-lab-guidance {display:none!important}
+@media(max-width:768px){
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-header{
+    display:grid!important;grid-template-columns:40px minmax(0,1fr) 40px;
+    align-items:center!important;gap:5px!important;justify-content:stretch!important;
+  }
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-back-catalog{width:40px;min-height:42px;justify-content:center;padding:5px!important;margin:0!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-back-catalog span{display:none}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-title-box{text-align:center;min-width:0!important;width:auto!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-workspace-actions{width:auto!important;min-width:0!important;justify-content:center!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab #btn-lab-fullscreen{min-width:40px;width:40px;min-height:42px;padding:4px!important}
+  #lab-view.is-lab-fullscreen.is-premium-lab .lab-badge{font-size:.62rem!important}
+}
