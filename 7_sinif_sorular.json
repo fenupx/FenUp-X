@@ -5857,11 +5857,11 @@
       "question": "İdrarın idrar kesesinden vücut dışına taşındığı kanal hangisidir?",
       "answerOptions": [
         {
-          "text": "İdrar borusu",
+          "text": "İdrar kanalı",
           "isCorrect": true
         },
         {
-          "text": "İdrar kanalı",
+          "text": "İdrar borusu",
           "isCorrect": false
         },
         {
@@ -6529,7 +6529,7 @@
       "grade": "7",
       "unit": "3",
       "difficulty": "2",
-      "question": "Bir boşaltım modeli böbrek, idrar kanalı, idrar kesesi ve idrar borusunu gösteriyor. Modelde idrarın bir süre depolandığı bölüme ait görev etiketi hangisidir?",
+      "question": "Bir boşaltım modeli böbrek, idrar borusu, idrar kesesi ve idrar kanalını gösteriyor. Modelde idrarın bir süre depolandığı bölüme ait görev etiketi hangisidir?",
       "answerOptions": [
         {
           "text": "İdrarı vücuttan atılana dek depolar",
@@ -7404,18 +7404,18 @@
       "grade": "7",
       "unit": "3",
       "difficulty": "3",
-      "question": "Bir boşaltım maketinde böbrek, idrar kanalı ve idrar kesesi doğru yerleştirilmiş; öğrenci idrar borusunu unutmuş. Modelin bu eksikliği giderilmezse hangi süreç doğru temsil edilemez?",
+      "question": "Bir boşaltım maketinde böbrek, idrar borusu ve idrar kesesi doğru yerleştirilmiş; öğrenci idrar kanalını unutmuş. Modelin bu eksikliği giderilmezse hangi süreç doğru temsil edilemez?",
       "answerOptions": [
         {
           "text": "İdrar kesesinden idrarın vücut dışına ulaşması süreci",
           "isCorrect": true
         },
         {
-          "text": "Böbrekten idrar kanalına oluşan idrarın geçmesi süreci",
+          "text": "Böbrekten idrar borusuna oluşan idrarın geçmesi süreci",
           "isCorrect": false
         },
         {
-          "text": "İdrar kanalından idrar kesesine doğru sıvı taşınması",
+          "text": "İdrar borusundan idrar kesesine doğru sıvı taşınması",
           "isCorrect": false
         },
         {

@@ -77,6 +77,10 @@
 </style>
     <link rel="stylesheet" href="exam-print-contrast.8.9.160.css">
     <link rel="stylesheet" href="league-option-mobile.8.9.161.css">
+    <link rel="stylesheet" href="lab-layout.8.9.162.css">
+    <link rel="stylesheet" href="lab-body-systems.8.9.162.css">
+    <link rel="stylesheet" href="lab-sustainability-revisions.8.9.162.css">
+    <link rel="stylesheet" href="lab-empty-units.8.9.162.css">
 </head>
 <body>
     <canvas id="starfield"></canvas>
@@ -557,6 +561,7 @@
                 <button class="lab-tab-btn" data-tab="guide"><i class="fas fa-info-circle"></i> ℹ️ Rehber</button>
             </div>
 
+            <div id="lab-custom-host" hidden></div>
             <!-- Duyarlı Çift Bölmeli Yerleşim (Split Layout) -->
             <div class="lab-workspace-body">
                 <!-- SOL/ÜST (%65): Canvas Deney Alanı -->
@@ -599,9 +604,9 @@
                     <!-- Canvas Altı Responsive Metrik Şeridi (Deney 7.2 - Mekanik Enerji Dönüşümü) -->
                     <div id="metrics-bar-7-2" class="lab-canvas-metrics-bar is-hidden">
                         <div class="metrics-pill" style="color: #e2e8f0;"><i class="fas fa-flask"></i> Etkinlik: <strong id="mbar-72-activity">Sarkaç</strong></div>
-                        <div class="metrics-pill" style="color: #f87171;"><i class="fas fa-mountain"></i> Potansiyel: <strong id="mbar-72-ep">0.0 J</strong></div>
-                        <div class="metrics-pill" style="color: #38bdf8;"><i class="fas fa-bolt"></i> Kinetik: <strong id="mbar-72-ek">0.0 J</strong></div>
-                        <div class="metrics-pill" style="color: #facc15;"><i class="fas fa-shield-alt"></i> Toplam: <strong id="mbar-72-etot">0.0 J</strong></div>
+                        <div class="metrics-pill" style="color: #f87171;"><i class="fas fa-mountain"></i> Potansiyel: <strong id="mbar-72-ep">Yok</strong></div>
+                        <div class="metrics-pill" style="color: #38bdf8;"><i class="fas fa-bolt"></i> Kinetik: <strong id="mbar-72-ek">Yok</strong></div>
+                        <div class="metrics-pill" style="color: #facc15;"><i class="fas fa-shield-alt"></i> Toplam: <strong id="mbar-72-etot">Korunuyor</strong></div>
                         <div class="metrics-pill" style="color: #a78bfa;"><i class="fas fa-map-marker-alt"></i> Konum: <strong id="mbar-72-position">Başlangıç</strong></div>
                         <div class="metrics-pill status" id="mbar-72-status">⚡ Sürtünmesiz ortamda toplam enerji korunur</div>
                     </div>
@@ -610,7 +615,7 @@
                     <div id="metrics-bar-7-4" class="lab-canvas-metrics-bar is-hidden">
                         <div class="metrics-pill" style="color: #38bdf8;"><i class="fas fa-search"></i> Mercek: <strong id="mbar-74-type">İnce Kenarlı</strong></div>
                         <div class="metrics-pill" style="color: #facc15;"><i class="fas fa-dot-circle"></i> Odak: <strong id="mbar-74-focus">Orta Odak</strong></div>
-                        <div class="metrics-pill" style="color: #c084fc;"><i class="fas fa-ruler-combined"></i> Cisim Konumu: <strong id="mbar-74-do">Odak Dışında</strong></div>
+                        <div class="metrics-pill" style="color: #c084fc;"><i class="fas fa-ruler-combined"></i> Cisim Konumu: <strong id="mbar-74-do">Uzak</strong></div>
                         <div class="metrics-pill" style="color: #10b981;"><i class="fas fa-image"></i> Görüntü: <strong id="mbar-74-img-prop">Gerçek, Ters</strong></div>
                         <div class="metrics-pill status" id="mbar-74-status">🔥 Işığı Odakta Toplar</div>
                     </div>
@@ -743,7 +748,7 @@
                     <!-- Canvas Altı Responsive Metrik Şeridi (Deney 6.10 - Elektriksel Direnç ve Reosta) -->
                     <div id="metrics-bar-6-10" class="lab-canvas-metrics-bar is-hidden">
                         <div class="metrics-pill" style="color: #38bdf8;"><i class="fas fa-ruler-horizontal"></i> Boy (L): <strong id="mbar-610-length">10 cm</strong></div>
-                        <div class="metrics-pill" style="color: #cbd5e1;"><i class="fas fa-circle"></i> Kesit (S): <strong id="mbar-610-area">Kalın (2S)</strong></div>
+                        <div class="metrics-pill" style="color: #cbd5e1;"><i class="fas fa-circle"></i> Kesit (S): <strong id="mbar-610-area">Kalın</strong></div>
                         <div class="metrics-pill" style="color: #f59e0b;"><i class="fas fa-cubes"></i> Cins: <strong id="mbar-610-material">Bakır</strong></div>
                         <div class="metrics-pill" style="color: #facc15;"><i class="fas fa-tachometer-alt"></i> Direnç: <strong id="mbar-610-resistance">Düşük</strong></div>
                         <div class="metrics-pill status" id="mbar-610-status">💡 Ampul Çok Parlak</div>
@@ -890,13 +895,10 @@
                         </div>
                         <div class="lab-lens-sliders-row">
                             <div class="lab-angle-slider-wrap" id="wrap-object-distance" style="display: none;">
-                                <label for="lab-object-range">Cisim Konumu: <span id="lab-object-display">Odak Dışında</span></label>
+                                <label for="lab-object-range">Cisim Konumu: <span id="lab-object-display">Uzak</span></label>
                                 <input type="range" id="lab-object-range" min="50" max="320" value="200" step="2">
                             </div>
-                            <div class="lab-angle-slider-wrap">
-                                <label for="lab-focal-range">Odak Bölgesi (F): <span id="lab-focal-display">Orta Odak</span></label>
-                                <input type="range" id="lab-focal-range" min="80" max="160" value="120" step="5">
-                            </div>
+                            
                         </div>
                     </div>
 
@@ -1635,15 +1637,15 @@
                     <div id="quick-controls-6-12" class="lab-canvas-quick-controls is-hidden">
                         <div class="lab-quick-lens-row">
                             <div class="lab-toggle-btn-group" id="group-612-substances">
-                                <button class="lab-toggle-btn active" id="btn-612-sub-ice" title="Buz — Erime Noktası: 0 °C">🧊 Buz (0°C)</button>
-                                <button class="lab-toggle-btn" id="btn-612-sub-stearic" title="Stearik Asit — Su Banyosunda Erime: 69 °C">🕯️ Stearik Asit (69°C)</button>
-                                <button class="lab-toggle-btn" id="btn-612-sub-water" title="Saf Su — Kaynama Noktası: 100 °C">💧 Su (100°C)</button>
-                                <button class="lab-toggle-btn" id="btn-612-sub-alcohol" title="Etil Alkol — Kaynama Noktası: 78 °C">🧪 Etil Alkol (78°C)</button>
+                                <button class="lab-toggle-btn active" id="btn-612-sub-ice" title="Buz seç">🧊 Buz</button>
+                                <button class="lab-toggle-btn" id="btn-612-sub-stearic" title="Stearik asit seç">🕯️ Stearik Asit</button>
+                                <button class="lab-toggle-btn" id="btn-612-sub-water" title="Saf su seç">💧 Saf Su</button>
+                                <button class="lab-toggle-btn" id="btn-612-sub-alcohol" title="Etil alkol seç (sanal model)">🧪 Etil Alkol</button>
                             </div>
                         </div>
                         <div class="lab-quick-lens-row">
                             <div class="lab-toggle-btn-group">
-                                <button class="lab-toggle-btn active" id="btn-612-heater" title="İspirto Ocağını Başlat / Durdur"><i class="fas fa-fire"></i> <span id="label-612-heater">Isıtıcıyı Başlat</span></button>
+                                <button class="lab-toggle-btn active" id="btn-612-heat" type="button">Isıtma</button><button class="lab-toggle-btn" id="btn-612-cool" type="button">Soğutma (donma)</button><button class="lab-toggle-btn" id="btn-612-heater" title="Sanal düzeneği Başlat / Durdur"><i class="fas fa-fire"></i> <span id="label-612-heater">Isıtıcıyı Başlat</span></button>
                                 <button class="lab-toggle-btn" id="btn-612-reset" title="Düzeneği ve Grafiği Sıfırla"><i class="fas fa-redo"></i> Sıfırla</button>
                             </div>
                         </div>
@@ -1776,15 +1778,15 @@
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label" id="metric-energy-ep-label">Potansiyel Enerji (Kırmızı)</span>
-                                        <strong class="chip-val" id="metric-energy-ep" style="color: #f87171;">8.62 J</strong>
+                                        <strong class="chip-val" id="metric-energy-ep" style="color: #f87171;">Yok</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Kinetik Enerji (Mavi)</span>
-                                        <strong class="chip-val" id="metric-energy-ek" style="color: #38bdf8;">0.00 J</strong>
+                                        <strong class="chip-val" id="metric-energy-ek" style="color: #38bdf8;">Yok</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Isıya Dönüşen</span>
-                                        <strong class="chip-val" id="metric-energy-heat" style="color: #fb923c;">0.00 J</strong>
+                                        <strong class="chip-val" id="metric-energy-heat" style="color: #fb923c;">Yok</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Cisim Kütlesi</span>
@@ -1792,7 +1794,7 @@
                                     </div>
                                     <div class="lab-stat-chip" style="grid-column: span 2;">
                                         <span class="chip-label">Toplam Enerji (Korunum)</span>
-                                        <strong class="chip-val" id="metric-energy-total" style="color: #facc15;">8.62 J (Korundu)</strong>
+                                        <strong class="chip-val" id="metric-energy-total" style="color: #facc15;">Korunuyor</strong>
                                     </div>
                                 </div>
                                 <button id="btn-record-data-7-2" class="action-btn lab-record-action-btn"><i class="fas fa-clipboard-check"></i> 📋 Gözlemi Kaydet</button>
@@ -1838,11 +1840,11 @@
                                 <div class="lab-stats-grid">
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">1. Ortam Sürati</span>
-                                        <strong class="chip-val" id="metric-speed-1">300.000 km/s</strong>
+                                        <strong class="chip-val" id="metric-speed-1">En yüksek</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">2. Ortam Sürati</span>
-                                        <strong class="chip-val" id="metric-speed-2">225.564 km/s</strong>
+                                        <strong class="chip-val" id="metric-speed-2">Havadan düşük</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Ortam Yoğunluk Farkı</span>
@@ -1864,7 +1866,7 @@
                                 <div class="lab-vars-list">
                                     <div class="lab-var-row"><span class="var-badge indep">Bağımsız:</span> Mercek çeşidi (İnce / Kalın Kenarlı) ve Cismin Konumu / Işın Modu</div>
                                     <div class="lab-var-row"><span class="var-badge dep">Bağımlı:</span> Işınların davranışı (Toplama / Dağıtma), Odak noktası (F) ve Görüntü özellikleri</div>
-                                    <div class="lab-var-row"><span class="var-badge ctrl">Sabit Tutulan:</span> Optik merkez (O), ışık kaynağı ve ortam (Hava)</div>
+                                    <div class="lab-var-row"><span class="var-badge ctrl">Sabit Tutulan:</span> Işık kaynağı ve ortam (hava)</div>
                                 </div>
                             </div>
 
@@ -1878,7 +1880,7 @@
                             </div>
 
                             <div class="lab-panel-box" style="margin-top: 12px;">
-                                <h4 class="lab-box-heading"><i class="fas fa-glasses"></i> Mercek ve Odak Ayarları</h4>
+                                <h4 class="lab-box-heading"><i class="fas fa-glasses"></i> Mercek ve Gözlem Ayarları</h4>
                                 <div class="lab-lens-controls-box">
                                     <div class="lab-field-group">
                                         <label class="lab-field-label">Mercek Türü Seç:</label>
@@ -1905,12 +1907,12 @@
                                         <strong class="chip-val" id="metric-lens-type" style="color: #38bdf8;">İnce Kenarlı</strong>
                                     </div>
                                     <div class="lab-stat-chip">
-                                        <span class="chip-label">Odak Özelliği</span>
+                                        <span class="chip-label">Işınların davranışı</span>
                                         <strong class="chip-val" id="metric-lens-f">Orta Odak (Yakınsak)</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Cisim Konumu</span>
-                                        <strong class="chip-val" id="metric-lens-do">Odak Dışında</strong>
+                                        <strong class="chip-val" id="metric-lens-do">Uzak</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Görüntü Özellikleri</span>
@@ -2779,7 +2781,7 @@
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Alınan Yol / Yer Değiştirme</span>
-                                        <strong class="chip-val" id="metric-63-dist" style="color: #10b981;">0.0 m / Δx: 0.0 m</strong>
+                                        <strong class="chip-val" id="metric-63-dist" style="color: #10b981;">0.0 m / Yer değiştirme: 0.0 m</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Sürat / Hız</span>
@@ -3165,7 +3167,7 @@
                                 <div class="pedagogical-icon" id="cond-pedagogical-icon"><i class="fas fa-bolt"></i></div>
                                 <div class="pedagogical-content">
                                     <strong id="cond-pedagogical-title">⚡ İletken ve Yalıtkan Maddeler</strong>
-                                    <p id="cond-pedagogical-text">Elektrik enerjisini ileten maddelere iletken, iletmeyen maddelere yalıtkan denir. Katı iletkenlerde serbest elektronlar, sıvı iletkenlerde (tuzlu su, limonlu su) serbest iyonlar elektrik akımını iletir. Saf su ve şekerli su yalıtkandır.</p>
+                                    <p id="cond-pedagogical-text">Anahtarı ve test numunesini seçerek ampulün yanıp yanmadığını gözlemleyin.</p>
                                 </div>
                             </div>
 
@@ -3289,7 +3291,7 @@
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Kesit Alanı (S)</span>
-                                        <strong class="chip-val" id="metric-610-area" style="color: #cbd5e1;">Kalın (2S)</strong>
+                                        <strong class="chip-val" id="metric-610-area" style="color: #cbd5e1;">Kalın</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Devre Direnci</span>
@@ -3892,7 +3894,7 @@
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Hâl Değişim Noktası</span>
-                                        <strong class="chip-val" id="metric-612-point" style="color: #facc15;">0 °C (Erime)</strong>
+                                        <strong class="chip-val" id="metric-612-point" style="color: #facc15;">Gözlem bekleniyor</strong>
                                     </div>
                                     <div class="lab-stat-chip">
                                         <span class="chip-label">Anlık Sıcaklık</span>
@@ -3996,20 +3998,20 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Işığın Kırılması Bilimsel Rehberi (FB.7.4.1)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Az Yoğundan Çok Yoğuna Geçiş (Örn: Hava ➔ Su / Cam):</strong>
-                                    <p>Işık sürati <em>azalır</em> ve ışın yüzey normaline <em>yaklaşarak</em> kırılır. Gelme açısı kırılma açısından büyüktür (i &gt; r).</p>
+                                    <strong>1. Az Yoğundan Çok Yoğuna</strong>
+                                    <p>Işık daha yoğun saydam ortama geçerken yayılma sürati azalır ve dik gelmiyorsa yüzey normaline yaklaşır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Çok Yoğundan Az Yoğuna Geçiş (Örn: Su / Cam ➔ Hava):</strong>
-                                    <p>Işık sürati <em>artar</em> ve ışın yüzey normalinden <em>uzaklaşarak</em> kırılır (r &gt; i).</p>
+                                    <strong>2. Çok Yoğundan Az Yoğuna</strong>
+                                    <p>Işık daha az yoğun saydam ortama geçerken yayılma sürati artar ve dik gelmiyorsa normalden uzaklaşır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Yüzeye Dik Gelen Işın (0°):</strong>
-                                    <p>Yüzeye dik gelen ışın doğrultusunu ve yönünü değiştirmez (kırılmaz); ancak ortam yoğunlukları farklı olduğu için sürati kesinlikle değişir.</p>
+                                    <strong>3. Dik Gelen Işın</strong>
+                                    <p>Yüzeye dik gelen ışın doğrultu değiştirmez. Ortamlar farklıysa yayılma sürati değişebilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Işığın Yayılma Sürati ve Rengi:</strong>
-                                    <p>Işık bir ortamdan diğerine geçerken kaynağa bağlı olan rengi asla değişmez; ortam yoğunluğuna bağlı olarak yayılma sürati ve doğrultusu değişir.</p>
+                                    <strong>4. Gözlem</strong>
+                                    <p>Hava, su ve cam arasında örnekleri inceleyip ışının izlediği yolu ve süratindeki değişimin yönünü kaydedin. Hesaplama yapmanız gerekmez.</p>
                                 </div>
                             </div>
                         </div>
@@ -4019,20 +4021,20 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Mercekler ve Odaklama Rehberi</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. İnce Kenarlı (Yakınsak) Mercekler:</strong>
-                                    <p>Ortası kenarlarından daha kalındır. Asal eksene paralel gelen ışınları <strong>tek bir noktada (Odak Noktası, F) toplar</strong>. Güneş ışığını odaklayarak yüksek sıcaklık üretir; bu nedenle ormanlara bırakılan cam şişeler ve kırık cam parçaları <strong>orman yangınlarına</strong> neden olur! Büyüteç, mikroskop, teleskop ve hipermetrop göz kusuru tedavisinde kullanılır.</p>
+                                    <strong>1. İnce Kenarlı Mercek</strong>
+                                    <p>Ortası kenarlarından kalındır; paralel gelen ışınları toplar. Yakındaki yazıya bakıldığında büyüteç etkisi gözlenebilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Kalın Kenarlı (Iraksak) Mercekler:</strong>
-                                    <p>Ortası kenarlarından daha incedir. Asal eksene paralel gelen ışınları <strong>uzantıları odaktan geçecek şekilde dağıtır</strong>. Miyop göz kusuru düzeltmesinde, deniz fenerlerinde ve kapı dürbünlerinde kullanılır.</p>
+                                    <strong>2. Kalın Kenarlı Mercek</strong>
+                                    <p>Ortası kenarlarından incedir; paralel ışınları dağıtır. Cisim daha küçük görünebilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Cisim ve Görüntü Oluşumu (Mum Modu):</strong>
-                                    <p>İnce kenarlı mercekte cisim odaktan uzaktaysa <strong>ters ve gerçek</strong> görüntü oluşur (perdeye düşürülebilir). Cisim odak ile mercek arasındaysa <strong>düz, cisimden büyük ve sanal</strong> bir görüntü oluşur; bu durum büyütecin çalışma prensibidir! Kalın kenarlı mercekte ise görüntü daima <strong>düz, küçük ve sanaldır</strong>.</p>
+                                    <strong>3. Görüntüleri Gözlemleyin</strong>
+                                    <p>Cismi merceğe yakın ve uzak konumlarda gözlemleyip gördüğünüz görüntünün büyüklüğünü ve yönünü karşılaştırın. Model özel ışınlarla görüntü çizimi veya bağıntı gerektirmez.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Orman Yangını Uyarısı:</strong>
-                                    <p>Ormanlık alanlara atılan su şişeleri ve cam atıklar ince kenarlı mercek görevi görerek kuru otları tutuşturabilir. Doğamızı korumak için cam atıkları asla doğaya bırakmamalıyız!</p>
+                                    <strong>4. Çevre Güvenliği</strong>
+                                    <p>Güneş ışığını toplayabilecek cam kırıkları ve su dolu şişelerin doğaya bırakılması yangın riski oluşturabilir. Güneş'e mercekle bakmayın.</p>
                                 </div>
                             </div>
                         </div>
@@ -4042,28 +4044,28 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Karışımların Ayrılması Bilimsel Rehberi</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Yoğunluk Farkı ile Ayırma (Ayırma Hunisi):</strong>
-                                    <p>Birbiri içinde çözünmeyen, yoğunlukları birbirinden farklı iki sıvıdan oluşan heterojen karışımlara (emülsiyon) uygulanır. En bilinen örnek <strong>zeytinyağı-su</strong> karışımıdır. Karışım ayırma hunisine konulduğunda yoğunluğu büyük olan su (1.0 g/cm³) dipte, yoğunluğu küçük olan zeytinyağı (0.9 g/cm³) üstte toplanır.</p>
+                                    <strong>1. Ayırma Hunisi</strong>
+                                    <p>Birbirine karışmayan sıvılar yoğunluk farkından yararlanılarak ayrılabilir. Zeytinyağı suyun üzerinde kalır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Ayırma Hunisinde Musluk Kontrolü ve Faz Sınırı:</strong>
-                                    <p>Huninin altındaki musluk açıldığında önce dipteki su erlenmayere akar. İki sıvının ayrılma çizgisi (faz sınırı) musluk hizasına geldiğinde <strong>musluk hemen kapatılmalıdır</strong>. Böylece su toplama kabında, zeytinyağı ise hunide kalarak tam saflıkla ayrılmış olur.</p>
+                                    <strong>2. Musluk Kontrolü</strong>
+                                    <p>Musluk açılınca alttaki su önce akar. Sıvılar arasındaki sınır musluğa gelince akışı durdurun.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Kaynama Noktası Farkı ile Ayırma (Ayrımsal Damıtma):</strong>
-                                    <p>Birbiri içinde homojen karışan (çözelti) ve kaynama noktaları birbirinden farklı (etil alkol 78 °C, su 100 °C) sıvıları ayırmak için <strong>ayrımsal damıtma</strong> yöntemi kullanılır. Ayrımsal damıtma yöntemiyle kaynama noktası farkından yararlanılarak alkolce zengin sıvı elde edilir.</p>
+                                    <strong>3. Ayrımsal Damıtma</strong>
+                                    <p>Kaynama sıcaklıkları farklı sıvıların oluşturduğu karışımları ayırmada kullanılır. Alkol-su örneğinde alkolce zengin sıvı elde edilir; tamamen saf alkol oluştuğu varsayılmaz.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Ayrımsal Damıtmada Sıcaklık Değişimi ve Zenginleşme:</strong>
-                                    <p>Alkol-su çözeltisi ısıtıldığında kaynama noktası daha düşük olan <strong>etil alkol (78 °C)</strong> suyla birlikte ancak çok daha yoğun biçimde buharlaşmaya başlar. Karışım saf bir madde olmadığı için ayırma süresince sıcaklık 78 °C'de tamamen sabit kalmaz; alkol oranı azaldıkça karışımın sıcaklığı yavaşça yükselir ve toplama kabında <strong>alkolce zengin damıtık sıvı</strong> elde edilir.</p>
+                                    <strong>4. Gözlem</strong>
+                                    <p>Isıtma ve soğutma sonucunda buharlaşma ve yoğuşmayı inceleyin. Model nitel bir gözlemdir; gerçek deney öğretmen gözetiminde güvenli düzenekle yapılmalıdır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Buharlaştırma Yöntemi (Katı-Sıvı Homojen Karışım):</strong>
-                                    <p>Tuzlu su veya şekerli su gibi katı-sıvı homojen karışımlarda sıvının ısıtılarak buharlaştırılması sonucu kap dibinde katı madde (tuz kristalleri) elde edilir. Deniz suyundan tuz üretimi ve pekmez yapımı bu yönteme örnektir.</p>
+                                    <strong>5. Buharlaştırma</strong>
+                                    <p>Tuzlu suda su buharlaştırıldığında tuz kalır. Deniz suyundan tuz elde edilmesini düşünün.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>6. Günlük Hayat ve Endüstrideki Uygulamalar:</strong>
-                                    <p>Petrol rafinerilerinde ham petrolün bileşenlerine ayrıştırılmasında <strong>ayrımsal damıtma</strong>, zeytinyağı üretiminde <strong>yoğunluk farkı</strong>, tuzlalarda ise <strong>buharlaştırma</strong> yönteminden faydalanılır.</p>
+                                    <strong>6. Diğer Yöntemler</strong>
+                                    <p>Karışan maddelerin özelliklerine göre eleme, süzme, mıknatısla ayırma gibi yöntemler de seçilebilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4073,24 +4075,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Çözünme Hızını Etkileyen Faktörler Rehberi</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Çözünme Olayı ve Çözelti Nedir?</strong>
-                                    <p>Bir maddenin (çözünen) başka bir madde (çözücü) içerisinde gözle görülemeyecek kadar küçük taneciklerine ayrılarak homojen dağılmasına <strong>çözünme</strong>, oluşan karışıma ise <strong>çözelti</strong> denir. Şekerli su bir çözeltidir.</p>
+                                    <strong>1. Çözünme ve Çözelti</strong>
+                                    <p>Bir maddenin başka bir madde içinde homojen dağılmasına çözünme denir. Şekerli su bir çözeltidir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Sıcaklığın Çözünme Hızına Etkisi:</strong>
-                                    <p>Sıcaklık arttıkça çözücü su taneciklerinin <strong>kinetik enerjisi ve hızı artar</strong>. Hızlanan su molekülleri şeker taneciklerine daha sık ve daha şiddetli çarparak onları daha kısa sürede dağıtır. Bu nedenle sıcak çayda şeker soğuk çaya göre çok daha hızlı çözünür.</p>
+                                    <strong>2. Sıcaklık</strong>
+                                    <p>Bu deneyde sıcak su, aynı miktardaki şekeri soğuk sudan daha kısa sürede çözer.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Temas Yüzeyinin (Tanecik Boyutunun) Etkisi:</strong>
-                                    <p>Katı bir madde ufalandıkça toplam temas yüzeyi kat kat genişler. Küp şekerde su sadece en dış yüzeye temas ederken, toz ve pudra şekerinde milyonlarca mikro tanecik aynı anda su ile temas eder. Bu yüzden: <strong>Pudra Şekeri &gt; Toz Şeker &gt; Küp Şeker</strong> hız sıralaması geçerlidir.</p>
+                                    <strong>3. Temas Yüzeyi</strong>
+                                    <p>Eşit miktardaki şeker ufalandığında toplam temas yüzeyi artar ve çözünme genellikle hızlanır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Karıştırmanın Çözünme Hızına Etkisi:</strong>
-                                    <p>Çözelti karıştırıldığında su molekülleri ile çözünen şeker taneciklerinin çarpışma sıklığı artar. Durgun suya göre karıştırılan çözeltide çözünme süresi belirgin biçimde kısalır.</p>
+                                    <strong>4. Karıştırma</strong>
+                                    <p>Aynı koşullarda karıştırılan şekerli su daha kısa sürede çözünür.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Bilimsel Kontrollü Deney Kuralı:</strong>
-                                    <p>Bir faktör araştırılırken (örneğin sıcaklık), yalnız o faktör değiştirilir (<strong>bağımsız değişken</strong>). Diğer tüm değişkenler (su miktarı, şeker miktarı, şeker türü, karıştırma) eşit tutulur (<strong>kontrol edilen değişken</strong>). Böylece çözünme süresindeki değişimin (<strong>bağımlı değişken</strong>) araştırılan faktörden kaynaklandığı kesinleşir.</p>
+                                    <strong>5. Kontrollü Deney</strong>
+                                    <p>Bir değişkenin etkisini araştırırken diğer koşulları aynı tutun. Gözlem değerleri modeldir; gerçek çözünme süreleri farklı olabilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4100,24 +4102,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Elektriklenme Çeşitleri Bilimsel Rehberi</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Temel Kural: Sadece Elektronlar Hareket Eder!</strong>
-                                    <p>Atomun yapısında yer alan pozitif yüklü protonlar çekirdekte güçlü nükleer kuvvetlerle bağlıdır ve <strong>asla hareket etmez veya diğer maddelere aktarılamaz</strong>. Maddelerin elektrik yüklenmesi daima negatif yüklü elektronların alınıp verilmesiyle gerçekleşir.</p>
+                                    <strong>1. Elektriklenme</strong>
+                                    <p>Bu deneylerde elektron alışverişi veya yüklerin cisim içinde yeniden dağılımı nedeniyle elektriklenme gözlenir. Yüklü cisimler arasında itme ve çekme olabilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Ebonit (Plastik) Çubuk ile Yün Kumaş:</strong>
-                                    <p>Ebonit çubuk yün kumaşa sürtüldüğünde yün kumaştan çubuğa <strong>elektron geçer</strong>. Elektron alan ebonit çubuk <strong>negatif (-)</strong>, elektron kaybeden yün kumaş ise <strong>pozitif (+)</strong> yüklenir.</p>
+                                    <strong>2. Ebonit ve Yün</strong>
+                                    <p>Bu modelde yün kumaş ile ebonit çubuk sürtünerek zıt yüklenir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Cam Çubuk ile İpek Kumaş:</strong>
-                                    <p>Cam çubuk ipek kumaşa sürtüldüğünde cam çubuktan ipek kumaşa <strong>elektron geçer</strong>. Elektron veren cam çubuk <strong>pozitif (+)</strong>, elektron alan ipek kumaş ise <strong>negatif (-)</strong> yüklenir.</p>
+                                    <strong>3. Cam ve İpek</strong>
+                                    <p>Bu modelde cam çubuk ile ipek kumaş sürtünerek zıt yüklenir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Nötr Cisimleri Çekme (Kağıt Parçaları Etkisi):</strong>
-                                    <p>Elektrik yüklü bir cisim (ister pozitif ister negatif yüklü olsun), nötr hafif cisimleri (kağıt parçaları, saç teli vb.) elektriksel kutuplanma (etki ile yük ayrışması) nedeniyle <strong>kendine doğru çeker</strong>!</p>
+                                    <strong>4. Nötr Cisimlerle Etkileşim</strong>
+                                    <p>Yüklü cisimler hafif nötr cisimleri çekebilir; temas gerektirmeyen etkiyle elektriklenmeyi gözlemleyin.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Dokunma ile Elektriklenme ve Yük Paylaşımı:</strong>
-                                    <p>Yüklü bir iletken nötr veya yüklü başka bir iletkene dokundurulduğunda fazla elektronlar temas yüzeyinden akarak iki cisim arasında paylaşılır. Özdeş iki iletken küre dokundurulup ayrıldığında <strong>toplam yükü eşit paylaşır</strong> ve mutlaka <strong>aynı cins yükle</strong> yüklenmiş olurlar.</p>
+                                    <strong>5. Dokunma</strong>
+                                    <p>Yüklü cisimlerin birbirine dokunmasıyla yük dağılımı değişebilir. Özdeş iletken kürelerde toplam yük sıfırsa ikisi de nötr olabilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4215,25 +4217,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Güneş ve Ay Tutulmaları Bilimsel Rehberi (FB.6.1.3 - FB.6.1.4)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Işığın Doğrusal Yayılması ve Gölge Oluşumu:</strong>
-                                    <p>Işık homojen ortamlarda her yöne <strong>doğrusal</strong> (düz çizgiler halinde) yayılır. Işığın önüne saydam olmayan (opak) bir cisim çıktığında arkasına ışık geçemez ve <strong>tam gölge (umbra)</strong> ile <strong>yarı gölge (penumbra)</strong> bölgeleri oluşur. Güneş ve Ay tutulmaları, ışığın doğrusal yayılmasının doğrudan bir kanıtıdır.</p>
+                                    <strong>1. Işık ve Gölge</strong>
+                                    <p>Güneş, Dünya ve Ay'ın konumlarına bağlı olarak bir gök cismi diğerinin ışık almasını engelleyebilir. Bu model gerçek boyut ve uzaklıkları temsil etmez.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Güneş Tutulması (Sıralama: Güneş — Ay — Dünya):</strong>
-                                    <p>Ay, Güneş ile Dünya'nın arasına girdiğinde Güneş ışınlarının Dünya'nın belirli bölgelerine ulaşmasını engeller. Bu olaya <strong>Güneş tutulması</strong> denir. Ay'ın gölgesi Dünya yüzeyinde dar bir alana düşer. Bu dar alandaki gözlemciler için <strong>gündüz vakti</strong> ortalık kararır ve Güneş'in korona halkası belirir. Güneş tutulması daima Ay'ın <strong>Yeniay evresinde</strong> gerçekleşir.</p>
+                                    <strong>2. Güneş Tutulması</strong>
+                                    <p>Ay, Güneş ile Dünya arasına geldiğinde Dünya'nın bazı bölgelerine güneş ışığı ulaşmaz. Güneş tutulması gündüz ve yeni ay evresinde gerçekleşebilir. Güneş'e doğrudan bakmayın; normal güneş gözlükleri güvenli değildir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Ay Tutulması (Sıralama: Güneş — Dünya — Ay):</strong>
-                                    <p>Dünya, Güneş ile Ay'ın arasına girdiğinde Dünya'nın devasa gölgesi Ay'ın üzerine düşer. Bu olaya <strong>Ay tutulması</strong> denir. Ay, Dünya'nın tam gölge konisine girdiğinde Dünya atmosferinden kırılan kırmızı ışınlar sebebiyle bakır-kızıl rengine bürünür (<strong>Kanlı Ay</strong>). Gece vakti Dünya'nın karanlık tarafında olan herkes tarafından doğrudan çıplak gözle izlenebilir. Ay tutulması daima <strong>Dolunay evresinde</strong> gerçekleşir.</p>
+                                    <strong>3. Ay Tutulması</strong>
+                                    <p>Dünya, Güneş ile Ay arasına geldiğinde Ay Dünya'nın gölgesine girer. Ay tutulması dolunay evresinde, Ay'ın görüldüğü gece bölgelerinden izlenebilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Tutulmalar Neden Her Ay Gerçekleşmez?</strong>
-                                    <p>Ay her ay Yeniay ve Dolunay evrelerine girer; fakat her ay Güneş veya Ay tutulması gerçekleşmez. Bunun temel sebebi, <strong>Ay'ın Dünya etrafındaki yörünge düzlemi ile Dünya'nın Güneş etrafındaki yörünge düzlemi arasında yaklaşık 5 derecelik bir açı (eğiklik)</strong> bulunmasıdır. Tutulmanın olabilmesi için her üç gök cisminin de tam aynı doğrultuda (düğüm noktalarında) kusursuz hizalanması gerekir.</p>
+                                    <strong>4. Neden Her Ay Tutulma Olmaz?</strong>
+                                    <p>Her yeni ay ve dolunayda Güneş, Dünya ve Ay'ın konumları tutulma oluşturmaya uygun biçimde hizalanmaz.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Karşılaştırma Özeti:</strong>
-                                    <p>• <strong>Güneş Tutulması:</strong> Ay ortada | Yeniay | Gündüz | Dar gözlem alanı | Süresi birkaç dakika.<br>
-                                    • <strong>Ay Tutulması:</strong> Dünya ortada | Dolunay | Gece | Geniş gözlem alanı | Süresi birkaç saat.</p>
+                                    <strong>5. Karşılaştırma</strong>
+                                    <p>Güneş tutulmasında ortada Ay, Ay tutulmasında ortada Dünya bulunur. Modelde cisimleri doğru sıraya getirip gölgeyi gözlemleyin.</p>
                                 </div>
                             </div>
                         </div>
@@ -4243,24 +4244,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Bileşke Kuvvet ve Halat Çekmece Rehberi (FB.6.2.1 - FB.6.2.2)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Kuvvetin Özellikleri:</strong>
-                                    <p>Duran bir cismi harekete geçiren, hareket eden bir cismi durduran, hızlandıran, yavaşlatan veya cisimlerin şeklini değiştiren etkiye <strong>kuvvet (F)</strong> denir. Bir kuvvetin tanımlanabilmesi için 4 temel özelliği bilinmelidir: <strong>Uygulama noktası</strong>, <strong>doğrultusu</strong>, <strong>yönü</strong> ve <strong>büyüklüğü (şiddeti)</strong>. Birimi Newton (N)'dur.</p>
+                                    <strong>1. Kuvvetin Özellikleri</strong>
+                                    <p>Kuvvetin büyüklüğü, doğrultusu, yönü ve uygulama noktası vardır. Birimi newtondur (N).</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Bileşke (Net) Kuvvet (R):</strong>
-                                    <p>İki veya daha fazla kuvvetin bir cisme yaptığı etkiyi tek başına yapabilen kuvvete <strong>bileşke kuvvet (net kuvvet, R)</strong> denir.</p>
+                                    <strong>2. Bileşke Kuvvet</strong>
+                                    <p>Bir cisme etki eden birden çok kuvvetin yaptığı etkiyi tek başına yapabilen kuvvete bileşke kuvvet denir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Zıt Yönlü Kuvvetlerin Bileşkesi:</strong>
-                                    <p>Aynı doğrultuda fakat zıt yönlerde uygulanan iki kuvvetin bileşkesi, büyük kuvvetten küçük kuvvetin çıkarılmasıyla bulunur (R = Fbüyük - Fküçük). Bileşke kuvvetin yönü daima <strong>büyük kuvvetin yönündedir</strong>.</p>
+                                    <strong>3. Zıt Yöndeki Kuvvetler</strong>
+                                    <p>Aynı doğrultudaki zıt yönlü kuvvetlerde büyük kuvvetten küçük kuvvet çıkarılır. Bileşke büyük kuvvet yönündedir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Dengelenmiş Kuvvetler (R = 0):</strong>
-                                    <p>Bir cisme etki eden kuvvetlerin bileşkesi sıfır ise (R = 0 N), cisim <strong>dengelenmiş kuvvetler</strong> etkisindedir. Bu durumdaki bir cisim duruyorsa durmaya devam eder; hareket halindeyse sabit süratli hareketini korur (Eylemsizlik ilkesi).</p>
+                                    <strong>4. Dengelenmiş Kuvvetler</strong>
+                                    <p>Bileşke kuvvet sıfırdır. Duran cisim durmaya, hareketli cisim aynı süratte ve yönde hareket etmeye devam eder.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Dengelenmemiş Kuvvetler (R ≠ 0):</strong>
-                                    <p>Bir cisme etki eden bileşke kuvvet sıfırdan farklı ise (R ≠ 0 N), cisim <strong>dengelenmemiş kuvvetler</strong> etkisindedir. Cisim bileşke kuvvet yönünde hızlanan hareket yapar, hareketine zıt yönde kuvvet uygulanırsa yavaşlar veya durur.</p>
+                                    <strong>5. Dengelenmemiş Kuvvetler</strong>
+                                    <p>Bileşke kuvvet sıfır değildir; cismin hareketi değişebilir. Hareket durumunu ve kuvvetin yönünü birlikte yorumlayın.</p>
                                 </div>
                             </div>
                         </div>
@@ -4270,16 +4271,16 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Sürat, Hız, Alınan Yol ve Yer Değiştirme Rehberi (FB.6.2.3)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Alınan Yol ve Yer Değiştirme Farkı:</strong>
-                                    <p>Hareketlinin izlediği yörüngenin toplam uzunluğuna <strong>alınan yol</strong> denir. Hareketlinin ilk konumu ile son konumu arasındaki en kısa yönlü uzaklığa ise <strong>yer değiştirme (Δx)</strong> denir. Gidiş-dönüş hareketi yaparak başladığı noktaya geri dönen bir sporcunun aldığı yol pist boyunun iki katıdır, ancak <strong>yer değiştirmesi sıfırdır (0 m)</strong>.</p>
+                                    <strong>1. Alınan Yol ve Yer Değiştirme</strong>
+                                    <p>Alınan yol, hareketlinin izlediği yolun uzunluğudur. Yer değiştirme başlangıçtan bitişe olan yönlü uzaklıktır. Başladığı noktaya döndüğünde yer değiştirme sıfırdır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Sürat ve Hız Karşılaştırması:</strong>
-                                    <p>Birim zamanda alınan yola <strong>sürat</strong>, birim zamandaki yer değiştirmeye ise <strong>hız</strong> denir. Birimi <strong>metre/saniye (m/s)</strong> veya <strong>kilometre/saat (km/h)</strong>'tir.</p>
+                                    <strong>2. Sürat ve Hız</strong>
+                                    <p>Sürat birim zamanda alınan yol, hız birim zamandaki yer değiştirmeyle ilişkilidir. Hızda yön önemlidir. m/s ve km/h birimleri kullanılır. Model, hazır gözlem verilerini sunar; formül veya hesaplama gerekmez.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Sabit Süratli Hareket:</strong>
-                                    <p>Bir hareketli eşit zaman aralıklarında eşit yollar alıyorsa <strong>sabit süratli hareket</strong> yapıyor demektir. Aynı yolu daha kısa sürede tamamlayan veya eşit sürede daha çok yol alan hareketlinin sürati daha büyüktür.</p>
+                                    <strong>3. Karşılaştırma</strong>
+                                    <p>Aynı sürede daha fazla yol alan hareketlinin sürati daha büyüktür. Tek yön ve gidiş-dönüş hareketlerinin gözlem verilerini tabloya kaydedin.</p>
                                 </div>
                             </div>
                         </div>
@@ -4289,28 +4290,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Yansıma Kanunları ve Aynalar Rehberi (FB.6.4.1 - FB.6.4.3)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Işığın Yansıması ve Yansıma Kanunları:</strong>
-                                    <p>Işığın parlak bir yüzeye çarpıp geldiği ortama geri dönmesine <strong>yansıma</strong> denir. İki temel kanunu vardır:<br>
-                                    • Gelen ışın, yansıyan ışın ve yüzey normali (N) aynı düzlemdedir.<br>
-                                    • <strong>Gelme açısı, yansıma açısına daima eşittir (i = r)</strong>.<br>
-                                    • Yüzeye dik (0°) gelen ışın kendi üzerinden geri yansır.</p>
+                                    <strong>1. Işığın Yansıması</strong>
+                                    <p>Işık bir yüzeye çarptığında geldiği ortama geri dönebilir. Gelen ışın, yansıyan ışın ve yüzey normali aynı düzlemdedir. Gelme ve yansıma açıları eşittir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Düzgün ve Dağınık Yansıma:</strong>
-                                    <p>• <strong>Düzgün Yansıma:</strong> Pürüzsüz ve parlak yüzeylere (düzlem ayna, durgun su, cilalı metal) gelen paralel ışınlar birbirine paralel olarak yansır. Cisimlerin net ve parlak bir görüntüsü oluşur.<br>
-                                    • <strong>Dağınık Yansıma:</strong> Pürüzlü yüzeylere (dalgalı su, tahta, kumaş, duvar) gelen paralel ışınlar farklı yönlere saçılır. Işık her noktadaki yerel normale göre yansır (i = r korunur) ancak yüzey düzgün olmadığı için net görüntü oluşmaz.</p>
+                                    <strong>2. Düzgün ve Dağınık Yansıma</strong>
+                                    <p>Düzgün yüzeylerde paralel ışınlar birbirine paralel yansır. Pürüzlü yüzeylerde farklı yönlere yansır. Gözlem yapın ve açıları kaydedin.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Düzlem Aynada Görüntü Özellikleri:</strong>
-                                    <p>Görüntü daima <strong>düzdür</strong>, cismin boyu görüntünün boyuna <strong>eşittir</strong>, cismin aynaya uzaklığı görüntünün aynaya uzaklığına eşittir. Görüntü simetriktir (sağ el sol el gibi görünür) ve aynanın arkasında sanal (zahiri) olarak oluşur.</p>
+                                    <strong>3. Düz Ayna</strong>
+                                    <p>Görüntü düz, cisimle eşit büyüklükte ve simetriktir. Cisimle görüntünün aynaya uzaklığı eşittir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Çukur Ayna (İçbükey Ayna):</strong>
-                                    <p>Yansıtıcı yüzeyi bir kürenin iç yüzeyi gibi olan aynalardır. <strong>Işığı bir noktada (Odak Noktası, F) toplar</strong>. Cisim aynaya çok yakınken (odak ile ayna arasındayken) görüntü <strong>düz ve cisimden büyüktür</strong> (dişçi aynası, makyaj aynası). Uzaktayken ters görüntü oluşturur.</p>
+                                    <strong>4. Çukur Ayna</strong>
+                                    <p>Cisim aynaya yakınken görüntü düz ve büyük olabilir; uzaklaşınca ters görüntü görülebilir. Dişçi ve makyaj aynaları günlük örneklerdir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Tümsek Ayna (Dışbükey Ayna):</strong>
-                                    <p>Yansıtıcı yüzeyi bir kürenin dış yüzeyi gibi olan aynalardır. <strong>Işığı sanki arkadaki odaktan çıkıyormuş gibi dağıtır</strong>. Cisim nerede olursa olsun görüntü daima <strong>düz ve cisimden küçüktür</strong>. Çok <strong>geniş bir görüş alanı</strong> sağlar. Kavşak aynaları, otopark çıkışları ve araç yan aynalarında kullanılır.</p>
+                                    <strong>5. Tümsek Ayna</strong>
+                                    <p>Görüntü düz ve küçüktür, görüş alanı geniştir. Kavşak ve araç yan aynaları örneklerdir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4320,26 +4317,24 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Sıvıların Yoğunluğu ve Yüzme-Batma Rehberi (FB.6.5.3 - FB.6.5.4)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Yoğunluk (Özkütle) Nedir?</strong>
-                                    <p>Bir maddenin birim hacimdeki (1 cm³ veya 1 m³) kütlesine <strong>yoğunluk (d)</strong> denir. Yoğunluk d = m / V (Kütle / Hacim) bağıntısıyla ifade edilir. Birimi g/cm³ veya kg/m³'tür.</p>
+                                    <strong>1. Yoğunluk</strong>
+                                    <p>Bir maddenin birim hacminin kütlesine yoğunluk denir. Yoğunluk, kütle/hacim oranıyla bulunabilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Maddeler İçin Ayırt Edici Özellik:</strong>
-                                    <p>Sabit sıcaklık ve basınç altında saf maddelerin kütlesi arttıkça hacmi de aynı oranda artar; bu nedenle kütle/hacim oranı yani <strong>yoğunluk daima sabit kalır</strong>. Yoğunluk saf maddeler için ayırt edici bir kimlik özelliğidir.</p>
+                                    <strong>2. Ayırt Edici Özellik</strong>
+                                    <p>Aynı koşullarda saf maddenin miktarı değişse de yoğunluğu değişmez.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Karışmayan Sıvıların Sıralanması:</strong>
-                                    <p>Birbiri içinde çözünmeyen ve karışmayan sıvılar (örneğin su ve zeytinyağı) aynı kaba konulduğunda; <strong>yoğunluğu büyük olan sıvı (su: 1.0 g/cm³) altta</strong>, <strong>yoğunluğu küçük olan sıvı (zeytinyağı: 0.9 g/cm³) üstte</strong> toplanır.</p>
+                                    <strong>3. Karışmayan Sıvılar</strong>
+                                    <p>Yoğunluğu büyük olan karışmayan sıvı altta, küçük olan üstte yer alır. Su ve zeytinyağını karşılaştırın.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Cisimlerin Sıvıdaki Konumu (Yüzme - Askıda Kalma - Batma):</strong>
-                                    <p>• Cismin yoğunluğu sıvının yoğunluğundan küçükse (dcisim &lt; dsıvı) cisim <strong>yüzer</strong>.<br>
-                                    • Cismin yoğunluğu sıvıya eşitse (dcisim = dsıvı) cisim sıvı içinde herhangi bir derinlikte <strong>askıda kalır</strong>.<br>
-                                    • Cismin yoğunluğu sıvının yoğunluğundan büyükse (dcisim &gt; dsıvı) cisim <strong>dibe batar</strong>.</p>
+                                    <strong>4. Yüzme ve Batma</strong>
+                                    <p>Cismin ve sıvının yoğunluklarını karşılaştırın; bu modelde cisim yüzebilir, askıda kalabilir veya batabilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>5. Suyun Hayat Veren Yoğunluk Anomalisi:</strong>
-                                    <p>Maddelerin çoğu katı hale geçerken büzüşür ve yoğunluğu artar. Ancak su +4 °C'den 0 °C'ye doğru soğuyup donarken hacmi genişler ve yoğunluğu azalır (dsu = 1 g/cm³, dbuz = 0.92 g/cm³). Bu sayede buzullar ve göller <strong>üstten donar</strong>; buz tabakası yalıtım sağlayarak su altındaki canlıların yaşamını korur.</p>
+                                    <strong>5. Suyun Donması</strong>
+                                    <p>Buzun yoğunluğu sıvı sudan küçüktür. Göllerin üstten donması, su altındaki canlıların yaşamını sürdürmesine yardımcı olur.</p>
                                 </div>
                             </div>
                         </div>
@@ -4349,26 +4344,20 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Tohumun Çimlenmesi Bilimsel Rehberi (FB.6.3.3)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Çimlenme Nedir?</strong>
-                                    <p>Tohumun içindeki embriyonun uygun çevre koşullarında gelişerek ana bitkiye benzeyen genç bir bitkiyi (fideyi) oluşturmasına <strong>çimlenme</strong> denir.</p>
+                                    <strong>1. Çimlenme</strong>
+                                    <p>Tohumun uygun şartlarda gelişmeye başlamasıdır. Fasulye tohumunu gözlemleyin.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Çimlenme İçin Gerekli Şartlar (S.O.S Kuralı):</strong>
-                                    <p>Bir tohumun çimlenebilmesi için temel çevre koşullarının (su/nem, oksijen ve uygun sıcaklık) sağlanması gerekir. Ders kitabındaki etkinlikte hava/oksijen ortamda sabit tutulmuştur.<br>
-                                    • <strong>Su / Nem:</strong> Tohum kabuğunun yumuşamasını ve tohumun uyanmasını sağlar.<br>
-                                    • <strong>Oksijen:</strong> Embriyonun solunum yaparak büyüme enerjisi üretmesi için ortamda hazır bulunur.<br>
-                                    • <strong>Uygun Sıcaklık:</strong> Canlılık faaliyetlerinin yürütülebilmesi için genellikle 15°C–25°C arası idealdir. Donma noktasında (0°C) çimlenme durur.</p>
+                                    <strong>2. Gerekli Şartlar</strong>
+                                    <p>Tohumun çimlenmesi için su, oksijen ve uygun sıcaklık gerekir. Bu deneyde oksijen bütün kaplarda aynı tutulmuştur; oksijenin etkisi öğretmen tarafından açıklanır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Pedagojik İnceleme: Çimlenmede Işığın Rolü:</strong>
-                                    <p>Bu fasulye tohumu modelinde çimlenme karanlık ortamda da gerçekleşir. Tohumlar toprak altında karanlıkta çimlenirken çeneklerdeki hazır besin deposunu tüketir. Çimlenme tamamlandıktan sonra fidenin yeşil yapraklarıyla fotosentez yapıp büyüyebilmesi için ışık gereklidir.</p>
+                                    <strong>3. Işığın Etkisi</strong>
+                                    <p>Bu fasulye tohumu modelinde ışık çimlenme için gerekli değildir. Çimlenme sonrasında bitkinin gelişmesinde ışığın önemi vardır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Çimlenme Sürecinin Aşamaları:</strong>
-                                    <p>1. Tohum su emerek şişer.<br>
-                                    2. Tohum kabuğu çatlar.<br>
-                                    3. İlk olarak aşağıya doğru kök uzanır.<br>
-                                    4. Ardından yukarıya doğru gövde yükselerek ilk yaprakları oluşturur.</p>
+                                    <strong>4. Gözlem</strong>
+                                    <p>Tohumun şişmesi, kökün ve gövdenin gelişimini günlere göre karşılaştırın. Gerçek çimlenme süresi tohumun türüne ve ortam koşullarına göre farklılık gösterebilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4378,22 +4367,20 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Işığın Soğurulması ve Radyometre Rehberi (FB.6.4.4 - FB.6.4.6)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Işığın Soğurulması (Absorpsiyon) Nedir?</strong>
-                                    <p>Işığın maddeler tarafından tutulması ve emilmesine <strong>ışığın soğurulması</strong> denir. Soğurulan ışık enerjisi, maddenin taneciklerinin kinetik enerjisini artırarak <strong>ısı enerjisine dönüşür</strong>; bu da maddenin sıcaklığının yükselmesine yol açar.</p>
+                                    <strong>1. Işığın Soğurulması</strong>
+                                    <p>Işık bir madde tarafından soğurulduğunda madde ısınabilir. Bu modelde aynı ışık altında farklı renklerde yüzeyleri karşılaştırın.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Renklerin Işığı Soğurma İlişkisi:</strong>
-                                    <p>• <strong>Koyu / Siyah Yüzeyler:</strong> Üzerine düşen görünür ışığın neredeyse tamamını soğurur, çok azını yansıtır. Bu nedenle siyah yüzeylerin sıcaklığı hızla ve en yüksek seviyeye çıkar.<br>
-                                    • <strong>Açık / Beyaz Yüzeyler:</strong> Üzerine düşen ışığın büyük kısmını yansıtır, çok azını soğurur. Bu nedenle beyaz yüzeyler serin kalır.<br>
-                                    • <strong>Ara Renkler (Mavi vb.):</strong> Kendi rengini yansıtırken diğer dalga boylarını soğurur; sıcaklık artışı orta düzeydedir.</p>
+                                    <strong>2. Renklerin Etkisi</strong>
+                                    <p>Koyu renkli yüzeyler genellikle açık renklilerden daha fazla ışık soğurur. Sıcaklık değişimini gözlemleyin.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Crookes Radyometresi (Işık Değirmeni):</strong>
-                                    <p>Havası kısmen boşaltılmış cam bir fanus içinde dönebilen 4 kanatçıktan oluşur. Kanatçıkların bir yüzü <strong>siyah</strong>, diğer yüzü <strong>beyaz / parlaktır</strong>. Işık düştüğünde siyah yüzey daha fazla ısınır ve fanus içindeki seyrek gaz moleküllerini hızla fırlatarak pervanenin dönmesini sağlar. <strong>Işık şiddeti arttıkça radyometrenin dönüş hızı artar.</strong> Bu deney, ışık enerjisinin hareket enerjisine dönüştüğünün en somut kanıtıdır.</p>
+                                    <strong>3. Radyometre</strong>
+                                    <p>Kanatçıkların bir yüzü koyu, diğer yüzü açık renklidir. Işık altında hareket eder; ışığın etkisini nitel olarak gözlemlemek için kullanılabilir. Bu model çalışma mekanizmasının ayrıntılarını açıklamaz.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Günlük Yaşamdaki Uygulamaları:</strong>
-                                    <p>Yaz aylarında açık renkli, kış aylarında koyu renkli kıyafetlerin tercih edilmesi; güneş enerjili su ısıtma panellerinin ve güneş fırınlarının tabanının siyah yapılması; yakıt tanklarının aşırı ısınmayı önlemek için beyaza boyanması ışığın soğurulması ilkesiyle doğrudan ilişkilidir.</p>
+                                    <strong>4. Günlük Yaşam</strong>
+                                    <p>Yazlık açık renkli giysiler ve güneş enerjisinden yararlanan araçlar gibi örnekleri ışığın soğurulmasıyla ilişkilendirin.</p>
                                 </div>
                             </div>
                         </div>
@@ -4403,20 +4390,16 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Katılarda Genleşme ve Büzülme Rehberi (FB.6.5.1)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Genleşme ve Büzülme Tanımı:</strong>
-                                    <p>• <strong>Genleşme:</strong> Isı alan maddelerin taneciklerinin kinetik enerjisi ve hareketliliği artar. Tanecikler birbirinden uzaklaşır ve maddenin hacmi büyür.<br>
-                                    • <strong>Büzülme:</strong> Isı veren (soğuyan) maddelerin taneciklerinin hareketi yavaşlar, tanecikler birbirine yaklaşır ve maddenin hacmi küçülür.</p>
+                                    <strong>1. Genleşme ve Büzülme</strong>
+                                    <p>Isı alan maddelerin hacmi genellikle artar, soğuyan maddelerinki genellikle azalır.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Gravzant (Gravesande) Halkası Deneyi:</strong>
-                                    <p>Oda sıcaklığında metal küre, iç çapı küreden milimetrik olarak büyük olan metal halkadan kolaylıkla geçer. Küre ispirto ocağında ısıtıldığında hacmi genleşir; çapı halkanın çapını aştığı için <strong>halkadan geçemez ve takılı kalır</strong>. Küre soğuk suya daldırıldığında aniden ısı vererek büzülür; çapı küçülür ve <strong>halkadan tekrar kolayca geçer</strong>.</p>
+                                    <strong>2. Metal Küre ve Halka</strong>
+                                    <p>Isıtılan metal küre genleştiği için halkadan geçmeyebilir. Soğuduğunda büzülür ve halkadan yeniden geçebilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Günlük Hayattan Somut Örnekler:</strong>
-                                    <p>• <strong>Tren Rayları:</strong> Yazın genleşip eğilmemesi için ray birleşim noktalarına genleşme boşlukları bırakılır.<br>
-                                    • <strong>Elektrik Telleri:</strong> Yaz aylarında ısınıp genleştiği için sarkar; kışın soğuyup büzüldüğü için gerginleşir.<br>
-                                    • <strong>Sıkışan Kavanoz Kapakları:</strong> Metal kapak sıcak suya tutulduğunda camdan daha çok genleşerek kolayca açılır.<br>
-                                    • <strong>Termostatlar:</strong> Farklı genleşme oranlarına sahip metal çiftleri (bimetal) kullanılarak elektrikli aletlerin sıcaklığı kontrol edilir.</p>
+                                    <strong>3. Günlük Örnekler</strong>
+                                    <p>Raylardaki boşluklar, elektrik tellerinin sarkması ve sıkışan kavanoz kapağının sıcak suyla gevşemesi örneklerdir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4426,21 +4409,20 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Maddelerin Elektriksel İletkenliği Rehberi (FB.6.6.1)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Elektriksel İletkenlik ve İletken Maddeler:</strong>
-                                    <p>Elektrik enerjisinin iletimine izin veren, elektrik akımını geçiren maddelere <strong>iletken maddeler</strong> denir. Katı iletkenlerde serbest elektronlar bulunur. Örnekler: <strong>Bakır, demir, alüminyum, altın, gümüş ve kurşun kalem ucu (grafit/karbon)</strong>.</p>
+                                    <strong>1. İletken Maddeler</strong>
+                                    <p>Elektrik enerjisinin iletilmesine izin veren maddelerdir. Örnekler: bakır, demir, grafit.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Yalıtkan Maddeler:</strong>
-                                    <p>Elektrik enerjisinin iletimine izin vermeyen, serbest elektron taşımayan maddelere <strong>yalıtkan maddeler</strong> denir. Bu maddeler devreye bağlandığında akım geçmez ve ampul yanmaz. Örnekler: <strong>Plastik, tahta, cam, porselen, kauçuk, silgi ve kuru hava</strong>.</p>
+                                    <strong>2. Yalıtkan Maddeler</strong>
+                                    <p>Bu basit devrede elektrik enerjisini iletmeyen maddelerdir. Plastik, cam ve kuru tahta örnektir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Sıvı Çözeltilerin İletkenliği:</strong>
-                                    <p>• <strong>İletken Sıvılar:</strong> İçinde serbest artı ve eksi iyonlar bulunan sıvılar elektriği iletir. Örnekler: <strong>Tuzlu su, limonlu su, sirkeli su ve maden suyu</strong>.<br>
-                                    • <strong>Yalıtkan Sıvılar:</strong> İyonlaşmayan, moleküler yapıda çözünen sıvılar elektriği iletmez. Örnekler: <strong>Saf su ve şekerli su</strong>.</p>
+                                    <strong>3. Sıvılar</strong>
+                                    <p>Tuzlu su ve limonlu su bu deneyde iletken; saf su ve şekerli su ise ampulü yakmayacak derecede az iletken olarak gözlenir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>4. Güvenlik ve İzolasyon:</strong>
-                                    <p>Elektrik çarpmalarını önlemek için elektrikli aletlerin kulpları, tornavidaların sapları ve kabloların dışı yalıtkan plastiklerle kaplanır.</p>
+                                    <strong>4. Güvenlik</strong>
+                                    <p>Yalnız sanal düşük gerilimli pil devresinde test yapın. Priz, şebeke elektriği ve elektrikli araçlarla deney yapmayın.</p>
                                 </div>
                             </div>
                         </div>
@@ -4450,18 +4432,16 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Elektriksel Direnç ve Reosta Bilimsel Rehberi (FB.6.6.2 - FB.6.6.3)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Elektriksel Direnç Nedir?</strong>
-                                    <p>Maddelerin elektrik enerjisinin iletimine karşı gösterdiği zorluğa <strong>elektriksel direnç (R)</strong> denir. Birimi Ohm'dur (Ω). Bir devrede direnç ne kadar büyükse üzerinden geçen akım o kadar azalır ve ampul o kadar sönük yanar.</p>
+                                    <strong>1. Elektriksel Direnç</strong>
+                                    <p>Maddelerin elektrik enerjisinin iletimine karşı gösterdiği zorluk dirençtir. Birimi ohmdur (Ω).</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Direnci Etkileyen 3 Temel Faktör:</strong>
-                                    <p>• <strong>1. Telin Boyu (L):</strong> Telin boyu uzadıkça direnç artar ve ampul parlaklığı azalır (boy arttıkça direnç artar). Uzun tel = Yüksek Direnç = Sönük Ampul.<br>
-                                    • <strong>2. Telin Dik Kesit Alanı / Kalınlığı (S):</strong> Tel kalınlaştıkça direnç azalır ve ampul parlaklığı artar (kesit arttıkça direnç azalır). Kalın tel = Düşük Direnç = Parlak Ampul.<br>
-                                    • <strong>3. Telin Cinsi (Öz Direnç):</strong> Farklı iletkenlerin atomik yapıları farklıdır. Bu modelde aynı boy ve kesitteki teller karşılaştırıldığında bakır en az direnci gösterirken, demir orta, nikel-krom tel çok yüksek direnç gösterir.</p>
+                                    <strong>2. Direnci Etkileyen Değişkenler</strong>
+                                    <p>Aynı cins ve kalınlıktaki tel uzadıkça direnç artar; daha kalın tel kullanıldığında direnç azalır. Telin cinsi de direnci etkiler. Diğer koşulları sabit tutarak ampul parlaklığını karşılaştırın.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>3. Reosta (Ayarlanabilir Direnç):</strong>
-                                    <p>Bir elektrik devresinde direnci istenen düzeyde değiştirerek akımı ve ampul parlaklığını ayarlamaya yarayan alete <strong>reosta</strong> denir. Reosta sürgüsü kaydırıldığında devrede kullanılan telin uzunluğu değişir; böylece direnç artırılıp azaltılabilir. Evlerdeki bazı ayarlı ışık anahtarları (dimmer) ve klasik ses ayar düğmeleri direnç değiştirme ilkesiyle çalışan düzeneklere örnektir.</p>
+                                    <strong>3. Reosta</strong>
+                                    <p>Ayarlanabilir dirençtir. Devrede kullanılan telin uzunluğu değiştirilerek ampulün parlaklığı ayarlanabilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4472,15 +4452,11 @@
                             <div class="lab-guide-text">
                                 <div class="guide-item">
                                     <strong>1. Ay Neden Farklı Şekillerde Görünür?</strong>
-                                    <p>Ay bir ışık kaynağı değildir; Güneş'ten aldığı ışığı yansıtır. Ay'ın Dünya etrafındaki dolanım süresi (yıldızıl ay) yaklaşık 27,3 gün iken, evrelerin tamamlanma döngüsü (sinodik ay) yaklaşık 29,5 gündür. Bu dolanma sırasında Güneş'e bakan tarafı daima aydınlıktır; ancak Dünya'dan bakış açımız sürekli değiştiği için aydınlık kısmın farklı büyüklükteki parçalarını görürüz.</p>
+                                    <p>Ay, Güneş'ten aldığı ışığı yansıtır. Dünya çevresinde dolanırken Dünya'dan görülen aydınlık kısmı değişir. Evrelerin tamamlanması yaklaşık 29,5 gün sürer. Model gök cisimlerinin gerçek boyut ve uzaklıklarını göstermez.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Dört Ana Evre ve Süreleri:</strong>
-                                    <p>• <strong>Yeni Ay:</strong> Ay, Dünya ile Güneş arasındadır. Karanlık yüzü Dünya'ya baktığı için görülmez.<br>
-                                    • <strong>İlk Dördün (1 hafta sonra):</strong> Ay'ın sağ yarısı aydınlık ("D" harfi şeklinde) görünür.<br>
-                                    • <strong>Dolunay (2 hafta sonra):</strong> Ay'ın Dünya'ya bakan yüzü tamamen aydınlık ve dairesel görünür.<br>
-                                    • <strong>Son Dördün (3 hafta sonra):</strong> Ay'ın sol yarısı aydınlık (ters "D" şeklinde) görünür.<br>
-                                    İki ana evre arasındaki süre yaklaşık <strong>7 gün (1 hafta)</strong> sürer.</p>
+                                    <strong>2. Dört Ana Evre ve Ara Evreler</strong>
+                                    <p>Yeni ayda Ay'ın aydınlık yüzü Dünya'dan görünmez. İlk dördünde yarısı, dolunayda Dünya'ya bakan yüzünün tamamı, son dördünde diğer yarısı aydınlık görünür. İki ana evre arasında yaklaşık bir hafta vardır. Ara evreler hilal ve şişkin aydır.</p>
                                 </div>
                             </div>
                         </div>
@@ -4490,14 +4466,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Dinamometre Bilimsel Rehberi (FB.5.2.1 - FB.5.2.2 - 1. Kitap s. 63-68)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Kuvvet Nedir ve Nasıl Ölçülür?</strong>
-                                    <p>Kuvvet, duran cisimleri hareket ettiren, hareketli cisimleri durduran veya şeklini değiştiren etkidir. Birimi <strong>Newton (N)</strong>'dur. Kuvvetin büyüklüğü, esnek sarmal yayların uzama özelliğinden yararlanılarak geliştirilen <strong>dinamometre</strong> ile ölçülür.</p>
+                                    <strong>1. Kuvvet Ölçümü</strong>
+                                    <p>Kuvvetin büyüklüğü dinamometre ile ölçülür. Birimi newtondur (N). Aynı yayla uygulanan kuvvet arttıkça yay daha çok uzar.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Yay Kalınlığı ve Ölçüm Hassasiyeti:</strong>
-                                    <p>• <strong>İnce Yay:</strong> Küçük kuvvetlerle bile kolayca uzar; hassas ölçümler için uygundur fakat fazla yükte esneklik sınırı kolay bozulur.<br>
-                                    • <strong>Kalın Yay:</strong> Zor uzar; büyük kuvvetleri ölçmek için tasarlanmıştır.<br>
-                                    • <strong>Esneklik Sınırı:</strong> Yaya taşıyabileceğinden fazla kuvvet uygulanırsa yay kalıcı olarak deforme olur ve eski hâline dönemez.</p>
+                                    <strong>2. Yay Kalınlığı ve Ölçüm Sınırı</strong>
+                                    <p>Aynı kuvvet altında ince yay daha fazla, kalın yay daha az uzar. Dinamometrenin ölçebileceği en büyük değer kapasitesidir; bu değer yayın kalıcı olarak bozulduğu sınırla aynı olmak zorunda değildir. Ölçüm kapasitesini aşan sonuç güvenilir değildir; fazla yük yaya zarar verebilir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4507,13 +4481,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Sürtünme Kuvveti Bilimsel Rehberi (FB.5.2.4 - 1. Kitap s. 80-83)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Sürtünme Kuvveti Nedir?</strong>
-                                    <p>Hareket eden cisimlerin temas ettiği yüzeyler arasında cismin hareketini zorlaştıran veya durduran kuvvete <strong>sürtünme kuvveti</strong> denir. Sürtünme kuvvetinin yönü genellikle cismin hareket yönüne zıttır.</p>
+                                    <strong>1. Sürtünme Kuvveti</strong>
+                                    <p>Temas eden yüzeyler arasında hareketi zorlaştıran kuvvet sürtünme kuvvetidir. Hava ve su da hareketi zorlaştırabilir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Yüzey Pürüzlülüğü ve Alınan Yol:</strong>
-                                    <p>• <strong>Kaygan / Az Pürüzlü Yüzeyler (Buz, Yağlı zemin):</strong> Sürtünme kuvveti çok azdır; cisimler uzun süre durmadan hareket eder.<br>
-                                    • <strong>Çok Pürüzlü Yüzeyler (Zımpara, Halı, Çakıl):</strong> Sürtünme kuvveti büyüktür; cismin kinetik enerjisini hızla ısıya dönüştürerek kısa mesafede durdurur.</p>
+                                    <strong>2. Yüzey ve Alınan Yol</strong>
+                                    <p>Aynı araç, aynı yükseklikten bırakıldığında pürüzlü zeminde genellikle daha kısa, daha az pürüzlü zeminde daha uzun yol alır. Koşulları aynı tutarak durma mesafelerini karşılaştırın.</p>
                                 </div>
                             </div>
                         </div>
@@ -4568,12 +4541,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Isı Alışverişi Bilimsel Rehberi (FB.5.5.3 - 2. Kitap s. 70-73)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Isı ile Sıcaklık Arasındaki Fark:</strong>
-                                    <p>Sıcaklık bir enerji değildir; taneciklerin ortalama hareket enerjisinin bir göstergesidir ve termometre ile ölçülür (°C). Isı ise sıcaklıkları farklı maddeler arasında aktarılan bir <strong>enerji türüdür</strong>.</p>
+                                    <strong>1. Isı ve Sıcaklık</strong>
+                                    <p>Sıcaklık enerji değildir; termometre ile ölçülür ve derece Celsius (°C) birimiyle ifade edilir. Isı, sıcaklıkları farklı maddeler arasında aktarılan enerjidir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Isı Akış Yönü ve Denge Sıcaklığı:</strong>
-                                    <p>Sıcaklıkları farklı iki madde temas ettirildiğinde ısı akışı <strong>daima sıcak olan maddeden soğuk olan maddeye</strong> doğrudur. Sıcak maddenin sıcaklığı azalır, soğuk maddenin sıcaklığı artar. İki maddenin sıcaklığı eşitlendiğinde ısı alışverişi son bulur; ulaşılan bu sıcaklığa <strong>denge sıcaklığı</strong> denir.</p>
+                                    <strong>2. Isı Alışverişi</strong>
+                                    <p>Farklı sıcaklıktaki sular karıştırıldığında sıcak olandan soğuk olana ısı geçer. Birinin sıcaklığı azalırken diğerininki artar. Sıcaklıklar eşitlendiğinde ısı alışverişi sona erer. Modelde çevreyle ısı alışverişi ihmal edilmiştir.</p>
                                 </div>
                             </div>
                         </div>
@@ -4583,12 +4556,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Hâl Değişimi ve Sıcaklık Grafiği (FB.5.5.4 - 2. Kitap s. 77-83)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Hâl Değişimi Nedir?</strong>
-                                    <p>Maddelerin ısı alarak veya vererek bir fiziksel hâlden diğerine geçmesine <strong>hâl değişimi</strong> denir (Erime, donma, buharlaşma, yoğuşma).</p>
+                                    <strong>1. Hâl Değişimi</strong>
+                                    <p>Maddeler ısı aldığında veya verdiğinde hâl değiştirebilir. Erime, donma, buharlaşma, kaynama ve yoğuşmayı günlük örneklerle ilişkilendirin.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Hâl Değişimi Sırasında Sıcaklık Neden Sabit Kalır?</strong>
-                                    <p>Saf maddeler hâl değiştirirken (örneğin saf buz 0°C'de erirken veya saf su 100°C'de kaynarken) ısıtılmaya devam edilse bile sıcaklıkları <strong>asla değişmez, sabit kalır</strong>. Isıtıcıdan alınan enerji, maddenin sıcaklığını artırmak yerine tanecikleri bir arada tutan çekim kuvvetlerini yenmek ve hâl değiştirmek için harcanır.</p>
+                                    <strong>2. Sıcaklık Gözlemi</strong>
+                                    <p>Saf maddelerde aynı koşullarda erime, donma ve kaynama boyunca sıcaklık sabit kalır. Buharlaşma her sıcaklıkta gerçekleşebilir. Modelde saf su kullanılmış ve ortam koşulları sabit tutulmuştur.</p>
                                 </div>
                             </div>
                         </div>
@@ -4598,13 +4571,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Isı İletkenliği ve Yalıtım Rehberi (FB.5.5.5 - FB.5.5.6 - 2. Kitap s. 86-94)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Isı İletkeni ve Isı Yalıtkanı Maddeler:</strong>
-                                    <p>• <strong>Isı İletkeni:</strong> Isı enerjisini tanecikten taneciğe hızlı aktaran maddelerdir. Metaller (bakır, alüminyum, demir) iyi iletkendir.<br>
-                                    • <strong>Isı Yalıtkanı:</strong> Isı enerjisinin iletimini zorlaştıran, yavaşlatan maddelerdir. Taş yünü, strafor köpük, ahşap, hava, cam yünü ve plastik birer yalıtkandır.</p>
+                                    <strong>1. Isı İletkeni ve Yalıtkanı</strong>
+                                    <p>Isı aktarımı bazı maddelerde daha kolay, bazılarında daha zor gerçekleşir. Aynı koşullarda metal, ahşap ve plastik örneklerinin sıcaklık değişimini karşılaştırın.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Binalarda Isı Yalıtımının Önemi:</strong>
-                                    <p>Binaların dış cephesinde ısı yalıtım malzemeleri kullanılması kışın ısının dışarı kaçmasını, yazın ise dışarıdaki sıcağın içeri girmesini önler. Böylece aile ve ülke ekonomisine tasarruf sağlanır, fosil yakıt tüketimi azalarak çevre kirliliği ve küresel ısınma önlenir.</p>
+                                    <strong>2. Isı Yalıtımı</strong>
+                                    <p>Isı yalıtımı iç ve dış ortam arasındaki ısı aktarımını yavaşlatır. Binalarda uygun yalıtım enerji tüketimini ve çevreye etkilerini azaltmaya yardımcı olur.</p>
                                 </div>
                             </div>
                         </div>
@@ -4614,13 +4586,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Ampul Parlaklığı Değişkenleri Rehberi (FB.5.6.3 - 2. Kitap s. 121-127)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Basit Elektrik Devresi ve Elemanları:</strong>
-                                    <p>Basit bir elektrik devresinde enerji kaynağı <strong>pil</strong>, elektrik enerjisini ışığa dönüştüren eleman <strong>ampul</strong>, devreyi açıp kapatan eleman <strong>anahtar</strong> ve enerjiyi ileten <strong>bağlantı kablosu</strong> bulunur.</p>
+                                    <strong>1. Basit Elektrik Devresi</strong>
+                                    <p>Pil, ampul, anahtar ve bağlantı kablosu kullanılır. Anahtar açıkken devre tamamlanmaz, ampul yanmaz.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Ampul Parlaklığı Nasıl Değişir?</strong>
-                                    <p>• <strong>Pil Sayısının Etkisi (Hipotez 1):</strong> Ampul sayısı sabit tutulup pil sayısı artırıldığında devreye verilen elektrik enerjisi artacağı için ampul parlaklığı <strong>artar</strong>.<br>
-                                    • <strong>Ampul Sayısının Etkisi (Hipotez 2):</strong> Pil sayısı sabit tutulup ampul sayısı artırıldığında mevcut enerji ampuller arasında paylaşılacağı için her bir ampulün parlaklığı <strong>azalır</strong>.</p>
+                                    <strong>2. Ampul Parlaklığı</strong>
+                                    <p>Özdeş piller ve ampullerle kurulan basit devrede ampul sayısı sabitken pil sayısı arttığında parlaklık artar. Pil sayısı sabitken aynı bağlantı biçiminde ampul sayısı arttığında her bir ampul daha az parlak yanar. Bir seferde yalnız bir değişkeni değiştirin.</p>
                                 </div>
                             </div>
                         </div>
@@ -4630,12 +4601,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Hücre Gözlemi Rehberi (FB.5.3.1)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Bitki ve Hayvan Hücresinin Temel Kısımları:</strong>
-                                    <p>Tüm bitki ve hayvan hücrelerinde <strong>hücre zarı</strong>, <strong>sitoplazma</strong> ve <strong>çekirdek</strong> ortak olarak bulunur.</p>
+                                    <strong>1. Hücrenin Temel Kısımları</strong>
+                                    <p>İncelenen soğan zarı ve ağız içi epitel hücrelerinin ortak temel kısımları hücre zarı, sitoplazma ve çekirdektir.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Bitki ve Hayvan Hücresi Farkları:</strong>
-                                    <p>Bitki hücreleri köşeli bir şekle sahiptir ve dıştan <strong>hücre duvarı (çeperi)</strong> ile çevrilidir. Hayvan hücreleri ise genellikle yuvarlağımsıdır ve hücre duvarı bulundurmaz.</p>
+                                    <strong>2. Bitki ve Hayvan Hücresi Farkları</strong>
+                                    <p>Modelde bitki hücreleri hücre duvarıyla çevrili ve köşeli; hayvan hücreleri farklı şekilli gösterilmiştir. Model gözlem kolaylığı için büyütülmüş, gerçek boyutlar birebir yansıtılmamıştır.</p>
                                 </div>
                             </div>
                         </div>
@@ -4675,12 +4646,12 @@
                             <h4 class="lab-box-heading"><i class="fas fa-book-open"></i> Hâl Değişim Noktaları Rehberi (FB.6.5.2)</h4>
                             <div class="lab-guide-text">
                                 <div class="guide-item">
-                                    <strong>1. Ayırt Edici Özellik Olarak Erime, Donma ve Kaynama Noktası:</strong>
-                                    <p>Saf maddelerin erime ve kaynama sıcaklıkları birbirinden farklıdır: Buz <strong>0 °C</strong>'ta erir, stearik asit su banyosunda <strong>69 °C</strong>'ta erir, etil alkol <strong>78 °C</strong>'ta, saf su ise <strong>100 °C</strong>'ta kaynar.</p>
+                                    <strong>1. Saf Maddelerin Hâl Değişim Noktası</strong>
+                                    <p>Aynı koşullarda farklı saf maddelerin erime, donma ve kaynama sıcaklıkları farklı olabilir. Bu model su, stearik asit ve etil alkol için kitap düzeneğini temsil eder.</p>
                                 </div>
                                 <div class="guide-item">
-                                    <strong>2. Hâl Değişimi Sırasında Sabit Sıcaklık Platosu:</strong>
-                                    <p>Bir saf madde hâl değiştirirken verilen ısı, tanecikler arasındaki bağları koparmak için kullanılır; bu yüzden hâl değişimi tamamlanana kadar termometredeki sıcaklık <strong>sabit kalır</strong> (grafikte yatay düz çizgi oluşur).</p>
+                                    <strong>2. Sabit Sıcaklık</strong>
+                                    <p>Saf madde hâl değiştirirken aynı koşullarda sıcaklık değişmez. Isıtıcı çalışırken ölçüm tablosunu ve sıcaklık değişimini gözlemleyin. Etil alkolün ısıtılması gerçek hayatta öğretmen gözetimi ve güvenli düzenek gerektirir; bu çalışma sanaldır.</p>
                                 </div>
                             </div>
                         </div>
@@ -5604,10 +5575,10 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/vfs_fonts.js" defer></script>
     <script>
         window.__FENUPX_CONTENT_V6_VERSION__ = '8.9.62';
-        window.__FENUPX_LEAGUE_BANK_VERSION__ = '8.9.161';
+        window.__FENUPX_LEAGUE_BANK_VERSION__ = '8.9.162';
     </script>
     <script type="module" src="exam-engine.8.9.160.js?v=8.9.160"></script>
-    <script type="module" src="lab-engine.js?v=8.9.54"></script>
+    <script type="module" src="lab-engine.8.9.162.js"></script>
     <script type="module" src="script.8.9.161.js"></script>
 </body>
 </html>

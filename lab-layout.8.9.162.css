@@ -1,0 +1,39 @@
+/* Laboratory landscape split: reserve the inter-column gap in the available width.
+   Do not change portrait stacking or the dedicated fullscreen layout. */
+@media (max-width: 1024px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-canvas-section,
+    #lab-view:not(.is-lab-fullscreen) .lab-workspace-body > .lab-sidebar-section {
+        flex-shrink: 1 !important;
+        min-width: 0;
+    }
+}
+
+/* Standalone curriculum models use their own responsive lesson body while
+   retaining the established laboratory navigation and global reset/fullscreen. */
+#lab-view #lab-workspace-view.is-custom-lab > .lab-workspace-body,
+#lab-view #lab-workspace-view.is-custom-lab > .lab-mobile-tabs {
+    display:none !important;
+}
+#lab-custom-host[hidden] {display:none !important;}
+#lab-view #lab-workspace-view.is-custom-lab > #lab-custom-host:not([hidden]) {
+    display:block !important;
+    width:100%; min-width:0; max-width:100%;
+    flex:0 0 auto; box-sizing:border-box; padding:0 0 16px;
+}
+#lab-view.is-lab-fullscreen #lab-workspace-view.is-custom-lab > #lab-custom-host {
+    flex: 0 0 auto !important;
+    overflow: visible;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-header {
+    align-items: center;
+}
+#lab-view #lab-workspace-view.is-custom-lab .lab-workspace-title-box {
+    min-width:0;
+}
