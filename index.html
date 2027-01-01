@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-release-version="8.9.179" data-exam-engine="./exam-engine.8.9.177.js" data-lab-engine="./lab-engine.8.9.172.js">
+<html lang="tr" data-release-version="8.9.180" data-exam-engine="./exam-engine.8.9.177.js" data-lab-engine="./lab-engine.8.9.172.js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -191,7 +191,7 @@
                     <div class="dropdown-divider"></div>
                     <button type="button" class="dropdown-item btn-kvkk-open"><i class="fas fa-shield-alt"></i> Gizlilik Politikası</button>
                     <button type="button" class="dropdown-item btn-terms-open"><i class="fas fa-file-contract"></i> Kullanım Koşulları</button>
-                    <button type="button" class="dropdown-item btn-cookies-open"><i class="fas fa-sliders" aria-hidden="true"></i> Çerez Tercihlerini Yönet</button>
+                    <button type="button" class="dropdown-item btn-cookies-open"><i class="fas fa-sliders" aria-hidden="true"></i> Çerez Politikası</button>
                     <div class="dropdown-divider"></div>
                     <button type="button" id="btn-logout" class="dropdown-item logout-red"><i class="fas fa-sign-out-alt"></i> Çıkış Yap</button>
                 </div>
@@ -215,7 +215,7 @@
                 <div class="mobile-nav-policies">
                     <button class="mobile-nav-policy-btn btn-kvkk-open" type="button">Gizlilik Politikası</button>
                     <button class="mobile-nav-policy-btn btn-terms-open" type="button">Kullanım Koşulları</button>
-                    <button class="mobile-nav-policy-btn btn-cookies-open cookie-preferences-trigger" type="button"><i class="fas fa-sliders" aria-hidden="true"></i> Çerez Tercihlerini Yönet</button>
+                    <button class="mobile-nav-policy-btn btn-cookies-open" type="button">Çerez Politikası</button>
                 </div>
             </div>
         </nav>
@@ -5476,15 +5476,13 @@
 .cookie-preferences-trigger:focus-visible, #cookie-consent button:focus-visible, .policy-cookie-buttons button:focus-visible {outline:3px solid #fbbf24;outline-offset:3px;}
 #cookie-consent #btn-accept-cookies,#cookie-consent #btn-necessary-cookies {font-size:.9rem!important;padding:10px 15px!important;margin:0!important;background:#233a53!important;color:#f8fafc!important;border:1px solid #94a3b8!important;border-radius:10px!important;min-height:44px!important;font-weight:700;box-shadow:none!important;}
 #cookie-consent #cookie-policy-link {font-size:.9rem!important;}
-#main-footer #btn-footer-cookie-preferences {min-height:48px;max-width:100%;white-space:normal;}
-.mobile-nav-policies .cookie-preferences-trigger {border:1px solid #7dd3fc!important;background:#17304b!important;color:#e0f2fe!important;font-weight:700!important;justify-content:center;min-height:48px;white-space:normal;}
 #modal-body .cookie-settings-card {padding:14px;background:#13243a;border:1px solid #527495;border-radius:12px;margin:0 0 15px;}
 #modal-body .cookie-settings-card h3 {margin:0 0 8px;}
 #modal-body .cookie-settings-card p {margin:6px 0;}
 #modal-body .cookie-settings-status {display:inline-flex;align-items:center;padding:5px 10px;background:#233a53;border:1px solid #7797b5;border-radius:999px;color:#f8fafc;font-size:.88rem;}
 #modal-body .policy-cookie-buttons button {margin:0!important;min-height:44px;background:#233a53!important;color:#f8fafc!important;border:1px solid #94a3b8!important;box-shadow:none!important;}
 #modal-body .policy-cookie-buttons button[aria-pressed="true"] {border:2px solid #7dd3fc!important;}
-@media(max-width:600px){#cookie-consent:not(.is-hidden){flex-direction:row!important;align-items:stretch!important}#cookie-consent #btn-accept-cookies,#cookie-consent #btn-necessary-cookies {flex:1 1 calc(50% - 4px);max-width:calc(50% - 4px);min-width:0;padding:8px 10px!important;font-size:.86rem!important;}#cookie-consent #cookie-policy-link {flex:1 1 100%;min-height:44px;width:100%!important}#main-footer #btn-footer-cookie-preferences {font-size:.86rem;}}
+@media(max-width:600px){#cookie-consent:not(.is-hidden){flex-direction:row!important;align-items:stretch!important}#cookie-consent #btn-accept-cookies,#cookie-consent #btn-necessary-cookies {flex:1 1 calc(50% - 4px);max-width:calc(50% - 4px);min-width:0;padding:8px 10px!important;font-size:.86rem!important;}#cookie-consent #cookie-policy-link {flex:1 1 100%;min-height:44px;width:100%!important}}
 @media(max-width:360px){#modal-body .cookie-settings-card{padding:10px}#modal-body .policy-cookie-buttons{gap:8px}#modal-body .policy-cookie-buttons button{flex:1 1 100%;}}
 </style>
     <div id="cookie-consent" class="cookie-banner is-hidden">
@@ -5620,10 +5618,11 @@
                 <div id="footer-info-dropdown" class="policy-links footer-links">
                     <button class="text-btn btn-kvkk-open" type="button">Gizlilik Politikası</button>
                     <span class="desktop-only" style="color: #555;">|</span>
+                    <button class="text-btn btn-cookies-open" type="button">Çerez Politikası</button>
+                    <span class="desktop-only" style="color: #555;">|</span>
                     <button class="text-btn btn-terms-open" type="button">Kullanım Koşulları</button>
                 </div>
             </div>
-            <button id="btn-footer-cookie-preferences" class="btn-cookies-open cookie-preferences-trigger" type="button"><i class="fas fa-sliders" aria-hidden="true"></i> Çerez Tercihlerini Yönet</button>
             <div class="footer-copyright" style="font-size: 0.85rem; color: #94a3b8; margin-top: 8px;">
                 © 2026 FenUp X. Türkiye Yüzyılı Maarif Modeli ve MEB Yazılı Sınav Standartlarına Uygun Eğitim Platformu.
             </div>
