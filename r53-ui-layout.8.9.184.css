@@ -1,0 +1,143 @@
+/* R53: screen-only compact session panels, study toolbar and short landscape admin.
+   No questions, scoring, membership eligibility or record behavior changed here. */
+@media screen {
+  #scene-yazili > .module-session-choice[data-session-kind="guest"] {
+    width:100%; margin:0 auto .55rem; padding:.4rem .65rem;
+    display:flex; align-items:center; justify-content:space-between; gap:6px 12px; flex-wrap:wrap;
+    font-size:.85rem;
+  }
+  #scene-yazili > .module-session-choice[data-session-kind="guest"] > p:nth-of-type(2) {display:none;}
+  #scene-yazili > .module-session-choice[data-session-kind="guest"] .module-session-actions {margin:0;gap:5px;}
+  #scene-yazili > .module-session-choice[data-session-kind="guest"] .module-session-actions button {min-height:40px;padding:5px 10px;}
+  .module-session-choice button[hidden] {display:none!important;}
+  #scene-yazili:has(#exam-view-study.fullscreen-study-active:not(.is-hidden)) > .module-session-choice[data-session-kind="guest"] {display:none!important;}
+}
+@media screen and (max-width:480px) {
+  #scene-yazili > .module-session-choice[data-session-kind="guest"] {justify-content:center;text-align:center;padding:6px;}
+}
+/* Short displays: retain all essential controls, a single outcome picker and
+   dedicate remaining height to reading. The normal layout and print stay intact. */
+@media screen and (max-height:650px) and (orientation:landscape),
+       screen and (max-width:480px) {
+  #exam-view-study#exam-view-study.fullscreen-study-active:not(.is-hidden) {padding:6px 8px!important;gap:4px!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar {
+    display:flex!important;flex-wrap:wrap!important;align-items:center!important;
+    justify-content:space-between!important;gap:4px!important;padding:0 0 4px!important;margin:0!important;
+    width:100%!important;min-height:0!important;flex:0 0 auto!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active :is(.study-toolbar-left,.study-toolbar-center,.study-toolbar-right) {
+    width:auto!important;max-width:none!important;flex:0 1 auto!important;min-width:0!important;
+    gap:3px!important;order:0!important;flex-wrap:wrap!important;margin:0!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar button {
+    min-height:38px!important;min-width:36px!important;padding:5px 7px!important;
+    font-size:.77rem!important;gap:3px!important;white-space:nowrap!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #study-depth-switch {
+    width:auto!important;max-width:none!important;padding:2px!important;gap:2px!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-cards-layout {
+    display:flex!important;flex-direction:column!important;flex:1 1 0%!important;
+    min-height:0!important;max-height:none!important;height:auto!important;
+    align-items:stretch!important;overflow:hidden!important;gap:4px!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active #exam-cardnav {
+    flex:0 0 auto!important;position:static!important;height:auto!important;min-height:0!important;
+    max-height:none!important;margin:0!important;padding:3px 8px!important;overflow:hidden!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .exam-cards-layout.plan-collapsed #exam-cardnav,
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active.focused-study #exam-cardnav {display:none!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active :is(.comp-nav-header,.comp-mobile-pills,.comp-outcome-nav-list) {display:none!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-sticky-picker {
+    display:flex!important;flex-direction:row!important;align-items:center!important;margin:0!important;gap:6px!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-sticky-picker label {
+    flex:none!important;font-size:.75rem!important;margin:0!important;white-space:nowrap!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active #comp-outcome-select {
+    flex:1 1 0%!important;width:auto!important;min-width:0!important;min-height:38px!important;padding:3px 6px!important;
+    font-size:.8rem!important;margin:0!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #exam-card-article {
+    display:block!important;flex:1 1 0%!important;min-height:0!important;height:auto!important;max-height:none!important;
+    overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #exam-card-article .study-card-content-area {height:auto!important;max-height:none!important;overflow:visible!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active :is(#btn-study-back-choice,#btn-study-mode-deep,#btn-study-mode-quick,#btn-study-pdf-download,#btn-study-jump-practice) > span {
+    position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;
+    overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;
+  }
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-back-choice::after {content:'Geri';}
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-mode-quick::after {content:'Hızlı';}
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-mode-deep::after {content:'Kapsamlı';}
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-pdf-download::after {content:'PDF';}
+  #exam-view-study#exam-view-study.fullscreen-study-active #btn-study-jump-practice::after {content:'Prova';}
+}
+@media screen and (max-width:480px) {
+  #exam-view-study#exam-view-study.fullscreen-study-active .exam-study-toolbar {justify-content:space-between!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active .study-toolbar-center {order:2!important;flex:1 1 100%!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active #study-depth-switch {width:100%!important;display:flex!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active #study-depth-switch.is-hidden {display:none!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active .study-depth-btn {flex:1!important;}
+  #exam-view-study#exam-view-study.fullscreen-study-active.comprehensive-active .comp-mobile-sticky-picker label {font-size:.7rem!important;}
+}
+/* Keep the previously accepted portrait and desktop presentation unchanged.
+   In short landscape, place search and grade filters on a single row. */
+@media screen and (orientation:landscape) and (max-height:520px) and (min-width:568px) {
+  #admin-modal .modal-content {
+    box-sizing:border-box;width:98vw!important;max-width:1400px!important;height:96dvh!important;max-height:96dvh!important;
+    padding:7px 10px!important;gap:3px;overflow:hidden;
+  }
+  #admin-modal .modal-content > div:has(> h2) {margin-bottom:3px!important;flex-shrink:0;min-height:38px;padding-right:44px;}
+  #admin-modal h2 {font-size:1.25rem!important;line-height:1.2;}
+  #admin-modal #btn-close-admin {top:4px!important;right:8px!important;width:42px!important;height:42px!important;font-size:26px!important;line-height:1;}
+  #admin-modal .admin-tabs {margin-bottom:3px!important;gap:5px!important;flex-shrink:0;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));}
+  #admin-modal .admin-tab-btn {min-width:0!important;min-height:38px!important;font-size:.76rem!important;padding:5px 6px!important;}
+  #admin-panel-users:not([style*="display: none"]) {
+    display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"stats stats" "search filter" "list list";
+    gap:4px;flex:1 1 0%;min-height:0;overflow:hidden;
+  }
+  #admin-users-stats {grid-area:stats;grid-template-columns:repeat(3,minmax(0,1fr))!important;margin:0!important;gap:4px!important;}
+  #admin-users-stats .admin-stat-card {padding:4px 7px!important;min-width:0;min-height:35px;}
+  #admin-users-stats .admin-stat-card > div:first-child {display:none!important;}
+  #admin-users-stats .admin-stat-card > div:last-child {display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  #admin-users-stats .admin-stat-card > div:last-child > div {font-size:.74rem!important;line-height:1.15;}
+  #admin-panel-users > div:has(> #admin-search-input) {grid-area:search;margin:0!important;min-width:0;}
+  #admin-search-input {min-width:0;width:100%;min-height:38px!important;font-size:.85rem!important;padding:5px 7px!important;}
+  #admin-panel-users .admin-user-class-filters {grid-area:filter;margin:0!important;gap:3px!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));}
+  #admin-panel-users .admin-user-class-filters button {min-height:38px!important;min-width:0!important;font-size:.76rem!important;padding:4px 3px!important;}
+  #admin-user-list {grid-area:list;min-height:0!important;margin:0!important;padding:4px 7px!important;overflow:auto!important;}
+  #admin-user-list .admin-user-row {
+    display:grid!important;grid-template-columns:minmax(0,1.4fr) minmax(68px,.6fr) minmax(61px,.45fr) minmax(155px,1fr);
+    gap:5px!important;min-height:48px!important;padding:4px 6px!important;align-items:center;
+    min-width:0;box-sizing:border-box;
+  }
+  #admin-user-list .admin-user-info {grid-column:1;min-width:0;gap:5px!important;}
+  #admin-user-list .admin-user-avatar {width:32px!important;height:32px!important;flex-shrink:0;}
+  #admin-user-list .admin-user-details {min-width:0;overflow-wrap:anywhere;}
+  #admin-user-list .admin-user-details h4 {font-size:.85rem!important;}
+  #admin-user-list .admin-user-details p {font-size:.7rem!important;}
+  #admin-user-list .admin-user-grade-col {grid-column:2;min-width:0;}
+  #admin-user-list .admin-grade-select {max-width:100%;min-height:36px!important;font-size:.78rem!important;}
+  #admin-user-list .admin-user-stats {grid-column:3;font-size:.78rem!important;text-align:center;}
+  #admin-user-list .admin-actions {grid-column:4;min-width:0;gap:4px!important;}
+  #admin-user-list .admin-actions button {font-size:.72rem!important;padding:5px!important;min-height:38px!important;white-space:normal;}
+}
+@media screen and (orientation:landscape) and (max-height:520px) and (min-width:568px) {
+  #admin-user-list {height:auto!important;max-height:none!important;align-self:stretch;}
+  #admin-user-list :is(.admin-user-info,.admin-user-grade-col,.admin-user-stats,.admin-actions) {grid-row:1!important;}
+  #admin-user-list .admin-user-grade-col {width:auto!important;margin:0!important;}
+  #admin-user-list .admin-user-stats {position:static!important;right:auto!important;top:auto!important;}
+  #admin-user-list .admin-user-details h4 {padding-right:0!important;}
+}
+/* Compact normal screens retain one full outcome selector instead of duplicating pills. */
+@media screen and (max-width:480px), screen and (max-height:520px) and (orientation:landscape) {
+  #exam-view-study#exam-view-study.comprehensive-active:not(.fullscreen-study-active) :is(.comp-nav-header,.comp-mobile-pills,.comp-outcome-nav-list) {display:none!important;}
+  #exam-view-study#exam-view-study.comprehensive-active:not(.fullscreen-study-active) .comp-mobile-sticky-picker {display:flex!important;flex-direction:column!important;margin:0!important;gap:4px!important;}
+  #exam-view-study#exam-view-study.comprehensive-active:not(.fullscreen-study-active) .comp-mobile-sticky-picker label {font-size:.75rem!important;line-height:1.25!important;margin:0!important;}
+  #exam-view-study#exam-view-study.comprehensive-active:not(.fullscreen-study-active) #comp-outcome-select {width:100%!important;min-height:40px!important;font-size:.85rem!important;padding:5px 7px!important;margin:0!important;}
+  #exam-view-study#exam-view-study:not(.fullscreen-study-active) .exam-study-toolbar {gap:4px!important;padding:0 0 4px!important;margin-bottom:5px!important;}
+  #exam-view-study#exam-view-study:not(.fullscreen-study-active) :is(.study-toolbar-left,.study-toolbar-center,.study-toolbar-right) {gap:3px!important;}
+  #exam-view-study#exam-view-study:not(.fullscreen-study-active) .exam-study-toolbar button {min-height:38px!important;padding:5px 7px!important;font-size:.78rem!important;}
+}
